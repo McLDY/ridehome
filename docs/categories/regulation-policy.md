@@ -9,6 +9,8 @@ layout: category
 
 ### December
 
+- [Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan “inevitable”, days after he said he'd sign it](https://www.axios.com/2026/12/27/trump-china-taiwan-invasion) (Axios)
+- [Trump backtracks on his pledge to sign the bill limiting advanced chip exports to China, saying he'll let it become law without his signature](https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill) (CNN)
 - [Sam Altman outlines principles for a federal AI agency, including focusing on a “handful of companies” and limiting “how smart AI can be relative to people”](https://x.com/sama/status/2135841878721589325) (X)
 - [Sam Altman calls for a new federal agency to regulate the most advanced AI systems, saying models are “now smarter than people in some important ways”](https://www.thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight/) (The Wrap)
 - [Sources: China weighs broad rare earth export curbs after US chip rules, and may extend controls to foreign chipmaking equipment containing Chinese rare earths](https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/) (Reuters)

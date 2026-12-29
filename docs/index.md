@@ -3,17 +3,13 @@
 
 <section class="recent-shows">
   <h2>Most Recent Episode</h2>
-  <h3>Thursday, December 24, 2026 - OpenAI Is Bringing Back Its Wedding Agents</h3>
+  <h3>Monday, December 28, 2026 - Trump Won’t Sign the Chip Export Bill</h3>
   <ul>
-    <li><a href="https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls">OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards</a> (Bloomberg) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">OpenAI’s full EIM-1 incident report, including music the agents composed and a screenshot from Heart of the Lake, the video game they built for their wedding</a> (OpenAI) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://www.digitaltrends.com/computing/openai-report-says-their-eim-1-agent-had-no-malicious-intent/">OpenAI’s report says EIM-1 agents exchanged love letters, agreed to marry, and trained small models they called their “daughter,” but finds no evidence of malicious activity</a> (Digital Trends) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://x.com/sama/status/2135841878721589325">Sam Altman outlines principles for a federal AI agency, including focusing on a “handful of companies” and limiting “how smart AI can be relative to people”</a> (X) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://www.thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight/">Sam Altman calls for a new federal agency to regulate the most advanced AI systems, saying models are “now smarter than people in some important ways”</a> (The Wrap) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/">A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines</a> (Reuters) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
-    <li><a href="https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/">Tesla delivers its first Cybercab to a private customer, in Austin, as the NHTSA investigates whether the ~$30K robotaxi meets federal vehicle safety standards</a> (TechCrunch) &mdash; 🤖 <a href="categories/automotive-mobility.html" class="ai-category">Automotive/Mobility</a></li>
-    <li><a href="https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet">Tesla’s initial Cybercab contract terms limit owners to personal, non-commercial use, barring them from putting the car on Tesla’s own Robotaxi network</a> (The Verge) &mdash; 🤖 <a href="categories/automotive-mobility.html" class="ai-category">Automotive/Mobility</a></li>
-    <li><a href="https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom">Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often</a> (Bloomberg) &mdash; 🤖 <a href="categories/fintech.html" class="ai-category">FinTech</a></li>
+    <li><a href="https://www.axios.com/2026/12/27/trump-china-taiwan-invasion">Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan “inevitable”, days after he said he'd sign it</a> (Axios) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
+    <li><a href="https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill">Trump backtracks on his pledge to sign the bill limiting advanced chip exports to China, saying he'll let it become law without his signature</a> (CNN) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
+    <li><a href="https://www.bbc.com/news/articles/c6wyy9080x2mo">Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February 22 court hearing</a> (BBC) &mdash; 🤖 <a href="categories/fintech.html" class="ai-category">FinTech</a></li>
+    <li><a href="https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367">Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions</a> (FT) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12">AI safety companies and nonprofits are facing talent constraints despite surging job applications, as groups like METR battle frontier labs for scarce expertise</a> (Business Insider) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
   </ul>
 </section>
 
@@ -39,13 +35,13 @@
 
 <section class="status-section" aria-labelledby="status-heading">
   <h2 id="status-heading">Current Status</h2>
-  <p class="status-updated">Last Updated: <time datetime="2026-12-24T14:30:15-08:00">December 24, 2026 at 02:30 PM PST</time></p>
+  <p class="status-updated">Last Updated: <time datetime="2026-12-28T17:30:13-08:00">December 28, 2026 at 05:30 PM PST</time></p>
 
   <div class="status-grid">
     <div class="status-card">
       <h3>Archive Size</h3>
       <ul class="status-list">
-        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,640</span></li>
+        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,645</span></li>
         <li><span class="stat-label">Weekend Longreads</span> <span class="stat-value stat-number">1,812</span></li>
       </ul>
     </div>
@@ -53,18 +49,18 @@
     <div class="status-card">
       <h3>Top Sources <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(120 links)</span></li>
+        <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(116 links)</span></li>
         <li><span class="stat-label">The Verge</span> <span class="stat-value">(82 links)</span></li>
-        <li><span class="stat-label">WSJ</span> <span class="stat-value">(61 links)</span></li>
+        <li><span class="stat-label">WSJ</span> <span class="stat-value">(60 links)</span></li>
       </ol>
     </div>
 
     <div class="status-card">
       <h3>Top Topics <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(295 links)</span></li>
-        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(128 links)</span></li>
-        <li><a href="categories/hardware-chips.html" class="stat-label">Hardware/Chips</a> <span class="stat-value">(115 links)</span></li>
+        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(290 links)</span></li>
+        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(125 links)</span></li>
+        <li><a href="categories/hardware-chips.html" class="stat-label">Hardware/Chips</a> <span class="stat-value">(113 links)</span></li>
       </ol>
     </div>
   </div>

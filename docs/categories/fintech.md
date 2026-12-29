@@ -9,6 +9,7 @@ layout: category
 
 ### December
 
+- [Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February 22 court hearing](https://www.bbc.com/news/articles/c6wyy9080x2mo) (BBC)
 - [Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often](https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom) (Bloomberg)
 - [Oracle's credit-default swaps imply a 29% risk of default and its 20-year debt yields about 9.5%, even as it pitches a $638B backlog](https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc) (WSJ)
 
