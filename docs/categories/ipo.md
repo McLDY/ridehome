@@ -9,6 +9,7 @@ layout: category
 
 ### December
 
+- [Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO in 2027; sources say OpenAI plans to grow sales in part by selling custom chips](https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?accessToken=zwAAAaK9CG21kc8gQbrcfVBBndOqdvpAwB1TCg.MEUCIQD7P6n8cSyRTgQPXuZu3qYmT4wvOx4B8Zjg1ZHinb-UYwIgaVSFuJCd25yVD22ZvETExbfdPk6F-VQOXjt2hnMg8jI&sharetype=gift&token=eb633f90-86cf-4368-ad49-0d7955a5122a&syn-25a6b1a6=1) (FT)
 - [Sources: OpenAI is facing resistance from some banks as it approaches lenders to expand its existing $5.2B revolving credit facility ahead of its planned IPO](https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/) (Reuters)
 - [Sources: OpenAI has been struggling to close a $20B round at a $1.25T valuation, after cutting its $30B target at $1.4T+, and extends the deadline for investors](https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26) (FT)
 

@@ -3,13 +3,17 @@
 
 <section class="recent-shows">
   <h2>Most Recent Episode</h2>
-  <h3>Monday, December 28, 2026 - Trump Won’t Sign the Chip Export Bill</h3>
+  <h3>Tuesday, December 29, 2026 - Why Did Claude Scan Users’ Devices?</h3>
   <ul>
-    <li><a href="https://www.axios.com/2026/12/27/trump-china-taiwan-invasion">Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan “inevitable”, days after he said he'd sign it</a> (Axios) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill">Trump backtracks on his pledge to sign the bill limiting advanced chip exports to China, saying he'll let it become law without his signature</a> (CNN) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://www.bbc.com/news/articles/c6wyy9080x2mo">Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February 22 court hearing</a> (BBC) &mdash; 🤖 <a href="categories/fintech.html" class="ai-category">FinTech</a></li>
-    <li><a href="https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367">Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions</a> (FT) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12">AI safety companies and nonprofits are facing talent constraints despite surging job applications, as groups like METR battle frontier labs for scarce expertise</a> (Business Insider) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Anthropic removes a Claude Desktop “fraud prevention test” that profiled devices on <10% of personal accounts and says iOS and Android apps had a similar test</a> (Claude Support) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
+    <li><a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">Anthropic's undisclosed “Umber Finch” module, uncovered by developer WildVariable, performed 153 native system queries on his PC and generated a report with 136 data fields</a> (The Verge) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
+    <li><a href="https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool">A review of Claude's Mac and Windows code finds Umber Finch let Anthropic remotely check security settings and whether someone was actively using the computer, with no apparent opt-out</a> (Axios) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
+    <li><a href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/">OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode</a> (9to5Mac) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/">Codex Cloud's live app previews are available now for ChatGPT Plus, Pro and Business subscribers, run in a browser, and support a subset of Apple's SwiftUI</a> (SiliconANGLE) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://www.notebookcheck.net/Windows-3-1-source-code-leaks-on-the-Internet-Archive-via-an-old-IBM-OS-2-disc.1488345.0.html">Windows 3.1’s source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS</a> (Notebookcheck) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
+    <li><a href="https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides">The leaked Windows 3.1 source code, apparently pulled from an IBM OS/2 development CD, is laced with profanity and jokes about Donald Trump, Bill Gates and Gabe Newell</a> (Tom's Hardware) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
+    <li><a href="https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?accessToken=zwAAAaK9CG21kc8gQbrcfVBBndOqdvpAwB1TCg.MEUCIQD7P6n8cSyRTgQPXuZu3qYmT4wvOx4B8Zjg1ZHinb-UYwIgaVSFuJCd25yVD22ZvETExbfdPk6F-VQOXjt2hnMg8jI&sharetype=gift&token=eb633f90-86cf-4368-ad49-0d7955a5122a&syn-25a6b1a6=1">Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO in 2027; sources say OpenAI plans to grow sales in part by selling custom chips</a> (FT) &mdash; 🤖 <a href="categories/ipo.html" class="ai-category">IPO</a></li>
+    <li><a href="https://www.washingtonpost.com/health/2026/12/26/how-doctors-ai-note-takers-can-generate-surprise-bills-patients/">A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor</a> (Washington Post) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
   </ul>
 </section>
 
@@ -35,13 +39,13 @@
 
 <section class="status-section" aria-labelledby="status-heading">
   <h2 id="status-heading">Current Status</h2>
-  <p class="status-updated">Last Updated: <time datetime="2026-12-28T17:30:13-08:00">December 28, 2026 at 05:30 PM PST</time></p>
+  <p class="status-updated">Last Updated: <time datetime="2026-12-29T15:07:17-08:00">December 29, 2026 at 03:07 PM PST</time></p>
 
   <div class="status-grid">
     <div class="status-card">
       <h3>Archive Size</h3>
       <ul class="status-list">
-        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,645</span></li>
+        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,654</span></li>
         <li><span class="stat-label">Weekend Longreads</span> <span class="stat-value stat-number">1,812</span></li>
       </ul>
     </div>
@@ -49,18 +53,18 @@
     <div class="status-card">
       <h3>Top Sources <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(116 links)</span></li>
-        <li><span class="stat-label">The Verge</span> <span class="stat-value">(82 links)</span></li>
-        <li><span class="stat-label">WSJ</span> <span class="stat-value">(60 links)</span></li>
+        <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(115 links)</span></li>
+        <li><span class="stat-label">The Verge</span> <span class="stat-value">(83 links)</span></li>
+        <li><span class="stat-label">WSJ</span> <span class="stat-value">(59 links)</span></li>
       </ol>
     </div>
 
     <div class="status-card">
       <h3>Top Topics <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(290 links)</span></li>
-        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(125 links)</span></li>
-        <li><a href="categories/hardware-chips.html" class="stat-label">Hardware/Chips</a> <span class="stat-value">(113 links)</span></li>
+        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(292 links)</span></li>
+        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(123 links)</span></li>
+        <li><a href="categories/security-privacy.html" class="stat-label">Security/Privacy</a> <span class="stat-value">(116 links)</span></li>
       </ol>
     </div>
   </div>

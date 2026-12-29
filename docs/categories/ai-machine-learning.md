@@ -9,6 +9,9 @@ layout: category
 
 ### December
 
+- [OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode](https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/) (9to5Mac)
+- [Codex Cloud's live app previews are available now for ChatGPT Plus, Pro and Business subscribers, run in a browser, and support a subset of Apple's SwiftUI](https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/) (SiliconANGLE)
+- [A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor](https://www.washingtonpost.com/health/2026/12/26/how-doctors-ai-note-takers-can-generate-surprise-bills-patients/) (Washington Post)
 - [Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions](https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367) (FT)
 - [AI safety companies and nonprofits are facing talent constraints despite surging job applications, as groups like METR battle frontier labs for scarce expertise](https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12) (Business Insider)
 - [OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards](https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls) (Bloomberg)

@@ -5,6 +5,20 @@
 <div class="page-with-sidebar" markdown="1">
 <div class="page-main-content" markdown="1">
 
+**Tuesday, December 29 2026 - Why Did Claude Scan Users’ Devices?**
+
+  * [Anthropic removes a Claude Desktop “fraud prevention test” that profiled devices on <10% of personal accounts and says iOS and Android apps had a similar test](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) (Claude Support)
+  * [Anthropic's undisclosed “Umber Finch” module, uncovered by developer WildVariable, performed 153 native system queries on his PC and generated a report with 136 data fields](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) (The Verge)
+  * [A review of Claude's Mac and Windows code finds Umber Finch let Anthropic remotely check security settings and whether someone was actively using the computer, with no apparent opt-out](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool) (Axios)
+  * [OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode](https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/) (9to5Mac)
+  * [Codex Cloud's live app previews are available now for ChatGPT Plus, Pro and Business subscribers, run in a browser, and support a subset of Apple's SwiftUI](https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/) (SiliconANGLE)
+  * [Windows 3.1’s source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS](https://www.notebookcheck.net/Windows-3-1-source-code-leaks-on-the-Internet-Archive-via-an-old-IBM-OS-2-disc.1488345.0.html) (Notebookcheck)
+  * [The leaked Windows 3.1 source code, apparently pulled from an IBM OS/2 development CD, is laced with profanity and jokes about Donald Trump, Bill Gates and Gabe Newell](https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides) (Tom's Hardware)
+  * [Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO in 2027; sources say OpenAI plans to grow sales in part by selling custom chips](https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?accessToken=zwAAAaK9CG21kc8gQbrcfVBBndOqdvpAwB1TCg.MEUCIQD7P6n8cSyRTgQPXuZu3qYmT4wvOx4B8Zjg1ZHinb-UYwIgaVSFuJCd25yVD22ZvETExbfdPk6F-VQOXjt2hnMg8jI&sharetype=gift&token=eb633f90-86cf-4368-ad49-0d7955a5122a&syn-25a6b1a6=1) (FT)
+  * [A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor](https://www.washingtonpost.com/health/2026/12/26/how-doctors-ai-note-takers-can-generate-surprise-bills-patients/) (Washington Post)
+
+
+
 **Monday, December 28 2026 - Trump Won’t Sign the Chip Export Bill**
 
   * [Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan “inevitable”, days after he said he'd sign it](https://www.axios.com/2026/12/27/trump-china-taiwan-invasion) (Axios)
