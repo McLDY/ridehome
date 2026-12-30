@@ -27,7 +27,7 @@ Extracts daily show links and Friday longreads from the podcast RSS feed, genera
 uv sync
 
 # Extract links from RSS feed
-uv run ./extract.py --type all
+uv run ./extract.py
 
 # Rebuild all generated markdown files from database
 uv run rebuild_all.py
@@ -45,7 +45,8 @@ ls docs/
 
 **Core Components** (platform-agnostic):
 ```
-extract.py              # RSS parser and link extractor
+extract.py              # Daily update command
+episode_ingest.py       # Stores links from recent episodes
 html_parser.py          # HTML parsing logic
 db_schema.py            # SQLite schema
 db_writer.py            # Database writer
@@ -68,6 +69,7 @@ docs/                   # GitHub Pages site output
 ```
 test_html_parser.py     # HTML parsing tests
 test_markdown_parser.py # Markdown parsing tests
+test_episode_ingest.py  # Ingest tests (made-up episodes, temp database)
 test_link_categorizer.py # Categorization tests (fake Claude, temp database)
 ```
 
@@ -98,7 +100,7 @@ flowchart TD
     %% HTML Parsing Layer
     HTML_CONTENT --> PARSER["html_parser.py<br/>Pattern Matching"]
     PARSER --> SHOWLINKS_SECTION["Show Links Section<br/>(find_links_section)"]
-    PARSER --> LONGREADS_SECTION["Longreads Section<br/>(find_section)"]
+    PARSER --> LONGREADS_SECTION["Longreads Section<br/>(find_longreads_section)"]
 
     %% Parsing Details
     SHOWLINKS_SECTION -.->|"Pattern: 'Links:' + &lt;ul&gt;"| SHOWLINKS_UL["&lt;ul&gt; element"]
@@ -106,7 +108,7 @@ flowchart TD
     LONGREADS_SECTION -.->|"Pattern: 'Weekend Longreads'"| LONGREADS_UL["&lt;ul&gt; element"]
 
     %% Data Conversion
-    SHOWLINKS_UL --> CONVERT["html2text<br/>HTML → Markdown"]
+    SHOWLINKS_UL --> CONVERT["episode_ingest.py<br/>Match and Correct Links"]
     LONGREADS_UL --> CONVERT
 
     %% Database Layer (Single Source of Truth)
