@@ -59,9 +59,10 @@ def get_most_recent_episode(db_path='ridehome.db'):
         SELECT title, url, source, ai_category
         FROM links
         WHERE episode_date = ?
+          AND episode_title = ?
           AND link_type = 'showlink'
         ORDER BY id
-    """, (episode_date,))
+    """, (episode_date, episode_title))
 
     links = []
     for row in cursor.fetchall():
