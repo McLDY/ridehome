@@ -82,7 +82,7 @@ def get_links_for_year(db_path, year, link_type):
         FROM links
         WHERE link_type = ?
           AND strftime('%Y', date) = ?
-        ORDER BY date DESC
+        ORDER BY date DESC, date_unix DESC, id
     """, (link_type, str(year)))
 
     links = []
@@ -121,19 +121,16 @@ def format_date_header(date_str, year, episode_title=None, include_episode_title
     return header
 
 
-def group_links_by_date(links):
+def group_links_by_episode(links):
     """
-    Group links by date.
+    Group links by episode. Two episodes can share a date.
 
     Returns:
-        dict: {date_str: [link1, link2, ...]}
+        dict: {(date_str, episode_title): [link1, link2, ...]}, in the order given
     """
     grouped = {}
     for link in links:
-        date = link['date']
-        if date not in grouped:
-            grouped[date] = []
-        grouped[date].append(link)
+        grouped.setdefault((link['date'], link.get('episode_title')), []).append(link)
 
     return grouped
 
@@ -170,19 +167,8 @@ def generate_markdown_content(year, link_type, links, config, db_path='ridehome.
     parts.append('<div class="page-main-content" markdown="1">')
     parts.append('')
 
-    # Group links by date
-    grouped = group_links_by_date(links)
-
-    # Sort dates in reverse chronological order
-    sorted_dates = sorted(grouped.keys(), reverse=True)
-
-    # Format entries
-    for date in sorted_dates:
-        date_links = grouped[date]
-
-        # Get episode title from first link (all links from same date share episode_title)
-        episode_title = date_links[0].get('episode_title') if date_links else None
-
+    # One section per episode, newest first (the order of `links`)
+    for (date, episode_title), date_links in group_links_by_episode(links).items():
         # Date header
         header = format_date_header(
             date,

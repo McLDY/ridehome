@@ -15,13 +15,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 - **`GLOSSARY.md`** - Defines Link, Category, Uncategorized and Other Tech News
 
+- **`extract.py --dry-run`** lists what would be added or corrected without saving, and **`--date`** processes episodes from specific days, however old
+
 ### Changed
 - **Categorization has one home** - New `link_categorizer.py` finds uncategorized links, retries, saves and reports; `claude_categorizer.py` now only makes the Claude call
   - `extract.py` categorizes once after storing both link types, then rebuilds the site once if links were added or categorized
   - `backfill_ai_categories.py` is a thin command over the same module
   - Links still uncategorized after a run appear as a GitHub Actions warning; the run stays green so new links are still committed
+- **Episode ingest has one home** - New `episode_ingest.py` stores links from the last 14 days of episodes, matched by feed id (new `episode_guid` column, added automatically)
+  - Links the host adds later are picked up, and corrected titles or addresses are updated. Nothing is deleted
+  - `extract.py` always handles show links and longreads together and no longer asks for confirmation
+  - A GitHub Actions warning appears when recent notes mention links or longreads but none could be read
 
 ### Fixed
+- **Second episode on a day was skipped** - Only episodes dated after the newest stored link were considered, which lost the evening episode of November 10, 2026. Year pages and the homepage also merged same-day episodes; they now keep them apart
+- **Show links read as longreads** - On January 30, 2026 the header said "Weekend Longread:" and the intro matched instead, losing the real longread
+- **Corrupted feed download crashed the run** - Downloads are retried; a feed that stays unreadable or empty now fails the run instead of passing quietly
 - **Links left without a category for good** - The daily run only looked at links it had just added, so a failure was never retried. It now covers every uncategorized link (29 at the time of the fix)
 - **Titles containing U+2060 never matched** - Answers are now matched by number instead of by the title Claude repeated back
 - **One bad answer discarded a whole batch** - Valid answers are saved and only the rest are asked again
@@ -30,6 +39,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - **README** - Setup, rebuild and test commands match the current scripts and `uv`; references to deleted files are gone (thanks @rlorenzo, #29)
 
 ### Removed
+- `extract.py` options `--type`, `--print`, `--skip-db` and `--yes`, the unused `showlinks.py`, and the `html2text` dependency
 - `test_normalize.py` and `test_categorizer_retry.py` (no assertions; the second called the live API), the categorizer demo and `invalid_categories.log`
 
 ## [2.2.0] - 2026-06-28

@@ -23,23 +23,14 @@ uv sync
 
 ### Running Scripts
 ```bash
-# Update show links (default behavior)
+# Daily update: store links from recent episodes, categorize, rebuild the site
 uv run ./extract.py
 
-# Update Friday longreads
-uv run ./extract.py --type longreads
+# Show what would be added or corrected, without saving
+uv run ./extract.py --dry-run
 
-# Update both show links and longreads
-uv run ./extract.py --type all
-
-# Skip confirmation prompts (used by GitHub Actions CI)
-uv run ./extract.py --type all --yes
-
-# Print show links to stdout (legacy behavior)
-uv run ./extract.py --print > docs/all-links-2025.md
-
-# Print longreads to stdout (legacy behavior)
-uv run ./extract.py --type longreads --print > docs/longreads-2025.md
+# Process the episodes from specific days, however old
+uv run ./extract.py --date 2026-11-10 2026-01-30
 
 # Generate year-end Wrapped report (Spotify Wrapped style)
 uv run year_wrapped.py 2025          # For 2025
@@ -64,24 +55,22 @@ uv run python test_html_parser.py TestLinksExtraction.test_extracts_ul_after_lin
 
 ## Architecture
 
-### Core Flow: RSS → HTML Parser → Markdown Output
+### Core Flow: Feed → Database → Markdown Pages
 
-1. **Feed Parsing** (`extract.py`)
-   - Unified extractor for both show links and longreads
-   - Fetches RSS from `https://feeds.megaphone.fm/ridehome`
-   - Extracts HTML from `<content:encoded>` field (preferred) or falls back to `<summary>`
-   - HTML content is **created by humans** and **highly inconsistent** across 2,221 episodes
+1. **Command** (`extract.py`): downloads `https://feeds.megaphone.fm/ridehome` (three attempts, then the run fails), then runs ingest, categorization and the rebuild
 
-2. **HTML Content Parsing** (`html_parser.py`)
-   - **Shared module** used by both showlinks and longreads extractors
-   - `find_section(html, pattern)`: Generalized section finder using regex pattern
-   - `find_links_section(html)`: Specialized for show links with fallback behavior
+2. **Episode ingest** (`episode_ingest.py`): from feed episodes to stored links
+   - Considers the episodes from the last 14 days on every run, or those named with `--date`
+   - Matches episodes by feed id (`episode_guid`), because titles and dates change and two episodes can share a day
+   - The host edits notes after release: new links are added, a changed title or address is corrected, nothing is deleted
+   - Warns when recent notes mention links or longreads but none could be read
+
+3. **Notes parsing** (`html_parser.py`): the notes are **created by humans** and **highly inconsistent**
+   - `find_links_section(html)`: show links, falling back to the first `<ul>`
+   - `find_longreads_section(html)`: a list is longreads only if the short line directly above it mentions "longread(s)"
    - Uses BeautifulSoup with html5lib parser for robustness
 
-3. **Output Generation**
-   - Converts extracted `<ul>` elements to markdown using html2text
-   - Prepends headers from `docs/_includes/` directory
-   - Outputs to `docs/` for GitHub Pages deployment
+4. **Pages** (`rebuild_all.py` and the `generate_*.py` scripts): written to `docs/` from the database, one section per episode
 
 ### Link Categorization
 
@@ -136,7 +125,7 @@ uv run python test_html_parser.py TestLinksExtraction.test_extracts_ul_after_lin
 1. Check if there's already a test case for your scenario in `test_html_parser.py`
 2. If not, add a test case FIRST (TDD approach)
 3. Run tests after ANY changes: `python3 test_html_parser.py`
-4. Verify against real RSS feed data: `./extract.py --print | head -50`
+4. Verify against real RSS feed data: `uv run ./extract.py --dry-run`
 
 **Common pitfalls:**
 - BeautifulSoup's `.next_sibling` can return `NavigableString` (whitespace) - must skip to find actual `Tag`
