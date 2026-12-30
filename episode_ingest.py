@@ -25,6 +25,9 @@ from source_normalizer import normalize_source
 # Pacific timezone for The Ride Home podcast
 PACIFIC_TZ = ZoneInfo("America/Los_Angeles")
 
+# Zero-width characters the host's editor leaves around titles
+INVISIBLE = re.compile('[\u200b\u2060\ufeff]')
+
 WINDOW = timedelta(days=14)
 WARN_WITHIN = timedelta(days=3)
 
@@ -143,7 +146,7 @@ def _links_in(section, link_type):
         # The source follows the link: "Title (Source)"
         source = re.search(r'\(([^\)]+)\)\s*$', item.get_text())
         links.append({
-            'title': anchor.get_text(strip=True),
+            'title': INVISIBLE.sub('', anchor.get_text()).strip(),
             'url': anchor['href'],
             'source': normalize_source(source.group(1).strip()) if source else None,
             'link_type': link_type,

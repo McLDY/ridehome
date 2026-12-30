@@ -106,6 +106,11 @@ class TestChangedEpisodes(IngestTest):
         self.assertEqual((result.added, result.corrected), (0, 1))
         self.assertEqual(self.query('SELECT title, ai_category FROM links ORDER BY id'), [('A fixed', 'Gaming'), ('B', None)])
 
+    def test_invisible_characters_are_not_a_change(self):
+        """The host's editor adds and drops U+2060 around titles"""
+        result = self.ingest(episode('e1', links(('\u2060A\u2060', 'a'), ('\u200bB ', 'b'))))
+        self.assertEqual((result.added, result.corrected), (0, 0))
+
     def test_corrected_address(self):
         result = self.ingest(episode('e1', links(('A', 'moved'), 'B')))
         self.assertEqual((result.added, result.corrected), (0, 1))
