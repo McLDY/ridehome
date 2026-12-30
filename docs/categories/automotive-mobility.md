@@ -226,6 +226,7 @@ layout: category
 
 ### December
 
+- [Xiaomi Unveils Its First EV, With Ambition to Be China’s Porsche or Tesla](https://www.bloomberg.com/news/articles/2023-12-28/xiaomi-launches-first-su7-ev-with-ambition-to-be-china-s-porsche-or-tesla?sref=Szq5ylDR) (Bloomberg)
 - [GM stops Chevy Blazer EV sales after early software problems](https://techcrunch.com/2023/12/23/gm-chevy-blazer-ev-stop-sale/) (TechCrunch)
 - [Waymo has 7.1 million driverless miles — how does its driving compare to humans?](https://www.theverge.com/2023/12/20/24006712/waymo-driverless-million-mile-safety-compare-human) (The Verge)
 - [Aston Martin, Porsche Preview Bespoke Apple CarPlay Interfaces](https://www.caranddriver.com/news/a46188510/apple-carplay-next-gen-interface/) (Car And Driver)

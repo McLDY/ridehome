@@ -5,6 +5,28 @@
 <div class="page-with-sidebar" markdown="1">
 <div class="page-main-content" markdown="1">
 
+**Friday, December 29 2023 - Fri. 12/29 – The Media Industry’s Delicate Dance With AI**
+
+  * [Inside the News Industry’s Uneasy Negotiations With OpenAI](https://www.nytimes.com/2023/12/29/business/media/media-openai-chatgpt.html) (NYTimes)
+  * [Google agrees to settle Chrome incognito mode class action lawsuit](https://arstechnica.com/tech-policy/2023/12/google-agrees-to-settle-in-chrome-incognito-mode-class-action-lawsuit/) (Ars Technica)
+  * [LG’s new ultra-lightweight Gram laptops include some OLED screens and AI Boost](https://www.theverge.com/2023/12/28/24018312/lg-gram-pro-laptops-2024-ces) (The Verge)
+  * [EXCLUSIVE: Microsoft readies 'next-gen' AI-focused Surface Pro 10 and Surface Laptop 6 with Arm chips and design upgrades for 2024](https://www.windowscentral.com/hardware/surface/microsoft-surface-pro-10-laptop-6-major-update-intel-arm-ai-2024) (Windows Central)
+  * [Xiaomi Unveils Its First EV, With Ambition to Be China’s Porsche or Tesla](https://www.bloomberg.com/news/articles/2023-12-28/xiaomi-launches-first-su7-ev-with-ambition-to-be-china-s-porsche-or-tesla?sref=Szq5ylDR) (Bloomberg)
+
+
+
+**Thursday, December 28 2023 - Thu. 12/28 – Will 2024 Be The Year Apple Gets Serious About Gaming On Macs?**
+
+  * [4-year campaign backdoored iPhones using possibly the most advanced exploit ever](https://arstechnica.com/security/2023/12/exploit-used-in-mass-iphone-infection-campaign-targeted-secret-hardware-feature/) (Ars Technica)
+  * [Apple can temporarily sell smartwatches after US appeals court win](https://www.reuters.com/legal/apple-wins-bid-pause-apple-watch-ban-us-appeals-court-2023-12-27/) (Reuters)
+  * [The Late-Night Email to Tim Cook That Set the Apple Watch Saga in Motion](https://www.bloomberg.com/news/articles/2023-12-27/what-started-the-apple-watch-ban-saga-a-late-night-email-to-ceo-tim-cook?sref=Szq5ylDR) (Bloomberg)
+  * [Seattle’s Zulily will ‘wind down’ its business and liquidate its assets](https://www.seattletimes.com/business/seattles-zulily-will-wind-down-its-business-and-liquidate-its-assets/) (Seattle Times)
+  * [Affirm’s stock quintupled this year, beating all tech peers, on buy now, pay later boom](https://www.cnbc.com/2023/12/28/affirms-stock-quintupled-this-year-beating-all-tech-peers.html) (CNBC)
+  * [‘Shakeout has begun’ after $5bn streaming loss for Netflix rivals](https://www.ft.com/content/ec0f7996-fae9-4e80-baa9-020ad470c25a) (FT)
+  * [Inside Apple's Massive Push To Transform The Mac Into A Gaming Paradise](https://www.inverse.com/tech/mac-gaming-apple-silicon-interview) (Inverse)
+
+
+
 **Wednesday, December 27 2023 - Wed. 12/27 – NYT Sues OpenAI**
 
   * [The Times Sues OpenAI and Microsoft Over A.I. Use of Copyrighted Work](https://www.nytimes.com/2023/12/27/business/media/new-york-times-open-ai-microsoft-lawsuit.html) (NYTimes)

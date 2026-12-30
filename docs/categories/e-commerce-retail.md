@@ -194,6 +194,7 @@ layout: category
 
 ### December
 
+- [Seattle’s Zulily will ‘wind down’ its business and liquidate its assets](https://www.seattletimes.com/business/seattles-zulily-will-wind-down-its-business-and-liquidate-its-assets/) (Seattle Times)
 - [Figma Grew Fast Even as Executives Failed to Clinch Adobe Deal](https://www.theinformation.com/articles/figma-grew-fast-even-as-executives-failed-to-clinch-adobe-deal?rc=64g9cw) (The Information)
 - [Adobe Has $6 Billion for AI and Buybacks After Figma Deal Collapses](https://www.bloomberg.com/news/articles/2023-12-18/adobe-figma-collapse-leaves-billions-for-ai-buybacks?sref=Szq5ylDR) (Bloomberg)
 - [Etsy Cuts 11% of Headcount as Competition From Shein and Temu Mounts](https://www.theinformation.com/articles/etsy-cuts-11-of-headcount-as-competition-from-shein-and-temu-mounts?rc=64g9cw) (The Information)

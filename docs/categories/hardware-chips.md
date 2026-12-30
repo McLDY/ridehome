@@ -21,6 +21,8 @@ layout: category
 - [Jensen Huang resigns as Nvidia CEO, president, and board member; CFO Colette Kress will serve as interim CEO as the board considers candidates; NVDA drops 5%+](https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition) (Nvidia)
 - [Trump says Tim Cook is the “only one man” to replace Jensen Huang as Nvidia CEO, adding “A Legend replaces a Legend!” and Huang “has done a fantastic job”](https://9to5mac.com/2026/11/12/president-trump-calls-on-tim-cook-to-be-next-nvidia-ceo/) (9to5Mac)
 - [Nvidia’s difficult search for Huang’s successor: Apple’s Johny Srouji, Arm’s Rene Haas, AMD’s Lisa Su, AWS’s Matt Garman, Micron’s Sanjay Mehrotra, Google’s Amin Vahdat, and son-in-law Nico Caprez all in the mix](https://www.bloomberg.com/news/articles/2026-11-12/nvidia-drama-triggers-difficult-search-for-huang-s-successor) (Bloomberg)
+- [Amazon’s Ring unveils the $249 Ring Drone Cam and the $999 Ring Rover Cam, both using its AI Pilot to navigate interior spaces, under new subbrand Ring Robotics](https://www.zdnet.com/home-and-office/ring-drone-cam-rover-cam-security-robots/) (ZDNet)
+- [Ring launches a home security drone that flies room to room and a roving enterprise security robot, both run by its AI Pilot system](https://techcrunch.com/2026/11/10/ring-known-for-its-doorbell-cameras-launches-a-home-security-drone-and-an-enterprise-security-robot/) (TechCrunch)
 - [The Nasdaq 100 fell 6% on Thursday, losing a record $2.3T in value, as the Philadelphia chip index fell 12% and vol control funds were expected to sell about $135B of US equity futures](https://www.bloomberg.com/news/articles/2026-11-05/us-stock-futures-diverge-as-chip-selloff-extends-into-second-day) (Bloomberg)
 - [Motorola launches the $1,599+ Signature 27, featuring a Snapdragon 8 Elite Extreme Gen 6 chipset, a 6.8-inch Tandem OLED display, and seven years of OS updates](https://9to5google.com/2026/11/05/motorola-signature-27-specs-price-release-date/) (9to5Google)
 - [Motorola’s Signature 27 is its first all-out slab flagship, matching the Galaxy S26 Ultra at $1,599 with 512GB and 12GB of RAM and adding GrapheneOS support, but it lacks built-in Qi2 magnets and $1,600 is a steep hill to climb](https://www.theverge.com/gadgets/1026643/motorola-signature-27-price-specs-availability) (The Verge)
@@ -870,6 +872,8 @@ layout: category
 
 ### December
 
+- [LG’s new ultra-lightweight Gram laptops include some OLED screens and AI Boost](https://www.theverge.com/2023/12/28/24018312/lg-gram-pro-laptops-2024-ces) (The Verge)
+- [EXCLUSIVE: Microsoft readies 'next-gen' AI-focused Surface Pro 10 and Surface Laptop 6 with Arm chips and design upgrades for 2024](https://www.windowscentral.com/hardware/surface/microsoft-surface-pro-10-laptop-6-major-update-intel-arm-ai-2024) (Windows Central)
 - [Microsoft’s game changer feature reinstalls Windows 11 directly via Windows Update](https://www.windowslatest.com/2023/12/26/microsofts-game-changer-feature-reinstalls-windows-11-directly-via-windows-update/) (Windows Latest)
 - [How thermal management is changing in the age of the kilowatt chip](https://www.theregister.com/2023/12/26/thermal_management_is_changing/) (The Register)
 - [Leaked Samsung S24 spec sheet offers complete picture of the upcoming lineup](https://www.theverge.com/2023/12/21/24010736/samsung-s24-plus-ultra-specs-images-leak) (The Verge)

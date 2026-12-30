@@ -10,6 +10,13 @@ title: Weekend Longreads 2023
 <div class="page-with-sidebar" markdown="1">
 <div class="page-main-content" markdown="1">
 
+**Friday, December 29 2023**
+
+  * [The Most Secretive Longevity Lab Finally Opens Its Doors](https://www.bloomberg.com/news/features/2023-12-19/longevity-startup-retro-biosciences-is-sam-altman-s-shot-at-life-extension?sref=Szq5ylDR) (Bloomberg Businessweek)
+  * [Lab-grown diamonds go luxury — and rock the industry](https://www.axios.com/2023/12/24/diamonds-lab-grown-natural-price-cartier-dousset) (Axios)
+
+
+
 **Friday, December 22 2023**
 
   * [The Race to Fill Crypto’s FTX-Shaped Hole](https://www.wired.co.uk/article/ftx-new-crypto-exchanges-backpack?utm_source=flipboard&utm_content=tech%2Fmagazine%2FLongreads)

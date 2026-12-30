@@ -39,32 +39,32 @@
 
 <section class="status-section" aria-labelledby="status-heading">
   <h2 id="status-heading">Current Status</h2>
-  <p class="status-updated">Last Updated: <time datetime="2026-12-29T15:07:17-08:00">December 29, 2026 at 03:07 PM PST</time></p>
+  <p class="status-updated">Last Updated: <time datetime="2026-12-30T15:54:00-08:00">December 30, 2026 at 03:54 PM PST</time></p>
 
   <div class="status-grid">
     <div class="status-card">
       <h3>Archive Size</h3>
       <ul class="status-list">
-        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,654</span></li>
-        <li><span class="stat-label">Weekend Longreads</span> <span class="stat-value stat-number">1,812</span></li>
+        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,676</span></li>
+        <li><span class="stat-label">Weekend Longreads</span> <span class="stat-value stat-number">1,815</span></li>
       </ul>
     </div>
 
     <div class="status-card">
       <h3>Top Sources <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(115 links)</span></li>
-        <li><span class="stat-label">The Verge</span> <span class="stat-value">(83 links)</span></li>
-        <li><span class="stat-label">WSJ</span> <span class="stat-value">(59 links)</span></li>
+        <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(116 links)</span></li>
+        <li><span class="stat-label">The Verge</span> <span class="stat-value">(85 links)</span></li>
+        <li><span class="stat-label">WSJ</span> <span class="stat-value">(60 links)</span></li>
       </ol>
     </div>
 
     <div class="status-card">
       <h3>Top Topics <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(289 links)</span></li>
+        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(290 links)</span></li>
         <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(124 links)</span></li>
-        <li><a href="categories/security-privacy.html" class="stat-label">Security/Privacy</a> <span class="stat-value">(118 links)</span></li>
+        <li><a href="categories/security-privacy.html" class="stat-label">Security/Privacy</a> <span class="stat-value">(120 links)</span></li>
       </ol>
     </div>
   </div>

@@ -369,6 +369,21 @@
 
 
 
+**Tuesday, November 10 2026 - Is Anthropic's IPO Priced to Pop?**
+
+  * [Anthropic launches its IPO roadshow, saying the company and shareholders plan to sell 825M Class A shares at $70 to $78 each, listing on the Nasdaq under ANT](https://www.anthropic.com/news/roadshow-launch) (Anthropic)
+  * [Anthropic plans to push ahead with its IPO later this month despite AI market volatility, aiming to start trading Thursday or Friday next week, with some investors now pushing for a lower valuation](https://www.wsj.com/finance/stocks/anthropic-prepares-to-push-ahead-with-ipo-despite-market-jitters-843dd16c?st=fG4ci1) (WSJ)
+  * [Anthropic’s bankers are weighing raising the IPO price above the $70-$78 range after heavy investor demand, which could lift the valuation to $1.5tn or more and the raise past $100bn](https://www.ft.com/content/68bcba57-0575-44ee-80f4-2e5ea23a431e?accessToken=zwAAAaHIPX8Ekc9ovLpXBXVE7tOA9C5eojpDHg.MEYCIQCyA_RvsNxAO8C2cqmOijMAfUYU6CI25hscCqhpSEOiPwIhANJsgKYmPtN4Oag-OniyReoOcFughHSQbGVN_54GU-vs&sharetype=gift&token=f904c459-eec5-4b8c-ba10-d039c030cd7b) (FT)
+  * [Anthropic unveils office tools, including a video call assistant, a data dashboard, and spreadsheet service Claude Sheets, competing with Microsoft and Google](https://www.bloomberg.com/news/articles/2026-11-10/anthropic-unveils-office-tools-ahead-of-ipo-taking-on-microsoft) (Bloomberg)
+  * [Anthropic unveils Claude Meetings, Sheets, and Whiteboards, plus interactive connectors that embed apps like HubSpot, Adobe, and Atlassian inside Claude, with Claude Data now generally available](https://www.theverge.com/ai-artificial-intelligence/1030709/anthropic-has-its-own-ai-powered-office-suite-now) (The Verge)
+  * [Nvidia hires former acting US attorney Joon H. Kim and his law firm Wachtell Lipton to conduct a probe into Jensen Huang’s affair with an alleged Chinese spy](https://www.nytimes.com/2026/11/10/business/nvidia-wachtell-lipton-jensen-huang.html) (The New York Times)
+  * [Jensen Huang and Alice Huang’s relationship dates back to at least 2023, facilitating $7.5B+ in Nvidia chip shipments via Chinese companies since then](https://www.theinformation.com/articles/jensen-huangs-yearslong-ties-alice-huang-enabled-nvidia-chip-sales-china) (The Information)
+  * [Amazon’s Ring unveils the $249 Ring Drone Cam and the $999 Ring Rover Cam, both using its AI Pilot to navigate interior spaces, under new subbrand Ring Robotics](https://www.zdnet.com/home-and-office/ring-drone-cam-rover-cam-security-robots/) (ZDNet)
+  * [Ring launches a home security drone that flies room to room and a roving enterprise security robot, both run by its AI Pilot system](https://techcrunch.com/2026/11/10/ring-known-for-its-doorbell-cameras-launches-a-home-security-drone-and-an-enterprise-security-robot/) (TechCrunch)
+  * [Reddit launches Reddit Reviews, a built-in hub using AI to turn subreddit comments into product pages with pros, cons, and sentiment, starting with 10K items](https://www.theverge.com/tech/1030211/reddit-reviews-product-recommendations-electronics-beauty-shopping) (The Verge)
+
+
+
 **Tuesday, November 10 2026 - Who Replaces Jensen Huang?**
 
   * [rump says the FBI is “looking into” Jensen Huang’s affair, and the Nvidia CEO told him that he “had absolutely no idea that the person in question was a spy”](https://apnews.com/article/china-denies-spy-jensen-huang-nvidia-3345b9f05c54d58909e88f6dcb9c1cd8) (AP)

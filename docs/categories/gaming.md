@@ -266,6 +266,7 @@ layout: category
 
 ### December
 
+- [Inside Apple's Massive Push To Transform The Mac Into A Gaming Paradise](https://www.inverse.com/tech/mac-gaming-apple-silicon-interview) (Inverse)
 - [GTA 5 source code reportedly leaked online a year after RockStar hack](https://www.bleepingcomputer.com/news/security/gta-5-source-code-reportedly-leaked-online-a-year-after-rockstar-hack/) (BleepingComputer)
 - [Puzzle game ‘Royal Match’ dethrones ‘Candy Crush’ from top of app store](https://www.ft.com/content/1bb1ed54-821e-49bf-b12d-353b98fa9912) (FT)
 - [PlayStation sales and blockbuster games propel console market back to growth](https://www.ft.com/content/3b89e9f7-e3cf-4e60-bfa4-987af24efa75) (FT)

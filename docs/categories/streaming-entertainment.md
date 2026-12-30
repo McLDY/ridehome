@@ -330,6 +330,7 @@ layout: category
 
 ### December
 
+- [‘Shakeout has begun’ after $5bn streaming loss for Netflix rivals](https://www.ft.com/content/ec0f7996-fae9-4e80-baa9-020ad470c25a) (FT)
 - [Amazon Prime Video will start showing ads on January 29th](https://www.theverge.com/2023/12/26/24015595/amazon-prime-video-ads-coming-january-29) (The Verge)
 - [Scoop: Warner Bros. Discovery in talks to merge with Paramount Global](https://www.axios.com/2023/12/20/warner-bros-paramount-merger-discovery-streaming) (Axios)
 - [In Search of Cash, Studios Send Old Shows Back to Netflix](https://www.nytimes.com/2023/12/15/business/media/netflix-licensed-shows.html?unlocked_article_code=1.GU0.EQ0d.eYQujPujiJJB&hpgrp=c-abar&smid=url-share) (NYTimes)

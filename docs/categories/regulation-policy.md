@@ -727,6 +727,10 @@ layout: category
 
 ### December
 
+- [Inside the News Industry’s Uneasy Negotiations With OpenAI](https://www.nytimes.com/2023/12/29/business/media/media-openai-chatgpt.html) (NYTimes)
+- [Google agrees to settle Chrome incognito mode class action lawsuit](https://arstechnica.com/tech-policy/2023/12/google-agrees-to-settle-in-chrome-incognito-mode-class-action-lawsuit/) (Ars Technica)
+- [Apple can temporarily sell smartwatches after US appeals court win](https://www.reuters.com/legal/apple-wins-bid-pause-apple-watch-ban-us-appeals-court-2023-12-27/) (Reuters)
+- [The Late-Night Email to Tim Cook That Set the Apple Watch Saga in Motion](https://www.bloomberg.com/news/articles/2023-12-27/what-started-the-apple-watch-ban-saga-a-late-night-email-to-ceo-tim-cook?sref=Szq5ylDR) (Bloomberg)
 - [The Times Sues OpenAI and Microsoft Over A.I. Use of Copyrighted Work](https://www.nytimes.com/2023/12/27/business/media/new-york-times-open-ai-microsoft-lawsuit.html) (NYTimes)
 - [Apple Watch battle heralds further patent wrangles](https://www.ft.com/content/7fe859fe-8449-41fe-a4a4-678940d46386) (FT)
 - [Tencent Leads $80 Billion Rout as China Rekindles Crackdown Fear](https://www.bloomberg.com/news/articles/2023-12-22/china-to-curb-excessive-online-games-spending-in-new-tightening?sref=Szq5ylDR) (Bloomberg)

@@ -89,6 +89,10 @@ layout: category
 
 ## 2023
 
+### December
+
+- [Affirm’s stock quintupled this year, beating all tech peers, on buy now, pay later boom](https://www.cnbc.com/2023/12/28/affirms-stock-quintupled-this-year-beating-all-tech-peers.html) (CNBC)
+
 ### June
 
 - [How a $13 Billion Fintech That Angered Jamie Dimon Won Over Banks](https://www.bloomberg.com/news/features/2023-05-31/plaid-scared-jamie-dimon-but-fintech-behind-venmo-and-robinhood-won-him-over?sref=Szq5ylDR) (Bloomberg)

@@ -567,6 +567,8 @@ layout: category
 
 ### December
 
+- [The Most Secretive Longevity Lab Finally Opens Its Doors](https://www.bloomberg.com/news/features/2023-12-19/longevity-startup-retro-biosciences-is-sam-altman-s-shot-at-life-extension?sref=Szq5ylDR) (Bloomberg Businessweek)
+- [Lab-grown diamonds go luxury — and rock the industry](https://www.axios.com/2023/12/24/diamonds-lab-grown-natural-price-cartier-dousset) (Axios)
 - [The hyperloop is dead for real this time](https://www.theverge.com/2023/12/21/24011448/hyperloop-one-shut-down-layoff-closing-elon-musk) (The Verge)
 - [Scooter Company Bird Global Files Bankruptcy to Sell Itself](https://www.bloomberg.com/news/articles/2023-12-20/scooter-company-bird-global-files-for-chapter-11-bankruptcy?sref=Szq5ylDR) (Bloomberg)
 - [He’s Wanted for Wirecard’s Missing $2 Billion. He’s Now Suspected of Being a Russian Spy.](https://www.wsj.com/world/europe/hes-wanted-for-wirecards-missing-2-billion-hes-now-suspected-of-being-a-russian-spy-61d79ee2?mod=followamazon) (WSJ)

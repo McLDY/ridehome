@@ -278,6 +278,12 @@ title: Weekend Longreads 2026
 
 
 
+**Friday, January 30 2026**
+
+  * [To avoid accusations of AI cheating, college students are turning to AI](https://www.nbcnews.com/tech/internet/college-students-ai-cheating-detectors-humanizers-rcna253878) (NBCNews)
+
+
+
 **Friday, January 23 2026**
 
   * [Russia, Ukraine and the race for Chinese drone components](https://www.ft.com/content/58416bf8-97d0-4d99-8152-cff9ec2dd3ef) (FT)
