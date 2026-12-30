@@ -4,8 +4,9 @@
 Tests for verifying relative vs absolute link paths.
 
 Site is deployed at pberry.github.io/ridehome/ (subpath).
-All internal links must be relative, not absolute.
-Absolute links starting with / resolve to pberry.github.io/ instead of pberry.github.io/ridehome/
+Links in generated pages must be relative: a link starting with / resolves to
+pberry.github.io/ instead of pberry.github.io/ridehome/. The category sidebar is
+shared by pages at different depths, so its links start with /ridehome/ instead.
 """
 import unittest
 import sqlite3

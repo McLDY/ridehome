@@ -26,6 +26,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - **Titles containing U+2060 never matched** - Answers are now matched by number instead of by the title Claude repeated back
 - **One bad answer discarded a whole batch** - Valid answers are saved and only the rest are asked again
 - **Backfill filed unmatched titles under "Other Tech News"** - They now stay uncategorized. Links already mislabelled this way are not changed
+- **Sidebar link test** - `test_link_paths.py` looked for sidebar HTML in the generated markdown, which only has a Jekyll include. It now checks the include and the sidebar file (thanks @rlorenzo, #29)
+- **README** - Setup, rebuild and test commands match the current scripts and `uv`; references to deleted files are gone (thanks @rlorenzo, #29)
 
 ### Removed
 - `test_normalize.py` and `test_categorizer_retry.py` (no assertions; the second called the live API), the categorizer demo and `invalid_categories.log`
