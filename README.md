@@ -23,19 +23,17 @@ Extracts daily show links and Friday longreads from the podcast RSS feed, genera
 ## Quick Start
 
 ```bash
-# Install dependencies
-python3 -m venv env
-source env/bin/activate
-pip install feedparser html2text beautifulsoup4 html5lib
+# Install dependencies (requires uv: https://docs.astral.sh/uv/)
+uv sync
 
 # Extract links from RSS feed
-./extract.py --type all
+uv run ./extract.py --type all
 
-# Generate yearly files from database
-./export_yearly_files.py
+# Rebuild all generated markdown files from database
+uv run rebuild_all.py
 
 # Generate year wrapped report
-./year_wrapped.py 2025
+uv run year_wrapped.py 2025
 
 # View output
 ls docs/
@@ -53,10 +51,9 @@ db_schema.py            # SQLite schema
 db_writer.py            # Database writer
 link_categorizer.py     # Categorizes every uncategorized link, saves, retries
 claude_categorizer.py   # The Claude call used by link_categorizer.py
-file_updater.py         # Markdown file updater
 year_wrapped.py         # Yearly summary generator
 load_db.py              # Import markdown files to database
-export_yearly_files.py  # Export database to yearly markdown
+rebuild_all.py          # Rebuild all generated pages from database
 ```
 
 **Content**:
@@ -70,7 +67,6 @@ docs/                   # GitHub Pages site output
 **Tests**:
 ```
 test_html_parser.py     # HTML parsing tests
-test_file_updater.py    # File update tests
 test_markdown_parser.py # Markdown parsing tests
 test_link_categorizer.py # Categorization tests (fake Claude, temp database)
 ```
@@ -81,9 +77,7 @@ test_link_categorizer.py # Categorization tests (fake Claude, temp database)
 
 ```bash
 # Run all tests
-python3 test_html_parser.py
-python3 test_file_updater.py
-python3 test_markdown_parser.py
+uv run python -m unittest discover -p "test_*.py"
 ```
 
 Tests are based on real RSS feed edge cases and parsing bugs discovered over 7+ years.
