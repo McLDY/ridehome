@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 
 import unittest
-from html_parser import find_section, find_links_section
+from html_parser import find_section, find_links_section, find_longreads_section
 
 
 class TestLinksExtraction(unittest.TestCase):
@@ -326,6 +326,41 @@ class TestGeneralizedSectionFinding(unittest.TestCase):
         # Should find the standalone "Longreads" section, not the timestamp's UL
         self.assertEqual(len(links), 1)
         self.assertIn('Longread 1', links[0].get_text())
+
+
+class TestFindLongreadsSection(unittest.TestCase):
+    """The short line directly above a list decides whether it is longreads."""
+
+    INTRO = ('<p>Apple does a big acquisition. OpenAI is racing to IPO. '
+             'And, of course, the Weekend Longreads Suggestions.</p>')
+    SHOW = '<ul><li><a href="https://example.com/show">Show</a></li></ul>'
+    LONG = '<ul> <li><a href="https://example.com/long">Long</a></li></ul>'
+
+    def found(self, html):
+        section = find_longreads_section(html)
+        return section and section.find('a')['href']
+
+    def test_singular_header_below_intro_that_mentions_longreads(self):
+        """January 30, 2026: the show links were read as longreads"""
+        html = self.INTRO + self.SHOW + '<p>Weekend Longread:</p>' + self.LONG
+        self.assertEqual(self.found(html), 'https://example.com/long')
+
+    def test_header_wordings_used_by_the_host(self):
+        for header in ('Weekend Longreads Suggestions:', 'Longreads', 'The Weekend Longread Suggestions:',
+                       'Weekend Longreads Suggestrions:', 'Weekend Longreads Suggestions \u2122',
+                       '<strong>Weekend</strong> Longreads'):
+            with self.subTest(header=header):
+                html = f'<p>Links:</p>{self.SHOW}<p>{header}</p>\n{self.LONG}'
+                self.assertEqual(self.found(html), 'https://example.com/long')
+
+    def test_intro_alone_is_not_a_header(self):
+        self.assertIsNone(self.found(self.INTRO + self.SHOW))
+
+    def test_timestamp_is_not_a_header(self):
+        self.assertIsNone(self.found('<p>15:35 Longreads</p>' + self.SHOW))
+
+    def test_header_without_a_list(self):
+        self.assertIsNone(self.found(self.SHOW + '<p>Weekend Longreads:</p><p>None today</p>'))
 
 
 if __name__ == '__main__':

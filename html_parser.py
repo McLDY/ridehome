@@ -51,6 +51,30 @@ def find_section(html, pattern):
     return None
 
 
+def find_longreads_section(html):
+    """
+    Find and return the longreads list from HTML content.
+
+    A list is longreads only if the paragraph directly above it is a short line
+    mentioning "longread(s)". Longer paragraphs are the host's intro, and a line
+    starting with a timestamp is part of the episode's chapter list.
+
+    Returns:
+        BeautifulSoup Tag element (<ul>), or None. The last match wins, because
+        longreads come after the show links.
+    """
+    soup = BeautifulSoup(html, 'html5lib')
+    section = None
+    for paragraph in soup.find_all('p'):
+        text = ' '.join(paragraph.get_text().split())
+        if len(text) > 60 or not re.search(r'long\s?read', text, re.I) or re.match(r'\d+:\d\d', text):
+            continue
+        sibling = paragraph.find_next_sibling()
+        if sibling and sibling.name == 'ul':
+            section = sibling
+    return section
+
+
 def find_links_section(html):
     """
     Find and return the links section from HTML content.
