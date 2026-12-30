@@ -28,6 +28,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   - A GitHub Actions warning appears when recent notes mention links or longreads but none could be read
 
 ### Fixed
+- **Miscategorized link** - T-Mobile live translation (2026-02-11) moved from Automotive/Mobility to Other Tech News
+
 - **Second episode on a day was skipped** - Only episodes dated after the newest stored link were considered, which lost the evening episode of November 10, 2026. Year pages and the homepage also merged same-day episodes; they now keep them apart
 - **Show links read as longreads** - On January 30, 2026 the header said "Weekend Longread:" and the intro matched instead, losing the real longread
 - **Corrupted feed download crashed the run** - Downloads are retried; a feed that stays unreadable or empty now fails the run instead of passing quietly

@@ -154,6 +154,7 @@ layout: category
 - [The AI Vampire](https://steve-yegge.medium.com/the-ai-vampire-eda6e4f07163) (Steve Yegge)
 - [⁠Something Big Is Happening⁠](https://shumer.dev/something-big-is-happening) (Matt Shumer)
 - [⁠OpenAI Executive Who Opposed ‘Adult Mode’ Fired for Sexual Discrimination⁠](https://www.wsj.com/tech/ai/openai-executive-who-opposed-adult-mode-fired-for-sexual-discrimination-3159c61b?st=jSQyus&reflink=desktopwebshare_permalink) (WSJ)
+- [⁠T-Mobile will live translate regular phone calls without an app⁠](https://www.theverge.com/tech/877008/t-mobile-live-translation-languages-ai-network) (The Verge)
 - [Moltbook is the most interesting place on the internet right now](https://simonwillison.net/2026/Jan/30/moltbook/) (Simon Willison)
 
 ### January
