@@ -19,6 +19,7 @@ layout: category
 ### May
 
 - [Meta rolls out Plus plans for Instagram, Facebook, and WhatsApp globally, and tests $7.99/month and $19.99/month Meta AI plans, and a $49.99/month creator plan](https://techcrunch.com/2026/05/27/meta-officially-launches-instagram-facebook-and-whatsapp-subscriptions-with-more-to-come-including-ai-plans/) (TechCrunch)
+- [In more than two-thirds of the world's countries, birthrates have fallen below replacement, and researchers increasingly point the finger at smartphones and social media](https://www.ft.com/content/fba35eca-df3a-4ad6-b42d-eb08eb7c9ad3) (FT)
 - [TikTok is rolling out TikTok Ad-Free, a £3.99-per-month subscription for UK accounts aged 18 or older "over the coming months", after testing the option in 2023](https://techcrunch.com/2026/05/11/tiktok-launches-an-ad-free-subscription-plan-in-the-uk/) (TechCrunch)
 
 ### April
@@ -28,6 +29,7 @@ layout: category
 ### February
 
 - [Mark Zuckerberg said he reached out to Apple CEO Tim Cook to discuss ‘wellbeing of teens and kids’](https://www.cnbc.com/2026/02/18/meta-mark-zuckerberg-social-media-safety-trial.html) (CNBC)
+- [⁠TikTok launches an opt-in Local Feed in the US leveraging users’ precise location⁠](https://techcrunch.com/2026/02/11/tiktok-launches-an-opt-in-local-feed-in-the-u-s-leveraging-users-precise-location/) (TechCrunch)
 
 ### January
 

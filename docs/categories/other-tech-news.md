@@ -10,6 +10,8 @@ layout: category
 ### December
 
 - [OnlyFans star Sophie Rain, who grossed $121M since 2023, says monthly earnings fell 35% from May to October 2026, blaming competition from AI bots and deepfakes](https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html?unlocked_article_code=1.YlE.mHrn.mXtdxEf1tGQq) (NYTimes)
+- [⁠Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter⁠](https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?st=2gzGWv) (WSJ)
+- [⁠Roughly nine out of 10 time capsules go missing; a history of the time capsule, from the 1939 World's Fair to Voyager⁠](https://longreads.com/2026/11/05/time-capsules-ashley-stimpson/) (Longreads)
 - [Amazon buys an additional 120 Blue Origin New Glenn launches to deploy 5,000+ next-gen Leo satellites beginning in 2029; the deal includes a dedicated launchpad](https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin) (Bloomberg)
 
 ### November
@@ -96,6 +98,7 @@ layout: category
 - [Blue Origin's New Glenn rocket, which exploded during testing on Thursday, was set to ferry 48 Amazon Leo satellites on Monday; Amazon paid Blue Origin $2.7B](https://www.ft.com/content/11b2eb12-6623-4624-83a6-5d25c905f3e6) (FT)
 - [American Airlines picks SpaceX's Starlink for in-flight Wi-Fi on more than 500 planes; SpaceX already has contracts with United Airlines, Southwest, and others](https://www.cnbc.com/2026/05/26/american-airlines-spacex-starlink.html) (CNBC)
 - [SF vibes are frenetic over the huge divide in outcomes and career uncertainty for software engineers; over 5 years ~10K people in AI attained retirement wealth](https://x.com/deedydas/status/2055491938464489888) (X)
+- [⁠Musk v. Altman: in closing arguments, Musk's attorney doubled down on claims of Altman's untrustworthiness, while OpenAI's lawyer said Musk has no evidence⁠](https://apnews.com/article/musk-sam-altman-openai-trial-closing-arguments-3bda5ebbec28c23ac9e481a4edcad725) (AP)
 - [As founders race to make their companies "legible" to AI, they must keep the things that make them hard to copy "illegible", or risk commoditizing their moat](https://x.com/bhalligan/status/2051388275756339493) (Brian Halligan)
 - [Source: YC owns ~0.6% of OpenAI, which was seeded by a YC offshoot called YC Research in 2016; at OpenAI's current $852B valuation, the stake is worth $5B+](https://daringfireball.net/2026/05/y_combinators_stake_in_openai) (Daring Fireball)
 - [Apple forecasts Q3 revenue above estimates, with sales expected to rise between 14% and 17%, and says memory expenses will climb "significantly higher" in Q3](https://www.bloomberg.com/news/articles/2026-04-30/apple-tops-sales-estimates-after-iphone-mac-help-fuel-growth) (Bloomberg)
@@ -149,6 +152,8 @@ layout: category
 - [Perplexity’s Retreat From Ads Signals a Bigger Strategic Shift](https://www.wired.com/story/perplexity-ads-shift-search-google/) (Wired)
 - [10 Years Building Vertical Software: My Perspective on the Selloff](https://x.com/nicbstme/status/2023501562480644501) (@nicbstme)
 - [The AI Vampire](https://steve-yegge.medium.com/the-ai-vampire-eda6e4f07163) (Steve Yegge)
+- [⁠Something Big Is Happening⁠](https://shumer.dev/something-big-is-happening) (Matt Shumer)
+- [⁠OpenAI Executive Who Opposed ‘Adult Mode’ Fired for Sexual Discrimination⁠](https://www.wsj.com/tech/ai/openai-executive-who-opposed-adult-mode-fired-for-sexual-discrimination-3159c61b?st=jSQyus&reflink=desktopwebshare_permalink) (WSJ)
 - [Moltbook is the most interesting place on the internet right now](https://simonwillison.net/2026/Jan/30/moltbook/) (Simon Willison)
 
 ### January

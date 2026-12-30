@@ -42,6 +42,7 @@ layout: category
 
 ### May
 
+- [eBay rejects GameStop's $56B takeover offer, saying the unsolicited bid is "neither credible nor attractive", in a letter from eBay Chairman Paul Pressler](https://www.bloomberg.com/news/articles/2026-05-12/ebay-rejects-gamestop-s-56-billion-takeover-as-not-credible) (Bloomberg)
 - [GameStop makes an unsolicited ~$56B offer to buy eBay after building a ~5% stake, offering $125/share in cash and stock, a ~20% premium on May 1's closing price](https://www.wsj.com/business/deals/gamestop-is-offering-to-buy-ebay-for-56-billion-ceo-ryan-cohen-says-fd330f5a) (WSJ)
 
 ### March

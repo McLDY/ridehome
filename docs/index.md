@@ -62,9 +62,9 @@
     <div class="status-card">
       <h3>Top Topics <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(292 links)</span></li>
-        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(123 links)</span></li>
-        <li><a href="categories/security-privacy.html" class="stat-label">Security/Privacy</a> <span class="stat-value">(116 links)</span></li>
+        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(289 links)</span></li>
+        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(124 links)</span></li>
+        <li><a href="categories/security-privacy.html" class="stat-label">Security/Privacy</a> <span class="stat-value">(118 links)</span></li>
       </ol>
     </div>
   </div>
