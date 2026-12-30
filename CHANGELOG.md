@@ -13,6 +13,23 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   - Styles in `docs/assets/main.scss` are scoped with `.post-content:has(.festive-wrapped)`; the rest of the site is untouched
   - Light/dark theme aware with WCAG AA text colors; respects `prefers-reduced-motion` (lights stop twinkling, snow stops) and hides decorations when printing
 
+- **`GLOSSARY.md`** - Defines Link, Category, Uncategorized and Other Tech News
+
+### Changed
+- **Categorization has one home** - New `link_categorizer.py` finds uncategorized links, retries, saves and reports; `claude_categorizer.py` now only makes the Claude call
+  - `extract.py` categorizes once after storing both link types, then rebuilds the site once if links were added or categorized
+  - `backfill_ai_categories.py` is a thin command over the same module
+  - Links still uncategorized after a run appear as a GitHub Actions warning; the run stays green so new links are still committed
+
+### Fixed
+- **Links left without a category for good** - The daily run only looked at links it had just added, so a failure was never retried. It now covers every uncategorized link (29 at the time of the fix)
+- **Titles containing U+2060 never matched** - Answers are now matched by number instead of by the title Claude repeated back
+- **One bad answer discarded a whole batch** - Valid answers are saved and only the rest are asked again
+- **Backfill filed unmatched titles under "Other Tech News"** - They now stay uncategorized. Links already mislabelled this way are not changed
+
+### Removed
+- `test_normalize.py` and `test_categorizer_retry.py` (no assertions; the second called the live API), the categorizer demo and `invalid_categories.log`
+
 ## [2.2.0] - 2026-06-28
 
 ### Added

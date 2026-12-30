@@ -49,8 +49,11 @@ uv run year_wrapped.py 2023          # For any year with data
 
 ### Testing
 ```bash
-# Run all tests
+# Run HTML parser tests
 uv run python test_html_parser.py
+
+# Run the whole suite
+uv run python -m unittest discover -p "test_*.py"
 
 # Run specific test class
 uv run python test_html_parser.py TestLinksExtraction
@@ -79,6 +82,14 @@ uv run python test_html_parser.py TestLinksExtraction.test_extracts_ul_after_lin
    - Converts extracted `<ul>` elements to markdown using html2text
    - Prepends headers from `docs/_includes/` directory
    - Outputs to `docs/` for GitHub Pages deployment
+
+### Link Categorization
+
+- `link_categorizer.py` owns the job: find every uncategorized link, ask, match answers by number, retry up to 3 times, save, report leftovers
+- `claude_categorizer.py` only makes the Claude call; tests pass a fake `ask` instead, so they need no API key
+- `extract.py` stores show links and longreads, categorizes once, then rebuilds if any link was added or categorized
+- Never store a guess: a link without a usable answer stays uncategorized and the next run retries it. "Other Tech News" is a real answer, not a default (see `GLOSSARY.md`)
+- Leftovers show up as a warning on the GitHub Actions run, which stays green so new links are still committed
 
 ### Critical Parsing Logic
 

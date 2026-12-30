@@ -51,6 +51,8 @@ extract.py              # RSS parser and link extractor
 html_parser.py          # HTML parsing logic
 db_schema.py            # SQLite schema
 db_writer.py            # Database writer
+link_categorizer.py     # Categorizes every uncategorized link, saves, retries
+claude_categorizer.py   # The Claude call used by link_categorizer.py
 file_updater.py         # Markdown file updater
 year_wrapped.py         # Yearly summary generator
 load_db.py              # Import markdown files to database
@@ -70,6 +72,7 @@ docs/                   # GitHub Pages site output
 test_html_parser.py     # HTML parsing tests
 test_file_updater.py    # File update tests
 test_markdown_parser.py # Markdown parsing tests
+test_link_categorizer.py # Categorization tests (fake Claude, temp database)
 ```
 
 ---
