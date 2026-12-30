@@ -18,6 +18,12 @@ def create_schema(db_path='ridehome.db'):
         sqlite3.Connection: Database connection with schema created
     """
     conn = sqlite3.connect(db_path)
+    ensure_schema(conn)
+    return conn
+
+
+def ensure_schema(conn):
+    """Create whatever is missing from the links schema on an open connection."""
     cursor = conn.cursor()
 
     # Create links table with hybrid date storage and AI categorization
@@ -33,12 +39,19 @@ def create_schema(db_path='ridehome.db'):
             episode_date TEXT NOT NULL,
             episode_date_unix INTEGER NOT NULL,
             episode_title TEXT,
+            episode_guid TEXT,
             created_at TEXT DEFAULT CURRENT_TIMESTAMP,
             ai_category TEXT,
             ai_categorized_at TIMESTAMP,
             ai_model TEXT
         )
     ''')
+
+    # The episode's id in the feed. NULL for links stored before December 2026.
+    columns = {row[1] for row in cursor.execute('PRAGMA table_info(links)')}
+    if 'episode_guid' not in columns:
+        cursor.execute('ALTER TABLE links ADD COLUMN episode_guid TEXT')
+    cursor.execute('CREATE INDEX IF NOT EXISTS idx_episode_guid ON links(episode_guid)')
 
     # Create indexes for common queries
     cursor.execute('CREATE INDEX IF NOT EXISTS idx_date ON links(date)')
@@ -60,7 +73,6 @@ def create_schema(db_path='ridehome.db'):
     ''')
 
     conn.commit()
-    return conn
 
 
 if __name__ == '__main__':
