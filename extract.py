@@ -17,10 +17,11 @@ from html_parser import find_links_section, find_section
 from db_schema import create_schema
 from db_writer import insert_links
 from status_generator import get_status_data, format_status_section, update_homepage
-from claude_categorizer import categorize_with_retry
+from link_categorizer import categorize_links
 from source_normalizer import normalize_source
 import sqlite3
 import subprocess
+import sys
 
 # Pacific timezone for The Ride Home podcast
 PACIFIC_TZ = ZoneInfo("America/Los_Angeles")
@@ -308,10 +309,10 @@ def print_mode(feed_entries, config):
 
 
 def update_mode(feed_entries, config, skip_db=False, yes=False):
-	"""Update mode: detect new entries and update database, then regenerate markdown"""
+	"""Update mode: detect new entries and store their links. Returns the number of links added."""
 	if not feed_entries:
 		print("No entries in feed")
-		return
+		return 0
 
 	# Determine current year using Pacific timezone
 	first_entry_time = time.struct_time(feed_entries[0].published_parsed)
@@ -327,7 +328,7 @@ def update_mode(feed_entries, config, skip_db=False, yes=False):
 
 	if not new_entries:
 		print(f"No new entries found for {config['entry_type']}")
-		return
+		return 0
 
 	# Group new entries by year
 	entries_by_year = group_entries_by_year(new_entries)
@@ -350,7 +351,7 @@ def update_mode(feed_entries, config, skip_db=False, yes=False):
 
 	if not all_formatted:
 		print(f"No new {config['no_content_message']} found")
-		return
+		return 0
 
 	# Show prompt
 	if len(all_formatted) == 1:
@@ -366,7 +367,7 @@ def update_mode(feed_entries, config, skip_db=False, yes=False):
 			response = input(f"\nAdd them to {file_path}? [y/N] ").strip().lower()
 			if response != 'y':
 				print("Cancelled")
-				return
+				return 0
 	else:
 		# Multiple years
 		print(f"Found {config['no_content_message']} for multiple years:")
@@ -377,7 +378,7 @@ def update_mode(feed_entries, config, skip_db=False, yes=False):
 			response = input(f"\nUpdate all files? [y/N] ").strip().lower()
 			if response != 'y':
 				print("Cancelled")
-				return
+				return 0
 
 	# Insert links into database (unless --skip-db flag is set)
 	if not skip_db and all_db_links:
@@ -391,45 +392,6 @@ def update_mode(feed_entries, config, skip_db=False, yes=False):
 			# Insert links
 			inserted, duplicates = insert_links(db_conn, all_db_links, link_type)
 
-			# Categorize newly inserted links with AI
-			if inserted > 0 and os.environ.get('ANTHROPIC_API_KEY'):
-				try:
-					# Get titles that need categorization (newly inserted, no AI category yet)
-					cursor = db_conn.cursor()
-					titles_to_categorize = []
-					for link in all_db_links:
-						cursor.execute('SELECT ai_category FROM links WHERE title = ? LIMIT 1', (link['title'],))
-						result = cursor.fetchone()
-						if result and result[0] is None:
-							titles_to_categorize.append(link['title'])
-
-					if not titles_to_categorize:
-						print("  (All links already categorized)")
-					else:
-						# Categorize with Claude API
-						print(f"🤖 Categorizing {len(titles_to_categorize)} new links with AI...")
-						categorizations = categorize_with_retry(titles_to_categorize, model='claude-haiku-4-5-20251001')
-
-						# Update database with AI categories
-						cursor = db_conn.cursor()
-						categorized_count = 0
-						for title, category in categorizations.items():
-							cursor.execute('''
-								UPDATE links
-								SET ai_category = ?,
-									ai_categorized_at = CURRENT_TIMESTAMP,
-									ai_model = 'claude-haiku-4-5-20251001'
-								WHERE title = ? AND ai_category IS NULL
-							''', (category, title))
-							if cursor.rowcount > 0:
-								categorized_count += 1
-
-						db_conn.commit()
-						print(f"✓ Categorized {categorized_count} links")
-				except Exception as e:
-					print(f"⚠ Warning: AI categorization failed: {e}")
-					print("  Links were saved but not categorized")
-
 			db_conn.close()
 
 			if inserted > 0:
@@ -437,39 +399,75 @@ def update_mode(feed_entries, config, skip_db=False, yes=False):
 			if duplicates > 0:
 				print(f"  ({duplicates} duplicates skipped in database)")
 
-			# Regenerate markdown files from database
-			if inserted > 0:
-				print("\n=== Regenerating markdown files ===")
-				try:
-					result = subprocess.run(['python3', 'rebuild_all.py'],
-						capture_output=True, text=True, check=True)
-					print(result.stdout)
-				except subprocess.CalledProcessError as e:
-					print(f"⚠ Warning: Failed to regenerate markdown: {e}")
-					print(e.stdout)
-					print(e.stderr)
+			return inserted
 		except Exception as e:
 			print(f"⚠ Warning: Failed to update database: {e}")
 			print("  No changes were made")
 
+	return 0
 
-def process_type(feed_entries, extract_type, print_only=False, skip_db=False, yes=False):
-	"""Process a single extraction type"""
-	if extract_type not in CONFIGS:
-		print(f"Error: Unknown type '{extract_type}'")
-		return False
 
-	config = CONFIGS[extract_type]
+def categorize_and_rebuild(added):
+	"""Categorize everything outstanding, then rebuild the site if any link was added or categorized"""
+	categorized = 0
+	try:
+		result = categorize_links()
+		categorized = result.categorized
+		if categorized:
+			print(f"✓ Categorized {count_links(categorized)}")
+		if result.leftovers:
+			message = f"{count_links(len(result.leftovers))} still uncategorized; the next run will try again."
+			if result.error:
+				message += f" Last error: {result.error}"
+			warn('\n'.join([message] + [f"- {title}" for _, title in result.leftovers]))
+	except Exception as e:
+		warn(f"Categorization failed: {e}")
 
-	if print_only:
-		print_mode(feed_entries, config)
+	if added or categorized:
+		rebuild_site()
+
+
+def count_links(n):
+	return f"{n} link" if n == 1 else f"{n} links"
+
+
+def warn(message):
+	"""Print a warning, as an annotation on the run when in GitHub Actions"""
+	if os.environ.get('GITHUB_ACTIONS') == 'true':
+		escaped = message.replace('%', '%25').replace('\r', '%0D').replace('\n', '%0A')
+		print(f"::warning title=Link categorization::{escaped}")
 	else:
-		update_mode(feed_entries, config, skip_db=skip_db, yes=yes)
-
-	return True
+		print(f"⚠ Warning: {message}")
 
 
-if __name__ == '__main__':
+def rebuild_site():
+	"""Regenerate markdown files from database"""
+	print("\n=== Regenerating markdown files ===")
+	try:
+		result = subprocess.run(['python3', 'rebuild_all.py'],
+			capture_output=True, text=True, check=True)
+		print(result.stdout)
+	except subprocess.CalledProcessError as e:
+		print(f"⚠ Warning: Failed to regenerate markdown: {e}")
+		print(e.stdout)
+		print(e.stderr)
+	except OSError as e:
+		print(f"⚠ Warning: Failed to regenerate markdown: {e}")
+
+
+def update_homepage_status():
+	"""Refresh the status section of the homepage"""
+	print("\n=== Updating homepage status ===")
+	try:
+		status_data = get_status_data()
+		status_section = format_status_section(status_data)
+		update_homepage(status_section)
+		print("✓ Homepage status updated")
+	except Exception as e:
+		print(f"⚠ Warning: Failed to update homepage status: {e}")
+
+
+def main():
 	parser = argparse.ArgumentParser(
 		description='Extract content from The Ride Home RSS feed',
 		formatter_class=argparse.RawDescriptionHelpFormatter,
@@ -509,38 +507,23 @@ Examples:
 	feedUrl = 'https://feeds.megaphone.fm/ridehome'
 	rhfeed = feedparser.parse(feedUrl)
 
-	# Process based on type
-	if args.type == 'all':
-		if args.print:
+	if args.print:
+		if args.type == 'all':
 			print("Error: --print mode not supported with --type all")
 			print("Use --type showlinks --print or --type longreads --print")
-			exit(1)
+			sys.exit(1)
+		print_mode(rhfeed.entries, CONFIGS[args.type])
+		return
 
-		print("=== Processing showlinks ===")
-		process_type(rhfeed.entries, 'showlinks', print_only=False, skip_db=args.skip_db, yes=args.yes)
-		print("\n=== Processing longreads ===")
-		process_type(rhfeed.entries, 'longreads', print_only=False, skip_db=args.skip_db, yes=args.yes)
+	added = 0
+	for extract_type in (['showlinks', 'longreads'] if args.type == 'all' else [args.type]):
+		print(f"\n=== Processing {extract_type} ===")
+		added += update_mode(rhfeed.entries, CONFIGS[extract_type], skip_db=args.skip_db, yes=args.yes)
 
-		# Update homepage status section after successful update
-		if not args.skip_db:
-			print("\n=== Updating homepage status ===")
-			try:
-				status_data = get_status_data()
-				status_section = format_status_section(status_data)
-				update_homepage(status_section)
-				print("✓ Homepage status updated")
-			except Exception as e:
-				print(f"⚠ Warning: Failed to update homepage status: {e}")
-	else:
-		process_type(rhfeed.entries, args.type, print_only=args.print, skip_db=args.skip_db, yes=args.yes)
+	if not args.skip_db:
+		categorize_and_rebuild(added)
+		update_homepage_status()
 
-		# Update homepage status section after successful update (unless in print mode or skip-db)
-		if not args.print and not args.skip_db:
-			print("\n=== Updating homepage status ===")
-			try:
-				status_data = get_status_data()
-				status_section = format_status_section(status_data)
-				update_homepage(status_section)
-				print("✓ Homepage status updated")
-			except Exception as e:
-				print(f"⚠ Warning: Failed to update homepage status: {e}")
+
+if __name__ == '__main__':
+	main()
