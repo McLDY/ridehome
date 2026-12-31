@@ -78,6 +78,7 @@ test_archive.py         # Archive tests
 test_page_text.py       # Escaping tests
 test_sources.py         # Source name tests
 test_link_categorizer.py # Categorization tests (fake Claude, temp database)
+test_db_schema.py       # Database schema tests
 test_rebuild_all.py     # Site build tests (whole site in a temp folder)
 ```
 

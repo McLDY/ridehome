@@ -44,7 +44,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   - The race chart is rebuilt on every build and is identical for the same data, instead of changing about 1,100 lines a day
 - **Categorization has one home** - New `link_categorizer.py` finds uncategorized links, retries, saves and reports; `claude_categorizer.py` now only makes the Claude call
   - `extract.py` categorizes once after storing both link types, then rebuilds the site once if links were added or categorized
-  - `backfill_ai_categories.py` is a thin command over the same module
   - Links still uncategorized after a run appear as a GitHub Actions warning; the run stays green so new links are still committed
 - **Category identity has one home** - `categories.py` owns the category names, slugs and page addresses, replacing four copies of the slug function and a hand-kept label map
   - The homepage lists the categories that have links in the database, as the sidebar does
@@ -83,6 +82,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - **README** - Setup, rebuild and test commands match the current scripts and `uv`; references to deleted files are gone (thanks @rlorenzo, #29)
 
 ### Removed
+- **`backfill_ai_categories.py`** - The daily run already categorizes every uncategorized link. The schema tests from `test_backfill.py` are now in `test_db_schema.py`
 - The `source_race_plot.py` command; the site build writes the chart data
 - The `link_checks` table: 27,671 results of a single broken-link check on December 21, 2025, which nothing read. It was more than half of `ridehome.db`. The results are still in older versions of the file in git
 - The one-time import from the old markdown pages: `load_db.py`, `markdown_parser.py`, `db_writer.py` and `add_episode_title_column.py`. To recover the database, use an earlier version of `ridehome.db` from git, which also keeps the categories and episode titles that an import would lose

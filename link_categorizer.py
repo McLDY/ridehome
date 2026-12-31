@@ -23,19 +23,18 @@ class CategorizationResult:
     error: str = None  # last error in a batch that was left incomplete
 
 
-def find_uncategorized(db_path='ridehome.db', limit=None):
+def find_uncategorized(db_path='ridehome.db'):
     """Return (id, title) for uncategorized links, newest first."""
     with closing(sqlite3.connect(db_path)) as conn:
         return conn.execute('''
             SELECT id, title FROM links
             WHERE ai_category IS NULL AND TRIM(COALESCE(title, '')) != ''
             ORDER BY date_unix DESC, id
-            LIMIT ?
-        ''', (-1 if limit is None else limit,)).fetchall()
+        ''').fetchall()
 
 
 def categorize_links(db_path='ridehome.db', ask=ask_claude, model=DEFAULT_MODEL,
-                     limit=None, batch_size=100):
+                     batch_size=100):
     """
     Categorize uncategorized links and save each valid answer as it arrives.
 
@@ -43,7 +42,7 @@ def categorize_links(db_path='ridehome.db', ask=ask_claude, model=DEFAULT_MODEL,
     from 1. It may raise, leave positions out or invent categories: each batch
     is asked up to MAX_ATTEMPTS times, resending only the unanswered links.
     """
-    links = find_uncategorized(db_path, limit)
+    links = find_uncategorized(db_path)
     result = CategorizationResult()
 
     with closing(sqlite3.connect(db_path)) as conn:

@@ -165,11 +165,6 @@ class TestBatches(LinkCategorizerTest):
             self.run_with(interrupted, batch_size=1)
         self.assertEqual(self.categories(), ['Gaming', None])
 
-    def test_limit_takes_the_newest(self):
-        self.add('new', 'old')
-        self.run_with(FakeClaude({1: 'Gaming'}), limit=1)
-        self.assertEqual(self.categories(), ['Gaming', None])
-
     def test_find_uncategorized_skips_blank_titles(self):
         self.add('A', '')
         self.assertEqual([title for _, title in find_uncategorized(self.db)], ['A'])
