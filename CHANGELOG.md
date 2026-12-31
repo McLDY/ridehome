@@ -22,14 +22,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   - `extract.py` categorizes once after storing both link types, then rebuilds the site once if links were added or categorized
   - `backfill_ai_categories.py` is a thin command over the same module
   - Links still uncategorized after a run appear as a GitHub Actions warning; the run stays green so new links are still committed
+- **Category identity has one home** - `categories.py` owns the category names, slugs and page addresses, replacing four copies of the slug function and a hand-kept label map
+  - The homepage lists the categories that have links in the database, as the sidebar does
+  - "Top Topics" counts only categorized links; the keyword guess for uncategorized ones is gone
 - **Episode ingest has one home** - New `episode_ingest.py` stores links from the last 14 days of episodes, matched by feed id (new `episode_guid` column, added automatically)
   - Links the host adds later are picked up, and corrected titles or addresses are updated. Nothing is deleted
   - `extract.py` always handles show links and longreads together and no longer asks for confirmation
   - A GitHub Actions warning appears when recent notes mention links or longreads but none could be read
 
 ### Fixed
+- **Category names on the homepage** - "Fintech" and "Ipo" now read "FinTech" and "IPO"
 - **Miscategorized link** - T-Mobile live translation (2026-02-11) moved from Automotive/Mobility to Other Tech News
-
 - **Second episode on a day was skipped** - Only episodes dated after the newest stored link were considered, which lost the evening episode of November 10, 2026. Year pages and the homepage also merged same-day episodes; they now keep them apart
 - **Show links read as longreads** - On January 30, 2026 the header said "Weekend Longread:" and the intro matched instead, losing the real longread
 - **Corrupted feed download crashed the run** - Downloads are retried; a feed that stays unreadable or empty now fails the run instead of passing quietly

@@ -7,31 +7,7 @@ import unittest
 import sqlite3
 import os
 from datetime import datetime
-from generate_category_pages import category_to_slug, get_links_for_category, generate_category_markdown
-
-
-class TestCategorySlugGeneration(unittest.TestCase):
-    """Test category name to filename slug conversion."""
-
-    def test_converts_ai_machine_learning_to_slug(self):
-        """converts 'AI/Machine Learning' to 'ai-machine-learning'"""
-        result = category_to_slug('AI/Machine Learning')
-        self.assertEqual(result, 'ai-machine-learning')
-
-    def test_converts_hardware_chips_to_slug(self):
-        """converts 'Hardware/Chips' to 'hardware-chips'"""
-        result = category_to_slug('Hardware/Chips')
-        self.assertEqual(result, 'hardware-chips')
-
-    def test_converts_other_tech_news_to_slug(self):
-        """converts 'Other Tech News' to 'other-tech-news'"""
-        result = category_to_slug('Other Tech News')
-        self.assertEqual(result, 'other-tech-news')
-
-    def test_handles_multiple_slashes(self):
-        """converts 'Foo/Bar/Baz' to 'foo-bar-baz'"""
-        result = category_to_slug('Foo/Bar/Baz')
-        self.assertEqual(result, 'foo-bar-baz')
+from generate_category_pages import get_links_for_category, generate_category_markdown
 
 
 class TestMarkdownGeneration(unittest.TestCase):

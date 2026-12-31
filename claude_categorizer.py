@@ -11,7 +11,7 @@ import os
 
 from dotenv import load_dotenv
 
-from categories import TOPIC_CATEGORIES
+from categories import CATEGORIES
 
 # Load ANTHROPIC_API_KEY from .env if present
 load_dotenv()
@@ -59,7 +59,7 @@ def parse_reply(text):
 
 
 def _system_prompt(retry):
-    categories_list = "\n".join(f"- {category}" for category in TOPIC_CATEGORIES)
+    categories_list = "\n".join(f"- {category}" for category in CATEGORIES)
     prompt = f"""You are analyzing tech news article titles from The Ride Home podcast.
 Your task is to categorize each title into ONE of these topic categories:
 

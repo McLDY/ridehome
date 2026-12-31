@@ -10,7 +10,7 @@ import sqlite3
 from contextlib import closing
 from dataclasses import dataclass, field
 
-from categories import TOPIC_CATEGORIES
+from categories import CATEGORIES
 from claude_categorizer import DEFAULT_MODEL, ask_claude
 
 MAX_ATTEMPTS = 3
@@ -63,7 +63,7 @@ def categorize_links(db_path='ridehome.db', ask=ask_claude, model=DEFAULT_MODEL,
                 unanswered = []
                 for position, (link_id, title) in enumerate(pending, 1):
                     category = answers.get(position)
-                    if category in TOPIC_CATEGORIES:
+                    if category in CATEGORIES:
                         _save(conn, link_id, category, model)
                         result.categorized += 1
                     else:
