@@ -19,6 +19,10 @@ _Avoid_: Daily link
 A **Link** suggested for weekend reading, listed under its own header in the notes. The header decides, not the length or number of links.
 _Avoid_: Weekend link
 
+**Source**:
+The publication or person a **Link** is credited to in the notes, under one name however it is spelled there. The address decides only when the notes give no name. A section with its own name, such as Bloomberg Opinion, is its own **Source**.
+_Avoid_: Publisher, site, domain
+
 **Wrapped**:
 The report on one calendar year of the archive. It counts each **Episode** with at least one **Link** once, even when it has both **Show Links** and **Longreads**.
 _Avoid_: Year-end report, annual summary
