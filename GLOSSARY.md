@@ -12,7 +12,7 @@ One release in the podcast feed, identified by its feed id. Its title, date and 
 _Avoid_: Entry, post
 
 **Link**:
-An article or page listed in the notes of an **Episode**. Every **Link** is either a **Show Link** or a **Longread**.
+An article or page listed in the notes of an **Episode**. Every **Link** is either a **Show Link** or a **Longread**. A sponsor's address in the notes is never a **Link**.
 
 **Show Link**:
 A **Link** to a story covered in the **Episode**.
