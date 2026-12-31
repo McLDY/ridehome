@@ -138,8 +138,8 @@
 
 **Saturday, December 12 2020 - The Future of Video With A16Z's Connie Chan**
 
-  * [**VistaPrint.com/techmeme**](https://vistaprint.com/techmeme)
-  * [**TinyCapital.com**](https://www.tinycapital.com/)
+  * [VistaPrint.com/techmeme](https://vistaprint.com/techmeme)
+  * [TinyCapital.com](https://www.tinycapital.com/)
 
 
 
@@ -206,9 +206,9 @@
 
 **Saturday, December 05 2020 - (Bonus) Peter Kafka on Media, Hollywood, Substack and TikTok**
 
-  * [**ProtonMail.com/techmeme**](https://protonmail.com/techmeme)
-  * [**VistaPrint.com/techmeme**](https://vistaprint.com/techmeme)
-  * [**DoubleUp.agency**](https://www.doubleup.agency/)
+  * [ProtonMail.com/techmeme](https://protonmail.com/techmeme)
+  * [VistaPrint.com/techmeme](https://vistaprint.com/techmeme)
+  * [DoubleUp.agency](https://www.doubleup.agency/)
 
 
 
@@ -311,8 +311,8 @@
 
 **Saturday, November 21 2020 - (Bonus) Office Hours With Chris Messina**
 
-  * [**VistaPrint.com/techmeme**](https://vistaprint.com/techmeme)
-  * [**Netgear.com/bestwifi**](https://www.netgear.com/bestwifi)
+  * [VistaPrint.com/techmeme](https://vistaprint.com/techmeme)
+  * [Netgear.com/bestwifi](https://www.netgear.com/bestwifi)
 
 
 
@@ -434,8 +434,8 @@
 
 **Saturday, November 07 2020 - Son Of The Call-in-a-ning**
 
-  * [**Canva.me/ride**](https://canva.me/ride)
-  * [**Metalab.co**](https://www.metalab.co/)
+  * [Canva.me/ride](https://canva.me/ride)
+  * [Metalab.co](https://www.metalab.co/)
 
 
 
@@ -558,9 +558,9 @@
 
 **Saturday, October 24 2020 - (Bonus) Joshua Schachter And The del.icio.us Story**
 
-  * [**BitTrustIRA.com/techmeme**](https://bittrustira.com/techmeme/)
-  * [**Monday.com/ride**](https://monday.com/ride)
-  * [**NewYorker.com/techmeme**](https://newyorker.com/techmeme) (The New Yorker)
+  * [BitTrustIRA.com/techmeme](https://bittrustira.com/techmeme/)
+  * [Monday.com/ride](https://monday.com/ride)
+  * [NewYorker.com/techmeme](https://newyorker.com/techmeme) (The New Yorker)
 
 
 
@@ -807,7 +807,7 @@
 
 **Saturday, September 26 2020 - (Bonus) TikTok's Secret Sauce With Eugene Wei and A16Z's 16 Minutes Podcast**
 
-  * [**TikTok and the Sorting Hat**](https://www.eugenewei.com/blog/2020/8/3/tiktok-and-the-sorting-hat) (Eugene's original essay)
+  * [TikTok and the Sorting Hat](https://www.eugenewei.com/blog/2020/8/3/tiktok-and-the-sorting-hat) (Eugene's original essay)
 
 
 
@@ -1099,7 +1099,7 @@
 
   * [WordPress founder claims Apple cut off updates to his completely free app because it wants 30 percent](https://www.theverge.com/2020/8/21/21396316/apple-wordpress-in-app-purchase-tax-update-store?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Apple apologizes to WordPress, won’t force the free app to add purchases after all](https://www.theverge.com/2020/8/22/21397424/apple-wordpress-apology-iap-free-ios-app?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Apple PE Ratio 2006-2020 | AAPL](https://www.macrotrends.net/stocks/charts/AAPL/apple/pe-ratio) (Macrotrends)
+  * [Apple PE Ratio 2006-2020 \| AAPL](https://www.macrotrends.net/stocks/charts/AAPL/apple/pe-ratio) (Macrotrends)
   * [Apple is holding the Unreal Engine hostage, Epic says in new motion](https://www.theverge.com/2020/8/23/21397369/epic-apple-fortnite-lawsuit-ios-microsoft-developer-tax?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Lawsuit Claims U.S. WeChat Ban Is Unconstitutional](https://www.wsj.com/articles/lawsuit-claims-u-s-wechat-ban-is-unconstitutional-11598059765?mod=djemalertNEWS) (WSJ)
   * [Zoom is working again, even if you’re not](https://www.theverge.com/2020/8/24/21398900/zoom-down-outages-us-uk-meetings-webinars) (The Verge)
@@ -1507,7 +1507,7 @@
   * [Secretive data startup Palantir has confidentially filed for an IPO](https://techcrunch.com/2020/07/06/secretive-data-startup-palantir-has-confidentially-filed-for-an-ipo/) (TechCrunch)
   * [Palantir Technologies Files to Go Public](https://www.nytimes.com/2020/07/06/technology/palantir-technologies-ipo.html) (NYTimes)
   * [Fraunhofer’s VVC promises to reduce video file sizes by 50% to improve mobile network efficiency](https://venturebeat.com/2020/07/06/fraunhofers-vvc-promises-to-reduce-video-file-sizes-by-50-to-improve-mobile-network-efficiency/) (VentureBeat)
-  * [73\. "Father" of the MP3, Karlheinz Brandenburg](https://podcasts.apple.com/us/podcast/73-father-of-the-mp3-karlheinz-brandenburg/id829119009?i=1000347011384) (Internet History Podcast)
+  * [73. "Father" of the MP3, Karlheinz Brandenburg](https://podcasts.apple.com/us/podcast/73-father-of-the-mp3-karlheinz-brandenburg/id829119009?i=1000347011384) (Internet History Podcast)
   * [U.S. tech chiefs to testify before House antitrust panel on July 27: committee](https://uk.reuters.com/article/us-usa-tech-congress/u-s-tech-chiefs-to-testify-before-house-antitrust-panel-on-july-27-committee-idUKKBN24730A) (Reuters)
   * [A Bird? A Plane? No, It’s a Google Balloon Beaming the Internet](https://www.nytimes.com/2020/07/07/world/africa/google-loon-balloon-kenya.html) (NYTimes)
 
@@ -1560,9 +1560,9 @@
 
 
 
-**Monday, June 29 2020 - Mon. 06/29 – Reddit Bans r/The_Donald and The Facebook Ad Boycott, Explained**
+**Monday, June 29 2020 - Mon. 06/29 – Reddit Bans r/The\_Donald and The Facebook Ad Boycott, Explained**
 
-  * [Reddit bans r/The_Donald and r/ChapoTrapHouse as part of a major expansion of its rules](https://www.theverge.com/2020/6/29/21304947/reddit-ban-subreddits-the-donald-chapo-trap-house-new-content-policy-rules) (The Verge)
+  * [Reddit bans r/The\_Donald and r/ChapoTrapHouse as part of a major expansion of its rules](https://www.theverge.com/2020/6/29/21304947/reddit-ban-subreddits-the-donald-chapo-trap-house-new-content-policy-rules) (The Verge)
   * [Exclusive: Facebook ad boycott campaign to go global, organizers say](https://www.reuters.com/article/us-facebook-ads-boycott-exclusive/exclusive-facebook-ad-boycott-campaign-to-go-global-organizers-say-idUSKBN23Z0O4) (Reuters)
   * [The hard truth about the Facebook ad boycott: Nothing matters but Zuckerberg](https://edition.cnn.com/2020/06/26/tech/facebook-boycott/) (CNN Business)
   * [Kuo: Apple will not include earbuds or charger in iPhone 12 box](https://9to5mac.com/2020/06/28/iphone-12-no-earbuds-power-adapter/) (9to5Mac)
@@ -2340,7 +2340,7 @@
   * [Marriott discloses new data breach impacting 5.2 million hotel guests](https://www.zdnet.com/article/marriott-discloses-new-data-breach-impacting-5-2-million-hotel-guests/) (ZDNet)
   * [Comcast waiving data caps hasn’t hurt its network—why not make it permanent?](https://arstechnica.com/tech-policy/2020/03/comcast-waiving-data-cap-hasnt-hurt-its-network-why-not-make-it-permanent/) (Ars Technica)
   * [Zoom Lets Attackers Steal Windows Credentials via UNC Links](https://www.bleepingcomputer.com/news/security/zoom-lets-attackers-steal-windows-credentials-via-unc-links/) (BleepingComputer)
-  * [@c1truz_ thread about Zoom](https://twitter.com/c1truz_/status/1244737672930824193) (Twitter/X)
+  * [@c1truz\_ thread about Zoom](https://twitter.com/c1truz_/status/1244737672930824193) (Twitter/X)
   * [Amazon's Covid Hiring Boom Has Applicants Packed Into Job Fairs With No Special Precautions](https://www.bloomberg.com/news/articles/2020-04-01/amazon-s-hiring-spree-followed-no-special-coronavirus-precautions) (Bloomberg)
   * [Amazon Struggles to Find Its Coronavirus Footing. ‘It’s a Time of Great Stress.’](https://www.wsj.com/articles/amazon-struggles-to-find-its-coronavirus-footing-its-a-time-of-great-stress-11585664987?mod=hp_lead_pos5&utm_campaign=The%20Interface&utm_medium=email&utm_source=Revue%20newsletter) (WSJ)
   * [Amazon's past catches up with it](https://www.getrevue.co/profile/caseynewton/issues/amazon-s-past-catches-up-with-it-237179?utm_campaign=Issue&utm_content=view_in_browser&utm_medium=email&utm_source=The+Interface) (The Interface)

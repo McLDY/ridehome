@@ -1848,7 +1848,7 @@ layout: category
 - [Tesla Is Facing U.S. Criminal Probe Over Elon Musk Statements](https://www.bloomberg.com/news/articles/2018-09-18/tesla-is-said-to-face-u-s-criminal-probe-over-musk-statements) (Bloomberg)
 - [Trump Hits China With Tariffs on $200 Billion in Goods, Escalating Trade War](https://www.nytimes.com/2018/09/17/us/politics/trump-china-tariffs-trade.html) (NYTimes)
 - [Google Employees Are Quitting Over The Company’s Secretive China Search Project](https://www.buzzfeednews.com/article/carolineodonovan/google-project-dragonfly-employees-quitting) (BuzzFeed News)
-- [Yes, You Can Name A Website “F***nazis.us”](https://www.eff.org/deeplinks/2018/09/yes-you-can-name-website-fucknazisus) (EFF)
+- [Yes, You Can Name A Website “F\*\*\*nazis.us”](https://www.eff.org/deeplinks/2018/09/yes-you-can-name-website-fucknazisus) (EFF)
 - [EU approves controversial Copyright Directive, including internet ‘link tax’ and ‘upload filter’](https://www.theverge.com/2018/9/12/17849868/eu-internet-copyright-reform-article-11-13-approved) (The Verge)
 - [European Parliament Passes Copyright Directive Giving Artists Greater Share of Revenue](https://variety.com/2018/digital/global/european-parliament-passes-digital-copyright-law-that-will-give-filmmakers-bigger-piece-of-pie-1202937932/) (Variety)
 - [FCC says it needs more time to review Sprint-T-Mobile deal](https://www.cnbc.com/2018/09/11/fcc-says-it-is-pausing-180-day-shot-clock-on-its-review-of-a-merger-between-t-mobile-and-sprint.html) (CNBC)

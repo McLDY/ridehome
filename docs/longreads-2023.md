@@ -35,7 +35,7 @@ title: Weekend Longreads 2023
 
 **Friday, December 08 2023**
 
-  * [The real research behind the wild rumors about OpenAI’s Q* project](https://arstechnica.com/ai/2023/12/the-real-research-behind-the-wild-rumors-about-openais-q-project/) (Ars Technica)
+  * [The real research behind the wild rumors about OpenAI’s Q\* project](https://arstechnica.com/ai/2023/12/the-real-research-behind-the-wild-rumors-about-openais-q-project/) (Ars Technica)
   * [AI and Mass Spying](https://www.schneier.com/blog/archives/2023/12/ai-and-mass-spying.html) (Schneier On Security)
   * [The race to 5G is over — now it’s time to pay the bill](https://www.theverge.com/23991136/5g-network-att-verizon-tmobile-cost-competition) (The Verge)
   * [In the Hall v. Oates legal feud, fans don’t want to play favorites](https://www.nbcnews.com/pop-culture/music/hall-v-oates-legal-feud-fans-dont-want-play-favorites-rcna127631?cid=sm_npd_nn_tw_ma&taid=656d1681163989000166569d&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter) (NBC News)
@@ -390,7 +390,7 @@ title: Weekend Longreads 2023
 **Friday, February 03 2023**
 
   * [The generative AI revolution has begun—how did we get here?](https://arstechnica.com/gadgets/2023/01/the-generative-ai-revolution-has-begun-how-did-we-get-here/) (Ars Technica)
-  * [Who will compete with ChatGPT? Meet the contenders | The AI Beat](https://venturebeat.com/ai/who-will-compete-with-chatgpt-meet-the-contenders-the-ai-beat/) (VentureBeat)
+  * [Who will compete with ChatGPT? Meet the contenders \| The AI Beat](https://venturebeat.com/ai/who-will-compete-with-chatgpt-meet-the-contenders-the-ai-beat/) (VentureBeat)
   * [The Difference Between Speaking and Thinking](https://www.theatlantic.com/technology/archive/2023/01/chatgpt-ai-language-human-computer-grammar-logic/672902/) (The Atlantic)
   * [A de-extinction company is trying to resurrect the dodo](https://www.technologyreview.com/2023/01/31/1067417/a-de-extinction-company-is-trying-to-resurrect-the-dodo/) (MIT Technology Review)
   * [A Calculated Move: Calculators Now Emulated at Internet Archive](https://blog.archive.org/2023/01/29/a-calculated-move-calculators-now-emulated-at-internet-archive/) (Internet Archive Blogs)

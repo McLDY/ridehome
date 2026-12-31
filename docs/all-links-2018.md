@@ -622,7 +622,7 @@
 
 
 
-**Thursday, October 11 2018 - F*** Everything, We're Doing 4 Cameras!**
+**Thursday, October 11 2018 - F\*\*\* Everything, We're Doing 4 Cameras!**
 
   * [Facebook purged over 800 accounts and pages pushing political messages for profit](https://www.washingtonpost.com/technology/2018/10/11/facebook-purged-over-accounts-pages-pushing-political-messages-profit/?utm_term=.602cd75f280c) (Washington Post)
   * [Apple inks $600M deal to license IP, acquire assets and talent from Dialog to expand chipmaking in Europe](https://techcrunch.com/2018/10/10/apple-is-paying-300m-in-cash-to-buy-a-part-of-dialog-semiconductor-and-expand-its-chipmaking-in-europe/) (TechCrunch)
@@ -856,7 +856,7 @@
   * [The new heart-monitoring capabilities on the Apple Watch aren’t all that](https://qz.com/1389202/the-apple-watch-series-4-health-features-arent-all-that-impressive/) (Quartz)
   * [iPhone XS Max and Apple Watch Series 4 shipping dates now slipping into October](https://9to5mac.com/2018/09/14/iphone-xs-max-and-apple-watch-series-4-shipping-dates-now-slipping-into-october/) (9to5Mac)
   * [Apple Is Deleting Bought Films From iTunes Accounts - And Don't Expect A Refund](https://www.forbes.com/sites/johnarcher/2018/09/13/apple-is-deleting-bought-films-from-itunes-accounts-and-dont-expect-a-refund/#71c897b95f74) (Forbes)
-  * [Yes, You Can Name A Website “F***nazis.us”](https://www.eff.org/deeplinks/2018/09/yes-you-can-name-website-fucknazisus) (EFF)
+  * [Yes, You Can Name A Website “F\*\*\*nazis.us”](https://www.eff.org/deeplinks/2018/09/yes-you-can-name-website-fucknazisus) (EFF)
   * [HOW THE WEATHER CHANNEL MADE THAT INSANE STORM SURGE ANIMATION](https://www.wired.com/story/weather-channel-hurricane-florence-storm-surge-graphic/) (Wired)
 
 

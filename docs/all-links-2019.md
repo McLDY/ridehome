@@ -1985,7 +1985,7 @@
   * [Apple blocks Facebook from running its internal iOS apps](https://www.theverge.com/2019/1/30/18203551/apple-facebook-blocked-internal-ios-apps) (The Verge)
   * [Apple Reports First Quarter Results](https://www.apple.com/newsroom/2019/01/apple-reports-first-quarter-results/) (Apple Newsroom)
   * [Report: Americans got 26.3 billion robocalls last year, up 46 percent from 2017](https://www.washingtonpost.com/technology/2019/01/29/report-americans-got-billion-robocalls-last-year-up-percent/?utm_term=.326ea8a97e0a) (Washington Post)
-  * [1TB phones are coming and I’m so f***ing ready](https://thenextweb.com/plugged/2019/01/30/1tb-phones-samsung-chip-eufs/) (TNW)
+  * [1TB phones are coming and I’m so f\*\*\*ing ready](https://thenextweb.com/plugged/2019/01/30/1tb-phones-samsung-chip-eufs/) (TNW)
 
 
 
@@ -2005,7 +2005,7 @@
   * [Apple Plans Gaming Subscription Service: Sources](https://cheddar.com/videos/apple-plans-gaming-subscription-service-sources) (Cheddar)
   * [A Tiny Screw Shows Why iPhones Won’t Be ‘Assembled in U.S.A.’](https://www.nytimes.com/2019/01/28/technology/iphones-apple-china-made.html) (NYTimes)
   * [China created a unicorn every 3.8 days in 2018](https://www.scmp.com/tech/start-ups/article/2183717/china-created-unicorn-every-38-days-2018) (South China Morning Post)
-  * [China's smartphone shipments dropped 14 percent in 2018](https://techcrunch.com/2019/01/28/chinas-smartphone-shipments-dropped-14-percent-in-2018/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed:+Techcrunch+\(TechCrunch\) (TechCrunch)
+  * [China's smartphone shipments dropped 14 percent in 2018](https://techcrunch.com/2019/01/28/chinas-smartphone-shipments-dropped-14-percent-in-2018/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed:+Techcrunch+%28TechCrunch%29) (TechCrunch)
   * [Facebook Watch Isn’t Living Up to Its Name](https://www.bloomberg.com/news/articles/2019-01-28/facebook-watch-struggles-to-deliver-hits-or-advertisers) (Bloomberg)
   * [Google and IAB ad category lists show 'massive leakage of highly intimate data,' GDPR complain claims](https://techcrunch.com/2019/01/27/google-and-iab-ad-category-lists-show-massive-leakage-of-highly-intimate-data-gdpr-complaint-claims/) (TechCrunch)
   * [AI Helps Amputees Walk With a Robotic Knee](https://spectrum.ieee.org/the-human-os/biomedical/bionics/ai-helps-humans-walk-on-robot-prosthetic-knee) (IEEE Spectrum)

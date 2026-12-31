@@ -1528,8 +1528,8 @@
 
 **Monday, June 10 2024 - Mon. 06/10 – The WWDC 2024 Keynote**
 
-  * [**Miro.com**](https://www.miro.com/)
-  * [**Shopify.com/ride**](https://www.shopify.com/ride)
+  * [Miro.com](https://www.miro.com/)
+  * [Shopify.com/ride](https://www.shopify.com/ride)
 
 
 
@@ -1570,7 +1570,7 @@
 **Tuesday, June 04 2024 - Tue. 06/04 – Wait. Why More Layoffs?**
 
   * [Intel CEO Takes Aim at Nvidia in Fight for AI Chip Dominance](https://www.bloomberg.com/news/articles/2024-06-04/intel-ceo-fires-back-at-nvidia-in-battle-for-ai-chip-leadership?sref=Szq5ylDR) (Bloomberg)
-  * [E*Trade Considers Kicking Meme-Stock Leader Keith Gill Off Platform](https://www.wsj.com/finance/regulation/e-trade-considers-kicking-meme-stock-leader-keith-gill-off-platform-f2003ec4?st=evc7mrhoiqh8i6y&reflink=desktopwebshare_permalink) (WSJ)
+  * [E\*Trade Considers Kicking Meme-Stock Leader Keith Gill Off Platform](https://www.wsj.com/finance/regulation/e-trade-considers-kicking-meme-stock-leader-keith-gill-off-platform-f2003ec4?st=evc7mrhoiqh8i6y&reflink=desktopwebshare_permalink) (WSJ)
   * [Microsoft is laying off hundreds in its Azure cloud business, sources say](https://www.businessinsider.com/microsoft-cuts-azure-jobs-cloud-2024-6) (Business Insider)
   * [Microsoft cuts jobs in Azure, HoloLens, and other units in latest move to control costs](https://www.geekwire.com/2024/microsoft-cuts-jobs-in-azure-hololens-and-other-units-in-latest-move-to-control-costs/) (GeekWire)
   * [Instagram confirms test of ‘unskippable’ ads](https://techcrunch.com/2024/06/03/instagram-confirms-test-of-unskippable-ads/) (TechCrunch)

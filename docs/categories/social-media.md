@@ -1034,7 +1034,7 @@ layout: category
 ### September
 
 - [Facebook introduces cross-app communication between Messenger and Instagram, plus other features](https://techcrunch.com/2020/09/30/facebook-introduces-cross-app-communication-between-messenger-and-instagram-plus-other-features/) (TechCrunch)
-- [**TikTok and the Sorting Hat**](https://www.eugenewei.com/blog/2020/8/3/tiktok-and-the-sorting-hat) (Eugene's original essay)
+- [TikTok and the Sorting Hat](https://www.eugenewei.com/blog/2020/8/3/tiktok-and-the-sorting-hat) (Eugene's original essay)
 - [Pinterest officially launches new Story Pins format in beta](https://techcrunch.com/2020/09/23/pinterest-story-pins/) (TechCrunch)
 - [Facebook is cracking down on groups that give health advice and promote violence](https://www.cnbc.com/2020/09/17/facebook-to-limit-the-spread-of-groups-tied-to-violence-and-health-advice.html) (CNBC)
 - [Facebook reinvents Facebook with the launch of Campus for college students](https://www.theverge.com/2020/9/10/21429159/facebook-campus-app-college-students?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
@@ -1080,7 +1080,7 @@ layout: category
 ### June
 
 - [Exclusive: Facebook changes algorithm to boost original reporting](https://www.axios.com/facebook-algorithm-original-reporting-e127c8b7-c749-4120-a65e-239b55d18758.html) (Axios)
-- [Reddit bans r/The_Donald and r/ChapoTrapHouse as part of a major expansion of its rules](https://www.theverge.com/2020/6/29/21304947/reddit-ban-subreddits-the-donald-chapo-trap-house-new-content-policy-rules) (The Verge)
+- [Reddit bans r/The\_Donald and r/ChapoTrapHouse as part of a major expansion of its rules](https://www.theverge.com/2020/6/29/21304947/reddit-ban-subreddits-the-donald-chapo-trap-house-new-content-policy-rules) (The Verge)
 - [Exclusive: Facebook ad boycott campaign to go global, organizers say](https://www.reuters.com/article/us-facebook-ads-boycott-exclusive/exclusive-facebook-ad-boycott-campaign-to-go-global-organizers-say-idUSKBN23Z0O4) (Reuters)
 - [The hard truth about the Facebook ad boycott: Nothing matters but Zuckerberg](https://edition.cnn.com/2020/06/26/tech/facebook-boycott/) (CNN Business)
 - [Verizon is pulling advertising from Facebook and Instagram](https://www.cnbc.com/2020/06/25/verizon-pulling-advertising-from-facebook-and-instagram.html) (CNBC)
@@ -1257,7 +1257,7 @@ layout: category
 - [Tweetstorm](https://twitter.com/grummz/status/1181736075775004672) (@Grummz)
 - [What Happens When Your Tweet Becomes a Subway Ad](https://onezero.medium.com/what-happens-when-your-tweet-becomes-a-subway-ad-696f7ad4ab86) (OneZero)
 - [Instagram’s Following Activity Tab Is Going Away](https://www.buzzfeednews.com/article/katienotopoulos/instagrams-following-activity-tab-is-going-away) (BuzzFeed News)
-- [My Time at Snap](https://medium.com/@marko_tupper/my-time-at-snap-83134da32e01) (@marko_tupper)
+- [My Time at Snap](https://medium.com/@marko_tupper/my-time-at-snap-83134da32e01) (@marko\_tupper)
 - [Instagram launches Threads, a Close Friends chat app with auto-status](https://techcrunch.com/2019/10/03/instagram-launches-threads-a-close-friends-chat-app-with-auto-status/) (TechCrunch)
 - [READ THE FULL TRANSCRIPT OF MARK ZUCKERBERG’S LEAKED INTERNAL FACEBOOK MEETINGS](https://www.theverge.com/2019/10/1/20892354/mark-zuckerberg-full-transcript-leaked-facebook-meetings) (The Verge)
 

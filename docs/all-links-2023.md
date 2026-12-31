@@ -219,7 +219,7 @@
 
 **Saturday, December 02 2023 - (Bonus) The Sam Altman Saga Timeline With Alex Konrad Of Forbes**
 
-  * [**_A Secretive $10 Billion Firm Backed By WhatsApp Billionaire Jan Koum Is Quietly Building A Startup Portfolio_**](https://www.forbes.com/sites/alexkonrad/2023/11/26/secretive-firm-backed-by-whatsapp-billionaire-jan-koum-has-10-billion/?sh=1afe778629a2) (Forbes)
+  * [A Secretive $10 Billion Firm Backed By WhatsApp Billionaire Jan Koum Is Quietly Building A Startup Portfolio](https://www.forbes.com/sites/alexkonrad/2023/11/26/secretive-firm-backed-by-whatsapp-billionaire-jan-koum-has-10-billion/?sh=1afe778629a2) (Forbes)
 
 
 
@@ -1052,7 +1052,7 @@
 
 
 
-**Thursday, August 10 2023 - Thu. 08/10 – Streaming $$$+**
+**Thursday, August 10 2023 - Thu. 08/10 – Streaming \$\$$+**
 
   * [Prices of Disney+, Hulu Premium Plans to Get Jacked Up but New Duo Bundle Will Offer Deep Discount](https://variety.com/2023/tv/news/disney-plus-price-increase-hulu-espn-plus-1235692057/) (Variety)
   * [Biden Restricts U.S. Investment in China](https://www.wsj.com/articles/u-s-to-ban-some-investments-in-china-71f519d6?mod=djemalertNEWS) (WSJ)

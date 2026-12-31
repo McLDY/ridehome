@@ -7,6 +7,7 @@ Content for all-links-YYYY.md and longreads-YYYY.md; rebuild_all.py writes the f
 from datetime import datetime
 
 from archive import group_by_episode
+from page_text import escape_markdown, link_markdown
 
 
 # Configuration for each page type
@@ -49,7 +50,7 @@ def format_date_header(date_str, year, episode_title=None, include_episode_title
     header = f"**{dt.strftime('%A, %B %d')} {year}**"
 
     if include_episode_title and episode_title:
-        header = f"**{dt.strftime('%A, %B %d')} {year} - {episode_title}**"
+        header = f"**{dt.strftime('%A, %B %d')} {year} - {escape_markdown(episode_title)}**"
 
     return header
 
@@ -100,10 +101,7 @@ def generate_markdown_content(year, links, config):
 
         # Links as markdown list
         for link in date_links:
-            if link.source:
-                parts.append(f"  * [{link.title}]({link.url}) ({link.source})")
-            else:
-                parts.append(f"  * [{link.title}]({link.url})")
+            parts.append(f'  * {link_markdown(link)}')
 
         # Triple newline between entries
         parts.append('')

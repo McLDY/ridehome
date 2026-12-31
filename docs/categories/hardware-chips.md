@@ -1955,7 +1955,7 @@ layout: category
 - [SAMSUNG’S ODYSSEY G9 DOES THE WORK OF THREE MONITORS](https://www.theverge.com/21590961/samsung-odyssey-g9-review-ultrawide-monitor-price-specs) (The Verge)
 - [MacBook Pro 16-inch M1X chip just leaked — and it's game over for Intel](https://www.tomsguide.com/news/macbook-pro-16-inch-m1x-chip-just-leaked-and-its-game-over-for-intel) (Tom's Guide)
 - [Kuo: iPhone 12 demand strong, new form factor Apple Watch and MacBooks in late 2021](https://9to5mac.com/2020/11/25/kuo-iphone-12-demand-strong-new-form-factor-in-late-2021/) (9to5Mac)
-- [**Netgear.com/bestwifi**](https://www.netgear.com/bestwifi)
+- [Netgear.com/bestwifi](https://www.netgear.com/bestwifi)
 - [Huawei, 5G, and the Man Who Conquered Noise](https://www.wired.com/story/huawei-5g-polar-codes-data-breakthrough/) (Wired)
 - [Pixelmator Pro gets update for M1 Macs](https://www.theverge.com/2020/11/18/21573476/pixelmator-pro-update-arm-macs-big-sur-apple?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [The iPhone 12 Pro Max: Real Pro Photography](https://blog.halide.cam/the-iphone-12-pro-max-real-pro-photography-267ad4ac94e2) (Halide Blog)
@@ -2669,10 +2669,10 @@ layout: category
 ### January
 
 - [Apple Is Planning 3-D Cameras for New iPhones in AR Push](https://www.bloomberg.com/news/articles/2019-01-30/apple-is-said-to-prep-new-3-d-camera-for-2020-iphones-in-ar-push) (Bloomberg)
-- [1TB phones are coming and I’m so f***ing ready](https://thenextweb.com/plugged/2019/01/30/1tb-phones-samsung-chip-eufs/) (TNW)
+- [1TB phones are coming and I’m so f\*\*\*ing ready](https://thenextweb.com/plugged/2019/01/30/1tb-phones-samsung-chip-eufs/) (TNW)
 - [Bluetooth gains ‘direction finding’ for location accuracy to the centimeter](https://venturebeat.com/2019/01/28/bluetooth-gains-direction-finding-for-location-accuracy-to-the-centimeter/) (VentureBeat)
 - [A Tiny Screw Shows Why iPhones Won’t Be ‘Assembled in U.S.A.’](https://www.nytimes.com/2019/01/28/technology/iphones-apple-china-made.html) (NYTimes)
-- [China's smartphone shipments dropped 14 percent in 2018](https://techcrunch.com/2019/01/28/chinas-smartphone-shipments-dropped-14-percent-in-2018/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed:+Techcrunch+\(TechCrunch\) (TechCrunch)
+- [China's smartphone shipments dropped 14 percent in 2018](https://techcrunch.com/2019/01/28/chinas-smartphone-shipments-dropped-14-percent-in-2018/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed:+Techcrunch+%28TechCrunch%29) (TechCrunch)
 - [Sonos Plans Headphones in Move Outside the Home](https://www.bloomberg.com/news/articles/2019-01-24/sonos-is-said-to-plan-headphones-in-move-outside-the-home) (Bloomberg)
 - [Xiaomi's flexible phone concept folds on both sides](https://www.engadget.com/2019/01/23/xiaomi-foldable-phone-video/) (Engadget)
 - [Meizu Zero debuts with no physical buttons, speaker or charging port](https://www.gsmarena.com/meizu_zero_has_no_buttons_speaker_or_even_a_charging_port-news-35194.php) (GSMArena)

@@ -142,7 +142,7 @@ title: Weekend Longreads 2019
 
   * [The Off-the-Radar Baseball League That’s Trying to Reboot the Game](https://gen.medium.com/the-off-the-radar-baseball-league-thats-trying-to-reboot-the-game-8fd5a46cbe00) (GEN)
   * [Inside Disney’s New York Stream Factory](https://variety.com/2019/digital/news/disney-streaming-services-new-york-disney-plus-1203354576/) (Variety)
-  * [My Time at Snap](https://medium.com/@marko_tupper/my-time-at-snap-83134da32e01) (@marko_tupper)
+  * [My Time at Snap](https://medium.com/@marko_tupper/my-time-at-snap-83134da32e01) (@marko\_tupper)
   * [Dog-walking startup Wag raised $300 million to unleash growth. Then things got messy](https://www.cnn.com/2019/09/27/tech/wag-dog-walking-softbank/) (CNN Business)
   * [Where Toxic Masculinity Goes to Die](https://www.theatlantic.com/technology/archive/2019/10/nicest-place-web-learn-how-grow-beard/599119/) (The Atlantic)
   * [The Fallen Worlds of Philip Pullman](https://www.newyorker.com/culture/the-new-yorker-interview/the-fallen-worlds-of-philip-pullman) (The New Yorker)

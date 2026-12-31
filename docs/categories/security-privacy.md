@@ -9,7 +9,7 @@ layout: category
 
 ### December
 
-- [Anthropic removes a Claude Desktop “fraud prevention test” that profiled devices on <10% of personal accounts and says iOS and Android apps had a similar test](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) (Claude Support)
+- [Anthropic removes a Claude Desktop “fraud prevention test” that profiled devices on \<10% of personal accounts and says iOS and Android apps had a similar test](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) (Claude Support)
 - [Anthropic's undisclosed “Umber Finch” module, uncovered by developer WildVariable, performed 153 native system queries on his PC and generated a report with 136 data fields](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) (The Verge)
 - [A review of Claude's Mac and Windows code finds Umber Finch let Anthropic remotely check security settings and whether someone was actively using the computer, with no apparent opt-out](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool) (Axios)
 - [Windows 3.1’s source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS](https://www.notebookcheck.net/Windows-3-1-source-code-leaks-on-the-Internet-Archive-via-an-old-IBM-OS-2-disc.1488345.0.html) (Notebookcheck)
@@ -586,7 +586,7 @@ layout: category
 - [Google is letting businesses try out client-side encryption for Gmail](https://www.theverge.com/2022/12/16/23513243/google-gmail-client-side-encryption-beta-enterprise) (The Verge)
 - [Twitter is considering forcing users to let the company sell their data and phone numbers to advertisers, in potential breach of Apple rules](https://www.businessinsider.com/twitter-plans-to-force-users-to-share-data-with-advertisers-2022-12?op=1) (Insider)
 - [Apple Plans New Encryption System to Ward Off Hackers and Protect iCloud Data](https://www.wsj.com/articles/apple-plans-new-encryption-system-to-ward-off-hackers-and-protect-icloud-data-11670435635?mod=djemalertNEWS) (WSJ)
-- [@matthew_d_green's twitter thread on Apple's new encryption push](https://twitter.com/matthew_d_green/status/1600567604015497216) (Twitter/X)
+- [@matthew\_d\_green's twitter thread on Apple's new encryption push](https://twitter.com/matthew_d_green/status/1600567604015497216) (Twitter/X)
 - [Telegram drops SIM requirement for sign-ups, adds Global Auto-Delete timers](https://9to5google.com/2022/12/06/telegram-drops-sim-requirement-sign-ups/) (9to5Google)
 - [Rackspace rocked by ‘security incident’ that has taken out hosted Exchange services](https://www.theregister.com/2022/12/03/rackspace_security_incident_hosted_exchange/) (The Register)
 
@@ -1113,7 +1113,7 @@ layout: category
 - [PRIVACY EXPERTS SAY RESPONSIBLE CORONAVIRUS SURVEILLANCE IS POSSIBLE](https://theintercept.com/2020/04/02/coronavirus-covid-19-surveillance-privacy/) (The Intercept)
 - [Marriott discloses new data breach impacting 5.2 million hotel guests](https://www.zdnet.com/article/marriott-discloses-new-data-breach-impacting-5-2-million-hotel-guests/) (ZDNet)
 - [Zoom Lets Attackers Steal Windows Credentials via UNC Links](https://www.bleepingcomputer.com/news/security/zoom-lets-attackers-steal-windows-credentials-via-unc-links/) (BleepingComputer)
-- [@c1truz_ thread about Zoom](https://twitter.com/c1truz_/status/1244737672930824193) (Twitter/X)
+- [@c1truz\_ thread about Zoom](https://twitter.com/c1truz_/status/1244737672930824193) (Twitter/X)
 
 ### March
 

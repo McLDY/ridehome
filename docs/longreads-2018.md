@@ -100,7 +100,7 @@ title: Weekend Longreads 2018
   * [‘It’s Giant and Has Like Five Million Buttons.’ The Office Desk Phone Won’t Die](https://www.wsj.com/articles/its-giant-and-has-like-five-million-buttons-the-office-desk-phone-wont-die-1541432514) (WSJ)
   * [Why Doctors Hate Their Computers](https://www.newyorker.com/magazine/2018/11/12/why-doctors-hate-their-computers) (The New Yorker)
   * [Here Comes ‘Smart Dust,’ the Tiny Computers That Pull Power from the Air](https://www.wsj.com/articles/here-comes-smart-dust-the-tiny-computers-that-pull-power-from-the-air-1541689224) (WSJ)
-  * [ASTRONOMERS SEE MATERIAL ORBITING A BLACK HOLE *RIGHT* AT THE EDGE OF FOREVER](https://www.syfy.com/syfywire/astronomers-see-material-orbiting-a-black-hole-right-at-the-edge-of-forever?cachebust) (SyFy Wire)
+  * [ASTRONOMERS SEE MATERIAL ORBITING A BLACK HOLE \*RIGHT\* AT THE EDGE OF FOREVER](https://www.syfy.com/syfywire/astronomers-see-material-orbiting-a-black-hole-right-at-the-edge-of-forever?cachebust) (SyFy Wire)
 
 
 

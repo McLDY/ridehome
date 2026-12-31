@@ -385,7 +385,7 @@ layout: category
 - [Tesla’s latest update adds Steam games and Apple Music](https://www.theverge.com/2022/12/13/23508269/tesla-holiday-update-steam-apple-music-support-light-show-mode) (The Verge)
 - [The Hype Around Esports Is Fading as Investors and Sponsors Dry Up](https://www.bloomberg.com/news/articles/2022-12-08/the-hype-around-esports-is-fading-as-investors-and-sponsors-flee?sref=Szq5ylDR) (Bloomberg)
 - [Microsoft says it will bring Call of Duty to Nintendo](https://www.washingtonpost.com/video-games/2022/12/06/call-duty-nintendo-microsoft-sony-xbox/) (Washington Post)
-- [Microsoft Raising Prices on New, First-Party Games Built for Xbox Series X|S to $70 in 2023](https://www.ign.com/articles/microsoft-raising-prices-new-first-party-games-xbox-series-70-2023-redfall-starfield) (IGN)
+- [Microsoft Raising Prices on New, First-Party Games Built for Xbox Series X\|S to $70 in 2023](https://www.ign.com/articles/microsoft-raising-prices-new-first-party-games-xbox-series-70-2023-redfall-starfield) (IGN)
 
 ### November
 

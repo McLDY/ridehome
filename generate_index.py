@@ -13,6 +13,7 @@ import archive
 from archive import group_by_episode
 from categories import category_page
 from generate_category_pages import get_all_categories
+from page_text import escape_html, link_html
 from status_generator import get_status_data, format_status_section
 
 
@@ -87,19 +88,14 @@ def format_recent_shows_section(links):
     date_obj = date.fromisoformat(links[0].date)
     formatted_date = date_obj.strftime('%A, %B %d, %Y')
 
-    parts.append(f'  <h3>{formatted_date} - {links[0].episode_title}</h3>')
+    parts.append(f'  <h3>{formatted_date} - {escape_html(links[0].episode_title)}</h3>')
     parts.append('  <ul>')
 
     for link in links:
-        title, url, source, ai_category = link.title, link.url, link.source, link.category
-
-        # Build link with robot/bubble if category exists
-        if source and ai_category:
-            parts.append(f'    <li><a href="{url}">{title}</a> ({source}) &mdash; 🤖 <a href="{category_page(ai_category)}" class="ai-category">{ai_category}</a></li>')
-        elif source:
-            parts.append(f'    <li><a href="{url}">{title}</a> ({source})</li>')
-        else:
-            parts.append(f'    <li><a href="{url}">{title}</a></li>')
+        item = link_html(link)
+        if link.source and link.category:
+            item += f' &mdash; 🤖 <a href="{category_page(link.category)}" class="ai-category">{link.category}</a>'
+        parts.append(f'    <li>{item}</li>')
 
     parts.append('  </ul>')
     parts.append('</section>')

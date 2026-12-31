@@ -6,6 +6,7 @@ Content for the category pages and sidebar; rebuild_all.py writes the files.
 from itertools import groupby
 
 from categories import category_page
+from page_text import link_markdown
 
 
 MONTH_NAMES = [
@@ -44,10 +45,7 @@ def render_category_page(links, category):
             lines.append('')
 
             for link in links_of_month:
-                if link.source:
-                    lines.append(f"- [{link.title}]({link.url}) ({link.source})")
-                else:
-                    lines.append(f"- [{link.title}]({link.url})")
+                lines.append(f'- {link_markdown(link)}')
 
             lines.append('')
 

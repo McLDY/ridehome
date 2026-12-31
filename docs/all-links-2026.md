@@ -7,7 +7,7 @@
 
 **Tuesday, December 29 2026 - Why Did Claude Scan Users’ Devices?**
 
-  * [Anthropic removes a Claude Desktop “fraud prevention test” that profiled devices on <10% of personal accounts and says iOS and Android apps had a similar test](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) (Claude Support)
+  * [Anthropic removes a Claude Desktop “fraud prevention test” that profiled devices on \<10% of personal accounts and says iOS and Android apps had a similar test](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) (Claude Support)
   * [Anthropic's undisclosed “Umber Finch” module, uncovered by developer WildVariable, performed 153 native system queries on his PC and generated a report with 136 data fields](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) (The Verge)
   * [A review of Claude's Mac and Windows code finds Umber Finch let Anthropic remotely check security settings and whether someone was actively using the computer, with no apparent opt-out](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool) (Axios)
   * [OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode](https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/) (9to5Mac)
@@ -1876,7 +1876,7 @@
 **Wednesday, May 06 2026 - Even 175-year-old Companies Can Join The AI Boom**
 
   * [Corning and Nvidia partner to open three advanced manufacturing plants in North Carolina and Texas dedicated to optical tech for Nvidia, creating 3,000+ jobs](https://www.cnbc.com/2026/05/06/nvidia-corning-optical-factories-nc-texas-ai.html) (CNBC)
-  * [Morgan Stanley rolls out a crypto trading pilot on E*Trade, charging less than Coinbase, Robinhood, and Charles Schwab, ahead of a wider launch later in 2026](https://www.bloomberg.com/news/articles/2026-05-06/morgan-stanley-debuts-crypto-trading-undercuts-rivals-on-price) (Bloomberg)
+  * [Morgan Stanley rolls out a crypto trading pilot on E\*Trade, charging less than Coinbase, Robinhood, and Charles Schwab, ahead of a wider launch later in 2026](https://www.bloomberg.com/news/articles/2026-05-06/morgan-stanley-debuts-crypto-trading-undercuts-rivals-on-price) (Bloomberg)
   * [Sources and a document: Google is testing a "personal agent" codenamed Remy in the Gemini app that integrates with Google services to take actions for users](https://www.businessinsider.com/google-ai-agent-openclaw-remy-gemini-assistant-2026-5) (Business Insider)
   * [Sources: Meta is building an OpenClaw-inspired agent, internally called Hatch and powered by its Muse Spark model, and an agentic shopping tool in Instagram](https://www.theinformation.com/articles/meta-building-ai-agent-called-hatch-agentic-shopping-tool-instagram) (The Information)
   * [OpenAI partners with Microsoft, AMD, Broadcom, Nvidia, and Intel researchers to detail the Multipath Reliable Connection (MRC) protocol to help scale compute](https://www.thedeepview.com/articles/exclusive-openai-unveils-protocol-to-stretch-compute) (The Deep View)

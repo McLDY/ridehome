@@ -177,7 +177,7 @@ title: Weekend Longreads 2020
   * [Remote Work Is Killing the Hidden Trillion-Dollar Office Economy](https://marker.medium.com/remote-work-is-killing-the-hidden-trillion-dollar-office-economy-5800af06b007) (Marker)
   * [Your Teenage Email Account Is a Lost Time Capsule](https://onezero.medium.com/your-teenage-email-account-is-a-lost-time-capsule-a7627d53c466) (OneZero)
   * [Why the Apple II Didn’t Support Lowercase Letters](https://www.vintagecomputing.com/index.php/archives/2833/why-the-apple-ii-didnt-support-lowercase-letters) (Vintage Computing And Gaming)
-  * [This unheard Steve Jobs tape is part of an amazing trove of tech history](https://www.fastcompany.com/90541084/this-unheard-steve-jobs-tape-is-part-of-an-amazing-trove-of-tech-history?partner=feedburner&utm_source=feedly&utm_medium=webfeeds&utm_campaign=Feed:+fastcompany/headlines+\(Fast+Company\) (Fast Company)
+  * [This unheard Steve Jobs tape is part of an amazing trove of tech history](https://www.fastcompany.com/90541084/this-unheard-steve-jobs-tape-is-part-of-an-amazing-trove-of-tech-history?partner=feedburner&utm_source=feedly&utm_medium=webfeeds&utm_campaign=Feed:+fastcompany/headlines+%28Fast+Company%29) (Fast Company)
 
 
 
@@ -187,7 +187,7 @@ title: Weekend Longreads 2020
   * [Your Phone Wasn’t Built for the Apocalypse](https://www.theatlantic.com/technology/archive/2020/09/camera-phone-wildfire-sky/616279/?scrolla=5eb6d68b7fedc32c19ef33b4) (The Atlantic)
   * [Esports Pros Have ‘Dream’ Jobs—but Game Publishers Have All the Power](https://www.wired.com/story/esports-pros-labor-game-publishers-power/) (Wired)
   * [How Netflix's Reed Hastings Rewrote the Hollywood Script](https://www.forbes.com/sites/dawnchmielewski/2020/09/07/how-netflixs-reed-hastings-rewrote-the-hollywood-script/#7d62fff215df) (Forbes)
-  * [I was skeptical about attending Burning Man in VR, but it’s great](https://www.fastcompany.com/90547369/i-was-skeptical-about-attending-burning-man-in-vr-but-its-great?partner=feedburner&utm_source=feedburner&utm_medium=feed&utm_campaign=Feed:+fastcompany/headlines+\(Fast+Company\) (Fast Company)
+  * [I was skeptical about attending Burning Man in VR, but it’s great](https://www.fastcompany.com/90547369/i-was-skeptical-about-attending-burning-man-in-vr-but-its-great?partner=feedburner&utm_source=feedburner&utm_medium=feed&utm_campaign=Feed:+fastcompany/headlines+%28Fast+Company%29) (Fast Company)
 
 
 

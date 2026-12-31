@@ -153,7 +153,7 @@ layout: category
 
 - [Amazon To Launch Temu-Like Discount Section With Direct Shipping From China](https://www.theinformation.com/articles/amazon-to-launch-temu-like-discount-section-with-direct-shipping-from-china?rc=64g9cw) (The Information)
 - [Apple discontinuing Apple Pay Later, ahead of new features launching this fall](https://9to5mac.com/2024/06/17/apple-pay-later-united-states-ending/) (9to5Mac)
-- [E*Trade Considers Kicking Meme-Stock Leader Keith Gill Off Platform](https://www.wsj.com/finance/regulation/e-trade-considers-kicking-meme-stock-leader-keith-gill-off-platform-f2003ec4?st=evc7mrhoiqh8i6y&reflink=desktopwebshare_permalink) (WSJ)
+- [E\*Trade Considers Kicking Meme-Stock Leader Keith Gill Off Platform](https://www.wsj.com/finance/regulation/e-trade-considers-kicking-meme-stock-leader-keith-gill-off-platform-f2003ec4?st=evc7mrhoiqh8i6y&reflink=desktopwebshare_permalink) (WSJ)
 
 ### May
 
@@ -356,7 +356,7 @@ layout: category
 - [Gopuff Plans Hundreds of Layoffs to Cut $40 Million in Costs](https://www.theinformation.com/articles/gopuff-plans-hundreds-of-layoffs-to-cut-40-million-in-costs?rc=64g9cw) (The Information)
 - [Why Stripe’s ‘Fast’ Horse Is Losing the One-Click Checkout Race](https://www.theinformation.com/articles/why-stripes-fast-horse-is-losing-the-one-click-checkout-race?rc=64g9cw) (The Information)
 - [Instacart Slashes Its Valuation by Almost 40% to $24 Billion](https://www.bloomberg.com/news/articles/2022-03-25/instacart-slashes-its-valuation-by-almost-40-to-24-billion?sref=Szq5ylDR) (Bloomberg)
-- [Two ultra-fast delivery startups shut down in one week](https://www.cbs58.com/news/two-ultra-fast-delivery-startups-shut-down-in-one-week#:~:text=\(CNN\)
+- [Two ultra-fast delivery startups shut down in one week](https://www.cbs58.com/news/two-ultra-fast-delivery-startups-shut-down-in-one-week#:~:text=%28CNN%29%20%2D%2D%20Fridge%20No%20More,a%20potential%20buyer%20fell%20through)
 - [Amazon is shutting 68 retail stores, ending Amazon Books, 4-star and Pop Up shops](https://www.cnbc.com/2022/03/02/amazon-closing-68-stores-ending-amazon-books-4-star-pop-up-shops.html) (CNBC)
 - [Uber adds new ways to buy concert tickets and book restaurants in its app](https://www.theverge.com/2022/3/1/22955104/uber-explore-concert-tickets-restaurant-reservations?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 

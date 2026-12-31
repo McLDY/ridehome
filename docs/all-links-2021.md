@@ -36,8 +36,8 @@
 
 **Thursday, December 23 2021 - (TWTR SPC) The Top 10 Tech Stories Of 2021 (And The Spatial Pivot)**
 
-  * [**Dataiku.com**](https://www.dataiku.com/)
-  * [**FindYourFidelity.com**](https://findyourfidelity.com/)
+  * [Dataiku.com](https://www.dataiku.com/)
+  * [FindYourFidelity.com](https://findyourfidelity.com/)
 
 
 
@@ -128,8 +128,8 @@
 
 **Saturday, December 11 2021 - (Bonus) a16z's Andrew Chen On The Cold Start Problem**
 
-  * [**RadPowerBikes.com**](https://radpowerbikes.com/)
-  * [**AltoIra.com/techmeme**](https://altoira.com/techmeme)
+  * [RadPowerBikes.com](https://radpowerbikes.com/)
+  * [AltoIra.com/techmeme](https://altoira.com/techmeme)
 
 
 
@@ -195,8 +195,8 @@
 
 **Saturday, December 04 2021 - (TWTR SPC) Jack Dorsey, Halo Infinite And Foldable Phones**
 
-  * [**AltoIra.com/techmeme**](https://www.altoira.com/techmeme)
-  * [**RadPowerBikes.com**](https://www.radpowerbikes.com/)
+  * [AltoIra.com/techmeme](https://www.altoira.com/techmeme)
+  * [RadPowerBikes.com](https://www.radpowerbikes.com/)
 
 
 
@@ -260,9 +260,9 @@
 
 **Wednesday, November 24 2021 - (TWTR SPC) That Feeling When You Almost Buy The Constitution**
 
-  * [**FindYourFidelity.com**](https://findyourfidelity.com/)
-  * [**ARM Viewpoints Podcast**](https://podcasts.apple.com/gb/podcast/the-arm-podcast/id1528983070) (Apple Podcasts)
-  * [**VPLS.com/goit**](https://vpls.com/goit)
+  * [FindYourFidelity.com](https://findyourfidelity.com/)
+  * [ARM Viewpoints Podcast](https://podcasts.apple.com/gb/podcast/the-arm-podcast/id1528983070) (Apple Podcasts)
+  * [VPLS.com/goit](https://vpls.com/goit)
 
 
 
@@ -347,8 +347,8 @@
 
 **Saturday, November 13 2021 - (TWTR SPC) How To Build A Metaverse**
 
-  * [**FirstRepublic.com**](https://www.firstrepublic.com/)
-  * [**Streak.com/techmeme**](https://www.streak.com/techmeme)
+  * [FirstRepublic.com](https://www.firstrepublic.com/)
+  * [Streak.com/techmeme](https://www.streak.com/techmeme)
 
 
 
@@ -521,7 +521,7 @@
 
 **Saturday, October 23 2021 - (TWTR SPC) Metaverse? Name Change? Facebook Wither?**
 
-  * [**VPLS.com/goit**](https://vpls.com/goit)
+  * [VPLS.com/goit](https://vpls.com/goit)
 
 
 
@@ -588,7 +588,7 @@
 
 **Saturday, October 16 2021 - (TWTR SPC) What IS The Metaverse?**
 
-  * [**Betterhelp.com/ridehome**](https://betterhelp.com/ridehome)
+  * [Betterhelp.com/ridehome](https://betterhelp.com/ridehome)
 
 
 
@@ -719,8 +719,8 @@
 
 **Thursday, September 30 2021 - Thu. 09/30 – Facebook: Who You Gonna Trust? Us? Or Your Lying Eyes?**
 
-  * [**TinyCaptial.com**](https://www.tinycapital.com/)
-  * [**Modern Finance Podcast**](https://podcasts.apple.com/us/podcast/modern-finance/id1338620184) (Apple Podcasts)
+  * [TinyCaptial.com](https://www.tinycapital.com/)
+  * [Modern Finance Podcast](https://podcasts.apple.com/us/podcast/modern-finance/id1338620184) (Apple Podcasts)
 
 
 
@@ -880,7 +880,7 @@
 
 **Saturday, September 11 2021 - (TWTR SPC) An Interview With @kayvz, Who Is Leading The Twitter Product Revolution**
 
-  * [**Otter.ai**](https://otter.ai/)
+  * [Otter.ai](https://otter.ai/)
 
 
 
@@ -1208,7 +1208,7 @@
 
 
 
-**Friday, July 30 2021 - Fri. 07/30 – For Amazon, Are Ads > AWS?**
+**Friday, July 30 2021 - Fri. 07/30 – For Amazon, Are Ads \> AWS?**
 
   * [Amazon Gets Record $888 Million EU Fine Over Data Violations](https://www.bloomberg.com/news/articles/2021-07-30/amazon-given-record-888-million-eu-fine-for-data-privacy-breach?sref=Szq5ylDR) (Bloomberg)
   * [Robinhood falls in its public market debut, closes more than 8% lower at $34.82 per share](https://www.cnbc.com/2021/07/29/robinhood-hood-ipo-stock-starts-trading-on-the-nasdaq.html) (CNBC)
@@ -1418,8 +1418,8 @@
 
 **Saturday, July 03 2021 - (SPC CST)  The Facebook Antitrust Blowup With @Kantrowitz**
 
-  * [**@chrismessina**](https://twitter.com/chrismessina) (Twitter/X)
-  * [**@brianmcc**](https://twitter.com/brianmcc) (Twitter/X)
+  * [@chrismessina](https://twitter.com/chrismessina) (Twitter/X)
+  * [@brianmcc](https://twitter.com/brianmcc) (Twitter/X)
 
 
 
@@ -1696,8 +1696,8 @@
 
 **Monday, May 31 2021**
 
-  * [**Subscribe on Apple Podcasts**](https://podcasts.apple.com/us/podcast/spacecasts/id1568772123) (Apple Podcasts)
-  * [**Subscribe on Spotify**](https://open.spotify.com/show/3PkIkrSM5VNqeHjsrfcrvZ)
+  * [Subscribe on Apple Podcasts](https://podcasts.apple.com/us/podcast/spacecasts/id1568772123) (Apple Podcasts)
+  * [Subscribe on Spotify](https://open.spotify.com/show/3PkIkrSM5VNqeHjsrfcrvZ)
 
 
 
@@ -1761,8 +1761,8 @@
 
 **Saturday, May 22 2021 - (Bonus) How Ransomware Works With Cybereason's CISO Isreal Barak**
 
-  * [**Cybereason.com**](https://www.cybereason.com/)
-  * [**NordVPN.com/ride**](https://www.nordvpn.com/ride)
+  * [Cybereason.com](https://www.cybereason.com/)
+  * [NordVPN.com/ride](https://www.nordvpn.com/ride)
 
 
 
@@ -1827,7 +1827,7 @@
 
 **Saturday, May 15 2021 - (TWTR SPC) Tipping As The Currency For The Creator Economy**
 
-  * [**Porkbun.com/tld/design**](https://b.link/RIDEHOME)
+  * [Porkbun.com/tld/design](https://b.link/RIDEHOME)
 
 
 
@@ -1890,7 +1890,7 @@
 
 **Saturday, May 08 2021 - (TWTR SPC) Tip Jar, Basecamp And Doge**
 
-  * [**Cybereason.com**](https://www.cybereason.com/)
+  * [Cybereason.com](https://www.cybereason.com/)
 
 
 
@@ -2106,8 +2106,8 @@
 
 **Saturday, April 10 2021 - (TWTR SPACE) The Coinbase Moment For Crypto**
 
-  * [**Today In Digital Marketing podcast**](https://todayindigital.com/)
-  * [**GivingMultiplier.org/techmeme**](https://givingmultiplier.org/techmeme)
+  * [Today In Digital Marketing podcast](https://todayindigital.com/)
+  * [GivingMultiplier.org/techmeme](https://givingmultiplier.org/techmeme)
 
 
 
@@ -2241,7 +2241,7 @@
 
 
 
-**Thursday, March 25 2021 - Thu. 03/25 – DDR5 Arrives (F*** Everything, We're Doing Five Blades)**
+**Thursday, March 25 2021 - Thu. 03/25 – DDR5 Arrives (F\*\*\* Everything, We're Doing Five Blades)**
 
   * [Samsung Announces 512GB DDR5 Memory That Is Twice As Fast As DDR4](https://hothardware.com/news/samsung-512gb-ddr5-memory-2x-faster-ddr4) (HotHardware)
   * [Zuckerberg suggests how to tweak tech's liability shield](https://www.axios.com/zuckerberg-facebook-section-230-shield-liability-ac9cfb3d-c98d-473b-b80a-722c79e68568.html) (Axios)
@@ -2470,7 +2470,7 @@
 
 
 
-**Friday, February 26 2021 - Fri. 02/26 – Twitter Does ALL The Things (Even $$$ For Tweets)**
+**Friday, February 26 2021 - Fri. 02/26 – Twitter Does ALL The Things (Even \$\$$ For Tweets)**
 
   * [Twitter announces paid Super Follows to let you charge for tweets](https://www.theverge.com/2021/2/25/22301375/twitter-super-follows-communities-paid-followers?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Twitter planning a feature to let you auto-block and mute abusive accounts](https://www.theverge.com/2021/2/25/22301388/twitter-auto-block-mute-abusive-accounts-safety-mode?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
@@ -2585,7 +2585,7 @@
 
 **Saturday, February 13 2021 - (Bonus) Is Silicon Valley "Over?" With Bloomberg's @noahpinion**
 
-  * [**AirMedCareNetwork.com/tech**](https://airmedcarenetwork.com/tech)
+  * [AirMedCareNetwork.com/tech](https://airmedcarenetwork.com/tech)
 
 
 
@@ -2795,8 +2795,8 @@
 
 **Saturday, January 23 2021 - (Bonus) Harvard's Top Astronomer Avi Loeb On Oumuamua**
 
-  * [**Netgear.com/bestwifi**](https://netgear.com/bestwifi)
-  * [**Metalab.co**](https://www.metalab.com/)
+  * [Netgear.com/bestwifi](https://netgear.com/bestwifi)
+  * [Metalab.co](https://www.metalab.com/)
 
 
 

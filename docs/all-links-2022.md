@@ -144,7 +144,7 @@
 **Thursday, December 08 2022 - Thu. 12/08 – Explaining Those Lensa Magic Avatars**
 
   * [Apple Plans New Encryption System to Ward Off Hackers and Protect iCloud Data](https://www.wsj.com/articles/apple-plans-new-encryption-system-to-ward-off-hackers-and-protect-icloud-data-11670435635?mod=djemalertNEWS) (WSJ)
-  * [@matthew_d_green's twitter thread on Apple's new encryption push](https://twitter.com/matthew_d_green/status/1600567604015497216) (Twitter/X)
+  * [@matthew\_d\_green's twitter thread on Apple's new encryption push](https://twitter.com/matthew_d_green/status/1600567604015497216) (Twitter/X)
   * [FTX Founder Sam Bankman-Fried Is Said to Face Market Manipulation Inquiry](https://www.nytimes.com/2022/12/07/business/ftx-sbf-crypto-market-investigation.html) (NYTimes)
   * [Coinbase CEO Sees Revenue Falling 50% or More on Crypto Rout](https://www.bloomberg.com/news/articles/2022-12-07/coinbase-crypto-ceo-brian-armstrong-sees-revenue-falling-by-half-in-2022?sref=Szq5ylDR) (Bloomberg)
   * [AI selfies — and their critics — are taking the internet by storm](https://www.washingtonpost.com/technology/2022/12/08/lensa-ai-portraits/) (Washington Post)
@@ -171,7 +171,7 @@
   * [Elon Musk’s Neuralink is reportedly facing a federal probe on animal welfare grounds](https://www.theverge.com/2022/12/6/23496043/neuralink-animal-welfare-federal-probe-department-of-agriculture) (The Verge)
   * [Exclusive: Musk’s Neuralink faces federal probe, employee backlash over animal tests](https://www.reuters.com/technology/musks-neuralink-faces-federal-probe-employee-backlash-over-animal-tests-2022-12-05/) (Reuters)
   * [Google Pixel 7 just got a bunch of exciting features — here’s what’s new](https://www.tomsguide.com/news/google-pixel-7-just-got-a-bunch-of-exciting-features-heres-whats-new) (Tom's Guide)
-  * [Microsoft Raising Prices on New, First-Party Games Built for Xbox Series X|S to $70 in 2023](https://www.ign.com/articles/microsoft-raising-prices-new-first-party-games-xbox-series-70-2023-redfall-starfield) (IGN)
+  * [Microsoft Raising Prices on New, First-Party Games Built for Xbox Series X\|S to $70 in 2023](https://www.ign.com/articles/microsoft-raising-prices-new-first-party-games-xbox-series-70-2023-redfall-starfield) (IGN)
   * [@sama's Tweets about ChatGPT](https://twitter.com/sama/status/1599668808285028353) (Twitter/X)
   * [Google Search brings continuous scrolling to desktop](https://www.theverge.com/2022/12/6/23495973/google-search-desktop-continuous-scrolling) (The Verge)
   * [Facebook threatens to ban news from platform if U.S. bill passes](https://www.marketwatch.com/story/facebook-threatens-to-ban-news-from-platform-if-u-s-bill-passes-11670275220) (MarketWatch)
@@ -1978,7 +1978,7 @@
 
 **Saturday, April 16 2022 - (TWTR SPC) How To Navigate Tech As An Employee W/ @GergelyOrosz**
 
-  * [**Composer.trade/ride**](https://composer.trade/ride)
+  * [Composer.trade/ride](https://composer.trade/ride)
 
 
 
@@ -2192,7 +2192,7 @@
   * [Crypto investor Katie Haun raises $1.5 billion, the largest debut fund ever by a female VC](https://www.cnbc.com/2022/03/22/crypto-investor-katie-haun-raises-1point5-billion-for-haun-ventures.html) (CNBC)
   * [Mark Zuckerberg and Meta’s Leadership Take Remote Work to the Extreme](https://www.wsj.com/articles/mark-zuckerberg-and-metas-leadership-take-remote-work-to-the-extreme-11648040580?mod=djemalertNEWS) (WSJ)
   * [Zoom’s new virtual avatars let you show up to your next meeting as a dog](https://www.theverge.com/2022/3/22/22990983/zoom-virtual-avatars-animal-face-replacement?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [**Linkedin.com/ride**](https://www.linkedin.com/ride)
+  * [Linkedin.com/ride](https://www.linkedin.com/ride)
 
 
 
@@ -2236,7 +2236,7 @@
   * [Netflix Will Prompt Subscribers to Pay for Users Outside Their Households in New Test to Address Unauthorized Password Sharing (EXCLUSIVE)](https://variety.com/2022/digital/news/netflix-subscribers-pay-users-outside-households-1235206575/) (Variety)
   * [Bored Apes NFT project gets official 'ApeCoin' token](https://techcrunch.com/2022/03/16/bored-apes-nft-project-gets-official-apecoin-token/) (TechCrunch)
   * [APPLE MAC STUDIO REVIEW: FINALLY](https://www.theverge.com/22981815/apple-mac-studio-m1-ultra-max-review?utm_campaign=theverge&utm_content=chorus&utm_medium=social&utm_source=twitter) (The Verge)
-  * [Two ultra-fast delivery startups shut down in one week](https://www.cbs58.com/news/two-ultra-fast-delivery-startups-shut-down-in-one-week#:~:text=\(CNN\)
+  * [Two ultra-fast delivery startups shut down in one week](https://www.cbs58.com/news/two-ultra-fast-delivery-startups-shut-down-in-one-week#:~:text=%28CNN%29%20%2D%2D%20Fridge%20No%20More,a%20potential%20buyer%20fell%20through)
 
 
 
