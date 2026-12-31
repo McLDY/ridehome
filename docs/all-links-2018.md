@@ -698,7 +698,7 @@
 
 
 
-**Wednesday, October 03 2018 - Presidential Alert**
+**Wednesday, October 03 2018 - Presidential Alert - No Action Is Needed**
 
   * [Microsoft has unveiled the $3,499 Surface Studio 2, its super-powerful and gorgeous new competitor to the Apple iMac](https://www.businessinsider.com/microsoft-surface-studio-2-photos-specs-and-details-2018-10?op=1) (Business Insider)
   * [Facebook Hack Puts Thousands of Other Sites at Risk](https://www.nytimes.com/2018/10/02/technology/facebook-hack-other-sites.html) (NYTimes)

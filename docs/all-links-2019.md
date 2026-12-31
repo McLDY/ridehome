@@ -26,7 +26,7 @@
 
 
 
-**Thursday, December 26 2019 - "Peace. Out."**
+**Thursday, December 26 2019 - "Peace. Out." - Travis Kalanick**
 
   * [Travis Kalanick severs all ties with Uber, departing board and selling all his shares](https://www.cnbc.com/2019/12/24/travis-kalanick-to-depart-uber-board-of-directors.html) (CNBC)
   * [Sling TV gets more expensive, raises cheapest subscription price to $30](https://www.theverge.com/2019/12/23/21035080/sling-tv-orange-blue-price-increase-subscription) (The Verge)

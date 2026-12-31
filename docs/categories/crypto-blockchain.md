@@ -541,6 +541,7 @@ layout: category
 - [Citadel Securities Is Building a Crypto Trading Marketplace With Virtu Financial: Sources](https://www.coindesk.com/business/2022/06/07/citadel-is-building-a-crypto-trading-marketplace-with-virtu-financial-sources/) (CoinDesk)
 - [Salesforce takes crypto plunge with new NFT cloud](https://techcrunch.com/2022/06/08/salesforce-takes-crypto-plunge-with-new-nft-cloud/) (TechCrunch)
 - [US Probes Binance Over Token That Is Now World’s Fifth Largest](https://www.bloomberg.com/news/articles/2022-06-06/us-probes-binance-over-token-that-is-now-world-s-fifth-largest?sref=Szq5ylDR) (Bloomberg)
+- [Yuga Labs Confirms Discord Server Hack; 200 ETH Worth of NFTs Stolen](https://www.coindesk.com/business/2022/06/04/yuga-labs-confirms-discord-server-hack-200-eth-worth-of-nfts-stolen/) (CoinDesk)
 - [US Charges Ex-OpenSea Exec With NFT Insider Trading](https://www.coindesk.com/policy/2022/06/01/us-charges-ex-opensea-exec-with-nft-insider-trading/) (CoinDesk)
 
 ### May
@@ -671,6 +672,7 @@ layout: category
 - [OpenSea confirms acquisition of Dharma, sets sights on fiat onramps](https://www.theblockcrypto.com/post/130606/opensea-confirms-acquisition-of-dharma-sets-sights-on-fiat-onramps) (The Block)
 - [Michael Jordan, Multicoin Back Solana NFT Firm Metaplex in $46M Round](https://decrypt.co/90473/michael-jordan-multicoin-solana-nft-metaplex-46m-round) (Decrypt)
 - [Crypto.com Suffers Hack for At Least $15M in Ethereum](https://decrypt.co/90590/crypto-com-suffers-hack-at-least-15m-ethereum) (Decrypt)
+- [The Infinite Machine: How an Army of Crypto-hackers Is Building the Next Internet with Ethereum](https://amzn.to/3tzDrrl)
 - [Crypto Exchange FTX Sets Up $2 Billion Venture Fund](https://www.wsj.com/articles/crypto-exchange-ftx-sets-up-2-billion-venture-fund-11642163402?mod=djemalertNEWS) (WSJ)
 - ["You Don't Own Web3": A Coinbase Curse and How VCs Sell Crypto to Retail](https://startupsandecon.substack.com/p/you-dont-own-web3-a-coinbase-curse) (Startups And Econ)
 - [China to create own NFT industry based on state-backed blockchain infrastructure, main developer says](https://www.scmp.com/tech/policy/article/3163094/china-create-own-nft-industry-based-state-backed-blockchain) (South China Morning Post)

@@ -546,6 +546,7 @@ layout: category
 - [Apple, Major League Soccer Strike 10-Year Streaming Deal for All MLS Games](https://www.wsj.com/articles/apple-major-league-soccer-strike-10-year-streaming-deal-for-all-mls-games-11655222431?mod=djemalertNEWS) (WSJ)
 - [Some Ads Play on Streaming Services Even When the TV Is Off, Study Finds](https://www.wsj.com/articles/some-ads-play-on-streaming-services-even-when-the-tv-is-off-study-finds-11655042401?mod=djemalertNEWS) (WSJ)
 - [Inside Roku, talk is heating up about an acquisition by Netflix](https://www.businessinsider.com/roku-employees-talk-possible-acquisition-by-netflix-2022-6?r=US&IR=T) (Insider)
+- [Netflix, ESPN, NBCUniversal, and Amazon are racing to win US Formula 1 rights as the global auto sport booms in popularity](https://www.businessinsider.com/netflix-disney-espn-nbcuniversal-formula-1-rights-sports-live-streaming-2022-6?op=1&scrolla=5eb6d68b7fedc32c19ef33b4) (Insider)
 - [Record Labels Dig Their Own Grave. And the Shovel is Called TikTok.](https://tedgioia.substack.com/p/record-labels-dig-their-own-grave?s=r) (The Honest Broker)
 
 ### May

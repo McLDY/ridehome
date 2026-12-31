@@ -419,6 +419,7 @@ layout: category
 
 ### September
 
+- [GM’s new software platform will enable over-the-air updates, in-car subscriptions, and maybe facial recognition](https://www.theverge.com/2021/9/29/22700400/gm-ultifi-software-ota-update-subscription-facial-recognition?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Tesla owners can now request ‘Full Self-Driving’, prompting criticism from regulators and safety advocates](https://www.washingtonpost.com/technology/2021/09/24/tesla-full-self-driving/) (Washington Post)
 - [Elon Musk’s Push to Expand Tesla’s Driver Assistance to Cities Rankles a Top Safety Authority](https://www.wsj.com/articles/elon-musks-push-to-expand-teslas-driver-assistance-to-cities-rankles-a-top-safety-authority-11632043803?mod=djemalertNEWS) (WSJ)
 - [The Lucid Air is the first electric car with a 520-mile EPA-rated range](https://www.theverge.com/2021/9/16/22675936/lucid-motors-air-range-epa-rating-tesla?utm_campaign=theverge&utm_content=chorus&utm_medium=social&utm_source=twitter) (The Verge)
@@ -480,6 +481,7 @@ layout: category
 - [Lyft sells self-driving unit to Toyota’s Woven Planet for $550M](https://techcrunch.com/2021/04/26/lyft-sells-self-driving-unit-to-toyotas-woven-planet-for-550m/) (TechCrunch)
 - [Did a Human or a Computer Crash This Tesla?](https://nymag.com/intelligencer/2021/04/did-a-human-or-a-computer-crash-this-tesla.html) (Intelligencer)
 - [A Little-Known Upstart Might Just Beat Google to Autonomous Driving](https://www.bloomberg.com/news/articles/2021-04-15/aurora-s-autonomous-car-plan-to-catch-up-to-waymo-trucks-and-ubers?sref=sZAFdZwV) (Bloomberg Businessweek)
+- [Ford’s hands-free BlueCruise driving feature coming soon to the F-150 and Mustang Mach-E](https://www.theverge.com/2021/4/14/22383460/ford-bluecruise-hands-free-adas-f150-mustang-mache?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [THE 2022 MERCEDES-BENZ EQS IS A DECLARATION OF MAXIMUM ELECTRIC LUXURY](https://www.theverge.com/2021/4/11/22375877/mercedes-benz-eqs-ev-s-class-specs-hands-on) (The Verge)
 - [Uber and Lyft ‘throwing money’ at US drivers to ease shortage](https://www.ft.com/content/2b71e009-bb96-46ee-b024-4c574ef41988) (FT)
 

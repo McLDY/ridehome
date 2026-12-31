@@ -1585,6 +1585,9 @@
   * [Apple announces macOS 13 Ventura, the next major software update for the Mac](https://arstechnica.com/gadgets/2022/06/apple-announces-macos-13-ventura-the-next-major-software-update-for-the-mac/) (Ars Technica)
   * [Apple unveils iPadOS 16 with beefed up multitasking features](https://techcrunch.com/2022/06/06/apple-unveils-ipados-16-with-beefed-up-multitasking-features/) (TechCrunch)
   * [Apple Previews New 'Freeform' App to Work Collaboratively](https://www.macrumors.com/2022/06/06/apple-previews-new-freeform-app/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
+  * [Yuga Labs Confirms Discord Server Hack; 200 ETH Worth of NFTs Stolen](https://www.coindesk.com/business/2022/06/04/yuga-labs-confirms-discord-server-hack-200-eth-worth-of-nfts-stolen/) (CoinDesk)
+  * [Musk accuses Twitter of ‘resisting and thwarting’ his right to information on fake accounts](https://www.cnbc.com/2022/06/06/musk-says-twitter-is-refusing-to-share-data-on-spam-accounts.html) (CNBC)
+  * [Netflix, ESPN, NBCUniversal, and Amazon are racing to win US Formula 1 rights as the global auto sport booms in popularity](https://www.businessinsider.com/netflix-disney-espn-nbcuniversal-formula-1-rights-sports-live-streaming-2022-6?op=1&scrolla=5eb6d68b7fedc32c19ef33b4) (Insider)
 
 
 
@@ -1976,12 +1979,6 @@
 
 
 
-**Saturday, April 16 2022 - (TWTR SPC) How To Navigate Tech As An Employee W/ @GergelyOrosz**
-
-  * [Composer.trade/ride](https://composer.trade/ride)
-
-
-
 **Friday, April 15 2022 - Fri. 04/15 – Twitter To (Poison) Pill Elon?**
 
   * [Twitter Is Weighing a Poison Pill Defense to Thwart Elon Musk’s Takeover Bid](https://www.bloomberg.com/news/articles/2022-04-14/twitter-is-said-to-weigh-poison-pill-defense-to-thwart-musk-bid?sref=Szq5ylDR) (Bloomberg)
@@ -2192,7 +2189,6 @@
   * [Crypto investor Katie Haun raises $1.5 billion, the largest debut fund ever by a female VC](https://www.cnbc.com/2022/03/22/crypto-investor-katie-haun-raises-1point5-billion-for-haun-ventures.html) (CNBC)
   * [Mark Zuckerberg and Meta’s Leadership Take Remote Work to the Extreme](https://www.wsj.com/articles/mark-zuckerberg-and-metas-leadership-take-remote-work-to-the-extreme-11648040580?mod=djemalertNEWS) (WSJ)
   * [Zoom’s new virtual avatars let you show up to your next meeting as a dog](https://www.theverge.com/2022/3/22/22990983/zoom-virtual-avatars-animal-face-replacement?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Linkedin.com/ride](https://www.linkedin.com/ride)
 
 
 
@@ -2727,6 +2723,14 @@
   * [Samsung begins mass production of Exynos 2200 smartphone processor](https://www.zdnet.com/article/samsung-begins-mass-production-of-exynos-2200-smartphone-processor/) (ZDNet)
   * [Cross-country Exposure - Analysis of the MY2022 Olympics app](https://citizenlab.ca/2022/01/cross-country-exposure-analysis-my2022-olympics-app/) (Citizenlab.ca)
   * [Olympic burner phones? Athletes warned about bringing personal devices to China for 2022 Beijing Games](https://www.usatoday.com/story/sports/olympics/2022/01/13/2022-olympics-china-athletes-warned-over-personal-phones-beijing/9198411002/) (USA Today)
+
+
+
+**Saturday, January 15 2022 - (TWTR SPC) The Tools Episode!**
+
+  * [A Short History Of Nearly Everything](https://amzn.to/3Fxvc1t)
+  * [The Infinite Machine: How an Army of Crypto-hackers Is Building the Next Internet with Ethereum](https://amzn.to/3tzDrrl)
+  * [Rocket Billionaires: Elon Musk, Jeff Bezos, and the New Space Race](https://amzn.to/320GfSY)
 
 
 

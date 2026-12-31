@@ -542,6 +542,7 @@ layout: category
 
 ### September
 
+- [Developers Are Making Games for a Nintendo 4K Console That Doesn’t Exist](https://www.bloomberg.com/news/articles/2021-09-29/nintendo-switch-4k-developers-make-games-for-nonexistent-console?sref=Szq5ylDR) (Bloomberg)
 - [Netflix acquires its first game studio in deal with Oxenfree creator Night School Studio](https://venturebeat.com/2021/09/28/netflix-acquires-its-first-game-studio-in-deal-with-oxenfree-creator-night-school-studio/) (VentureBeat)
 - [The App Store is the Games Store. Apple should recognize this.](https://mobiledevmemo.com/the-app-store-is-the-games-store-apple-should-recognize-this/) (Mobile Dev Memo)
 - [Facebook enters the fantasy gaming market](https://techcrunch.com/2021/09/01/facebook-enters-the-fantasy-gaming-market/) (TechCrunch)

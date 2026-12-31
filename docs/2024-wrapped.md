@@ -6,10 +6,10 @@
 
 | Metric | Count |
 | --- | --- |
-| **Episodes with Show Links** | 245 episodes |
+| **Episodes with Show Links** | 244 episodes |
 | **Episodes with Longreads** | 49 episodes |
-| **Total Episodes** | **245 episodes** |
-| **Year Coverage** | **66.9%** of 2024 |
+| **Total Episodes** | **244 episodes** |
+| **Year Coverage** | **66.7%** of 2024 |
 
 ---
 
@@ -17,9 +17,9 @@
 
 | Category | Links | Average per Episode |
 | --- | --- | --- |
-| **Daily Show Links** | 1,556 | 6.4 links/episode |
+| **Daily Show Links** | 1,554 | 6.4 links/episode |
 | **Weekend Longreads** | 120 | 2.4 links/episode |
-| **TOTAL** | **1,676** | - |
+| **TOTAL** | **1,674** | - |
 
 ---
 
@@ -59,15 +59,15 @@
 
 ## 🎯 Top Topics (AI Categorization)
 
-Topics covered across 1,676 categorized links:
+Topics covered across 1,674 categorized links:
 
 | Rank | Topic | Links | Percentage |
 | --- | --- | --- | --- |
-| 🥇 | **[AI/Machine Learning](categories/ai-machine-learning.html)** | 460 | 27.4% |
-| 🥈 | **[Hardware/Chips](categories/hardware-chips.html)** | 304 | 18.1% |
+| 🥇 | **[AI/Machine Learning](categories/ai-machine-learning.html)** | 460 | 27.5% |
+| 🥈 | **[Hardware/Chips](categories/hardware-chips.html)** | 304 | 18.2% |
 | 🥉 | **[Regulation/Policy](categories/regulation-policy.html)** | 200 | 11.9% |
-| 4 | [Other Tech News](categories/other-tech-news.html) | 179 | 10.7% |
-| 5 | [Security/Privacy](categories/security-privacy.html) | 93 | 5.5% |
+| 4 | [Other Tech News](categories/other-tech-news.html) | 177 | 10.6% |
+| 5 | [Security/Privacy](categories/security-privacy.html) | 93 | 5.6% |
 | 6 | [Social Media](categories/social-media.html) | 92 | 5.5% |
 | 7 | [Streaming/Entertainment](categories/streaming-entertainment.html) | 88 | 5.3% |
 | 8 | [Gaming](categories/gaming.html) | 67 | 4.0% |
@@ -101,14 +101,14 @@ Links whose title names the company in 2024:
 - 📰 **Top Daily News Source:** Bloomberg with 250 links
 - 📖 **Top Longreads Source:** NYTimes (12 articles)
 - 📊 **Links Per Episode:** An average of 6.4 daily links kept listeners informed
-- 📅 **Consistency:** 245 daily episodes means coverage on most weekdays throughout the year
-- 🎯 **Quality Curation:** 1,676 total links from premium sources
+- 📅 **Consistency:** 244 daily episodes means coverage on most weekdays throughout the year
+- 🎯 **Quality Curation:** 1,674 total links from premium sources
 
 ---
 
 ## 📈 Key Takeaways
 
-The AI race ran through 2024, as OpenAI introduced Sora, GPT-4o and its o1 reasoning model, Google rebranded its AI as Gemini, Anthropic released new Claude models, and Nvidia rode the demand for AI chips, while Intel's struggles ended with CEO Pat Gelsinger's exit. Apple launched the Vision Pro early in the year, though reports later described scaled-back production, and it brought Apple Intelligence to iPhones in the fall. Regulators pressed Big Tech hard, with the EU forcing App Store changes, the U.S. suing Apple, and a judge ruling that Google had illegally monopolized search, after which U.S. regulators sought a sale of Chrome. TikTok went from facing a bill in Congress to asking the Supreme Court to block the law that threatened to ban it, and a faulty CrowdStrike update-linked Windows crash disrupted banks, airlines and broadcasters along the way.
+In 2024, the AI race ran through nearly everything, as OpenAI released GPT-4o, its o1 reasoning model and the Sora video generator while Google's Gemini, Anthropic's Claude and Meta's Llama competed with it. OpenAI also saw Sam Altman return to its board, senior figures depart, Elon Musk take it to court and a push toward for-profit status, while demand for AI chips lifted Nvidia and a struggling Intel parted with CEO Pat Gelsinger. Apple launched the Vision Pro, stopped its car project and turned to Apple Intelligence and a ChatGPT partnership, all while facing a U.S. antitrust lawsuit and European action under the Digital Markets Act. Google lost a search monopoly ruling that led U.S. regulators to seek a sale of Chrome, and TikTok went from fighting a new sale-or-ban law to asking the Supreme Court to block it after an appeals court upheld it. The year also brought the CrowdStrike-linked Windows outage that disrupted banks and airlines, and Telegram CEO Pavel Durov's arrest and charges in France.
 
 ---
 

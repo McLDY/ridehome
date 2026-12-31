@@ -6,10 +6,10 @@
 
 | Metric | Count |
 | --- | --- |
-| **Episodes with Show Links** | 264 episodes |
+| **Episodes with Show Links** | 251 episodes |
 | **Episodes with Longreads** | 50 episodes |
-| **Total Episodes** | **264 episodes** |
-| **Year Coverage** | **72.3%** of 2021 |
+| **Total Episodes** | **251 episodes** |
+| **Year Coverage** | **68.8%** of 2021 |
 
 ---
 
@@ -17,9 +17,9 @@
 
 | Category | Links | Average per Episode |
 | --- | --- | --- |
-| **Daily Show Links** | 1,657 | 6.3 links/episode |
+| **Daily Show Links** | 1,645 | 6.6 links/episode |
 | **Weekend Longreads** | 273 | 5.5 links/episode |
-| **TOTAL** | **1,930** | - |
+| **TOTAL** | **1,918** | - |
 
 ---
 
@@ -27,14 +27,14 @@
 
 | Rank | Source | Links |
 | --- | --- | --- |
-| 🥇 | **The Verge** | 298 |
-| 🥈 | **Bloomberg** | 158 |
+| 🥇 | **The Verge** | 304 |
+| 🥈 | **Bloomberg** | 159 |
 | 🥉 | **TechCrunch** | 129 |
-| 4 | CNBC | 112 |
+| 4 | CNBC | 113 |
 | 5 | WSJ | 108 |
-| 6 | NYTimes | 51 |
+| 6 | NYTimes | 52 |
 | 7 | MacRumors | 41 |
-| 8 | 9to5Mac | 38 |
+| 8 | 9to5Mac | 40 |
 | 9 | FT | 37 |
 | 10 | Engadget | 35 |
 
@@ -59,20 +59,20 @@
 
 ## 🎯 Top Topics (AI Categorization)
 
-Topics covered across 1,930 categorized links:
+Topics covered across 1,918 categorized links:
 
 | Rank | Topic | Links | Percentage |
 | --- | --- | --- | --- |
-| 🥇 | **[Hardware/Chips](categories/hardware-chips.html)** | 351 | 18.2% |
-| 🥈 | **[Other Tech News](categories/other-tech-news.html)** | 282 | 14.6% |
-| 🥉 | **[Social Media](categories/social-media.html)** | 210 | 10.9% |
+| 🥇 | **[Hardware/Chips](categories/hardware-chips.html)** | 355 | 18.5% |
+| 🥈 | **[Other Tech News](categories/other-tech-news.html)** | 260 | 13.6% |
+| 🥉 | **[Social Media](categories/social-media.html)** | 211 | 11.0% |
 | 4 | [Regulation/Policy](categories/regulation-policy.html) | 187 | 9.7% |
 | 5 | [Crypto/Blockchain](categories/crypto-blockchain.html) | 169 | 8.8% |
-| 6 | [Security/Privacy](categories/security-privacy.html) | 168 | 8.7% |
+| 6 | [Security/Privacy](categories/security-privacy.html) | 169 | 8.8% |
 | 7 | [Streaming/Entertainment](categories/streaming-entertainment.html) | 115 | 6.0% |
-| 8 | [Cloud/Enterprise](categories/cloud-enterprise.html) | 107 | 5.5% |
+| 8 | [Cloud/Enterprise](categories/cloud-enterprise.html) | 107 | 5.6% |
 | 9 | [E-commerce/Retail](categories/e-commerce-retail.html) | 94 | 4.9% |
-| 10 | [Gaming](categories/gaming.html) | 88 | 4.6% |
+| 10 | [Gaming](categories/gaming.html) | 89 | 4.6% |
 
 ---
 
@@ -82,9 +82,9 @@ Links whose title names the company in 2021:
 
 | Company | Mentions | Chart |
 | --- | --- | --- |
-| 🏆 **Apple** | **243** | ████████████████████████████████████████████████ |
-| 🔍 **Google** | **113** | ██████████████████████ |
-| 📦 **Amazon** | **95** | ███████████████████ |
+| 🏆 **Apple** | **246** | █████████████████████████████████████████████████ |
+| 🔍 **Google** | **114** | ██████████████████████ |
+| 📦 **Amazon** | **96** | ███████████████████ |
 | 💼 **Microsoft** | **80** | ████████████████ |
 | 🎬 **Netflix** | **26** | █████ |
 | 🚗 **Tesla** | **26** | █████ |
@@ -96,18 +96,18 @@ Links whose title names the company in 2021:
 
 ## 💡 Fun Facts
 
-- 🏆 **Most Mentioned Company:** Apple, named in 243 titles
-- 📰 **Top Daily News Source:** The Verge with 298 links
+- 🏆 **Most Mentioned Company:** Apple, named in 246 titles
+- 📰 **Top Daily News Source:** The Verge with 304 links
 - 📖 **Top Longreads Source:** NYTimes (23 articles)
-- 📊 **Links Per Episode:** An average of 6.3 daily links kept listeners informed
-- 📅 **Consistency:** 264 daily episodes means coverage on most weekdays throughout the year
-- 🎯 **Quality Curation:** 1,930 total links from premium sources
+- 📊 **Links Per Episode:** An average of 6.6 daily links kept listeners informed
+- 📅 **Consistency:** 251 daily episodes means coverage on most weekdays throughout the year
+- 🎯 **Quality Curation:** 1,918 total links from premium sources
 
 ---
 
 ## 📈 Key Takeaways
 
-In 2021, Apple's control of the App Store came under pressure from Epic's lawsuit, an EU antitrust charge and regulators elsewhere, while its iOS privacy changes set it against Facebook and later weighed on ad businesses such as Snap. Facebook moved from suspending Trump after the Capitol violence to facing Frances Haugen's whistleblowing and the Facebook Papers, then renamed itself Meta and staked its future on the metaverse. A chip shortage that began with disruption to carmakers spread to phones, consoles and Apple's iPads and Macs, as TSMC, Intel and Samsung turned to new manufacturing investments. Crypto and NFTs broke into the mainstream with Tesla's bitcoin purchase, Beeple's $69 million sale, Coinbase's move to go public and El Salvador's adoption of bitcoin, even as China declared cryptocurrency activities illegal and also cracked down on companies including Alibaba and Didi. Security crises recurred throughout, from the Colonial Pipeline, JBS and Kaseya ransomware attacks to revelations about Pegasus spyware and the Log4j flaw in December.
+In 2021, Facebook went from locking Donald Trump's accounts and fighting Apple's new App Tracking Transparency rules to facing whistleblower Frances Haugen's disclosures and renaming itself Meta as it turned toward the metaverse. Apple also battled Epic Games over the App Store, where a judge ordered it to allow outside payment options before an appeals court paused the ruling in December. Crypto and NFTs pushed further into the mainstream with Beeple's $69 million sale and El Salvador's adoption of bitcoin, even as China declared cryptocurrency activity illegal and tightened its grip on companies such as Ant Group and Didi. A chip shortage that hit carmakers early in the year spread to Apple and Nintendo, while the Colonial Pipeline and Kaseya ransomware attacks and the Log4j flaw kept security in the news.
 
 ---
 

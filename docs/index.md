@@ -37,13 +37,13 @@
 
 <section class="status-section" aria-labelledby="status-heading">
   <h2 id="status-heading">Current Status</h2>
-  <p class="status-updated">Last Updated: <time datetime="2026-12-30T15:54:00-08:00">December 30, 2026 at 03:54 PM PST</time></p>
+  <p class="status-updated">Last Updated: <time datetime="2026-12-30T18:18:38-08:00">December 30, 2026 at 06:18 PM PST</time></p>
 
   <div class="status-grid">
     <div class="status-card">
       <h3>Archive Size</h3>
       <ul class="status-list">
-        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,676</span></li>
+        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,654</span></li>
         <li><span class="stat-label">Weekend Longreads</span> <span class="stat-value stat-number">1,815</span></li>
       </ul>
     </div>

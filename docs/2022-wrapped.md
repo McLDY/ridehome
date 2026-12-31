@@ -17,9 +17,9 @@
 
 | Category | Links | Average per Episode |
 | --- | --- | --- |
-| **Daily Show Links** | 1,610 | 6.5 links/episode |
+| **Daily Show Links** | 1,614 | 6.6 links/episode |
 | **Weekend Longreads** | 254 | 5.0 links/episode |
-| **TOTAL** | **1,864** | - |
+| **TOTAL** | **1,868** | - |
 
 ---
 
@@ -31,12 +31,12 @@
 | 🥈 | **Bloomberg** | 200 |
 | 🥉 | **TechCrunch** | 143 |
 | 4 | WSJ | 98 |
-| 5 | CNBC | 74 |
+| 5 | CNBC | 75 |
 | 6 | NYTimes | 49 |
 | 7 | FT | 45 |
 | 8 | Washington Post | 42 |
 | 9 | The Block | 40 |
-| 10 | Engadget | 37 |
+| 10 | CoinDesk | 37 |
 
 ---
 
@@ -59,18 +59,18 @@
 
 ## 🎯 Top Topics (AI Categorization)
 
-Topics covered across 1,864 categorized links:
+Topics covered across 1,868 categorized links:
 
 | Rank | Topic | Links | Percentage |
 | --- | --- | --- | --- |
 | 🥇 | **[Hardware/Chips](categories/hardware-chips.html)** | 312 | 16.7% |
-| 🥈 | **[Crypto/Blockchain](categories/crypto-blockchain.html)** | 278 | 14.9% |
-| 🥉 | **[Other Tech News](categories/other-tech-news.html)** | 225 | 12.1% |
-| 4 | [Social Media](categories/social-media.html) | 215 | 11.5% |
-| 5 | [Regulation/Policy](categories/regulation-policy.html) | 154 | 8.3% |
+| 🥈 | **[Crypto/Blockchain](categories/crypto-blockchain.html)** | 280 | 15.0% |
+| 🥉 | **[Other Tech News](categories/other-tech-news.html)** | 225 | 12.0% |
+| 4 | [Social Media](categories/social-media.html) | 216 | 11.6% |
+| 5 | [Regulation/Policy](categories/regulation-policy.html) | 154 | 8.2% |
 | 6 | [Security/Privacy](categories/security-privacy.html) | 149 | 8.0% |
-| 7 | [Streaming/Entertainment](categories/streaming-entertainment.html) | 112 | 6.0% |
-| 8 | [AI/Machine Learning](categories/ai-machine-learning.html) | 98 | 5.3% |
+| 7 | [Streaming/Entertainment](categories/streaming-entertainment.html) | 113 | 6.0% |
+| 8 | [AI/Machine Learning](categories/ai-machine-learning.html) | 98 | 5.2% |
 | 9 | [Cloud/Enterprise](categories/cloud-enterprise.html) | 89 | 4.8% |
 | 10 | [Gaming](categories/gaming.html) | 89 | 4.8% |
 
@@ -85,9 +85,9 @@ Links whose title names the company in 2022:
 | 🏆 **Apple** | **168** | █████████████████████████████████ |
 | 🔍 **Google** | **116** | ███████████████████████ |
 | 👤 **Meta** | **68** | █████████████ |
-| 📦 **Amazon** | **57** | ███████████ |
+| 📦 **Amazon** | **58** | ███████████ |
 | 💼 **Microsoft** | **50** | ██████████ |
-| 🎬 **Netflix** | **32** | ██████ |
+| 🎬 **Netflix** | **33** | ██████ |
 | 🎮 **Nvidia** | **17** | ███ |
 | 🚗 **Tesla** | **17** | ███ |
 | 🤖 **OpenAI** | **9** | █ |
@@ -99,15 +99,15 @@ Links whose title names the company in 2022:
 - 🏆 **Most Mentioned Company:** Apple, named in 168 titles
 - 📰 **Top Daily News Source:** The Verge with 242 links
 - 📖 **Top Longreads Source:** Bloomberg (24 articles)
-- 📊 **Links Per Episode:** An average of 6.5 daily links kept listeners informed
+- 📊 **Links Per Episode:** An average of 6.6 daily links kept listeners informed
 - 📅 **Consistency:** 246 daily episodes means coverage on most weekdays throughout the year
-- 🎯 **Quality Curation:** 1,864 total links from premium sources
+- 🎯 **Quality Curation:** 1,868 total links from premium sources
 
 ---
 
 ## 📈 Key Takeaways
 
-Elon Musk's pursuit of Twitter ran through much of 2022, moving from a surprise stake to an accepted buyout, an attempt to back out, a lawsuit and finally a takeover followed by layoffs, a rocky relaunch of paid verification and suspensions of journalists. Crypto unraveled as the Terra collapse was followed by trouble at Celsius and Three Arrows Capital, and later by FTX's bankruptcy and Sam Bankman-Fried's arrest on U.S. criminal charges. The wider downturn brought job cuts at companies including Meta, Snap and Stripe, while Meta also faced doubts about Mark Zuckerberg's costly metaverse bet. Russia's invasion of Ukraine drew sanctions and service restrictions from tech companies, chips became a front in U.S. tensions with China, and Microsoft's deal to buy Activision Blizzard drew regulatory scrutiny. Generative AI gathered momentum with DALL-E 2 and Stable Diffusion, and by December ChatGPT was being described as a serious threat to Google's search business.
+Elon Musk's pursuit of Twitter ran through much of 2022, as an April stake turned into a $44 billion buyout that he tried to abandon, was sued over and finally completed, followed by layoffs, a muddled overhaul of verification, friction with advertisers and suspensions of journalists. Crypto unraveled from the collapse of Terra and Luna in May through the failures of lenders such as Celsius to November's implosion of FTX, which led to Sam Bankman-Fried's arrest in December. The wider industry also retrenched, with Meta, Snap and others cutting staff, while Netflix lost subscribers and then turned to a cheaper tier with ads, and Microsoft's deal to buy Activision Blizzard drew regulatory scrutiny. Russia's invasion of Ukraine pulled tech companies into sanctions, propaganda and connectivity battles, with SpaceX's Starlink helping keep Ukrainians online. Generative AI gathered momentum with DALL-E 2 and Stable Diffusion, and by December ChatGPT was being described as a serious threat to Google's search business.
 
 ---
 

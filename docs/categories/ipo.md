@@ -302,6 +302,10 @@ layout: category
 - [Robinhood files for long-awaited IPO](https://www.axios.com/robinhood-ipo-0b9a27b1-69d1-41d0-b44e-69e137b92dd2.html) (Axios)
 - [Didi shares fall after China announces cybersecurity review just days after IPO](https://www.cnbc.com/2021/07/02/didi-shares-fall-after-china-announces-cybersecurity-review.html) (CNBC)
 
+### April
+
+- [I funded Coinbase in 2012. Making 6000x on my best startup investment yet](https://www.youtube.com/watch?v=x5YApjnTG10) (Gary Tan)
+
 ### March
 
 - [Deliveroo Hit by Investor, Rider Revolt Ahead of London IPO](https://www.bloomberg.com/news/articles/2021-03-25/deliveroo-hit-by-investor-rider-revolt-ahead-of-london-ipo?sref=sZAFdZwV) (Bloomberg)

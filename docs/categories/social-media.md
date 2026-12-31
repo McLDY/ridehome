@@ -633,6 +633,7 @@ layout: category
 - [YouTube’s new corrections feature lets creators fix the record more easily](https://www.theverge.com/2022/6/15/23168884/youtube-add-corrections-feature-annotations-creators?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [In reversal, Twitter plans to comply with Musk’s demands for data](https://www.washingtonpost.com/technology/2022/06/08/elon-musk-twitter-bot-data/) (Washington Post)
 - [TikTok’s new Bitmoji-like Avatars feature lets you record videos as an animated version of yourself](https://techcrunch.com/2022/06/07/tiktoks-avatars-feature/) (TechCrunch)
+- [Musk accuses Twitter of ‘resisting and thwarting’ his right to information on fake accounts](https://www.cnbc.com/2022/06/06/musk-says-twitter-is-refusing-to-share-data-on-spam-accounts.html) (CNBC)
 - [Twitter is building a tool for keyword alerts, in case you need more Twitter notifications](https://www.theverge.com/2022/6/2/23151492/twitter-keyword-alerts-notifications) (The Verge)
 - [Facebook parent Meta COO Sheryl Sandberg is stepping down](https://www.cnbc.com/2022/06/01/facebook-coo-sheryl-sandberg-says-she-is-stepping-down.html) (CNBC)
 - [Sandberg’s Advertising Empire Leaves a Complicated Legacy](https://www.bloomberg.com/news/articles/2022-06-02/sandberg-s-advertising-empire-leaves-a-complicated-legacy#xj4y7vzkg?sref=Szq5ylDR) (Bloomberg)
@@ -793,6 +794,7 @@ layout: category
 
 ### September
 
+- [Facebook Downplays Internal Research Released on Eve of Hearing](https://www.nytimes.com/2021/09/29/technology/facebook-instagram-research-hearing.html) (NYTimes)
 - [Imgur has been bought by the owner of Kik, Genius, and WorldStarHipHop](https://www.theverge.com/2021/9/28/22697957/imgur-acquisition-medialab-kik-genius-whisper-worldstarhiphop) (The Verge)
 - [Facebook’s Effort to Attract Preteens Goes Beyond Instagram Kids, Documents Show](https://www.wsj.com/articles/facebook-instagram-kids-tweens-attract-11632849667?mod=djemalertNEWS) (WSJ)
 - [Facebook will publish some of its research on teens and Instagram](https://www.engadget.com/facebook-instagram-teen-safety-research-212546087.html) (Engadget)

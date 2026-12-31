@@ -1619,6 +1619,8 @@ layout: category
 
 ### September
 
+- [Nreal’s new AR sunglasses are made for binge watching TV](https://www.theverge.com/2021/9/30/22700782/nreal-air-smart-ar-glasses-release-date-shipping-countries?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
+- [Fairphone’s latest sustainable smartphone comes with a five-year warranty](https://www.theverge.com/2021/9/30/22700014/fairphone-4-release-date-news-features-warranty-price-sustainable?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Amazon introduces Amazon Glow, an interactive, video calling device for kids and families](https://techcrunch.com/2021/09/28/amazon-introduces-amazon-glow-an-interactive-video-calling-device-for-kids-and-families/) (TechCrunch)
 - [Apple to Fix Issue Preventing iPhone 13 Users From Unlocking With Apple Watch in Upcoming Software Update](https://www.macrumors.com/2021/09/26/apple-to-fix-iphone-13-unlock-with-apple-watch/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
 - [Some Apple, Tesla suppliers suspend production in China amid power pinch](https://www.reuters.com/technology/many-apple-tesla-suppliers-halt-production-china-amid-power-pinch-2021-09-27/) (Reuters)
@@ -1772,6 +1774,8 @@ layout: category
 - [Fitbit’s Luxe is a fashion-focused fitness band that costs $149.95](https://www.theverge.com/2021/4/19/22386394/fitbit-luxe-fitness-wellness-tracker-price-release-date-features?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [What to Expect From Apple's April 20 Event: New iPads, AirTags and More](https://www.macrumors.com/guide/what-to-expect-apple-event-april-20/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
 - [Intel, Nvidia, TSMC execs agree: Chip shortage could last into 2023](https://arstechnica.com/gadgets/2021/04/intel-nvidia-tsmc-execs-agree-chip-shortage-could-last-into-2023/) (Ars Technica)
+- [Parallels 16.5 with native Apple Silicon support now available, up 30% faster VM performance than Intel](https://9to5mac.com/2021/04/14/parallels-16-5-with-native-apple-silicon-support-now-available-up-30-faster-vm-performance-than-intel/) (9to5Mac)
+- [DJI’s new Mavic Air 2S comes with one big upgrade](https://www.theverge.com/22384692/dji-mavic-air-2s-drone-2021-review?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Kuo: 2022 iPhones to Feature 48-Megapixel Camera, 8K Video, and 6.1 and 6.7" Sizes With No 5.4" Mini Option](https://www.macrumors.com/2021/04/14/kuo-2022-iphones-no-mini-upgraded-camera/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
 - [Kuo: 2023 iPhones to Feature 'Periscopic' Telephoto Lens](https://www.macrumors.com/2021/03/09/periscope-telephoto-lens-2023-iphones/) (MacRumors)
 - [Samsung's third Unpacked event of 2021 set for April 28](https://www.cnet.com/news/samsungs-third-unpacked-event-of-2021-set-for-april-28/) (CNET)
@@ -1955,7 +1959,6 @@ layout: category
 - [SAMSUNG’S ODYSSEY G9 DOES THE WORK OF THREE MONITORS](https://www.theverge.com/21590961/samsung-odyssey-g9-review-ultrawide-monitor-price-specs) (The Verge)
 - [MacBook Pro 16-inch M1X chip just leaked — and it's game over for Intel](https://www.tomsguide.com/news/macbook-pro-16-inch-m1x-chip-just-leaked-and-its-game-over-for-intel) (Tom's Guide)
 - [Kuo: iPhone 12 demand strong, new form factor Apple Watch and MacBooks in late 2021](https://9to5mac.com/2020/11/25/kuo-iphone-12-demand-strong-new-form-factor-in-late-2021/) (9to5Mac)
-- [Netgear.com/bestwifi](https://www.netgear.com/bestwifi)
 - [Huawei, 5G, and the Man Who Conquered Noise](https://www.wired.com/story/huawei-5g-polar-codes-data-breakthrough/) (Wired)
 - [Pixelmator Pro gets update for M1 Macs](https://www.theverge.com/2020/11/18/21573476/pixelmator-pro-update-arm-macs-big-sur-apple?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [The iPhone 12 Pro Max: Real Pro Photography](https://blog.halide.cam/the-iphone-12-pro-max-real-pro-photography-267ad4ac94e2) (Halide Blog)

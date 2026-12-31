@@ -136,13 +136,6 @@
 
 
 
-**Saturday, December 12 2020 - The Future of Video With A16Z's Connie Chan**
-
-  * [VistaPrint.com/techmeme](https://vistaprint.com/techmeme)
-  * [TinyCapital.com](https://www.tinycapital.com/)
-
-
-
 **Friday, December 11 2020 - Disney+ Is About to Get a Bit More Expensive**
 
   * [Disney Plus is increasing its price to $8 a month starting in March 2021](https://www.theverge.com/2020/12/10/22165869/disney-price-hike-united-states-bundle?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
@@ -201,14 +194,6 @@
   * [Exclaimer raises $133 million to help companies manage email signatures](https://venturebeat.com/2020/12/07/exclaimer-raises-135-million-to-help-companies-manage-email-signatures/) (VentureBeat)
   * [DRONES ARE POISED TO RESHAPE HOME DESIGN](https://www.wsj.com/articles/drones-are-poised-to-reshape-home-design-11607194801?mod=djemalertNEWS) (WSJ)
   * [Disney faces digital dilemma despite streaming success](https://www.ft.com/content/cf22ac6b-c065-4657-bbe6-6689c625461d) (FT)
-
-
-
-**Saturday, December 05 2020 - (Bonus) Peter Kafka on Media, Hollywood, Substack and TikTok**
-
-  * [ProtonMail.com/techmeme](https://protonmail.com/techmeme)
-  * [VistaPrint.com/techmeme](https://vistaprint.com/techmeme)
-  * [DoubleUp.agency](https://www.doubleup.agency/)
 
 
 
@@ -306,13 +291,6 @@
   * [Why the Success of The New York Times May Be Bad News for Journalism](https://www.nytimes.com/2020/03/01/business/media/ben-smith-journalism-news-publishers-local.html?nocache) (NYTimes)
   * [Bots Grade Your Kids’ Schoolwork—and They’re Often Wrong](https://www.wsj.com/articles/when-the-bot-that-grades-your-kids-schoolwork-earns-an-f-11605618000?mod=djemalertNEWS) (WSJ)
   * [Data Heroes of Covid Tracking Project Are Still Filling U.S. Government Void](https://www.bloomberg.com/news/features/2020-11-20/covid-tracking-project-volunteers-step-up-as-u-s-fails-during-pandemic?sref=sZAFdZwV) (Bloomberg Businessweek)
-
-
-
-**Saturday, November 21 2020 - (Bonus) Office Hours With Chris Messina**
-
-  * [VistaPrint.com/techmeme](https://vistaprint.com/techmeme)
-  * [Netgear.com/bestwifi](https://www.netgear.com/bestwifi)
 
 
 
@@ -432,13 +410,6 @@
 
 
 
-**Saturday, November 07 2020 - Son Of The Call-in-a-ning**
-
-  * [Canva.me/ride](https://canva.me/ride)
-  * [Metalab.co](https://www.metalab.co/)
-
-
-
 **Friday, November 06 2020 - 11/06 – Is It Too Soon To Start Talking About iPhone 13?**
 
   * [Kuo: iPhone 13 to Come in Same Four Model Sizes As iPhone 12, Pro Models to Feature Major Upgrade to Ultra Wide Camera](https://www.macrumors.com/2020/11/06/kuo-iphone-13-same-sizes-better-ultrawide-camera/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
@@ -553,14 +524,6 @@
   * [Deleting Facebook Also Deletes Oculus Purchases And Account Information](https://uploadvr.com/delete-facebook-lose-oculus-purchases/) (UploadVR)
   * [Facebook Prepares Measures for Possible Election Unrest](https://www.wsj.com/articles/facebook-prepares-measures-for-possible-election-unrest-11603651659?mod=djemalertNEWS) (WSJ)
   * [Americans Working From Home Face Internet Usage Limits](https://www.wsj.com/articles/americans-working-from-home-face-internet-usage-limits-11603638000?mod=djemalertNEWS) (WSJ)
-
-
-
-**Saturday, October 24 2020 - (Bonus) Joshua Schachter And The del.icio.us Story**
-
-  * [BitTrustIRA.com/techmeme](https://bittrustira.com/techmeme/)
-  * [Monday.com/ride](https://monday.com/ride)
-  * [NewYorker.com/techmeme](https://newyorker.com/techmeme) (The New Yorker)
 
 
 

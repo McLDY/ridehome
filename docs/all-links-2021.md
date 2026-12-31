@@ -34,13 +34,6 @@
 
 
 
-**Thursday, December 23 2021 - (TWTR SPC) The Top 10 Tech Stories Of 2021 (And The Spatial Pivot)**
-
-  * [Dataiku.com](https://www.dataiku.com/)
-  * [FindYourFidelity.com](https://findyourfidelity.com/)
-
-
-
 **Wednesday, December 22 2021 - Wed. 12/22 – We Still Doing CES?**
 
   * [Amazon, Meta Scrap CES Plans in Las Vegas After Covid Surge](https://www.bloomberg.com/news/articles/2021-12-21/meta-twitter-scrap-plans-for-ces-in-las-vegas-after-covid-surge?sref=sZAFdZwV) (Bloomberg)
@@ -126,13 +119,6 @@
 
 
 
-**Saturday, December 11 2021 - (Bonus) a16z's Andrew Chen On The Cold Start Problem**
-
-  * [RadPowerBikes.com](https://radpowerbikes.com/)
-  * [AltoIra.com/techmeme](https://altoira.com/techmeme)
-
-
-
 **Friday, December 10 2021 - Fri. 12/10 – Google Play Games Coming To Windows**
 
   * [Google is bringing Android games to Windows in 2022](https://www.theverge.com/2021/12/9/22827037/google-android-games-windows-pc-google-play-games?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
@@ -193,13 +179,6 @@
 
 
 
-**Saturday, December 04 2021 - (TWTR SPC) Jack Dorsey, Halo Infinite And Foldable Phones**
-
-  * [AltoIra.com/techmeme](https://www.altoira.com/techmeme)
-  * [RadPowerBikes.com](https://www.radpowerbikes.com/)
-
-
-
 **Friday, December 03 2021 - Fri. 12/03 – Acquisition Deathwatch: Nvidia/Arm**
 
   * [FTC Challenges Nvidia’s Deal for Arm Holdings](https://www.wsj.com/articles/ftc-challenges-nvidias-40-billion-deal-for-arm-11638476876?mod=djemalertNEWS) (WSJ)
@@ -255,14 +234,6 @@
   * [Kuo: Apple AR Headset Coming in Late 2022 With Mac-Level Computing Power](https://www.macrumors.com/2021/11/25/kuo-apple-ar-headset-mac-level-computing/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
   * [Amazon Builds Out Network to Speed Delivery, Handle Holiday Crunch](https://www.wsj.com/articles/amazon-builds-out-network-to-speed-delivery-handle-holiday-crunch-11638181801?mod=djemalertNEWS) (WSJ)
   * [Amazon poised to pass UPS and FedEx to become largest U.S. delivery service by early 2022, exec says](https://www.cnbc.com/2021/11/29/amazon-on-track-to-be-largest-us-delivery-service-by-2022-exec-says.html?utm_term=Autofeed&utm_medium=Social&utm_content=Main&utm_source=Twitter#Echobox=1638198570) (CNBC)
-
-
-
-**Wednesday, November 24 2021 - (TWTR SPC) That Feeling When You Almost Buy The Constitution**
-
-  * [FindYourFidelity.com](https://findyourfidelity.com/)
-  * [ARM Viewpoints Podcast](https://podcasts.apple.com/gb/podcast/the-arm-podcast/id1528983070) (Apple Podcasts)
-  * [VPLS.com/goit](https://vpls.com/goit)
 
 
 
@@ -342,13 +313,6 @@
   * [Hoax Email Blast Abused Poor Coding in FBI Website](https://krebsonsecurity.com/2021/11/hoax-email-blast-abused-poor-coding-in-fbi-website/) (Krebs on Security)
   * [A major upgrade to bitcoin just activated — here’s what investors should know](https://www.cnbc.com/2021/11/12/what-investors-should-know-about-the-bitcoin-taproot-upgrade.html) (CNBC Make It)
   * [A crypto group has raised nearly $3 million in Ether to bid on a rare copy of the U.S. Constitution](https://fortune.com/2021/11/15/constitutiondao-us-constitution-ether-crypto-bid-auction-sothebys-copy/) (Fortune)
-
-
-
-**Saturday, November 13 2021 - (TWTR SPC) How To Build A Metaverse**
-
-  * [FirstRepublic.com](https://www.firstrepublic.com/)
-  * [Streak.com/techmeme](https://www.streak.com/techmeme)
 
 
 
@@ -519,12 +483,6 @@
 
 
 
-**Saturday, October 23 2021 - (TWTR SPC) Metaverse? Name Change? Facebook Wither?**
-
-  * [VPLS.com/goit](https://vpls.com/goit)
-
-
-
 **Friday, October 22 2021 - Fri. 10/22 – Is Apple’s ATT Bite As Bad As People Feared After All?**
 
   * [Snap plummets 22% after missing on revenue expectations](https://www.cnbc.com/2021/10/21/snap-earnings-q3-2021.html) (CNBC)
@@ -583,12 +541,6 @@
   * [Apple’s privacy changes create windfall for its own advertising business](https://www.ft.com/content/074b881f-a931-4986-888e-2ac53e286b9d) (FT)
   * [Valve bans blockchain games and NFTs on Steam, Epic will try to make it work](https://www.theverge.com/2021/10/15/22728425/valve-steam-blockchain-nft-crypto-ban-games-age-of-rust?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Netflix Estimates ‘Squid Game’ Will Be Worth Almost $900 Million](https://www.bloomberg.com/news/articles/2021-10-17/squid-game-season-2-series-worth-900-million-to-netflix-so-far?sref=Szq5ylDR) (Bloomberg)
-
-
-
-**Saturday, October 16 2021 - (TWTR SPC) What IS The Metaverse?**
-
-  * [Betterhelp.com/ridehome](https://betterhelp.com/ridehome)
 
 
 
@@ -719,8 +671,12 @@
 
 **Thursday, September 30 2021 - Thu. 09/30 – Facebook: Who You Gonna Trust? Us? Or Your Lying Eyes?**
 
-  * [TinyCaptial.com](https://www.tinycapital.com/)
-  * [Modern Finance Podcast](https://podcasts.apple.com/us/podcast/modern-finance/id1338620184) (Apple Podcasts)
+  * [Facebook Downplays Internal Research Released on Eve of Hearing](https://www.nytimes.com/2021/09/29/technology/facebook-instagram-research-hearing.html) (NYTimes)
+  * [Developers Are Making Games for a Nintendo 4K Console That Doesn’t Exist](https://www.bloomberg.com/news/articles/2021-09-29/nintendo-switch-4k-developers-make-games-for-nonexistent-console?sref=Szq5ylDR) (Bloomberg)
+  * [GM’s new software platform will enable over-the-air updates, in-car subscriptions, and maybe facial recognition](https://www.theverge.com/2021/9/29/22700400/gm-ultifi-software-ota-update-subscription-facial-recognition?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
+  * [Researchers find Apple Pay, Visa contactless hack](https://www.bbc.com/news/technology-58719891) (BBC)
+  * [Nreal’s new AR sunglasses are made for binge watching TV](https://www.theverge.com/2021/9/30/22700782/nreal-air-smart-ar-glasses-release-date-shipping-countries?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
+  * [Fairphone’s latest sustainable smartphone comes with a five-year warranty](https://www.theverge.com/2021/9/30/22700014/fairphone-4-release-date-news-features-warranty-price-sustainable?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 
 
 
@@ -875,12 +831,6 @@
   * [Apple Risks Losing Billions of Dollars Annually From Epic Games Ruling](https://www.bloomberg.com/news/articles/2021-09-10/apple-stands-to-lose-a-few-billion-dollars-annually-from-ruling?sref=Szq5ylDR) (Bloomberg)
   * [The future of the App Store depends on the difference between a ‘button’ and an ‘external link’](https://www.theverge.com/2021/9/10/22667161/app-store-epic-ruling-difference-button-external-link?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Apple Won a Battle to Lose the War](https://500ish.com/apple-won-a-battle-to-lose-the-war-3ce6c3701918) (500ish.com)
-
-
-
-**Saturday, September 11 2021 - (TWTR SPC) An Interview With @kayvz, Who Is Leading The Twitter Product Revolution**
-
-  * [Otter.ai](https://otter.ai/)
 
 
 
@@ -1759,13 +1709,6 @@
 
 
 
-**Saturday, May 22 2021 - (Bonus) How Ransomware Works With Cybereason's CISO Isreal Barak**
-
-  * [Cybereason.com](https://www.cybereason.com/)
-  * [NordVPN.com/ride](https://www.nordvpn.com/ride)
-
-
-
 **Friday, May 21 2021 - Fri. 05/21 – Snap Is Dead Serious About This AR Stuff**
 
   * [Snap’s new Spectacles let you see the world in augmented reality](https://www.theverge.com/2021/5/20/22445481/snap-spectacles-ar-augmented-reality-announced?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
@@ -1825,12 +1768,6 @@
 
 
 
-**Saturday, May 15 2021 - (TWTR SPC) Tipping As The Currency For The Creator Economy**
-
-  * [Porkbun.com/tld/design](https://b.link/RIDEHOME)
-
-
-
 **Friday, May 14 2021 - Fri. 05/14 – Now Ransomware Is Shutting Down The Irish Health Service**
 
   * [Cyber attack 'most significant on Irish state'](https://www.bbc.com/news/world-europe-57111615) (BBC)
@@ -1885,12 +1822,6 @@
   * [Apple Awards iPhone Glass Supplier Corning Additional $45M From Advanced Manufacturing Fund](https://www.macrumors.com/2021/05/10/apple-awards-corning-45m-manufacturing-fund/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
   * [Tesla privately admits Elon Musk has been exaggerating about ‘full self-driving’](https://www.theverge.com/2021/5/7/22424592/tesla-elon-musk-autopilot-dmv-fsd-exaggeration?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [SNL was a good night for Elon Musk — and a bad one for Dogecoin](https://www.protocol.com/bulletins/elon-musk-snl-dogecoin) (Protocol)
-
-
-
-**Saturday, May 08 2021 - (TWTR SPC) Tip Jar, Basecamp And Doge**
-
-  * [Cybereason.com](https://www.cybereason.com/)
 
 
 
@@ -2069,6 +2000,18 @@
 
 
 
+**Thursday, April 15 2021 - Thu. 04/15 – Bezos’ Farewell To Amazon Investors**
+
+  * [Jeff Bezos says Amazon needs to do a better job for employees in his final shareholder letter as CEO](https://www.cnbc.com/2021/04/15/jeff-bezos-releases-final-letter-to-amazon-shareholders.html) (CNBC)
+  * [Google Earth’s historical 3D time lapses show the ravages of climate change](https://www.theverge.com/2021/4/15/22383964/google-earth-3d-timelapse-climate-change?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
+  * [Apple announces $200 million investment fund for forest restoration projects](https://9to5mac.com/2021/04/15/apple-restore-fund-reduce-carbon/) (9to5Mac)
+  * [Parallels 16.5 with native Apple Silicon support now available, up 30% faster VM performance than Intel](https://9to5mac.com/2021/04/14/parallels-16-5-with-native-apple-silicon-support-now-available-up-30-faster-vm-performance-than-intel/) (9to5Mac)
+  * [I funded Coinbase in 2012. Making 6000x on my best startup investment yet](https://www.youtube.com/watch?v=x5YApjnTG10) (Gary Tan)
+  * [DJI’s new Mavic Air 2S comes with one big upgrade](https://www.theverge.com/22384692/dji-mavic-air-2s-drone-2021-review?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
+  * [Ford’s hands-free BlueCruise driving feature coming soon to the F-150 and Mustang Mach-E](https://www.theverge.com/2021/4/14/22383460/ford-bluecruise-hands-free-adas-f150-mustang-mache?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
+
+
+
 **Wednesday, April 14 2021 - Wed. 04/14 – Now It’s the FBI Doing The (Legal?) Hacking**
 
   * [FBI Accesses Computers Around Country to Delete Microsoft Exchange Hacks](https://www.vice.com/en/article/y3dmjg/fbi-removes-web-shells-microsoft-exchange) (Vice)
@@ -2101,13 +2044,6 @@
   * [Alibaba’s rivals on alert after China’s regulators hand out record fine](https://www.ft.com/content/cd3834b5-a3f3-40e5-82db-7552ef35640e) (FT)
   * [Google starts rolling out “Heads Up” in Digital Wellbeing to stop distracted walking](https://www.xda-developers.com/google-rolling-out-heads-up-digital-wellbeing/) (XDA Developers)
   * [THE 2022 MERCEDES-BENZ EQS IS A DECLARATION OF MAXIMUM ELECTRIC LUXURY](https://www.theverge.com/2021/4/11/22375877/mercedes-benz-eqs-ev-s-class-specs-hands-on) (The Verge)
-
-
-
-**Saturday, April 10 2021 - (TWTR SPACE) The Coinbase Moment For Crypto**
-
-  * [Today In Digital Marketing podcast](https://todayindigital.com/)
-  * [GivingMultiplier.org/techmeme](https://givingmultiplier.org/techmeme)
 
 
 
@@ -2583,12 +2519,6 @@
 
 
 
-**Saturday, February 13 2021 - (Bonus) Is Silicon Valley "Over?" With Bloomberg's @noahpinion**
-
-  * [AirMedCareNetwork.com/tech](https://airmedcarenetwork.com/tech)
-
-
-
 **Friday, February 12 2021 - Fri. 02/12 – Google Adds Pixel-Exclusive Photo Editing Features To Google Photos**
 
   * [Google Photos gets new paywalled editing features for Google One subscribers](https://www.theverge.com/2021/2/11/22278149/google-photos-pixel-paywall-editing-features-one-subscribers?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
@@ -2790,13 +2720,6 @@
   * [Apple warns iPhone 12 and MagSafe accessories can interfere with medical devices](https://siliconangle.com/2021/01/24/apple-warns-iphone-12-magsafe-accessories-can-interfere-medical-devices/#:~:text=MacRumors%20reported%20Saturday%20that%20the,interference%20with%20implantable%20medical%20devices) (SiliconANGLE)
   * [SPAC boom could finally provide an exit ramp for digital publishers like Buzzfeed and Vice Media](https://www.cnbc.com/2021/01/25/spac-boom-could-rescue-buzzfeed-group-nine-bustle-vox-vice.html) (CNBC)
   * [When SPACs Attack! A New Force Is Invading Wall Street.](https://www.wsj.com/articles/when-spacs-attack-a-new-force-is-invading-wall-street-11611378007?mod=djemalertNEWS) (WSJ)
-
-
-
-**Saturday, January 23 2021 - (Bonus) Harvard's Top Astronomer Avi Loeb On Oumuamua**
-
-  * [Netgear.com/bestwifi](https://netgear.com/bestwifi)
-  * [Metalab.co](https://www.metalab.com/)
 
 
 

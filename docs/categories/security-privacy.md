@@ -809,6 +809,7 @@ layout: category
 
 ### September
 
+- [Researchers find Apple Pay, Visa contactless hack](https://www.bbc.com/news/technology-58719891) (BBC)
 - [1Password can now randomly generate email addresses for logins](https://www.engadget.com/fastmail-1password-masked-email-110028257.html) (Engadget)
 - [Cloudflare Is Taking a Shot at Email Security](https://www.wired.com/story/cloudflare-taking-a-shot-at-email-security/) (Wired)
 - [How to move Google Authenticator to your new iPhone](https://appleinsider.com/articles/19/09/20/how-to-move-google-authenticator-to-your-new-iphone) (AppleInsider)

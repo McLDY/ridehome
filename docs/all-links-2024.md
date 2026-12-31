@@ -1526,13 +1526,6 @@
 
 
 
-**Monday, June 10 2024 - Mon. 06/10 – The WWDC 2024 Keynote**
-
-  * [Miro.com](https://www.miro.com/)
-  * [Shopify.com/ride](https://www.shopify.com/ride)
-
-
-
 **Friday, June 07 2024 - Fri. 06/07 – It’s Backlash Day**
 
   * [Here’s Everything Apple Plans to Show at Its AI-Focused WWDC Event](https://www.bloomberg.com/news/articles/2024-06-07/apple-wwdc-2024-what-to-expect-ai-ipados-18-macos-15-siri-updates-more?sref=Szq5ylDR) (Bloomberg)
