@@ -19,6 +19,14 @@ _Avoid_: Daily link
 A **Link** suggested for weekend reading, listed under its own header in the notes. The header decides, not the length or number of links.
 _Avoid_: Weekend link
 
+**Wrapped**:
+The report on one calendar year of the archive. It counts each **Episode** with at least one **Link** once, even when it has both **Show Links** and **Longreads**.
+_Avoid_: Year-end report, annual summary
+
+**Company Mention**:
+A **Link** whose title names the company. A title that repeats the name is still one mention, and names elsewhere, such as in the address, don't count.
+_Avoid_: Occurrence
+
 **Category**:
 The single topic assigned to a **Link**, chosen from a fixed list.
 _Avoid_: Topic, tag
