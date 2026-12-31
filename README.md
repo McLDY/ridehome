@@ -50,6 +50,7 @@ episode_ingest.py       # Stores links from recent episodes
 html_parser.py          # HTML parsing logic
 db_schema.py            # SQLite schema
 db_writer.py            # Database writer
+categories.py           # Category names, slugs and page addresses
 link_categorizer.py     # Categorizes every uncategorized link, saves, retries
 claude_categorizer.py   # The Claude call used by link_categorizer.py
 year_wrapped.py         # Yearly summary generator
@@ -124,7 +125,7 @@ flowchart TD
     %% Output Files
     GEN_YEAR --> MD_SHOWLINKS["docs/all-links-YYYY.md<br/>Show Links by Year"]
     GEN_YEAR --> MD_LONGREADS["docs/longreads-YYYY.md<br/>Longreads by Year"]
-    GEN_CAT --> MD_CATEGORIES["docs/categories/*.md<br/>12 Topic Categories"]
+    GEN_CAT --> MD_CATEGORIES["docs/categories/*.md<br/>14 Topic Categories"]
     GEN_WRAP --> MD_WRAPPED["docs/YYYY-wrapped.md<br/>Year-End Stats"]
     GEN_INDEX --> MD_INDEX["docs/index.md<br/>Homepage"]
 
