@@ -238,7 +238,7 @@ layout: category
 ### April
 
 - [Pinterest announces multiyear ads partnership with Amazon alongside earnings beat](https://techcrunch.com/2023/04/27/pinterest-announces-multi-year-ads-partnership-with-amazon/) (TechCrunch)
-- [Apple finally launches high-yield Apple Savings account](https://appleinsider.com/articles/23/04/17/apple-finally-launches-high-yield-apple-savings-account) (Apple Insider)
+- [Apple finally launches high-yield Apple Savings account](https://appleinsider.com/articles/23/04/17/apple-finally-launches-high-yield-apple-savings-account) (AppleInsider)
 
 ### March
 
@@ -262,7 +262,7 @@ layout: category
 - [Stripe Sets One-Year Timetable to Decide on Going Public](https://www.wsj.com/articles/stripe-sets-one-year-timetable-to-decide-on-going-public-11674749304?mod=djemalertNEWS) (WSJ)
 - [Amazon launches RxPass, a $5/month Prime add-on for all-you-need generic drugs covering 80 conditions](https://techcrunch.com/2023/01/23/amazon-launches-rxpass-a-5-month-prime-add-on-for-all-you-need-generic-drugs-covering-80-conditions/) (TechCrunch)
 - [Banks Plan Payment Wallet to Compete With PayPal, Apple Pay](https://www.wsj.com/articles/banks-plan-payment-wallet-to-compete-with-paypal-apple-pay-11674433472?mod=djemalertNEWS) (WSJ)
-- [How Amazon Became Ordinary](https://ritholtz.com/2022/08/amazon-ordinary/)
+- [How Amazon Became Ordinary](https://ritholtz.com/2022/08/amazon-ordinary/) (Ritholtz.com)
 - [Amazon to close charitable program AmazonSmile](https://thehill.com/homenews/nexstar_media_wire/3818818-amazon-to-close-charitable-program-amazonsmile/) (The Hill)
 - [Buy with Prime, which brings Prime to third-party sites, officially launches in U.S. on Jan. 31](https://techcrunch.com/2023/01/10/buy-with-prime-which-brings-prime-to-third-party-sites-officially-launches-in-u-s-on-jan-31/) (TechCrunch)
 
@@ -345,7 +345,7 @@ layout: category
 - [Just Eat Weighs Grubhub Sale in Tough Food Delivery Market](https://www.bloomberg.com/news/articles/2022-04-20/just-eat-takeaway-considers-selling-grubhub-as-sales-slump?sref=Szq5ylDR) (Bloomberg)
 - [Over 14,000 Etsy sellers are going on strike to protest increased transaction fees](https://techcrunch.com/2022/04/11/etsy-strike-sellers-transaction-fees/) (TechCrunch)
 - [Digital Ad Revenue Jumped 35% in the U.S. Last Year, Biggest Gain Since 2006](https://www.wsj.com/articles/digital-ad-revenue-jumped-35-in-the-u-s-last-year-biggest-gain-since-2006-11649759401?mod=djemalertNEWS) (WSJ)
-- [The Scoop: Inside Fast’s Rapid Collapse](https://newsletter.pragmaticengineer.com/p/the-scoop-fast?s=r)
+- [The Scoop: Inside Fast’s Rapid Collapse](https://newsletter.pragmaticengineer.com/p/the-scoop-fast?s=r) (The Pragmatic Engineer)
 - [Millennial Billionaire Ryan Breslow Created Buzz, And Enemies, Attacking Stripe And Shopify. He’s Just Getting Started.](https://www.forbes.com/sites/stevenbertoni/2022/04/04/meet-the-gen-z-billionaire-whos-speaking-his-truth-to-silicon-valley/?sh=387041db6c06&s=09) (Forbes)
 - [Shein Valued at $100 Billion in Funding Round](https://www.wsj.com/articles/shein-valued-at-100-billion-in-funding-round-11649126740?mod=djemalertNEWS) (WSJ)
 - [Food Delivery Stocks Lose $24 Billion in Just Three Months](https://www.bloomberg.com/news/articles/2022-04-01/food-delivery-stocks-in-the-cold-without-showing-path-to-profit?sref=Szq5ylDR) (Bloomberg)
@@ -449,7 +449,7 @@ layout: category
 
 - [Shopify drops its App Store commissions to 0% on developers’ first million in revenue](https://techcrunch.com/2021/06/29/shopify-drops-its-app-store-commissions-to-0-on-developers-first-million-in-revenue/) (TechCrunch)
 - [Amazon Appstore will reduce developer revenue cut from 30% to 20% and give 10% in Free AWS Credit](https://www.aftvnews.com/amazon-appstore-will-reduce-developer-revenue-cut-from-30-to-20-and-give-10-in-free-aws-credit/) (AFTV News)
-- [Amazon brings cashierless tech to full-size grocery store for first time at new Seattle-area location](https://www.geekwire.com/2021/amazon-brings-cashierless-tech-full-size-grocery-store-first-time-new-seattle-area-location/) (Geek Wire)
+- [Amazon brings cashierless tech to full-size grocery store for first time at new Seattle-area location](https://www.geekwire.com/2021/amazon-brings-cashierless-tech-full-size-grocery-store-first-time-new-seattle-area-location/) (GeekWire)
 - [Payments giant Stripe launches Stripe Tax to integrate sales tax calculations for 30+ countries](https://techcrunch.com/2021/06/10/payments-giant-stripe-launches-stripe-tax-to-integrate-sales-tax-calculations-for-30-countries/) (TechCrunch)
 - [Amazon Prime Day set for June 21 and 22](https://www.cnbc.com/2021/06/02/amazon-prime-day-is-june-21-and-june-22.html) (CNBC)
 - [Etsy is buying the fashion resale app Depop for $1.6 billion.](https://www.nytimes.com/2021/06/02/business/etsy-depop.html) (NYTimes)
@@ -460,7 +460,7 @@ layout: category
 
 ### April
 
-- [Amazon to spend $1B to boost pay for 500k operations workers by as much as $3 an hour](https://www.geekwire.com/2021/amazon-boost-pay-500k-operations-workers-much-3-hour-1b-investment/) (Geek Wire)
+- [Amazon to spend $1B to boost pay for 500k operations workers by as much as $3 an hour](https://www.geekwire.com/2021/amazon-boost-pay-500k-operations-workers-much-3-hour-1b-investment/) (GeekWire)
 - [Amazon is bringing palm-scanning payment system to Whole Foods stores](https://www.cnbc.com/2021/04/21/amazon-whole-foods-getting-palm-scanning-payment-system.html?&qsearchterm=palm%20scanning%20payment) (CNBC)
 - [DoorDash Drivers Game Algorithm to Increase Pay](https://www.bloomberg.com/news/articles/2021-04-06/doordash-workers-are-trying-to-game-the-algorithm-to-increase-pay?sref=sZAFdZwV) (Bloomberg Businessweek)
 - [Patreon’s Valuation Triples to $4 Billion as Platform Draws Creators, Fans](https://www.wsj.com/articles/patreons-valuation-triples-to-4-billion-as-creators-and-fans-flock-to-platform-11617762374?mod=djemalertNEWS) (WSJ)
@@ -556,7 +556,7 @@ layout: category
 
 - [Jeff Wilke, Amazon’s consumer boss and a top lieutenant to Bezos, will step down in 2021](https://www.cnbc.com/2020/08/21/amazons-consumer-boss-jeff-wilke-to-step-down-in-2021.html) (CNBC)
 - [DoorDash launches grocery delivery to compete with Amazon and Instacart](https://www.theverge.com/2020/8/20/21376552/doordash-grocery-delivery-amazon-instacart-compete-launch-california-midwest) (The Verge)
-- [Alibaba posts 124 per cent gain in quarterly profit, sees China retail back to pre-pandemic levels](https://www.scmp.com/tech/e-commerce/article/3098175/alibaba-posts-124-cent-gain-quarterly-profit-amid-chinas-gradual) (SCMP)
+- [Alibaba posts 124 per cent gain in quarterly profit, sees China retail back to pre-pandemic levels](https://www.scmp.com/tech/e-commerce/article/3098175/alibaba-posts-124-cent-gain-quarterly-profit-amid-chinas-gradual) (South China Morning Post)
 - [The ecommerce surge](https://www.ben-evans.com/benedictevans/2020/8/18/the-ecommerce-surge) (Benedict Evans)
 - [Apple Gives Users More Time to Buy AppleCare After Sales Slow](https://www.bloomberg.com/news/articles/2020-08-17/apple-gives-users-more-time-to-buy-applecare-after-sales-slow?sref=MzDxCtkS) (Bloomberg)
 - [Amazon Bets on Office-Based Work With Expansion in Major Cities](https://www.wsj.com/articles/amazon-bets-on-office-based-work-with-expansion-in-major-cities-11597741203?mod=djemalertNEWS) (WSJ)
@@ -570,7 +570,7 @@ layout: category
 - [Shopify shares jump 7% after hot e-commerce company says second-quarter revenue increased 97%](https://www.cnbc.com/2020/07/29/shopify-shop-q2-2020-earnings.html) (CNBC)
 - [Their Businesses Went Virtual. Then Apple Wanted a Cut.](https://www.nytimes.com/2020/07/28/technology/apple-app-store-airbnb-classpass.html) (NYTimes)
 - [Robinhood Has Lured Young Traders, Sometimes With Devastating Results](https://www.nytimes.com/2020/07/08/technology/robinhood-risky-trading.html) (NYTimes)
-- [Robinhood and How to Lose Money](https://themargins.substack.com/p/robinhood-and-how-to-lose-money) (The Margins)
+- [Robinhood and How to Lose Money](https://themargins.substack.com/p/robinhood-and-how-to-lose-money) (Margins)
 - [Misfits Market raises $85 million Series B to send you 'ugly' fruits and veggies](https://techcrunch.com/2020/07/22/misfits-market-raises-85-million-series-b-to-send-you-ugly-fruits-and-veggies/) (TechCrunch)
 - [Jeff Bezos hated ads — now Amazon is America's top advertiser](https://www.axios.com/amazon-advertising-budget-ded2476a-0885-4994-aee1-bec7c266ef1c.html) (Axios)
 - [EBay Nears Deal to Sell Classified-Ad Unit to Adevinta](https://www.wsj.com/articles/ebay-nears-deal-to-sell-classified-ads-unit-to-adevinta-11595219913?mod=djemalertNEWS) (WSJ)
@@ -628,7 +628,7 @@ layout: category
 - [Amazon to Expand Shipments of Nonessential Items, Continue Adding Staff](https://www.wsj.com/articles/amazon-seeks-to-hire-another-75-000-workers-11586789365) (WSJ)
 - [Amazon developing coronavirus testing lab for workers](https://www.washingtonpost.com/technology/2020/04/09/amazon-coronavirus-testing-lab/) (Washington Post)
 - [The pandemic is playing to almost every one of Amazon's strengths](https://www.cnn.com/2020/04/09/tech/amazon-dominance-coronavirus/) (CNN Business)
-- [Can Airbnb Survive Coronavirus?](https://www.citylab.com/life/2020/04/coronavirus-safe-travel-airbnb-rental-business-host-bailout/608917/) (Citylab)
+- [Can Airbnb Survive Coronavirus?](https://www.citylab.com/life/2020/04/coronavirus-safe-travel-airbnb-rental-business-host-bailout/608917/) (CityLab)
 - [Airbnb Paying More Than 10% Interest on $1 Billion Financing Announced Monday](https://www.wsj.com/articles/airbnb-paying-more-than-10-interest-on-1-billion-financing-announced-monday-11586297484) (WSJ)
 - [Airbnb In Talks To Raise More Debt](https://www.bloomberg.com/news/articles/2020-04-07/airbnb-in-talks-to-raise-more-debt-amid-global-crisis) (Bloomberg)
 - [Airbnb is raising $1 billion amid fallout from coronanvirus](https://www.cnbc.com/2020/04/06/airbnb-raising-1-billion-amid-fallout-from-coronanvirus.html) (CNBC)
@@ -642,7 +642,7 @@ layout: category
 - [Stripe leads $20M Series A into Fast, which is building a universal checkout service for e-commerce](https://techcrunch.com/2020/03/26/stripe-leads-20m-series-a-into-fast-which-is-building-a-universal-checkout-service-for-e-commerce/) (TechCrunch)
 - [Apple promises App Store expansion to 20 new countries starting next month](https://9to5mac.com/2020/03/23/app-store-20-new-countries/) (9to5Mac)
 - [Revolut launches its neobank in the US](https://techcrunch.com/2020/03/24/revolut-launches-its-neobank-in-the-us/) (TechCrunch)
-- [Square gains FDIC conditional approval for a banking license](https://siliconangle.com/2020/03/18/square-gains-conditional-approval-banking-license-fdic/) (Silicon Angle)
+- [Square gains FDIC conditional approval for a banking license](https://siliconangle.com/2020/03/18/square-gains-conditional-approval-banking-license-fdic/) (SiliconANGLE)
 - [How Cameo Turned D-List Celebs Into a Monetization Machine](https://marker.medium.com/how-cameo-turned-d-list-celebs-into-a-monetization-machine-d0774e6a480f) (Marker)
 - [Amazon ramps hiring, opening 100,000 new roles to support people relying on Amazon’s service in this stressful time](https://blog.aboutamazon.com/operations/amazon-opening-100000-new-roles) (Amazon Day One Blog)
 - [Airbnb’s Loss Nearly Doubles in Fourth Quarter, Before Virus](https://www.bloomberg.com/news/articles/2020-03-12/airbnb-s-loss-nearly-doubles-in-fourth-quarter-before-virus-hit) (Bloomberg)
@@ -665,7 +665,7 @@ layout: category
 - [Intuit Near Deal to Buy Credit Karma for $7 Billion](https://www.wsj.com/articles/intuit-near-deal-to-buy-credit-karma-for-7-billion-11582433880) (WSJ)
 - [Blue Chip Morgan Stanley to Buy Discount Broker E-Trade](https://www.nytimes.com/2020/02/20/business/dealbook/morgan-stanley-etrade.html) (NYTimes)
 - [In India, mom-and-pop stores are proving to be the holy grail for tech startups](https://kr-asia.com/in-india-mom-and-pop-stores-are-proving-to-be-the-holy-grail-for-tech-startups) (KrASIA)
-- [Apple Pay is on pace to account for 10% of all global card transactions](https://qz.com/1799912/apple-pay-on-pace-to-account-for-10-percent-of-global-card-transactions/) (QZ)
+- [Apple Pay is on pace to account for 10% of all global card transactions](https://qz.com/1799912/apple-pay-on-pace-to-account-for-10-percent-of-global-card-transactions/) (Quartz)
 - [Brandless shuts down operations, becoming SoftBank Vision Fund's first failure](https://www.protocol.com/softbank-brandless-shuts-down) (Protocol)
 - [Casper surges nearly 30% in market debut](https://www.cnbc.com/2020/02/06/casper-cspr-ipo-stock-starts-trading-on-the-nyse.html) (CNBC)
 
@@ -673,7 +673,7 @@ layout: category
 
 - [Amazon Revenue Jumps on Holiday Sales as Profit Rises](https://www.wsj.com/articles/amazon-beats-earnings-estimates-as-shipping-costs-stabilize-11580419032) (WSJ)
 - [Uber and DoorDash held merger talks after SoftBank push](https://www.ft.com/content/e46a250a-4352-11ea-a43a-c4b328d9061c) (FT)
-- [Seamless, Grubhub deliver confusion with mistaken restaurant listings](https://www.sfchronicle.com/food/article/SF-restaurant-Kin-Khao-doesn-t-offer-delivery-15005797.php) (The San Francisco Chronicle)
+- [Seamless, Grubhub deliver confusion with mistaken restaurant listings](https://www.sfchronicle.com/food/article/SF-restaurant-Kin-Khao-doesn-t-offer-delivery-15005797.php) (San Francisco Chronicle)
 - [Uber Tests Feature Allowing Some California Drivers to Set Fares](https://www.wsj.com/articles/uber-is-testing-a-feature-that-lets-some-california-drivers-set-fares-11579600801) (WSJ)
 - [App stores saw record 204 billion app downloads in 2013, consumer spend of $120 billion](https://techcrunch.com/2020/01/15/app-stores-saw-record-204-billion-app-downloads-in-2019-consumer-spend-of-120-billion/) (TechCrunch)
 
@@ -681,8 +681,8 @@ layout: category
 
 ### December
 
-- [Inside Documents Show How Amazon Chose Speed Over Safety in Building Its Delivery Network](https://www.propublica.org/article/inside-documents-show-how-amazon-chose-speed-over-safety-in-building-its-delivery-network) (Pro Publica)
-- [Shopify: A StarCraft Inspired Business Strategy](https://nongaap.substack.com/p/shopify-a-starcraft-inspired-business) (Non)
+- [Inside Documents Show How Amazon Chose Speed Over Safety in Building Its Delivery Network](https://www.propublica.org/article/inside-documents-show-how-amazon-chose-speed-over-safety-in-building-its-delivery-network) (ProPublica)
+- [Shopify: A StarCraft Inspired Business Strategy](https://nongaap.substack.com/p/shopify-a-starcraft-inspired-business) (Non-GAAP Thoughts)
 - [Amazon Blocks Sellers From Using FedEx Ground for Prime Shipments](https://www.wsj.com/articles/amazon-blocks-sellers-from-using-fedex-ground-for-prime-shipments-11576525190) (WSJ)
 - [Amazon Learns a New Skill: Making Money From Alexa](https://www.theinformation.com/articles/amazon-learns-a-new-skill-making-money-from-alexa) (The Information)
 - [Amazon Brings in $1.4 Million in 2019 of Alexa Skill Revenue So Far — Well Short of the $5.5 Million Target According to The Information](https://voicebot.ai/2019/12/16/amazon-brings-in-1-4-million-in-2019-of-alexa-skill-revenue-so-far-well-short-of-the-5-5-million-target-according-to-the-information/) (Voicebot.ai)
@@ -756,7 +756,7 @@ layout: category
 - [Peer-to-peer boat rental marketplace Boatsetter raises $10M as it looks to grow globally](https://techcrunch.com/2019/08/14/peer-to-peer-boat-rental-marketplace-boatsetter-raises-10m-as-it-looks-to-grow-globally/) (TechCrunch)
 - [Verizon to Sell Tumblr to WordPress.com Owner](https://www.wsj.com/articles/verizon-to-sell-tumblr-to-wordpress-owner-11565640000) (WSJ)
 - [Uber Posts $5.2 Billion Loss and Slowest Ever Growth Rate](https://www.nytimes.com/2019/08/08/technology/uber-earnings.html) (NYTimes)
-- [How Piano built a propensity paywall for publishers — and what it’s learned so far](https://www.niemanlab.org/2019/08/how-piano-built-a-propensity-paywall-for-publishers-and-what-its-learned-so-far/) (NiemanLab)
+- [How Piano built a propensity paywall for publishers — and what it’s learned so far](https://www.niemanlab.org/2019/08/how-piano-built-a-propensity-paywall-for-publishers-and-what-its-learned-so-far/) (Nieman Lab)
 - [FedEx Ends Ground-Delivery Deal With Amazon](https://www.bloomberg.com/news/articles/2019-08-07/fedex-deepens-pullback-from-amazon-as-ground-delivery-deal-ends) (Bloomberg)
 - [Amazon’s PillPack is battling with CVS and Walgreens over getting patient prescriptions](https://www.cnbc.com/2019/08/06/amazons-pillpack-expansion-faces-resistance-from-cvs-and-walgreens.html) (CNBC)
 - [The Apple Card starts rolling out today](https://www.theverge.com/2019/8/6/20756048/apple-card-availability-sign-up-cancel-apr-iphone-goldman-sachs) (The Verge)
@@ -782,7 +782,7 @@ layout: category
 
 - [How the Promise of a $120 Billion Uber I.P.O. Evaporated](https://www.nytimes.com/2019/05/15/technology/uber-ipo-price.html?smid=nytcore-ios-share) (NYTimes)
 - [How Much Is an Idea Worth? In Uber’s Case, $3.7 Billion](https://www.bloomberg.com/news/features/2019-05-09/uber-co-founder-garrett-camp-had-an-idea-it-s-now-3-7-billion) (Bloomberg)
-- [The making of Amazon Prime, the internet’s most successful and devastating membership program](https://www.vox.com/recode/2019/5/3/18511544/amazon-prime-oral-history-jeff-bezos-one-day-shipping) (ReCode)
+- [The making of Amazon Prime, the internet’s most successful and devastating membership program](https://www.vox.com/recode/2019/5/3/18511544/amazon-prime-oral-history-jeff-bezos-one-day-shipping) (Recode)
 
 ### April
 
@@ -819,7 +819,7 @@ layout: category
 - [Why Amazon buying Eero feels so disappointing](https://www.theverge.com/2019/2/12/18221441/amazon-buying-eero-disappointing) (The Verge)
 - [When Amazon Went From Big to Unbelievably Big](https://www.theatlantic.com/technology/archive/2019/02/when-amazon-went-from-big-to-unbelievably-big/582097/) (The Atlantic)
 - [Amazon Notches Third Record Profit in a Row](https://www.wsj.com/articles/amazon-reports-third-record-profit-in-a-row-11548969267) (WSJ)
-- [Americans are lining up to work for Amazon for $15 an hour](https://qz.com/1539536/amazon-job-applications-doubled-after-it-raised-its-minimum-wage-to-15/) (QZ)
+- [Americans are lining up to work for Amazon for $15 an hour](https://qz.com/1539536/amazon-job-applications-doubled-after-it-raised-its-minimum-wage-to-15/) (Quartz)
 
 ### January
 
@@ -852,8 +852,8 @@ layout: category
 - [The human costs of Black Friday, explained by a former Amazon warehouse manager](https://www.vox.com/the-goods/2018/11/20/18103516/black-friday-cyber-monday-amazon-fulfillment-center) (Vox)
 - [Airbnb booked more than $1 billion in third quarter revenue](https://www.cnbc.com/2018/11/16/airbnb-booked-more-than-1-billion-in-third-quarter-revenue.html) (CNBC)
 - [Amazon Go competitor Standard Cognition raises $40 million to expand its cashierless store solution](https://venturebeat.com/2018/11/15/amazon-go-competitor-standard-cognition-raises-40-million-to-expand-its-cashierless-store-solution/) (VentureBeat)
-- [Snap’s former No. 2 exec Imran Khan is building an online shopping startup](https://www.recode.net/2018/11/12/18085266/imran-khan-new-startup-commerce-snapchat) (ReCode)
-- [Amazon is finally selling new iPhones after a long and complicated 'turf war' with Apple](https://www.businessinsider.com/amazon-selling-apple-iphones-ipads-after-turf-war-with-apple-2018-11?op=1) (BusinessInsider)
+- [Snap’s former No. 2 exec Imran Khan is building an online shopping startup](https://www.recode.net/2018/11/12/18085266/imran-khan-new-startup-commerce-snapchat) (Recode)
+- [Amazon is finally selling new iPhones after a long and complicated 'turf war' with Apple](https://www.businessinsider.com/amazon-selling-apple-iphones-ipads-after-turf-war-with-apple-2018-11?op=1) (Business Insider)
 - [Amazon is mailing a printed holiday toy catalog to millions of customers](https://www.cnbc.com/2018/11/06/amazon-begins-mailing-printed-holiday-toy-catalog.html) (CNBC)
 - [India's Meesho, which enables social commerce via WhatsApp, raises $50M](https://techcrunch.com/2018/11/05/meesho-raises-50-millon/) (TechCrunch)
 - [Amazon waives $25 minimum spend to offer free Christmas deliveries for all U.S. customers](https://venturebeat.com/2018/11/05/amazon-waives-25-minimum-spend-to-offer-free-christmas-deliveries-for-all-u-s-customers/) (VentureBeat)
@@ -889,7 +889,7 @@ layout: category
 
 ### August
 
-- [Berkshire Hathaway in talks for a stake in Paytm](https://tech.economictimes.indiatimes.com/news/internet/berkshire-hathaway-in-talks-for-a-stake-in-paytm/65555466) (Economic Times)
+- [Berkshire Hathaway in talks for a stake in Paytm](https://tech.economictimes.indiatimes.com/news/internet/berkshire-hathaway-in-talks-for-a-stake-in-paytm/65555466) (The Economic Times)
 - [Walmart takes another jab at Amazon as it begins selling e-books for first time](https://www.usatoday.com/story/money/2018/08/22/walmart-takes-amazon-starts-selling-e-books-first-time/1054103002/) (USA Today)
 - [Karma raises $12 million for marketplace that helps restaurants and supermarkets reduce food waste](https://venturebeat.com/2018/08/15/karma-raises-12-million-for-marketplace-that-helps-restaurants-and-supermarkets-reduce-food-waste/) (VentureBeat)
 - [Wish, an Internet Dollar Store, Struggles to Keep Customers](https://www.theinformation.com/articles/wish-an-internet-dollar-store-struggles-to-keep-customers) (The Information)
@@ -929,7 +929,7 @@ layout: category
 ### May
 
 - [Mobile Direct Traffic Eclipses Facebook](http://blog.chartbeat.com/2018/05/29/mobile-direct-traffic-eclipses-facebook/) (Chartbeat)
-- [Piles of bike-sharing cycles](https://www.theatlantic.com/photo/2018/03/bike-share-oversupply-in-china-huge-piles-of-abandoned-and-broken-bicycles/556268/) (Atlantic)
+- [Piles of bike-sharing cycles](https://www.theatlantic.com/photo/2018/03/bike-share-oversupply-in-china-huge-piles-of-abandoned-and-broken-bicycles/556268/) (The Atlantic)
 - [Banned From Amazon: The Shoppers Who Make Too Many Returns](https://www.wsj.com/articles/banned-from-amazon-the-shoppers-who-make-too-many-returns-1526981401) (WSJ)
 - [Amazon cuts Whole Foods prices for Prime members in new grocery showdown](https://www.reuters.com/article/us-amazon-com-whole-foods/amazon-cuts-whole-foods-prices-for-prime-members-in-new-grocery-showdown-idUSKCN1IH0BM) (Reuters)
 - [IAB says online advertising grew to $88B last year — more spending than TV](https://techcrunch.com/2018/05/10/iab-2017-report/) (TechCrunch)
@@ -937,7 +937,7 @@ layout: category
 - [Free stock trading app Robinhood rockets to a $5.6B valuation with new funding round](https://techcrunch.com/2018/05/10/robinhood-rockets-to-a-5-6b-valuation-with-a-massive-new-funding-round/) (TechCrunch)
 - [Instagram quietly launches payments for commerce](https://techcrunch.com/2018/05/03/instagram-payments/) (TechCrunch)
 - [‘Hi, It’s Amazon Calling. Here’s What We Don’t Like in Your City.’](https://www.wsj.com/articles/hi-its-amazon-calling-heres-what-we-dont-like-in-your-city-1525253400) (WSJ)
-- [Over 400 Startups Are Trying to Become the Next Warby Parker. Inside the Wild Race to Overthrow Every Consumer Category](https://www.inc.com/magazine/201805/tom-foster/direct-consumer-brands-middleman-warby-parker.html) (Inc)
+- [Over 400 Startups Are Trying to Become the Next Warby Parker. Inside the Wild Race to Overthrow Every Consumer Category](https://www.inc.com/magazine/201805/tom-foster/direct-consumer-brands-middleman-warby-parker.html) (Inc.)
 
 ### April
 

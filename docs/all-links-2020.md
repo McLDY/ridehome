@@ -106,7 +106,7 @@
   * [Microsoft starts rolling out native Microsoft 365 for Mac apps for Macs with M1](https://www.zdnet.com/article/microsoft-starts-rolling-out-native-microsoft-365-for-mac-apps-for-macs-with-m1/) (ZDNet)
   * [Firefox Updated With Native Support for M1 Macs, Mozilla Touts 'Dramatic Performance Improvements'](https://www.macrumors.com/2020/12/15/firefox-now-natively-supports-m1-macs/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
   * [Exclusive: States close to filing new Google antitrust suit](https://www.politico.com/states/new-york/albany/story/2020/12/15/exclusive-states-close-to-filing-new-google-antitrust-suit-1347018) (Politico)
-  * [Bitcoin Hits Record Above $20K as Analysts Remain Confident of Future](https://www.coindesk.com/bitcoin-price-breaks-20k) (Coindesk)
+  * [Bitcoin Hits Record Above $20K as Analysts Remain Confident of Future](https://www.coindesk.com/bitcoin-price-breaks-20k) (CoinDesk)
   * [APPLE AIRPODS MAX REVIEW: LUXURIOUS SOUND FOR A LUXURY PRICE](https://www.theverge.com/22177494/apple-airpods-max-headphones-review-price-features?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [I’m so excited about this board games console I just peed a little](https://thenextweb.com/plugged/2020/12/14/excited-wizma-squareone-board-games-console/) (TNW)
 
@@ -225,7 +225,7 @@
 
 **Thursday, December 03 2020 - Thu. 12/03 – A Law To Turn Crypto Basic?**
 
-  * [US Lawmakers Introduce Bill That Would Require Stablecoin Issuers to Obtain Bank Charters](https://www.coindesk.com/us-lawmakers-introduce-bill-that-would-require-stablecoin-issuers-to-obtain-bank-charters) (Coindesk)
+  * [US Lawmakers Introduce Bill That Would Require Stablecoin Issuers to Obtain Bank Charters](https://www.coindesk.com/us-lawmakers-introduce-bill-that-would-require-stablecoin-issuers-to-obtain-bank-charters) (CoinDesk)
   * [PhonePe raises $700 million, becomes a separate entity](https://techcrunch.com/2020/12/02/phonepe-raises-700-million-becomes-a-separate-entity/) (TechCrunch)
   * [FedEx to Buy ShopRunner in Quest for Closer E-Commerce Ties](https://www.bloomberg.com/news/articles/2020-12-02/fedex-to-buy-shoprunner-in-quest-for-closer-e-commerce-ties?sref=sZAFdZwV) (Bloomberg)
   * [U.S. states plan to sue Facebook next week: sources](https://www.reuters.com/article/us-tech-antitrust-facebook-idUSKBN28C3HO) (Reuters)
@@ -284,7 +284,7 @@
   * [Payments Startup Stripe in Talks for Funding at $70 Billion Valuation or More](https://www.bloomberg.com/news/articles/2020-11-24/payments-startup-stripe-is-said-in-talks-to-raise-new-funding?sref=sZAFdZwV) (Bloomberg)
   * [MacBook Pro 16-inch M1X chip just leaked — and it's game over for Intel](https://www.tomsguide.com/news/macbook-pro-16-inch-m1x-chip-just-leaked-and-its-game-over-for-intel) (Tom's Guide)
   * [Kuo: iPhone 12 demand strong, new form factor Apple Watch and MacBooks in late 2021](https://9to5mac.com/2020/11/25/kuo-iphone-12-demand-strong-new-form-factor-in-late-2021/) (9to5Mac)
-  * [Ethereum 2.0’s Genesis Day Is Officially Set for Dec. 1](https://www.coindesk.com/ethereum-2-0-launch-genesis-day-dec-1) (Coindesk)
+  * [Ethereum 2.0’s Genesis Day Is Officially Set for Dec. 1](https://www.coindesk.com/ethereum-2-0-launch-genesis-day-dec-1) (CoinDesk)
 
 
 
@@ -373,7 +373,7 @@
   * [Nvidia launches A100 80GB GPU for supercomputers](https://venturebeat.com/2020/11/16/nvidia-launches-a100-gpu-for-supercomputers/) (VentureBeat)
   * [Samsung’s new Smart Monitor is like a TV for your PC](https://www.theverge.com/2020/11/15/21562738/samsung-smart-monitor-m5-m7-tizen-smart-tv-airplay-2-usb-c-release-date-price-features?utm_campaign=theverge&utm_content=chorus&utm_medium=social&utm_source=twitter) (The Verge)
   * [HBO Max Is Finally Coming to Amazon Fire TV](https://variety.com/2020/digital/news/hbo-max-launch-amazons-fire-tv-1234832829/) (Variety)
-  * ['Godspeed': 4 astronauts make history as SpaceX's 'Resilience' launches for International Space Station](https://www.usatoday.com/story/news/nation/2020/11/15/spacex-resilience-launch-time-scheduled-sunday-pending-weather/6304211002/) (USAToday)
+  * ['Godspeed': 4 astronauts make history as SpaceX's 'Resilience' launches for International Space Station](https://www.usatoday.com/story/news/nation/2020/11/15/spacex-resilience-launch-time-scheduled-sunday-pending-weather/6304211002/) (USA Today)
 
 
 
@@ -402,7 +402,7 @@
 **Wednesday, November 11 2020 - Wed. 11/11 – Groundhog Day! Is TikTok Going Dark Tomorrow?**
 
   * [TikTok hasn’t heard from the Trump administration in weeks, prompting latest CFIUS petition](https://www.cnbc.com/2020/11/10/what-happened-to-tiktok-deal-trump-administration-silent.html) (CNBC)
-  * [Apple Announces The Apple Silicon M1: Ditching x86 - What to Expect, Based on A14](https://www.anandtech.com/show/16226/apple-silicon-m1-a14-deep-dive/4) (AnAndTech)
+  * [Apple Announces The Apple Silicon M1: Ditching x86 - What to Expect, Based on A14](https://www.anandtech.com/show/16226/apple-silicon-m1-a14-deep-dive/4) (AnandTech)
   * [Samsung tops U.S. smartphone market in Q3: report](https://en.yna.co.kr/view/AEN20201109007900320) (Yonhap News Agency)
   * [Roku Adds Apple AirPlay to 4K Devices, Which Gives Users New Workaround to Stream HBO Max and Other Mobile Apps](https://variety.com/2020/digital/news/roku-apple-airplay-4k-hbo-max-workaround-1234829003/) (Variety)
   * [Ring recalls 350,000 smart doorbells after some of them caught fire](https://www.cnn.com/2020/11/10/tech/ring-doorbell-recall-fire/) (CNN Business)
@@ -452,7 +452,7 @@
 
   * [WhatsApp now lets you post ephemeral messages that disappear after 7 days](https://techcrunch.com/2020/11/05/whatsapp-now-lets-you-post-disappearing-messages-which-go-away-after-7-days/) (TechCrunch)
   * [DJI Mini 2 drone arrives with 4K camera and ultra-portable design](https://www.slashgear.com/dji-mini-2-drone-arrives-with-4k-camera-and-ultra-portable-design-04645835/) (SlashGear)
-  * [Fortnite set to return to iPhones via Nvidia cloud gaming service](https://www.bbc.com/news/technology-54825891) (BBCNews)
+  * [Fortnite set to return to iPhones via Nvidia cloud gaming service](https://www.bbc.com/news/technology-54825891) (BBC)
   * [Ethereum 2.0 Set to Launch on December 1](https://decrypt.co/47193/ethereum-2-0-set-to-launch-on-december-1) (Decrypt)
   * [‘The party is pushing back’: why Beijing reined in Jack Ma and Ant](https://www.ft.com/content/3d2f174d-aa73-44fc-8c90-45c2a554e97b) (FT)
   * [TikTok Parent ByteDance Seeks to Raise Cash at $180 Billion Valuation](https://www.bloomberg.com/news/articles/2020-11-05/bytedance-seeks-funds-at-180-billion-value-before-ipo-of-assets?sref=sZAFdZwV) (Bloomberg)
@@ -468,7 +468,7 @@
   * [Wish Spotify streamed on Apple Watch? The time has arrived for many](https://9to5mac.com/2020/11/03/spotify-apple-watch-streaming/) (9to5Mac)
   * [China Tells Ant It Can’t Go Public Until Capital Shortfall Fixed](https://www.bloomberg.com/news/articles/2020-11-03/china-tells-ant-it-must-meet-new-capital-requirements-before-ipo?sref=sZAFdZwV) (Bloomberg)
   * [Comcast, Walmart in Talks to Develop and Distribute Smart TVs](https://www.wsj.com/articles/comcast-walmart-in-talks-to-develop-and-distribute-smart-tvs-11604430314?mod=djemalertNEWS) (WSJ)
-  * [Canada to Force Netflix, Amazon Prime to Pay for Local Conten](https://www.hollywoodreporter.com/news/canada-to-force-netflix-amazon-prime-to-pay-for-local-content)
+  * [Canada to Force Netflix, Amazon Prime to Pay for Local Conten](https://www.hollywoodreporter.com/news/canada-to-force-netflix-amazon-prime-to-pay-for-local-content) (The Hollywood Reporter)
   * [Big Tech Snags Hollywood Talent to Pursue Enhanced Reality](https://www.wsj.com/articles/big-tech-enlists-hollywood-to-boost-adoption-of-enhanced-reality-11604399401?mod=djemalertNEWS) (WSJ)
 
 
@@ -567,7 +567,7 @@
 **Friday, October 23 2020 - Fri. 10/23 – What If PayPal Goes Big In Crypto?**
 
   * [PayPal in Talks to Buy Crypto Firms Including BitGo](https://www.bloomberg.com/news/articles/2020-10-22/paypal-said-to-be-in-talks-to-buy-crypto-firms-including-bitgo?sref=sZAFdZwV) (Bloomberg)
-  * [Uber, Lyft likely violated California labor law, appeals court finds](https://www.nbcnews.com/tech/tech-news/uber-lyft-likely-violated-california-labor-law-appeals-court-finds-n1244386) (NBCNews)
+  * [Uber, Lyft likely violated California labor law, appeals court finds](https://www.nbcnews.com/tech/tech-news/uber-lyft-likely-violated-california-labor-law-appeals-court-finds-n1244386) (NBC News)
   * [Google and Facebook hate a proposed privacy law. News publishers should embrace it.](https://www.vox.com/recode/2020/10/5/21497859/google-facebook-california-privacy-law-internet-cpra) (Recode)
   * [YouTube Is So Flooded With Political Ads It Can’t Place Them All](https://www.bloomberg.com/news/articles/2020-10-22/youtube-is-so-flooded-with-political-ads-it-can-t-place-them-all?sref=sZAFdZwV) (Bloomberg)
 
@@ -581,7 +581,7 @@
   * [Airbnb announces multi-year partnership with Jony Ive, a year after leaving Apple](https://9to5mac.com/2020/10/21/airbnb-jony-ive-deal/) (9to5Mac)
   * [Huawei’s Mate 40 Pro is another powerful flagship that you won't buy](https://www.engadget.com/huawei-mate-40-123031700.html) (Engadget)
   * [Snapchat doubles down on India with new original series, games](https://economictimes.indiatimes.com/tech/technology/snapchat-doubles-down-on-india-with-new-original-series-games/articleshow/78788934.cms) (The Economic Times)
-  * [Central Bank of Bahamas Launches Landmark ‘Sand Dollar’ Digital Currency](https://www.coindesk.com/central-bank-of-bahamas-launches-landmark-sand-dollar-digital-currency) (Coindesk)
+  * [Central Bank of Bahamas Launches Landmark ‘Sand Dollar’ Digital Currency](https://www.coindesk.com/central-bank-of-bahamas-launches-landmark-sand-dollar-digital-currency) (CoinDesk)
   * [Tesla is putting ‘self-driving’ in the hands of drivers amid criticism the tech is not ready](https://www.washingtonpost.com/technology/2020/10/21/tesla-self-driving/) (Washington Post)
 
 
@@ -620,7 +620,7 @@
 **Monday, October 19 2020 - Mon. 10/19 – Apple Launches Apple Music TV (A-MTV? iMTV?)**
 
   * [Apple Launches ‘Apple Music TV,’ a 24-Hour Music Video Livestream](https://variety.com/2020/music/news/apple-music-tv-launch-videos-1234809088/) (Variety)
-  * [Samsung Galaxy S21 and S21 Ultra leaked in full, confirms January 2021 launch](https://www.androidcentral.com/samsung-galaxy-s21-leaked-full-release-date) (AndroidCentral)
+  * [Samsung Galaxy S21 and S21 Ultra leaked in full, confirms January 2021 launch](https://www.androidcentral.com/samsung-galaxy-s21-leaked-full-release-date) (Android Central)
   * [The British Company That’s Bringing Augmented Reality to Your Windshield](https://www.bloomberg.com/news/articles/2020-10-19/british-company-envisics-is-bringing-augmented-reality-to-your-windshield?sref=sZAFdZwV) (Bloomberg)
   * [Facebook’s and YouTube’s algorithms might soon be a bit less mysterious](https://www.fastcompany.com/90565552/this-project-aims-to-reveal-facebook-and-youtubes-secret-algorithms) (Fast Company)
   * [Japan to join forces with U.S., Europe in regulating Big Tech firms: antitrust watchdog head](https://www.reuters.com/article/us-japan-economy-ftc-idUSKBN2740DZ) (Reuters)
@@ -689,7 +689,7 @@
 
 **Friday, October 09 2020 - Fri. 10/09 – Microsoft Game Pass To Do An App Store End-run?**
 
-  * [Microsoft told employees it plans to release a browser-based app for the Xbox Game Pass streaming service next year that will get around Apple App Store rules: 'We absolutely will end up on iOS'](https://www.businessinsider.com/microsoft-xbox-game-pass-apple-iphone-ipad-2020-10?op=1&scrolla=5eb6d68b7fedc32c19ef33b4) (BusinessInsider)
+  * [Microsoft told employees it plans to release a browser-based app for the Xbox Game Pass streaming service next year that will get around Apple App Store rules: 'We absolutely will end up on iOS'](https://www.businessinsider.com/microsoft-xbox-game-pass-apple-iphone-ipad-2020-10?op=1&scrolla=5eb6d68b7fedc32c19ef33b4) (Business Insider)
   * [Microsoft app store playbook swipes at Apple, Google](https://www.axios.com/microsoft-app-store-playbook-swipes-at-apple-google-9681b58b-4923-44c0-805e-9f3a1dc71bcb.html) (Axios)
   * [AMD Is in Advanced Talks to Buy Xilinx](https://www.wsj.com/articles/amd-is-in-advanced-talks-to-buy-xilinx-11602205553?mod=djemalertNEWS) (WSJ)
   * [Waymo Begins Fully Driverless Rides for All Arizona Customers](https://www.bloomberg.com/news/articles/2020-10-08/waymo-one-app-offers-driverless-alternative-to-uber-in-arizona?sref=sZAFdZwV) (Bloomberg)
@@ -782,7 +782,7 @@
 
   * [Amazon will now let you pay with your palm in its stores](https://www.vox.com/recode/2020/9/29/21492351/amazon-one-hand-scan-payments-palm-checkout-whole-foods?scrolla=5eb6d68b7fedc32c19ef33b4) (Recode)
   * [Google Demands 30% Cut From App Developers in Its Play Store](https://www.nytimes.com/2020/09/28/technology/google-play-store-30-percent.html) (NYTimes)
-  * [Judge suggests Apple vs Epic should go to jury, trial expected in July 2021](https://appleinsider.com/articles/20/09/28/judge-suggests-apple-vs-epic-should-go-to-jury-trial-expected-in-july-2021) (Apple Insider)
+  * [Judge suggests Apple vs Epic should go to jury, trial expected in July 2021](https://appleinsider.com/articles/20/09/28/judge-suggests-apple-vs-epic-should-go-to-jury-trial-expected-in-july-2021) (AppleInsider)
   * [Google Meet brings noise cancellation to Android and iOS, adds attendance reports for schools](https://9to5google.com/2020/09/28/google-meet-noise-cancellation/) (9to5Google)
   * [Zoom's earliest investors are betting millions on a better Zoom for schools](https://techcrunch.com/2020/09/23/class-for-zoom-earliest-investors-are-betting-millions/) (TechCrunch)
   * [The world’s first foldable PC is now available to order from Lenovo](https://www.theverge.com/2020/9/29/21473735/lenovo-thinkpad-x1-fold-foldable-pc-nano-thinkbook-5g-tiger-lake-intel-evo?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
@@ -906,7 +906,7 @@
   * [Snowflake is largest software IPO ever](https://www.axios.com/snowflake-ipo-32d8ea90-d19f-46ce-b633-b6fb69a7aeec.html) (Axios)
   * [Amazon Music Joins Podcasting Fray](https://www.wsj.com/articles/amazon-music-joins-podcasting-fray-11600261201?mod=djemalertNEWS) (WSJ)
   * [Driver Charged in Uber’s Fatal 2018 Autonomous Car Crash](https://www.nytimes.com/2020/09/15/technology/uber-autonomous-crash-driver-charged.html) (NYTimes)
-  * [Spotify says Apple One bundle is a 'threat to collective freedom'](https://appleinsider.com/articles/20/09/15/spotify-says-apple-one-bundle-is-a-threat-to-collective-freedom) (Apple Insider)
+  * [Spotify says Apple One bundle is a 'threat to collective freedom'](https://appleinsider.com/articles/20/09/15/spotify-says-apple-one-bundle-is-a-threat-to-collective-freedom) (AppleInsider)
   * [Apple accuses Epic of ‘starting a fire and pouring gasoline on it’ in new Fortnite filing](https://www.theverge.com/2020/9/16/21439347/fortnite-epic-apple-preliminary-injunction-opposition-brief?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Apple surprised iPhone users with a next-day iOS 14 release. App developers are pissed.](https://mashable.com/article/apple-iphone-ios-14-app-developers-release/) (Mashable)
   * [Exclusive: AT&T considers cellphone plans subsidized by ads](https://www.reuters.com/article/us-at-t-ceo-interview-exclusive-idUSKBN2663HK) (Reuters)
@@ -973,10 +973,10 @@
 
 **Tuesday, September 08 2020 - Tue. 09/08 – Xbox Series X and (Series S!) Details Revealed**
 
-  * [Xbox Series X and Xbox Series S release date and price finally revealed](https://www.windowscentral.com/xbox-series-x-and-xbox-series-s-release-date-and-price-finally-revealed) (WindowsCentral)
+  * [Xbox Series X and Xbox Series S release date and price finally revealed](https://www.windowscentral.com/xbox-series-x-and-xbox-series-s-release-date-and-price-finally-revealed) (Windows Central)
   * [Leaked Xbox Series S commercial reveals 1440p, ray tracing, and 512GB SSD](https://www.theverge.com/2020/9/8/21426947/microsoft-xbox-series-s-specs-pricing-release-date-trailer-leak?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [China Launches Initiative to Set Global Data-Security Rules](https://www.wsj.com/articles/china-to-launch-initiative-to-set-global-data-security-rules-11599502974?mod=djemalertNEWS) (WSJ)
-  * [Google binds no-code tools, API management and serverless computing into new development platform](https://siliconangle.com/2020/09/08/google-binds-no-code-tools-api-management-serverless-computing-new-development-platform/) (Silicon Angle)
+  * [Google binds no-code tools, API management and serverless computing into new development platform](https://siliconangle.com/2020/09/08/google-binds-no-code-tools-api-management-serverless-computing-new-development-platform/) (SiliconANGLE)
   * [Scene Bust Triggered Historic Drop in ‘Pirate’ Releases](https://torrentfreak.com/scene-bust-triggered-historic-drop-in-pirate-releases-200904/) (Torrent Freak)
   * [SoftBank’s Bet on Tech Giants Fueled Powerful Market Rally](https://www.wsj.com/articles/softbanks-bet-on-tech-giants-fueled-powerful-market-rally-11599232205?mod=djemalertNEWS) (WSJ)
   * [SoftBank, Robinhood and a Margins Singularity](https://themargins.substack.com/p/softbank-robinhood-and-a-margins) (Margins Newsletter)
@@ -1042,7 +1042,7 @@
   * [Qualcomm announces Snapdragon 732G, a follow-up to the Pixel 4a’s chipset](https://9to5google.com/2020/08/31/qualcomm-snapdragon-732g/) (9to5Google)
   * [Netflix Is Offering Free Access to Select Original Movies and Series, Even Without an Account](https://gadgets.ndtv.com/entertainment/news/netflix-free-movies-tv-shows-series-watch-android-computer-browsers-2287882) (Gadgets360)
   * [Amazon wins FAA approval for Prime Air drone delivery fleet](https://www.cnbc.com/2020/08/31/amazon-prime-now-drone-delivery-fleet-gets-faa-approval.html) (CNBC)
-  * [Drug Cartel Now Assassinates Its Enemies With Bomb-Toting Drones](https://www.thedrive.com/the-war-zone/36013/mexican-drug-cartel-now-assassinating-its-enemies-with-improvised-explosive-toting-drones) (The Drive)
+  * [Drug Cartel Now Assassinates Its Enemies With Bomb-Toting Drones](https://www.thedrive.com/the-war-zone/36013/mexican-drug-cartel-now-assassinating-its-enemies-with-improvised-explosive-toting-drones) (The Drive/The Warzone)
   * [Stolen Fortnite Accounts Sold as Part of $1 Billion Black Market](https://www.bloomberg.com/news/articles/2020-08-27/stolen-fortnite-accounts-sold-as-part-of-1-billion-black-market?sref=MzDxCtkS) (Bloomberg)
   * [Jack Ma’s Ant Fuels Tech IPO Frenzy Not Seen Since Dotcom Bubble](https://www.bloomberg.com/news/articles/2020-08-30/jack-ma-s-ant-fuels-tech-ipo-frenzy-not-seen-since-dotcom-bubble?sref=MzDxCtkS) (Bloomberg)
 
@@ -1091,7 +1091,7 @@
   * [Epic judge will protect Unreal Engine — but not Fortnite](https://www.theverge.com/2020/8/25/21400240/epic-apple-ruling-unreal-engine-fortnite-temporary-restraining-order?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [iRobot is giving its vacuum cleaners a new AI-powered brain](https://www.theverge.com/2020/8/25/21377585/irobot-ai-software-update-home-intelligence-genius-app?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [TSMC Details 3nm Process Technology: Full Node Scaling for 2H22 Volume Production](https://www.anandtech.com/show/16024/tsmc-details-3nm-process-technology-details-full-node-scaling-for-2h22) (AnandTech)
-  * [Going Public Circa 2020; Door #3: The SPAC](https://abovethecrowd.com/2020/08/23/going-public-circa-2020-door-3-the-spac/) (Above The Crowd)
+  * [Going Public Circa 2020; Door #3: The SPAC](https://abovethecrowd.com/2020/08/23/going-public-circa-2020-door-3-the-spac/) (Above The Crowd/Bill Gurley)
 
 
 
@@ -1129,7 +1129,7 @@
   * [This Cobalt-Free Battery Is Good for the Planet—and It Actually Works](https://www.wired.com/story/this-cobalt-free-battery-is-good-for-the-planet-and-it-actually-works/) (Wired)
   * [DoorDash launches grocery delivery to compete with Amazon and Instacart](https://www.theverge.com/2020/8/20/21376552/doordash-grocery-delivery-amazon-instacart-compete-launch-california-midwest) (The Verge)
   * [Data-analysis giant Palantir moves headquarters to Denver](https://www.bizjournals.com/denver/news/2020/08/19/palantir-peter-thiel-alex-karp-headquarters-denver.html?page=all) (Denver Business Journal)
-  * [Alibaba posts 124 per cent gain in quarterly profit, sees China retail back to pre-pandemic levels](https://www.scmp.com/tech/e-commerce/article/3098175/alibaba-posts-124-cent-gain-quarterly-profit-amid-chinas-gradual) (SCMP)
+  * [Alibaba posts 124 per cent gain in quarterly profit, sees China retail back to pre-pandemic levels](https://www.scmp.com/tech/e-commerce/article/3098175/alibaba-posts-124-cent-gain-quarterly-profit-amid-chinas-gradual) (South China Morning Post)
   * [Lyft will suspend its ride-hailing service in California](https://www.theverge.com/2020/8/20/21377493/lyft-california-suspend-ride-hailing-service-drivers-ab5?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 
 
@@ -1212,7 +1212,7 @@
   * [MicroStrategy becomes first listed company to buy bitcoin as part of its capital allocation strategy](https://www.theblockcrypto.com/linked/74534/microstrategy-becomes-first-listed-company-to-buy-bitcoin) (The Block)
   * [Parallels Desktop 16 adds Big Sur support, 3D Metal support, and more](https://arstechnica.com/gadgets/2020/08/parallels-desktop-16-adds-big-sur-support-3d-metal-support-and-more/) (Ars Technica)
   * [Nreal’s augmented reality glasses are shipping this month in Korea](https://www.theverge.com/2020/8/10/21362407/nreal-light-ar-glasses-lg-uplus-samsung-galaxy-note-retail-launch-availability-price?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Airbnb Plans to File Confidentially for IPO in August (WSJ)](https://www.cnbc.com/2020/08/10/spacex-starlink-satellte-production-now-120-per-month.html?__source=twitter%7Cmain) (CNBC)
+  * [Airbnb Plans to File Confidentially for IPO in August (WSJ)](https://www.cnbc.com/2020/08/10/spacex-starlink-satellte-production-now-120-per-month.html?__source=twitter%7Cmain) (WSJ)
   * [Tesla is involved in the development of a smartwatch, but why?](https://electrek.co/2020/08/10/tesla-smartwatch-why/) (Electrek)
   * [Onyx Launches a 6-Inch Color E-Reader](https://www.pcmag.com/news/onyx-launches-a-6-inch-color-e-reader-for-299) (PCMag)
 
@@ -1232,7 +1232,7 @@
 **Friday, August 07 2020 - Fri. 08/07 – The Executive Order To Ban TikTok and WeChat**
 
   * [Trump will prohibit transactions with ByteDance beginning September 20th in apparent TikTok ban](https://www.theverge.com/2020/8/6/21358093/trump-tik-tok-ban-bytedance-transactions-executive-order?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Mark Zuckerberg Says A Ban On TikTok Would Set “A Really Bad Long-Term Precedent”](https://www.buzzfeednews.com/article/ryanmac/zuckerberg-facebook-all-hands-tiktok-ban?scrolla=5eb6d68b7fedc32c19ef33b4) (BuzzFeed.news)
+  * [Mark Zuckerberg Says A Ban On TikTok Would Set “A Really Bad Long-Term Precedent”](https://www.buzzfeednews.com/article/ryanmac/zuckerberg-facebook-all-hands-tiktok-ban?scrolla=5eb6d68b7fedc32c19ef33b4) (BuzzFeed News)
   * [Apple confirms cloud gaming services like xCloud and Stadia violate App Store guidelines](https://www.theverge.com/2020/8/6/21357771/apple-cloud-gaming-microsoft-xcloud-google-stadia-ios-app-store-guidelines-violations?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [I'm Open Sourcing the Have I Been Pwned Code Base](https://www.troyhunt.com/im-open-sourcing-the-have-i-been-pwned-code-base/) (TroyHunt.com)
 
@@ -1246,7 +1246,7 @@
   * [TikTok announces first data center in Europe](https://techcrunch.com/2020/08/06/tiktok-announces-first-data-center-in-europe/) (TechCrunch)
   * [Animal Crossing outsells Breath of the Wild in mere months](https://www.polygon.com/2020/8/6/21356899/animal-crossing-new-horizons-acnh-nintendo-switch-financial-earnings-sales-breath-of-the-wild?utm_campaign=polygon&utm_content=chorus&utm_medium=social&utm_source=twitter) (Polygon)
   * [SAMSUNG GALAXY BUDS LIVE REVIEW: COOL BEANS](https://www.theverge.com/21356260/samsung-galaxy-buds-live-review-wireless-earbuds-beans-design-specs-price) (The Verge)
-  * [OWC undercuts Apple's $699 Mac Pro wheels with $199 conversion kit](https://appleinsider.com/articles/20/08/06/owc-undercuts-apples-699-mac-pro-wheels-with-199-conversion-kit) (Apple Insider)
+  * [OWC undercuts Apple's $699 Mac Pro wheels with $199 conversion kit](https://appleinsider.com/articles/20/08/06/owc-undercuts-apples-699-mac-pro-wheels-with-199-conversion-kit) (AppleInsider)
   * [Wireless Charging Is a Disaster Waiting to Happen](https://onezero.medium.com/wireless-charging-is-a-disaster-waiting-to-happen-48afdde70ed9) (OneZero)
 
 
@@ -1338,7 +1338,7 @@
   * [Google to Keep Employees Home Until Summer 2021 Amid Coronavirus Pandemic](https://www.wsj.com/articles/google-to-keep-employees-home-until-summer-2021-amid-coronavirus-pandemic-11595854201?mod=djemalertNEWS) (WSJ)
   * [ACCC takes second swing at Google for allegedly misleading customers](https://www.itnews.com.au/news/accc-takes-second-swing-at-google-for-allegedly-misleading-customers-550880) (ITNews)
   * [Samsung Galaxy Unpacked trailer teases five new devices to be unveiled on August 5th](https://www.theverge.com/2020/7/27/21339989/samsung-galaxy-unpacked-trailer-five-devices-note-20-fold-2-watch-buds) (The Verge)
-  * [Garmin outage caused by confirmed WastedLocker ransomware attack](https://www.bleepingcomputer.com/news/security/garmin-outage-caused-by-confirmed-wastedlocker-ransomware-attack/) (Bleeping Computer)
+  * [Garmin outage caused by confirmed WastedLocker ransomware attack](https://www.bleepingcomputer.com/news/security/garmin-outage-caused-by-confirmed-wastedlocker-ransomware-attack/) (BleepingComputer)
   * [VCs and startups consider HaaS model for consumer devices](https://techcrunch.com/2020/07/27/vcs-and-startups-consider-haas-model-for-consumer-devices/) (TechCrunch)
   * [Mobility device for the blind works like a handheld robotic guide dog](https://newatlas.com/robotics/theia-blind-handheld-robotic-guide-dog/) (New Atlas)
 
@@ -1361,7 +1361,7 @@
   * [HBO Max has more than 4 million subscribers, AT&T says](https://www.theverge.com/2020/7/23/21334541/hbo-max-subscribers-att-earnings-amazon-roku-warnermedia?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Twitter admits hackers accessed DMs of dozens of high-profile accounts](https://techcrunch.com/2020/07/22/twitter-admits-hackers-accessed-dms-of-dozens-of-high-profile-accounts/) (TechCrunch)
   * [Nvidia Eyes Biggest-Ever Chip Deal in Pursuit of SoftBank’s Arm](https://www.bloomberg.com/news/articles/2020-07-22/softbank-s-chip-company-arm-is-said-to-attract-nvidia-interest?sref=MzDxCtkS) (Bloomberg)
-  * [Hundreds Of Thousands Of Instacart Customers’ Personal Data Is Being Sold Online](https://www.buzzfeednews.com/article/janelytvynenko/instacart-customers-info-sold-online?scrolla=5eb6d68b7fedc32c19ef33b4) (BuzzFeed.News)
+  * [Hundreds Of Thousands Of Instacart Customers’ Personal Data Is Being Sold Online](https://www.buzzfeednews.com/article/janelytvynenko/instacart-customers-info-sold-online?scrolla=5eb6d68b7fedc32c19ef33b4) (BuzzFeed News)
   * [Tesla reports fourth straight quarter of profits](https://www.cnbc.com/2020/07/22/tesla-tsla-earnings-q2-2020.html) (CNBC)
 
 
@@ -1400,8 +1400,8 @@
   * [Microsoft plans for single-screen Windows 10X rollout in spring 2021; dual-screen in spring 2022](https://www.zdnet.com/article/microsoft-plans-for-single-screen-windows-10x-rollout-in-spring-2021-dual-screen-in-spring-2022/) (ZDNet)
   * [Quick thoughts on GPT3](https://delian.substack.com/p/quick-thoughts-on-gpt3) (Operators & Delian's Ramblings)
   * [Giving GPT-3 a Turing Test](http://lacker.io/ai/2020/07/06/giving-gpt-3-a-turing-test.html) (Kevin Lacker's Blog)
-  * [Video Example 1](https://twitter.com/sharifshameem/status/1283322990625607681) (Twitter)
-  * [Video Example 2](https://twitter.com/sharifshameem/status/1284095222939451393) (Twitter)
+  * [Video Example 1](https://twitter.com/sharifshameem/status/1283322990625607681) (Twitter/X)
+  * [Video Example 2](https://twitter.com/sharifshameem/status/1284095222939451393) (Twitter/X)
 
 
 
@@ -1529,7 +1529,7 @@
 **Thursday, July 02 2020 - Thu. 07/02 – ALL of Silicon Valley (kinda) Has A Date With Washington**
 
   * [Zuckerberg Tells Facebook Staff He Expects Advertisers to Return ‘Soon Enough’](https://www.theinformation.com/articles/zuckerberg-tells-facebook-staff-he-expects-advertisers-to-return-soon-enough) (The Information)
-  * [Apple CEO Tim Cook agrees to testify in House antitrust investigation](https://appleinsider.com/articles/20/07/01/apple-ceo-tim-cook-agrees-to-testify-in-house-antitrust-investigation) (Apple Insider)
+  * [Apple CEO Tim Cook agrees to testify in House antitrust investigation](https://appleinsider.com/articles/20/07/01/apple-ceo-tim-cook-agrees-to-testify-in-house-antitrust-investigation) (AppleInsider)
   * [Facebook is shutting down Lasso, its TikTok clone](https://techcrunch.com/2020/07/01/lasso-facebook-tiktok-shut-down/) (TechCrunch)
   * [How Police Secretly Took Over a Global Phone Network for Organized Crime](https://www.vice.com/en_us/article/3aza95/how-police-took-over-encrochat-hacked) (Motherboard)
 
@@ -1645,7 +1645,7 @@
 
   * [Apple Rejects Facebook’s Gaming App, for at Least the Fifth Time](https://www.nytimes.com/2020/06/18/technology/apple-ios-facebook-gaming-app.html) (NYTimes)
   * [Twitter starts rolling out audio tweets on iOS](https://www.theverge.com/2020/6/17/21294481/twitter-audio-tweets-now-available-iphone-ios?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [UK virus-tracing app switches to Apple-Google model](https://www.bbc.com/news/technology-53095336) (BBC News)
+  * [UK virus-tracing app switches to Apple-Google model](https://www.bbc.com/news/technology-53095336) (BBC)
   * [Zoom to Offer All Users Full Encryption, Bending to Pressure](https://www.bloomberg.com/news/articles/2020-06-17/zoom-to-offer-free-users-full-encryption-bending-to-pressure?sref=MzDxCtkS) (Bloomberg)
   * [Exclusive: DoorDash valued at $16 billion after new funding round](https://www.axios.com/doordash-funding-16-billion-valuation-coronavirus-96842ef2-8be3-4d9b-8d87-b2d2b85d65b9.html) (Axios)
   * [India's Reliance Jio Platforms to sell $1.5 billion stake to Saudi Arabia's Public Investment Fund](https://techcrunch.com/2020/06/18/indias-reliance-jio-platforms-sells-1-5-billion-stake-to-the-public-investment-fund/) (TechCrunch)
@@ -1672,7 +1672,7 @@
 
   * [EU opens Apple antitrust investigations into App Store and Apple Pay practices](https://www.theverge.com/2020/6/16/21292651/apple-eu-antitrust-investigation-app-store-apple-pay?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Apple says its App Store facilitated $519B in commerce in 2019](https://techcrunch.com/2020/06/15/as-antitrust-investigation-looms-apple-says-its-app-store-facilitated-519b-in-commerce-in-2019/) (TechCrunch)
-  * [Instagram ‘will overtake Twitter as a news source’](https://www.bbc.com/news/technology-53050959) (BBC News)
+  * [Instagram ‘will overtake Twitter as a news source’](https://www.bbc.com/news/technology-53050959) (BBC)
   * [Basecamp’s founders are trying to start an email rebellion](https://www.protocol.com/hey-email) (Protocol)
   * [Hey YouTube WalkThrough](https://www.youtube.com/watch?v=UCeYTysLyGI) (YouTube)
   * [Dropbox officially launches its own password manager and a secure vault for your files](https://www.theverge.com/2020/6/16/21290101/dropbox-passwords-manager-vault-computer-backup-hellosign-app-center?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
@@ -1718,7 +1718,7 @@
 **Wednesday, June 10 2020 - Wed. 06/10 – Robocallers Face The Music**
 
   * [Plundering of crypto keys from ultrasecure SGX sends Intel scrambling again](https://arstechnica.com/information-technology/2020/06/new-exploits-plunder-crypto-keys-and-more-from-intels-ultrasecure-sgx/) (Ars Technica)
-  * [TSMC on schedule for 3nm Apple 'A16' iPhone and iPad chip in 2022](https://appleinsider.com/articles/20/06/09/tsmc-on-schedule-for-3nm-apple-a16-iphone-and-ipad-chip-in-2022) (Apple Insider)
+  * [TSMC on schedule for 3nm Apple 'A16' iPhone and iPad chip in 2022](https://appleinsider.com/articles/20/06/09/tsmc-on-schedule-for-3nm-apple-a16-iphone-and-ipad-chip-in-2022) (AppleInsider)
   * [On Apple Announcing the ARM Mac Transition at WWDC This Month](https://daringfireball.net/2020/06/on_apple_announcing_the_mac_arm_transition_at_wwdc) (Daring Fireball)
   * [Robocallers face $225M fine from FCC and lawsuits from multiple states](https://techcrunch.com/2020/06/09/robocallers-face-225m-fine-from-fcc-and-lawsuits-from-multiple-states/) (TechCrunch)
   * [Reddit names Y Combinator CEO Michael Seibel as Alexis Ohanian’s replacement](https://www.theverge.com/2020/6/10/21285835/reddit-board-replacement-alexis-ohanian-michael-seibel-y-combinator) (The Verge)
@@ -1755,13 +1755,13 @@
   * [Amazon licenses Slack for all employees, while Slack adopts AWS video-calling tech](https://www.cnbc.com/2020/06/04/amazon-licenses-slack-for-workers-as-slack-adopts-aws-video-call-tech.html) (CNBC)
   * [Google says Iranian, Chinese hackers targeted Trump, Biden campaigns](https://techcrunch.com/2020/06/04/google-china-iran-trump-biden/) (TechCrunch)
   * [Twitter has a record-breaking week as users looked for news of protests and COVID-19](https://techcrunch.com/2020/06/04/twitter-has-a-record-breaking-week-as-users-looked-for-news-of-protests-and-covid-19/) (TechCrunch)
-  * [Study: Autonomous vehicles won’t make roads completely safe](https://apnews.com/33be3ab29cc4ea2f46f027378f423010) (Associated Press)
+  * [Study: Autonomous vehicles won’t make roads completely safe](https://apnews.com/33be3ab29cc4ea2f46f027378f423010) (AP)
 
 
 
 **Thursday, June 04 2020 - Thu. 06/04 – A Class-Action Lawsuit Around Incognito Mode**
 
-  * [Speaking up on racism](https://www.apple.com/speaking-up-on-racism/) (Tim Cook)
+  * [Speaking up on racism](https://www.apple.com/speaking-up-on-racism/) (Tim Cook/Apple.com)
   * [Early Facebook Employees Disavow Zuckerberg’s Stance on Trump Posts](https://www.nytimes.com/2020/06/03/technology/facebook-trump-employees-letter.html) (NYTimes)
   * [Snap will stop promoting Trump’s account after concluding his tweets incited violence](https://www.theverge.com/2020/6/3/21279280/snapchat-snap-remove-trump-account-discover-promotion-incite-violence-twitter) (The Verge)
   * [Exclusive: Amazon in talks to buy $2 billion stake in Indian telco Bharti Airtel - sources](https://www.reuters.com/article/us-amazon-india-bharti-exclusive/exclusive-amazon-in-talks-to-buy-2-billion-stake-in-indian-telco-bharti-airtel-sources-idUSKBN23B1F8) (Reuters)
@@ -1822,7 +1822,7 @@
   * [‘Rammed it through’: Trump's Twitter order riles staffers and tech reformers](https://www.protocol.com/trump-twitter-executive-order-230) (Protocol)
   * [Trump’s Order on Social Media Could Harm One Person in Particular: Donald Trump](https://www.nytimes.com/2020/05/28/us/politics/trump-jack-dorsey.html) (NYTimes)
   * [The Two Things To Understand About Trump's Executive Order On Social Media: (1) It's A Distraction (2) It's Legally Meaningless](https://www.techdirt.com/articles/20200528/01321044592/two-things-to-understand-about-trumps-executive-order-social-media-1-distraction-2-legally-meaningless.shtml) (TechDirt)
-  * [Trump Executive Order Misreads Key Law Promoting Free Expression Online and Violates the First Amendment](https://www.eff.org/deeplinks/2020/05/trump-executive-order-misreads-key-law-promoting-free-expression-online-and) (The EFF)
+  * [Trump Executive Order Misreads Key Law Promoting Free Expression Online and Violates the First Amendment](https://www.eff.org/deeplinks/2020/05/trump-executive-order-misreads-key-law-promoting-free-expression-online-and) (EFF)
   * [Scheduled tweets and tweet drafts are now available on Twitter's website](https://www.neowin.net/news/scheduled-tweets-and-tweet-drafts-are-now-available-on-twitters-website) (Neowin)
   * [Magic Leap CEO Rony Abovitz is stepping down](https://venturebeat.com/2020/05/28/magic-leap-ceo-rony-abovitz-is-stepping-down/) (VentureBeat)
   * [The Rise of New Short-Form Video App Zynn Could Spell Trouble for TikTok](https://www.socialmediatoday.com/news/the-rise-of-new-short-form-video-app-zynn-could-spell-trouble-for-tiktok/578733/) (Social Media Today)
@@ -1847,7 +1847,7 @@
   * [Amazon in Advanced Talks to Buy Self-Driving-Car Tech Company Zoox](https://www.wsj.com/articles/amazon-in-advanced-talks-to-buy-self-driving-car-tech-company-zoox-11590538611?mod=djemalertNEWS) (WSJ)
   * [Google to begin reopening offices July 6, will let workers expense $1,000 for equipment while telecommuting](https://www.cnet.com/news/google-to-begin-reopening-offices-july-6-will-let-employees-expense-1000-for-equipment-while-telecommuting/) (CNET)
   * [Advertisers Seek to Revise Deal Terms With Streamer Quibi](https://www.wsj.com/articles/advertisers-seek-to-revise-deal-terms-with-streamer-quibi-11590519825?mod=djemalertNEWS) (WSJ)
-  * [HBO Max debuts without the two most popular streaming platforms, Roku or Amazon](https://www.usatoday.com/story/tech/2020/05/27/no-roku-amazon-fire-tv-hbo-maxs-debut-apple-and-google-in/5262019002/) (USAToday)
+  * [HBO Max debuts without the two most popular streaming platforms, Roku or Amazon](https://www.usatoday.com/story/tech/2020/05/27/no-roku-amazon-fire-tv-hbo-maxs-debut-apple-and-google-in/5262019002/) (USA Today)
   * [ByteDance Hit $3 Billion in Net Profit Last Year](https://www.bloomberg.com/news/articles/2020-05-27/bytedance-is-said-to-hit-3-billion-in-profit-as-revenue-doubles?sref=MzDxCtkS) (Bloomberg)
   * [Whistleblowers say Facebook has not warned investors about illegal activity, in new SEC complaint](https://www.washingtonpost.com/technology/2020/05/27/facebook-sec-whistleblower/) (Washington Post)
   * [Twitter labels Trump’s tweets with a fact check for the first time](https://www.washingtonpost.com/technology/2020/05/26/trump-twitter-label-fact-check/) (Washington Post)
@@ -1897,7 +1897,7 @@
   * [Ecommerce penetration graph](https://twitter.com/DennisHong17/status/1261492532690763777) (Dennis Hong)
   * [Is the e-commerce shift going to last?](https://techcrunch.com/2020/05/17/is-the-e-commerce-shift-going-to-last/) (TechCrunch)
   * [A City Locks Down to Fight Coronavirus, but Robots Come and Go](https://www.nytimes.com/2020/05/20/technology/delivery-robots-coronavirus-milton-keynes.html) (NYTimes)
-  * ['iPhone 12' predicted to ship without EarPods, will boost AirPods sales](https://appleinsider.com/articles/20/05/20/iphone-12-predicted-to-ship-without-earpods-will-boost-airpods-sales) (Apple Insider)
+  * ['iPhone 12' predicted to ship without EarPods, will boost AirPods sales](https://appleinsider.com/articles/20/05/20/iphone-12-predicted-to-ship-without-earpods-will-boost-airpods-sales) (AppleInsider)
   * [Spotify signs 'The Joe Rogan Experience" to an exclusive multi-year deal](https://techcrunch.com/2020/05/19/spotify-signs-the-joe-rogan-experience-to-an-exclusive-multi-year-deal/) (TechCrunch)
   * [Bill Simmons Just Wants to Win](https://www.vulture.com/article/bill-simmons-spotify-podcasts-ringer-interview.html) (Vulture)
   * [With its Joe Rogan exclusive, Spotify’s new podcast strategy is to kill podcasts](https://www.digitaltrends.com/news/spotify-joe-rogan-exclusive-will-kill-podcasts/?utm_source=podnews.net&utm_medium=email&utm_campaign=podnews.net:2020-05-20) (Digital Trends)
@@ -1915,11 +1915,11 @@
   * [Microsoft and Sony to create smart camera solutions for AI-enabled image sensor](https://www.zdnet.com/article/microsoft-and-sony-partnership-to-create-smart-camera-solutions-with-ai-enable-image-sensor/) (ZDNet)
   * [Microsoft’s OpenAI supercomputer has 285,000 CPU cores, 10,000 GPUs](https://www.engadget.com/microsoft-openai-supercomputer-azure-150001119.html) (Engadget)
   * [Apple’s AR Glasses!](https://www.youtube.com/watch?v=SfjSy6T4iE4&feature=youtu.be) (Front Page Tech on YouTube)
-  * [Apple Buys Older Shows for TV+, Stepping Up Netflix Challenge](https://www.bloomberg.com/news/articles/2020-05-19/apple-buys-older-shows-for-tv-stepping-up-netflix-challenge) (Bloomberg News)
+  * [Apple Buys Older Shows for TV+, Stepping Up Netflix Challenge](https://www.bloomberg.com/news/articles/2020-05-19/apple-buys-older-shows-for-tv-stepping-up-netflix-challenge) (Bloomberg)
   * [Attorney General William P. Barr and FBI Director Christopher Wray Announce Significant Developments in the Investigation of the Naval Air Station Pensacola Shooting](https://www.justice.gov/opa/pr/attorney-general-william-p-barr-and-fbi-director-christopher-wray-announce-significant) (DOJ)
   * [Walmart is shutting down Jet.com 4 years after buying the company for $3.3 billion](https://www.businessinsider.com/walmart-shuts-down-jet-4-years-after-buying-the-company-2020-5) (Business Insider)
   * [Trying to Support a Local Pizza Joint? Just Make Sure It Isn’t Actually Chuck E. Cheese](https://www.foodandwine.com/news/local-restaurant-on-delivery-app-actually-chuck-e-cheese-pasquallys) (Food & Wine)
-  * [Introducing the World’s Largest Medical Repair Database, Free for Everyone](https://www.ifixit.com/News/41440/introducing-the-worlds-largest-medical-repair-database-free-for-everyone) (iFixIt)
+  * [Introducing the World’s Largest Medical Repair Database, Free for Everyone](https://www.ifixit.com/News/41440/introducing-the-worlds-largest-medical-repair-database-free-for-everyone) (iFixit)
 
 
 
@@ -1942,7 +1942,7 @@
   * [Scoop: Facebook to buy Giphy for $400 million](https://www.axios.com/scoop-facebook-to-buy-giphy-for-400-million-4a75a359-833b-484d-b15b-87e94d3de017.html) (Axios)
   * [Apple Acquires Startup NextVR that Broadcasts VR Content](https://www.bloomberg.com/news/articles/2020-05-14/apple-acquires-startup-nextvr-to-gain-virtual-reality-content?sref=MzDxCtkS) (Bloomberg)
   * [Apple’s computerized glasses won’t be ready until 2022 ‘at the earliest,’ top analyst says](https://www.cnbc.com/2020/05/14/kuo-apple-is-working-two-new-affordable-ipads.html) (Bloomberg)
-  * [Latest leak has "sleek" Apple Glasses coming out in 2021 instead of 2022](https://appleinsider.com/articles/20/05/15/sleek-apple-glasses-predicted-to-arrive-in-2021-in-conflicting-leak) (Apple Insider)
+  * [Latest leak has "sleek" Apple Glasses coming out in 2021 instead of 2022](https://appleinsider.com/articles/20/05/15/sleek-apple-glasses-predicted-to-arrive-in-2021-in-conflicting-leak) (AppleInsider)
   * [Uber’s CEO, a Seasoned Dealmaker, Pursues His Biggest One Yet](https://www.bloomberg.com/news/articles/2020-05-14/uber-s-ceo-a-seasoned-dealmaker-pursues-his-biggest-one-yet?sref=MzDxCtkS) (Bloomberg)
   * [Chrome will start blocking resource-heavy ads in August](https://venturebeat.com/2020/05/14/chrome-will-start-blocking-resource-heavy-ads-in-august/) (VentureBeat)
   * [Tech Workers Consider Escaping Silicon Valley’s Sky-High Rents](https://www.bloomberg.com/news/articles/2020-05-14/tech-workers-consider-escaping-silicon-valley-s-sky-high-rents?sref=MzDxCtkS) (Bloomberg Businessweek)
@@ -1956,7 +1956,7 @@
   * [Sony Says It Created World’s First Image Sensor With Built-in AI](https://www.bloomberg.com/news/articles/2020-05-14/sony-builds-ai-into-latest-image-sensor?sref=MzDxCtkS) (Bloomberg)
   * [Reddit to launch Ethereum-based tokens for cryptocurrency and Fortnite subreddits](https://www.theblockcrypto.com/linked/65178/reddit-launches-ethereum-based-tokens-for-cryptocurrency-and-fortnite-subreddits) (The Block)
   * [Chrome will soon group tabs together to save pack rats from themselves](https://www.engadget.com/google-chrome-tab-groups-feature-164057759.html) (Engadget)
-  * [The mastermind behind the Pixel's camera has left Google](https://www.androidcentral.com/mastermind-pixels-excellent-camera-has-left-google) (AndroidCentral)
+  * [The mastermind behind the Pixel's camera has left Google](https://www.androidcentral.com/mastermind-pixels-excellent-camera-has-left-google) (Android Central)
   * [Adding three more companies to the $100M ARR club](https://techcrunch.com/2020/05/13/adding-three-more-companies-to-the-100m-arr-club/) (TechCrunch)
 
 
@@ -1968,7 +1968,7 @@
   * [Facebook will pay $52 million in settlement with moderators who developed PTSD on the job](https://www.theverge.com/2020/5/12/21255870/facebook-content-moderator-settlement-scola-ptsd-mental-health) (The Verge)
   * [Apple plans to add audio versions of publisher articles to Apple News+](https://digiday.com/media/apple-plans-to-add-audio-versions-of-publisher-articles-to-apple-news/) (Digiday)
   * [US e-commerce sales jump 49% in April, led by online grocery](https://techcrunch.com/2020/05/12/us-e-commerce-sales-jump-49-in-april-led-by-online-grocery/) (TechCrunch)
-  * [Twitter Will Allow Employees To Work At Home Forever](https://www.buzzfeednews.com/article/alexkantrowitz/twitter-will-allow-employees-to-work-at-home-forever) (Buzzfeed News)
+  * [Twitter Will Allow Employees To Work At Home Forever](https://www.buzzfeednews.com/article/alexkantrowitz/twitter-will-allow-employees-to-work-at-home-forever) (BuzzFeed News)
   * [Apple Plans to Return More Staff to Offices in Break From Rivals](https://www.bloomberg.com/news/articles/2020-05-12/apple-plans-to-return-more-staff-to-offices-in-break-from-rivals) (Bloomberg)
 
 
@@ -1988,8 +1988,8 @@
   * [Thunderbolt Flaws Expose Millions of PCs to Hands-On Hacking](https://www.wired.com/story/thunderspy-thunderbolt-evil-maid-hacking/) (Wired)
   * [Qualcomm's latest mobile gaming chip packs faster graphics and global 5G](https://www.engadget.com/qualcomm-snapdragon-768g-063013196.html) (Engadget)
   * [Eric Schmidt, who led Google's transformation into a tech giant, has left the company](https://www.cnet.com/news/eric-schmidt-who-led-googles-transformation-into-a-tech-giant-has-left-the-company/) (CNET)
-  * [Microsoft and Intel project converts malware into images before analyzing it](https://www.zdnet.com/article/microsoft-and-intel-project-converts-malware-into-images-before-analyzing-it/) (ZDNET)
-  * [Microsoft adds protection against Reply-All email storms in Office 365](https://www.zdnet.com/article/microsoft-adds-protection-against-reply-all-email-storms-in-office-365/) (ZDNET)
+  * [Microsoft and Intel project converts malware into images before analyzing it](https://www.zdnet.com/article/microsoft-and-intel-project-converts-malware-into-images-before-analyzing-it/) (ZDNet)
+  * [Microsoft adds protection against Reply-All email storms in Office 365](https://www.zdnet.com/article/microsoft-adds-protection-against-reply-all-email-storms-in-office-365/) (ZDNet)
   * [Apple plans gradual reopening of US retail stores beginning next week](https://9to5mac.com/2020/05/08/apple-retail-stores-usa-reopening-coronavirus/) (9to5Mac)
   * [Apple to reopen stores in US starting next week](https://www.cnbc.com/2020/05/08/apple-to-reopen-stores-in-us-starting-next-week.html) (CNBC)
   * [Online Car Seller Vroom Files Confidentially for IPO](https://www.wsj.com/articles/online-car-seller-vroom-files-confidentially-for-ipo-11589152790) (WSJ)
@@ -2002,7 +2002,7 @@
   * [UK may ditch NHS contact-tracing app for Apple and Google model](https://www.theguardian.com/technology/2020/may/07/uk-may-ditch-nhs-contact-tracing-app-for-apple-and-google-model) (The Guardian)
   * [Google unifies all of its messaging and communication apps into a single team](https://www.theverge.com/2020/5/7/21250790/google-android-messaging-duo-phone-g-suite-javier-soltero-hangouts-chat) (The Verge)
   * [Vista Equity Partners to invest $1.5B in India's Reliance Jio Partners](https://techcrunch.com/2020/05/07/reliance-jio-platforms-vista-equity-partners/) (TechCrunch)
-  * [Developers say Google's Go is 'most sought after' programming language of 2020](https://www.zdnet.com/article/developers-say-googles-go-is-most-sought-after-programming-language-of-2020/) (ZDNET)
+  * [Developers say Google's Go is 'most sought after' programming language of 2020](https://www.zdnet.com/article/developers-say-googles-go-is-most-sought-after-programming-language-of-2020/) (ZDNet)
   * [This Apple Watch copycat is surprisingly good for just $18](https://www.cnet.com/news/this-apple-watch-copycat-is-surprisingly-good-for-just-18-45/) (CNET)
 
 
@@ -2011,7 +2011,7 @@
 
   * [Zoom buys Keybase — its first acquisition — as part of 90-day plan to fix security flaws](https://www.cnbc.com/2020/05/07/zoom-buys-keybase-in-first-deal-as-part-of-plan-to-fix-security.html) (CNBC)
   * [Google releases unscheduled Android 11 DP4 as first beta pushed back to next month](https://9to5google.com/2020/05/06/android-11-dp4/) (9to5Google)
-  * [Google Authenticator app update finally lets you transfer two-factor codes between devices](https://www.androidcentral.com/google-authenticator-app-update-finally-lets-you-transfer-two-factor-codes-between-devices) (AndroidCentral)
+  * [Google Authenticator app update finally lets you transfer two-factor codes between devices](https://www.androidcentral.com/google-authenticator-app-update-finally-lets-you-transfer-two-factor-codes-between-devices) (Android Central)
   * [Lyft shares jump 15% as company reports more riders than last year despite coronavirus](https://www.cnbc.com/2020/05/06/lyft-earnings-q1-2020.html) (CNBC)
   * [How Lyft intends to navigate and survive Covid-19](https://techcrunch.com/2020/05/06/how-lyft-intends-to-navigate-and-survive-covid-19/?tpcc=ECTW2020) (TechCrunch)
   * [Sonos debuts new Arc soundbar, next-generation Sonos Sub, and Sonos Five speaker](https://techcrunch.com/2020/05/06/sonos-debuts-new-arc-soundbar-next-generation-sonos-sub-and-sonos-five-speaker/) (TechCrunch)
@@ -2072,7 +2072,7 @@
 
 **Thursday, April 30 2020 - Thu. 04/30 – Don’t Fight The Tape (Tech Earnings Edition)**
 
-  * [Intel's 10th Gen Comet Lake for Desktops: Skylake-S Hits 10 Cores and 5.3 GHz](https://www.anandtech.com/show/15758/intels-10th-gen-comet-lake-desktop) (AnAndTech)
+  * [Intel's 10th Gen Comet Lake for Desktops: Skylake-S Hits 10 Cores and 5.3 GHz](https://www.anandtech.com/show/15758/intels-10th-gen-comet-lake-desktop) (AnandTech)
   * [Andreessen Horowitz raises $515 million for second crypto fund](https://www.axios.com/andreessen-horowitz-raises-515-million-for-second-crypto-fund-7c989636-9d9a-42ad-9853-abd02a2103f7.html) (Axios)
   * [Zoom admits it doesn’t have 300 million users, corrects misleading claims](https://www.theverge.com/2020/4/30/21242421/zoom-300-million-users-incorrect-meeting-participants-statement) (The Verge)
   * [Reddit adds chat rooms for subreddits](https://www.engadget.com/reddit-chat-rooms-for-subreddits-160023293.html) (Engadget)
@@ -2087,7 +2087,7 @@
 
 **Wednesday, April 29 2020 - Wed. 04/29 – Here Come the Tech Earnings…**
 
-  * [Alphabet earnings hit by ‘significant slowdown’ in ad sales, but revenue boosts stock](https://www.marketwatch.com/story/alphabet-earnings-hit-by-significant-slowdown-in-ad-sales-but-revenue-boosts-stock-2020-04-28) (Marketwatch)
+  * [Alphabet earnings hit by ‘significant slowdown’ in ad sales, but revenue boosts stock](https://www.marketwatch.com/story/alphabet-earnings-hit-by-significant-slowdown-in-ad-sales-but-revenue-boosts-stock-2020-04-28) (MarketWatch)
   * [Google Meet video conferencing is now free for anybody](https://www.theverge.com/2020/4/29/21240509/google-meet-video-conferencing-free-gmail) (The Verge)
   * [Spotify Q1 beats on sales of $2B with monthly active users up 31% to 286M](https://techcrunch.com/2020/04/29/spotify-q1-beats-on-sales-of-2b-with-monthly-active-users-up-31-to-286m/) (TechCrunch)
   * [Uber Discusses Plan to Lay Off About 20% of Employees](https://www.theinformation.com/articles/uber-discusses-plan-to-lay-off-about-20-of-employees) (The Information)
@@ -2099,10 +2099,10 @@
 **Tuesday, April 28 2020 - Tue. 04/28 – Deepfakes As A Killer (Advertising) App**
 
   * [Shopify launches Shop, a new mobile app](https://techcrunch.com/2020/04/28/shopify-launches-shop-a-new-mobile-shopping-app/) (TechCrunch)
-  * [NHS rejects Apple-Google coronavirus app plan](https://www.bbc.com/news/technology-52441428) (BBC News)
+  * [NHS rejects Apple-Google coronavirus app plan](https://www.bbc.com/news/technology-52441428) (BBC)
   * [DJI’s new Mavic Air 2 has an upgraded camera and much longer flying time](https://www.theverge.com/2020/4/27/21239003/dji-mavic-air-2-drone-camera-price-specs-features-release-date) (The Verge)
   * [GOOGLE PIXEL BUDS REVIEW: SECOND TIME’S THE CHARM](https://www.theverge.com/2020/4/27/21237660/google-pixel-buds-2-2020-wireless-earbuds-headphones-review-price-specs-features) (The Verge)
-  * [Tesla says cars can automatically stop for traffic lights](https://apnews.com/efdda7c82df3929dbda7d606259ea4e5) (Associated Press)
+  * [Tesla says cars can automatically stop for traffic lights](https://apnews.com/efdda7c82df3929dbda7d606259ea4e5) (AP)
   * [Magic Leap's $2.6 billion bait and switch](https://techcrunch.com/2020/04/26/tragic-leap/) (TechCrunch)
   * [Magic Leap is a Tragic Heap](https://palmerluckey.com/magic-leap-is-a-tragic-heap/) (The Blog of Palmer Luckey)
   * [An ESPN Commercial Hints at Advertising’s Deepfake Future](https://www.nytimes.com/2020/04/22/business/media/espn-kenny-mayne-state-farm-commercial.html) (NYTimes)
@@ -2168,7 +2168,7 @@
   * [With Shut-In Kids Flocking to Streaming, Disney Channel Retools](https://www.bloomberg.com/news/articles/2020-04-17/with-shut-in-kids-flocking-to-streaming-disney-channel-retools) (Bloomberg)
   * [The Q1 2020 Global VC Report: Funding Slowly Impacted By Coronavirus](https://news.crunchbase.com/news/the-q1-2020-global-vc-report-funding-slowly-impacted-by-coronavirus/) (Crunchbase News)
   * [Private Equity Sees $20 Billion of Tech Deals Shelved by Virus](https://www.bloomberg.com/news/articles/2020-04-20/private-equity-sees-20-billion-of-tech-deals-shelved-by-virus) (Bloomberg)
-  * [MAGIC KEYBOARD FOR THE IPAD PRO REVIEW: THE BEST WAY TO TURN AN IPAD INTO A LAPTOP](https://www.theverge.com/2020/4/20/21227345/magic-keyboard-ipad-pro-tablet-laptop-review-price-specs-features) (The Verge)
+  * [MAGIC KEYBOARD FOR THE IPAD PRO REVIEW: THE BEST WAY TO TURN AN IPAD INTO A LAPTOP](https://www.theverge.com/2020/4/20/21227345/magic-keyboard-ipad-pro-tablet-laptop-review-price-specs-features) (Bloomberg)
 
 
 
@@ -2210,7 +2210,7 @@
 
 **Tuesday, April 14 2020 - Seems Like Old Times! An Actual Smartphone Launch Event!**
 
-  * [OnePlus Announces OnePlus 8 & OnePlus 8 Pro: Step-Up 2020 Flagships](https://www.anandtech.com/show/15717/oneplus-announces-oneplus-8-oneplus-8-pro-stepup-2020-flagships) (AnAndTech)
+  * [OnePlus Announces OnePlus 8 & OnePlus 8 Pro: Step-Up 2020 Flagships](https://www.anandtech.com/show/15717/oneplus-announces-oneplus-8-oneplus-8-pro-stepup-2020-flagships) (AnandTech)
   * [ONEPLUS 8 PRO REVIEW: BIG LEAGUE](https://www.theverge.com/2020/4/14/21219861/oneplus-8-pro-review-specs-features-price-camera-battery-photos-video) (The Verge)
   * [Q&A: Apple and Google discuss their coronavirus tracing efforts](https://techcrunch.com/2020/04/13/apple-google-coronavirus-tracing/) (TechCrunch)
   * [iPhone China Shipments Rebound as Manufacturing Resumes](https://www.bloomberg.com/news/articles/2020-04-14/iphone-china-shipments-bounce-as-manufacturing-resumes) (Bloomberg)
@@ -2226,7 +2226,7 @@
 
 **Monday, April 13 2020 - Mon. 04/13 – Back To The iPhone 5 Design Future?**
 
-  * [@moxie Tweet Thread](https://twitter.com/moxie/status/1248707315626201088) (Twitter)
+  * [@moxie Tweet Thread](https://twitter.com/moxie/status/1248707315626201088) (Twitter/X)
   * [How Apple and Google are tackling one of the toughest parts about tracking COVID-19 exposures](https://www.theverge.com/interface/2020/4/11/21216652/apple-google-contact-tracing-covid-19-coronavirus-api-public-health-app-challenges) (The Verge)
   * [NHS phone app holds key to lifting UK’s coronavirus lockdown](https://www.thetimes.co.uk/article/nhs-phone-app-holds-key-to-lifting-uks-coronavirus-lockdown-wfmt3pt0g) (The Times (UK)
   * [Apple Plans iPad-Like Design for Next iPhone, Smaller HomePod](https://www.bloomberg.com/news/articles/2020-04-13/apple-plans-ipad-like-design-for-next-iphone-smaller-homepod) (Bloomberg)
@@ -2253,7 +2253,7 @@
 **Thursday, April 09 2020 - Thu. 04/09 – Why The Pandemic Might Be Long-Term Good For The Internet**
 
   * [Disney+ Surpasses 50 Million Paid Subscribers After Launches in Europe & India](https://thestreamable.com/news/disney-plus-surpasses-50-million-paid-subscribers-after-european-launch) (The Streamable)
-  * [Zoom removes meeting IDs from client title bar to boost security](https://www.bleepingcomputer.com/news/software/zoom-removes-meeting-ids-from-client-title-bar-to-boost-security/) (Bleeping Computer)
+  * [Zoom removes meeting IDs from client title bar to boost security](https://www.bleepingcomputer.com/news/software/zoom-removes-meeting-ids-from-client-title-bar-to-boost-security/) (BleepingComputer)
   * [MICROSOFT THINKS CORONAVIRUS WILL FOREVER CHANGE THE WAY WE WORK AND LEARN](https://www.theverge.com/2020/4/9/21214314/microsoft-teams-usage-coronavirus-pandemic-work-habit-change) (The Verge)
   * [The Humble Phone Call Has Made a Comeback](https://www.nytimes.com/2020/04/09/technology/phone-calls-voice-virus.html) (NYTimes)
   * [Microsoft: Don't expect any Windows 10X devices this calendar year](https://www.zdnet.com/article/microsoft-dont-expect-any-windows-10x-devices-this-calendar-year/) (ZDNet)
@@ -2267,7 +2267,7 @@
 
 **Wednesday, April 08 2020 - Wed. 04/08 – The Desktop Web Is Back (for the time being…)**
 
-  * [@jack's tweet storm](https://twitter.com/jack/status/1247616214769086465) (Twitter)
+  * [@jack's tweet storm](https://twitter.com/jack/status/1247616214769086465) (Twitter/X)
   * [Airbnb Paying More Than 10% Interest on $1 Billion Financing Announced Monday](https://www.wsj.com/articles/airbnb-paying-more-than-10-interest-on-1-billion-financing-announced-monday-11586297484) (WSJ)
   * [Airbnb In Talks To Raise More Debt](https://www.bloomberg.com/news/articles/2020-04-07/airbnb-in-talks-to-raise-more-debt-amid-global-crisis) (Bloomberg)
   * [Update on Zoom’s 90-Day Plan to Bolster Key Privacy and Security Initiatives](https://blog.zoom.us/wordpress/2020/04/08/update-on-zoom-90-day-plan-to-bolster-key-privacy-and-security-initiatives/) (Zoom Blog)
@@ -2290,7 +2290,7 @@
   * [Foursquare Merges With Factual, Another Location-Data Provider](https://www.wsj.com/articles/foursquare-merges-with-factual-another-location-data-provider-11586193000) (WSJ)
   * [Masayoshi Son Talks WeWork, Vision Fund and Softbank Under Siege](https://www.forbes.com/sites/alexkonrad/2020/04/05/exclusive-interview-masayoshi-son-talks-wework-vision-fund-softbank/#4ff9409e7f41) (Forbes)
   * [Pixel April updates land, bringing eyes-open face unlock setting to the Pixel 4](https://www.androidpolice.com/2020/04/06/pixel-april-updates-land-bringing-eyes-open-face-unlock-setting-to-the-pixel-4/) (Android Police)
-  * [Microsoft Buys Corp.com So Bad Guys Can’t](https://krebsonsecurity.com/2020/04/microsoft-buys-corp-com-so-bad-guys-cant/) (KrebsonSecurity)
+  * [Microsoft Buys Corp.com So Bad Guys Can’t](https://krebsonsecurity.com/2020/04/microsoft-buys-corp-com-so-bad-guys-cant/) (Krebs on Security)
   * [This tiny startup thinks it can do email better than Google](https://www.protocol.com/edison-onmail-better-email-gmail) (Protocol)
 
 
@@ -2339,8 +2339,8 @@
   * [Samsung Display to end all LCD production by end 2020](https://www.reuters.com/article/us-samsung-display-lcd/samsung-display-to-end-all-lcd-production-by-end-2020-idUSKBN21I0BY) (Reuters)
   * [Marriott discloses new data breach impacting 5.2 million hotel guests](https://www.zdnet.com/article/marriott-discloses-new-data-breach-impacting-5-2-million-hotel-guests/) (ZDNet)
   * [Comcast waiving data caps hasn’t hurt its network—why not make it permanent?](https://arstechnica.com/tech-policy/2020/03/comcast-waiving-data-cap-hasnt-hurt-its-network-why-not-make-it-permanent/) (Ars Technica)
-  * [Zoom Lets Attackers Steal Windows Credentials via UNC Links](https://www.bleepingcomputer.com/news/security/zoom-lets-attackers-steal-windows-credentials-via-unc-links/) (Bleeping Computer)
-  * [@c1truz_ thread about Zoom](https://twitter.com/c1truz_/status/1244737672930824193) (Twitter)
+  * [Zoom Lets Attackers Steal Windows Credentials via UNC Links](https://www.bleepingcomputer.com/news/security/zoom-lets-attackers-steal-windows-credentials-via-unc-links/) (BleepingComputer)
+  * [@c1truz_ thread about Zoom](https://twitter.com/c1truz_/status/1244737672930824193) (Twitter/X)
   * [Amazon's Covid Hiring Boom Has Applicants Packed Into Job Fairs With No Special Precautions](https://www.bloomberg.com/news/articles/2020-04-01/amazon-s-hiring-spree-followed-no-special-coronavirus-precautions) (Bloomberg)
   * [Amazon Struggles to Find Its Coronavirus Footing. ‘It’s a Time of Great Stress.’](https://www.wsj.com/articles/amazon-struggles-to-find-its-coronavirus-footing-its-a-time-of-great-stress-11585664987?mod=hp_lead_pos5&utm_campaign=The%20Interface&utm_medium=email&utm_source=Revue%20newsletter) (WSJ)
   * [Amazon's past catches up with it](https://www.getrevue.co/profile/caseynewton/issues/amazon-s-past-catches-up-with-it-237179?utm_campaign=Issue&utm_content=view_in_browser&utm_medium=email&utm_source=The+Interface) (The Interface)
@@ -2458,14 +2458,14 @@
 
 **Thursday, March 19 2020 - This Is The Microsoft Teams Moment**
 
-  * [Square gains FDIC conditional approval for a banking license](https://siliconangle.com/2020/03/18/square-gains-conditional-approval-banking-license-fdic/) (Silicon Angle)
+  * [Square gains FDIC conditional approval for a banking license](https://siliconangle.com/2020/03/18/square-gains-conditional-approval-banking-license-fdic/) (SiliconANGLE)
   * [Microsoft Teams passes 44 million daily active users, thanks in part to coronavirus](https://venturebeat.com/2020/03/19/microsoft-teams-passes-44-million-daily-active-users-thanks-in-part-to-coronavirus/) (VentureBeat)
   * [What worries Mark Zuckerberg](https://www.getrevue.co/profile/caseynewton/issues/what-worries-mark-zuckerberg-234152) (The Interface)
   * [EU warns of broadband strain as millions work from home](https://www.ft.com/content/b4ab03db-de1f-4f98-bcc2-b09007427e1b) (FT)
-  * [Improved iPhone, AirPods availability suggests Chinese production nearing normality](https://appleinsider.com/articles/20/03/18/improved-iphone-airpods-availability-suggests-chinese-production-nearing-normal-capacity) (Apple Insider)
-  * [Music streaming may actually be falling because of coronavirus](https://qz.com/1820896/music-streaming-may-actually-be-falling-because-of-coronavirus/) (QZ)
+  * [Improved iPhone, AirPods availability suggests Chinese production nearing normality](https://appleinsider.com/articles/20/03/18/improved-iphone-airpods-availability-suggests-chinese-production-nearing-normal-capacity) (AppleInsider)
+  * [Music streaming may actually be falling because of coronavirus](https://qz.com/1820896/music-streaming-may-actually-be-falling-because-of-coronavirus/) (Quartz)
   * [Apple's iPad Pro becomes more like a Surface, and that's a problem for Microsoft](https://www.windowscentral.com/apple-ipad-pro-magic-keyboard-surface) (Windows Central)
-  * [Steven Sinofsky tweet thread about the iPad](https://twitter.com/stevesi/status/1240327411478061056) (Twitter)
+  * [Steven Sinofsky tweet thread about the iPad](https://twitter.com/stevesi/status/1240327411478061056) (Twitter/X)
 
 
 
@@ -2473,7 +2473,7 @@
 
   * [Apple announces new iPad Pro with trackpad support and a wild keyboard cover](https://www.theverge.com/2020/3/18/21184719/apple-announces-new-ipad-pro-price-release-date-availability) (The Verge)
   * [The MacBook Air gets an updated keyboard and souped-up specs, starting at $999](https://techcrunch.com/2020/03/18/the-macbook-air-gets-an-updated-keyboard-and-souped-up-specs-starting-at-999/) (TechCrunch)
-  * [Apple's $799 Mac mini debuts with double the storage](https://appleinsider.com/articles/20/03/18/new-mac-mini-with-doubled-storage-capacity-debuts-for-799) (Apple Insider)
+  * [Apple's $799 Mac mini debuts with double the storage](https://appleinsider.com/articles/20/03/18/new-mac-mini-with-doubled-storage-capacity-debuts-for-799) (AppleInsider)
   * [Google Translate launches Transcribe for Android in 8 languages](https://venturebeat.com/2020/03/17/google-translate-launches-transcribe-for-android-in-8-languages/) (VentureBeat)
   * [Slack unveils its biggest redesign yet](https://www.theverge.com/2020/3/18/21184865/slack-redesign-update-sidebar-changes-available-now-download) (The Verge)
   * [PlayStation 5 hardware specifications revealed](https://www.polygon.com/2020/3/18/21184984/ps5-specs-playstation-5-gpu-cpu-ssd) (Polygon)
@@ -2483,7 +2483,7 @@
 
 **Tuesday, March 17 2020 - Microsoft Wants To Own The Dev Stack**
 
-  * [Microsoft's GitHub acquires npm to help JavaScript developers](https://www.windowscentral.com/microsofts-github-acquires-npm-help-javascript-developers) (WindowsCentral)
+  * [Microsoft's GitHub acquires npm to help JavaScript developers](https://www.windowscentral.com/microsofts-github-acquires-npm-help-javascript-developers) (Windows Central)
   * [iOS 14 code confirms Apple planning ‘iPhone 9 Plus’ with A13 as larger version of rumored entry-level model](https://9to5mac.com/2020/03/16/ios-14-code-confirms-apple-planning-iphone-9-plus-with-a13-as-larger-version-of-rumored-entry-level-model/) (9to5Mac)
   * [Amazon ramps hiring, opening 100,000 new roles to support people relying on Amazon’s service in this stressful time](https://blog.aboutamazon.com/operations/amazon-opening-100000-new-roles) (Amazon Day One Blog)
   * [Uber, Lyft suspend pooled rides in U.S., Canada to limit spread of coronavirus](https://www.reuters.com/article/us-health-coronavirus-uber/uber-suspends-pooled-rides-in-u-s-canada-to-limit-coronavirus-spread-idUSKBN214192) (Reuters)
@@ -2540,7 +2540,7 @@
   * [Apple Developing Fitness App for iOS 14 That Lets You Download Guided Workout Videos](https://www.macrumors.com/2020/03/09/apple-ios-14-fitness-app-guided-workouts/) (MacRumors)
   * [UK presses ahead with digital tech tax in spite of pressure from Trump](https://www.cnet.com/news/uk-presses-ahead-with-digital-tech-tax-in-spite-of-pressure-from-trump/) (CNET)
   * [Intel CPUs vulnerable to new LVI attacks](https://www.zdnet.com/article/intel-cpus-vulnerable-to-new-lvi-attacks/) (ZDNet)
-  * [Amazon's Arm-based Graviton2 Against AMD and Intel: Comparing Cloud Compute](https://www.anandtech.com/show/15578/cloud-clash-amazon-graviton2-arm-against-intel-and-amd) (AnAndTech)
+  * [Amazon's Arm-based Graviton2 Against AMD and Intel: Comparing Cloud Compute](https://www.anandtech.com/show/15578/cloud-clash-amazon-graviton2-arm-against-intel-and-amd) (AnandTech)
   * [More good news: Medical equipment is still prone to hacker attacks](https://venturebeat.com/2020/03/10/more-good-news-medical-equipment-is-still-prone-to-hacker-attacks/) (VentureBeat)
   * [SAMSUNG GALAXY S20 REVIEW: JUST RIGHT](https://www.theverge.com/2020/3/11/21172039/samsung-galaxy-s20-plus-review-camera-5g-screen-android) (The Verge)
   * [Venture funding into crypto on pace to be down 40% from Q1 2019](https://www.theblockcrypto.com/genesis/58349/venture-funding-into-crypto-on-pace-to-be-down-40-from-q1-2019?utm_source=rss&utm_medium=rss) (TheBlockGenesis)
@@ -2554,7 +2554,7 @@
   * [Apple Watch Series 6 and watchOS 7 to include ‘Infograph Pro’ with tachymeter](https://9to5mac.com/2020/03/09/apple-watch-series-6-watchos-7-features/) (9to5Mac)
   * [Apple Invents Foldable iPad and iPhone that could enter a ‘Joint Operating Mode’ Similar to Microsoft’s Surface Neo](https://www.patentlyapple.com/patently-apple/2020/03/apple-invents-foldable-ipad-and-iphone-that-could-enter-a-joint-operating-mode-similar-to-microsofts-surface-neo.html) (Patently Apple)
   * [Popular VPN And Ad-Blocking Apps Are Secretly Harvesting User Data](https://www.buzzfeednews.com/article/craigsilverman/vpn-and-ad-blocking-apps-sensor-tower) (BuzzFeed News)
-  * [Twitter thread from Will Strafach on Sensor Tower apps](https://twitter.com/chronic/status/1237180084517126145) (Twitter)
+  * [Twitter thread from Will Strafach on Sensor Tower apps](https://twitter.com/chronic/status/1237180084517126145) (Twitter/X)
   * [Surveillance Firm Banjo Used a Secret Company and Fake Apps to Scrape Social Media](https://www.vice.com/en_us/article/z3bgky/banjo-ai-used-secret-company-and-fake-apps-to-scrape-facebook-twitter) (Motherboard)
   * [Announcing TensorFlow Quantum: An Open Source Library for Quantum Machine Learning](https://ai.googleblog.com/2020/03/announcing-tensorflow-quantum-open.html) (Google AI Blog)
   * [Google launches TensorFlow Quantum, a machine learning framework for training quantum models](https://venturebeat.com/2020/03/09/google-launches-tensorflow-quantum-a-machine-learning-framework-for-training-quantum-models/) (VentureBeat)
@@ -2562,10 +2562,10 @@
   * [Now you can share your Netflix account just by sending a link](https://www.fastcompany.com/90473778/now-you-can-share-your-netflix-account-just-by-sending-a-link) (Fast Company)
   * [How to clean your Apple products](https://support.apple.com/en-us/HT204172?mod=article_inline) (Apple)
   * [All but four of Apple’s stores in mainland China have reopened after coronavirus shutdown](https://www.cnbc.com/2020/03/10/coronavirus-apple-china-stores-all-open-apart-from-four.html) (CNBC)
-  * [Silicon Valley is effectively on lockdown over coronavirus](https://www.cnet.com/news/silicon-valley-is-effectively-on-lockdown-over-coronavirus/) (Cnet)
+  * [Silicon Valley is effectively on lockdown over coronavirus](https://www.cnet.com/news/silicon-valley-is-effectively-on-lockdown-over-coronavirus/) (CNET)
   * [Amazon Tells New York and New Jersey Employees to Stay Home](https://gizmodo.com/amazon-tells-new-york-and-new-jersey-employees-to-stay-1842218098)
   * [Uber to offer drivers 14 days sick leave if they fall ill with coronavirus](https://www.cnn.com/2020/03/07/tech/uber-coronavirus-sick-leave/index.html) (CNN)
-  * [Engineer Who Attended Cyber Event Contracts Coronavirus](https://www.bloomberg.com/news/articles/2020-03-10/engineer-who-attended-cybersecurity-event-contracts-coronavirus) (Bloomberg News)
+  * [Engineer Who Attended Cyber Event Contracts Coronavirus](https://www.bloomberg.com/news/articles/2020-03-10/engineer-who-attended-cybersecurity-event-contracts-coronavirus) (Bloomberg)
   * [How a ban on pro-Trump patterns unraveled the online knitting world](https://www.technologyreview.com/s/615325/ravelry-ban-on-pro-trump-patterns-unraveled-the-online-knitting-world-censorship-free/) (MIT Technology Review)
 
 
@@ -2580,7 +2580,7 @@
   * [Apple opens repair program for 2019 iPad Air models suffering from blank screen issue](https://appleinsider.com/articles/20/03/06/apple-opens-repair-program-for-2019-ipad-air-models-suffering-from-blank-screen-issue) (AppleInsider)
   * [iPhone 12 Pro leak reveals how Apple will beat the Samsung Galaxy S20](https://www.tomsguide.com/news/iphone-12-pro-leak-reveals-how-apple-will-annihilate-samsung-galaxy-s20) (Tom's Guide)
   * [New AMD Side Channel Attacks Discovered, Impacts Zen Architecture (AMD Responds)](https://www.tomshardware.com/uk/news/new-amd-side-channel-attacks-discovered-impacts-zen-architecture) (Tom's Hardware)
-  * [ARM-ed Mac: Not Again Or For Real This Time?](https://mondaynote.com/arm-ed-mac-not-again-or-for-real-this-time-a3548eece86) (Jean)
+  * [ARM-ed Mac: Not Again Or For Real This Time?](https://mondaynote.com/arm-ed-mac-not-again-or-for-real-this-time-a3548eece86) (Jean-Louis Gassee)
   * [How to Make Money in Your Sleep](https://www.nytimes.com/2020/03/06/style/sleep-tiktok-live.html) (NYTimes)
 
 
@@ -2589,7 +2589,7 @@
 
   * [5 years of Intel CPUs and chipsets have a concerning flaw that’s unfixable](https://arstechnica.com/information-technology/2020/03/5-years-of-intel-cpus-and-chipsets-have-a-concerning-flaw-thats-unfixable/) (Ars Technica)
   * [Apple is rejecting coronavirus apps that aren’t from health organizations, app makers say](https://www.cnbc.com/2020/03/05/apple-rejects-coronavirus-apps-that-arent-from-health-organizations.html) (CNBC)
-  * [YC W20 Online Demo Day](https://blog.ycombinator.com/yc-w20-online-demo-day/) (YCombinator)
+  * [YC W20 Online Demo Day](https://blog.ycombinator.com/yc-w20-online-demo-day/) (Y Combinator)
   * [Sonos kills its device-bricking ‘recycle mode’](https://www.engadget.com/2020/03/05/sonos-kills-its-device-bricking-recycle-mode/) (Engadget)
   * [Quibi is giving people a 90-day free trial in hopes they’ll actually sign up](https://www.theverge.com/2020/3/6/21167076/quibi-trial-launch-date-price-subscription-streaming-disney-hbo-max-apple-tv-plus) (The Verge)
   * [Jack Dorsey is reconsidering Africa move amid coronavirus and activist investor threats](https://www.theverge.com/2020/3/5/21166514/twitter-jack-dorsey-africa-cancel-plans-coronavirus-activist-investor-elliott-management) (The Verge)
@@ -2614,15 +2614,15 @@
 
 **Wednesday, March 04 2020 - Are Fleets On Fleek?**
 
-  * [Twitter Is Finally Doing Stories](https://www.buzzfeednews.com/article/alexkantrowitz/twitter-is-finally-doing-stories) (Buzzfeed)
+  * [Twitter Is Finally Doing Stories](https://www.buzzfeednews.com/article/alexkantrowitz/twitter-is-finally-doing-stories) (BuzzFeed)
   * [Robinhood offers $15 discount, blames outage on record trades](https://techcrunch.com/2020/03/03/robinhood-outage-cause/) (TechCrunch)
   * [Robinhood offers traders $15 for going down as markets gained $1.1T](https://thenextweb.com/hardfork/2020/03/04/robinhood-downtime-trading-app-stocks-options-wallstreetbets-market-stock/) (TNW)
   * [Google cancels ‘physical’ I/O 2020 due to coronavirus concerns](https://9to5google.com/2020/03/03/google-io-2020-coronavirus/) (9to5Google)
   * [Amazon employee in Seattle tests positive for coronavirus](https://www.geekwire.com/2020/amazon-employee-seattle-tests-positive-coronavirus/) (GeekWire)
-  * [Tesla downgraded Model 3 chip in China thanks to coronavirus](https://www.bbc.com/news/technology-51736405?at_medium=custom7&at_campaign=64&at_custom3=%40BBCTech&at_custom2=twitter&at_custom4=A0371E58-5E08-11EA-A574-A68A4744363C&at_custom1=%5bpost+type%5d) (BBC News)
+  * [Tesla downgraded Model 3 chip in China thanks to coronavirus](https://www.bbc.com/news/technology-51736405?at_medium=custom7&at_campaign=64&at_custom3=%40BBCTech&at_custom2=twitter&at_custom4=A0371E58-5E08-11EA-A574-A68A4744363C&at_custom1=%5bpost+type%5d) (BBC)
   * [Google Assistant can now read or translate websites and Android app content](https://venturebeat.com/2020/03/04/google-assistant-can-now-read-or-translate-websites-and-android-app-content/) (VentureBeat)
   * [$75M legal startup Atrium shuts down, lays off 100](https://techcrunch.com/2020/03/03/atrium-shuts-down/) (TechCrunch)
-  * [After attracting 800K web developers, Netlify wins $53M in funding](https://siliconangle.com/2020/03/04/attracting-800k-web-developers-netlify-wins-53m-funding/) (SiliconAngle)
+  * [After attracting 800K web developers, Netlify wins $53M in funding](https://siliconangle.com/2020/03/04/attracting-800k-web-developers-netlify-wins-53m-funding/) (SiliconANGLE)
   * [New AngelList data set sheds light on the signaling risks of seed-stage investments](https://techcrunch.com/2020/03/02/new-angellist-dataset-sheds-light-on-the-signaling-risks-of-seed-stage-investments/) (TechCrunch)
   * [Streamer Quibi Raises Additional Funds Ahead of Launch](https://www.wsj.com/articles/streamer-quibi-raises-additional-funds-ahead-of-launch-11583267901) (WSJ)
   * [Hulu’s live TV service is now on PS4 consoles after PlayStation Vue shutdown](https://www.theverge.com/2020/3/3/21163255/hulu-plus-live-tv-ps4-sony-playstation-vue-shutdown-available-now) (The Verge)
@@ -2684,7 +2684,7 @@
 
 **Wednesday, February 26 2020 - Bad Guys Can’t Use iPhones**
 
-  * [Facebook is banning ads that promise to cure the coronavirus](https://www.businessinsider.com/facebook-corona-virus-cracks-down-ads-2020-2?op=1) (BusinessInsider)
+  * [Facebook is banning ads that promise to cure the coronavirus](https://www.businessinsider.com/facebook-corona-virus-cracks-down-ads-2020-2?op=1) (Business Insider)
   * [Coronavirus clouds Apple's timeline for new iPhones](https://www.reuters.com/article/uk-china-health-apple-iphone-focus/coronavirus-clouds-apples-timeline-for-new-iphones-idUSKBN20J2GJ) (Reuters)
   * [Disney has a new CEO, but its old CEO isn’t going away quite yet](https://www.vox.com/recode/2020/2/25/21153409/disney-iger-chapek-bob-ceo-parks-streaming) (Recode)
   * [Inside Waymo’s Hiring Binge](https://www.theinformation.com/articles/inside-waymos-hiring-binge) (The Information)
@@ -2764,7 +2764,7 @@
   * [APPLE WARNS THAT CORONAVIRUS OUTBREAK IN CHINA WILL AFFECT REVENUE THIS QUARTER](https://daringfireball.net/linked/2020/02/17/apple-china-coronavirus) (Daring Fireball)
   * [Forget foldable: These leaked images show a phone concept with a slide-out screen](https://www.cnet.com/news/forget-foldable-these-leaked-images-show-a-phone-concept-with-a-slide-out-screen/?PostType=image&ServiceType=twitter&UniqueID=3DBE529E-51A3-11EA-AEF9-6DDC39982C1E&TheTime=2020-02-17T16%3A33%3A34&ftag=COS-05-10aaa0b) (CNET)
   * [Galaxy Z Flip durability test calls Samsung’s Ultra Thin ‘Glass’ into question](https://www.theverge.com/2020/2/16/21139897/samsung-galaxy-z-flip-ultra-thin-glass-durability-scratch-test-jerryrigeverything) (The Verge)
-  * [Qualcomm's New 3rd Generation 5G Modem](https://www.anandtech.com/show/15507/qualcomms-new-3rd-generation-snapdragon-x60-5g-modem-built-on-5nm) (AnAndTech)
+  * [Qualcomm's New 3rd Generation 5G Modem](https://www.anandtech.com/show/15507/qualcomms-new-3rd-generation-snapdragon-x60-5g-modem-built-on-5nm) (AnandTech)
   * [Microsoft's new all-in-one Office app is now available for all, but tablets aren't supported](https://www.androidpolice.com/2020/02/17/microsofts-new-all-in-one-office-app-is-now-available-for-all-but-tablets-arent-supported/) (Android Police)
   * [Pay Up, Or We’ll Make Google Ban Your Ads](https://krebsonsecurity.com/2020/02/pay-up-or-well-make-google-ban-your-ads/) (Krebs on Security)
   * [Jeff Bezos commits $10 billion to fight climate change](https://www.theverge.com/2020/2/17/21141132/jeff-bezos-earth-fund-ten-billion-climate-change) (The Verge)
@@ -2773,7 +2773,7 @@
 
 **Monday, February 17 2020 - HQ Trivia Into The Deadpool**
 
-  * [UK to spend $1.6 billion on the world's fastest weather supercompute](https://www.engadget.com/2020/02/17/uk-weather-supercomputer-most-powerful-yet/)
+  * [UK to spend $1.6 billion on the world's fastest weather supercompute](https://www.engadget.com/2020/02/17/uk-weather-supercomputer-most-powerful-yet/) (Engadget)
   * [Game over for HQ Trivia](https://www.cnn.com/2020/02/14/media/hq-trivia-shut-down/) (CNN Business)
   * [Exclusive: Apple is designing its own antenna for this year’s 5G iPhone](https://www.fastcompany.com/90464429/apple-5g-iphone) (Fast Company)
   * [Our Motorola Razr's display is already breaking and peeling at the fold](https://www.inputmag.com/tech/our-motorola-razrs-plastic-display-is-already-breaking-peeling-at-the-fold) (Input)
@@ -2795,7 +2795,7 @@
 
   * [The US is charging Huawei with racketeering](https://techcrunch.com/2020/02/13/the-u-s-is-charging-huawei-with-racketeering/) (TechCrunch)
   * [Andy Rubin’s Start-Up, Essential Products, Shuts Down](https://www.nytimes.com/2020/02/12/technology/andy-rubin-essential-shutdown.html) (NYTimes)
-  * [Apple Watch of the future could have a modular back for upgrades & new sensors](https://appleinsider.com/articles/20/02/13/apple-watch-of-the-future-could-have-a-modular-back-for-upgrades-new-sensors) (Apple Insider)
+  * [Apple Watch of the future could have a modular back for upgrades & new sensors](https://appleinsider.com/articles/20/02/13/apple-watch-of-the-future-could-have-a-modular-back-for-upgrades-new-sensors) (AppleInsider)
   * [Broadcom launches Wi-Fi 6 extended combo processor, aims to hit 2 Gbps speeds](https://www.zdnet.com/article/broadcom-launches-wi-fi-6-extended-combo-processor-aims-to-hit-2-gbps-speeds/) (ZDNet)
   * [Uber's latest test books rides with a phone call, not the app](https://www.engadget.com/2020/02/13/uber-order-car-phone-call-pilot-arizona/) (Engadget)
   * [Intuition Robotics raises $36 million to bring AI companions to everyone](https://venturebeat.com/2020/02/13/intuition-robotics-raises-36-million-to-bring-ai-companions-to-everyone/) (VentureBeat)
@@ -2811,7 +2811,7 @@
   * [Facebook accuses telecoms groups of disinformation tactics](https://www.ft.com/content/1096ad54-4d5f-11ea-95a0-43d18ec715f5) (FT)
   * [FTC Expands Antitrust Investigation Into Big Tech](https://www.wsj.com/articles/ftc-plans-to-examine-past-acquisitions-by-big-tech-companies-11581440270) (WSJ)
   * [Airbnb Swings to a Loss as Costs Climb Ahead of IPO](https://www.wsj.com/articles/airbnb-swings-to-a-loss-as-costs-climb-ahead-of-ipo-11581443123) (WSJ)
-  * [Apple Pay is on pace to account for 10% of all global card transactions](https://qz.com/1799912/apple-pay-on-pace-to-account-for-10-percent-of-global-card-transactions/) (QZ)
+  * [Apple Pay is on pace to account for 10% of all global card transactions](https://qz.com/1799912/apple-pay-on-pace-to-account-for-10-percent-of-global-card-transactions/) (Quartz)
   * [State of Software Engineers](https://hired.com/page/state-of-software-engineers/) (Hired.com)
   * [Average tenure of a CISO is just 26 months due to high stress and burnout](https://www.zdnet.com/article/average-tenure-of-a-ciso-is-just-26-months-due-to-high-stress-and-burnout/) (ZDNet)
   * [Samsung Galaxy Z Flip hands-on: This is more like it](https://techcrunch.com/2020/02/11/samsung-galaxy-z-flip-hands-on-this-is-more-like-it/) (TechCrunch)
@@ -2838,11 +2838,11 @@
 
   * [U.S. charges Chinese military hackers with massive Equifax breach](https://www.politico.com/news/2020/02/10/us-charges-chinese-spies-with-massive-equifax-hack-113129) (Politico)
   * [As top exhibitors pull out of MWC, organizers implement stringent safeguards](https://techcrunch.com/2020/02/09/as-top-exhibitors-pull-out-of-mwc-organizers-implement-stringent-safeguards/) (TechCrunch)
-  * [Coronavirus: Sony and Amazon pull out of major tech show](https://www.bbc.com/news/business-51438845) (BBC News)
+  * [Coronavirus: Sony and Amazon pull out of major tech show](https://www.bbc.com/news/business-51438845) (BBC)
   * [Motorola Razr review: It's the most personal phone I've used, but I have concerns](https://www.cnet.com/reviews/motorola-razr-2020-review/) (CNET)
-  * [Motorola Razr review: A tragedy unfolds](https://www.inputmag.com/reviews/motorola-razr-review-a-tragedy-unfolds?utm_campaign=input&utm_content=1581301797&utm_medium=owned&utm_source=twitter) (Input Magazine)
+  * [Motorola Razr review: A tragedy unfolds](https://www.inputmag.com/reviews/motorola-razr-review-a-tragedy-unfolds?utm_campaign=input&utm_content=1581301797&utm_medium=owned&utm_source=twitter) (Input)
   * [Netflix Spends Big for Oscars—Will Hollywood Give In?](https://www.wsj.com/articles/netflix-spends-big-for-oscarswill-hollywood-give-in-11580817602?redirect=amp#click=https://t.co/YhLxvlzFSQ) (WSJ)
-  * [Dangerous Domain Corp.com Goes Up for Sale](https://krebsonsecurity.com/2020/02/dangerous-domain-corp-com-goes-up-for-sale/) (KrebsonSecurity)
+  * [Dangerous Domain Corp.com Goes Up for Sale](https://krebsonsecurity.com/2020/02/dangerous-domain-corp-com-goes-up-for-sale/) (Krebs on Security)
   * [ARM’s new edge AI chips promise IoT devices that won’t need the cloud](https://www.theverge.com/2020/2/10/21130800/arm-new-edge-ai-chips-processing-npu-cortex-m55-u55-iot) (The Verge)
 
 
@@ -2875,7 +2875,7 @@
 **Wednesday, February 05 2020 - It Turns Out…**
 
   * [Spotify is buying Bill Simmons’s The Ringer to boost its podcast business](https://www.vox.com/2020/2/5/21123904/spotify-bill-simmons-ringer-deal) (Recode)
-  * [Disney earnings beat expectations, fueled by strong Disney+ subscriptions](https://finance.yahoo.com/news/disney-reports-1q-2020-earnings-results-182425354.html) (Yahoo! Finance)
+  * [Disney earnings beat expectations, fueled by strong Disney+ subscriptions](https://finance.yahoo.com/news/disney-reports-1q-2020-earnings-results-182425354.html) (Yahoo Finance)
   * [LG Electronics is withdrawing from Mobile World Congress due to coronavirus](https://www.theverge.com/2020/2/4/21123169/lg-electronics-mwc-2020-cornavirus-cancel-withdraw-outbreak-concern) (The Verge)
   * [NYSE Owner Intercontinental Exchange Makes Takeover Offer for eBay](https://www.wsj.com/articles/intercontinental-exchange-approaches-ebay-about-a-takeover-11580845016) (WSJ)
   * [Instagram Brings In More Than a Quarter of Facebook Sales](https://www.bloomberg.com/news/articles/2020-02-04/instagram-generates-more-than-a-quarter-of-facebook-s-sales) (Bloomberg)
@@ -2920,7 +2920,7 @@
   * [Apple's redesigned Maps app is available across the US](https://techcrunch.com/2020/01/30/apples-redesigned-maps-app-is-available-across-the-u-s-adds-real-time-transit-for-miami/) (TechCrunch)
   * [Uber and DoorDash held merger talks after SoftBank push](https://www.ft.com/content/e46a250a-4352-11ea-a43a-c4b328d9061c) (FT)
   * [SoftBank Is Funding Every Side of a Bruising Startup Battle](https://www.wsj.com/articles/softbank-is-funding-every-side-of-latin-americas-bruising-startup-battle-11580398900) (WSJ)
-  * [EU lawmakers snub Apple's pleas, overwhelmingly vote to push for charging cable standard](https://appleinsider.com/articles/20/01/30/eu-lawmakers-snub-apples-pleas-overwhelmingly-vote-to-push-for-charging-cable-standard) (Apple Insider)
+  * [EU lawmakers snub Apple's pleas, overwhelmingly vote to push for charging cable standard](https://appleinsider.com/articles/20/01/30/eu-lawmakers-snub-apples-pleas-overwhelmingly-vote-to-push-for-charging-cable-standard) (AppleInsider)
   * [How Dubsmash revived itself as #2 to TikTok](https://techcrunch.com/2020/01/31/dubsmash-songs/) (TechCrunch)
 
 
@@ -2951,7 +2951,7 @@
   * [Facebook's 'Clear History' Tool Doesn't Clear Shit](https://gizmodo.com/facebooks-clear-history-tool-doesnt-clear-shit-1841305764) (Gizmodo)
   * [Ring Doorbell App Packed with Third-Party Trackers](https://www.eff.org/deeplinks/2020/01/ring-doorbell-app-packed-third-party-trackers) (EFF)
   * [Lime knows when you're riding on a sidewalk, and will warn you if you do](https://www.cnet.com/news/lime-rolls-out-sidewalk-detection-tech-to-warn-people-not-following-rules-with-scooters/) (CNET)
-  * [Here’s how to stop seeing ads on the internet without screwing over publishers](https://www.vox.com/recode/2020/1/28/21111961/scroll-ad-block-launch-tony-haile-advertising) (recode)
+  * [Here’s how to stop seeing ads on the internet without screwing over publishers](https://www.vox.com/recode/2020/1/28/21111961/scroll-ad-block-launch-tony-haile-advertising) (Recode)
 
 
 
@@ -2964,7 +2964,7 @@
   * [The iPad Awkwardly Turns 10](https://daringfireball.net/2020/01/the_ipad_awkwardly_turns_10) (Daring Fireball)
   * [Facebook will now show you exactly how it stalks you — even when you’re not using Facebook](https://www.washingtonpost.com/technology/2020/01/28/off-facebook-activity-page/) (Washington Post)
   * [Google will shut down App Maker on January 19, 2021](https://venturebeat.com/2020/01/27/google-will-shut-down-app-maker-on-january-19-2021/) (VentureBeat)
-  * [Atari is opening eight video game hotels across the U.S](https://www.inputmag.com/gaming/atari-is-opening-eight-video-game-hotels-across-the-us)
+  * [Atari is opening eight video game hotels across the U.S](https://www.inputmag.com/gaming/atari-is-opening-eight-video-game-hotels-across-the-us) (Input)
 
 
 
@@ -2976,15 +2976,15 @@
   * [YouTube signs exclusive streaming deal for Activision e-sports like Call of Duty and Overwatch](https://www.theverge.com/2020/1/24/21080731/youtube-activision-blizzard-exclusive-streaming-e-sports-league) (The Verge)
   * [Online mattress retailer Casper IPO to raise $182.4 million](https://www.cnbc.com/2020/01/27/online-mattress-retailer-casper-ipo-to-raise-182point4-million.html) (CNBC)
   * [Leaked Documents Expose the Secretive Market for Your Web Browsing Data](https://www.vice.com/en_us/article/qjdkq7/avast-antivirus-sells-user-browsing-data-investigation) (Motherboard)
-  * [Seamless, Grubhub deliver confusion with mistaken restaurant listings](https://www.sfchronicle.com/food/article/SF-restaurant-Kin-Khao-doesn-t-offer-delivery-15005797.php) (The San Francisco Chronicle)
-  * [Alex Danco Tweet Thread](https://twitter.com/alex_danco/status/1221802282611814404) (Twitter)
+  * [Seamless, Grubhub deliver confusion with mistaken restaurant listings](https://www.sfchronicle.com/food/article/SF-restaurant-Kin-Khao-doesn-t-offer-delivery-15005797.php) (San Francisco Chronicle)
+  * [Alex Danco Tweet Thread](https://twitter.com/alex_danco/status/1221802282611814404) (Twitter/X)
 
 
 
 **Friday, January 24 2020 - RIP Clayton Christensen**
 
   * [Clayton Christensen, guru of disruptive innovation and Latter-day Saint leader, dies at 67](https://www.deseret.com/faith/2020/1/24/21079323/clayton-christensen-harvard-disruptive-innovation-lds-mormon) (DesertNews)
-  * [Exclusive: Quick Share is Samsung’s alternative to AirDrop for Galaxy phones](https://www.xda-developers.com/quick-share-samsung-alternative-airdrop-galaxy-phones/) (XDADevelopers)
+  * [Exclusive: Quick Share is Samsung’s alternative to AirDrop for Galaxy phones](https://www.xda-developers.com/quick-share-samsung-alternative-airdrop-galaxy-phones/) (XDA Developers)
   * [Apple, Broadcom Strike $15 Billion Worth of Chip-Supply Deals](https://www.bloomberg.com/news/articles/2020-01-23/apple-broadcom-strike-15-billion-worth-of-chip-supply-deals) (Bloomberg)
   * [Apple and Google’s tough new location privacy controls are working](https://www.fastcompany.com/90454921/apple-and-googles-tough-new-location-privacy-controls-are-working) (Fast Company)
   * [Shlayer, No. 1 Threat for Mac, Targets YouTube, Wikipedia](https://threatpost.com/shlayer-mac-youtube-wikipedia/152146/) (ThreatPost)
@@ -3000,7 +3000,7 @@
   * [Microsoft starts rolling out developer tools for its dual-screen Surface Duo Android phone](https://www.zdnet.com/article/microsoft-starts-rolling-out-developer-tools-for-its-dual-screen-surface-duo-android-phone/) (ZDNet)
   * [Match Group invests in Noonlight to power new safety features in Tinder and other dating apps](https://techcrunch.com/2020/01/23/match-group-invests-in-noonlight-to-power-new-safety-features-in-tinder-and-other-dating-apps/) (TechCrunch)
   * [Here Is the Technical Report Suggesting Saudi Arabia’s Prince Hacked Jeff Bezos’ Phone](https://www.vice.com/en_us/article/v74v34/saudi-arabia-hacked-jeff-bezos-phone-technical-report) (Motherboard)
-  * [Alex Stamos Tweet Storm](https://twitter.com/alexstamos/status/1220099472325148672) (Twitter)
+  * [Alex Stamos Tweet Storm](https://twitter.com/alexstamos/status/1220099472325148672) (Twitter/X)
   * [Google’s ads just look like search results now](https://www.theverge.com/tldr/2020/1/23/21078343/google-ad-desktop-design-change-favicon-icon-ftc-guidelines) (The Verge)
 
 
@@ -3057,7 +3057,7 @@
 
 **Wednesday, January 15 2020 - @Jack On An Edit Button: ‘We’ll probably never do it’**
 
-  * [Exclusive: Leaked Samsung Galaxy S20+ Hands-on confirms 120Hz display, ultrasonic under-display fingerprint scanner, and no headphone jack](https://www.xda-developers.com/exclusive-leaked-samsung-galaxy-s20-hands-on-confirms-120hz-display-ultrasonic-under-display-fingerprint-scanner-and-no-headphone-jack/) (XDAdevelopers)
+  * [Exclusive: Leaked Samsung Galaxy S20+ Hands-on confirms 120Hz display, ultrasonic under-display fingerprint scanner, and no headphone jack](https://www.xda-developers.com/exclusive-leaked-samsung-galaxy-s20-hands-on-confirms-120hz-display-ultrasonic-under-display-fingerprint-scanner-and-no-headphone-jack/) (XDA Developers)
   * [You can now use iPhones as Google security keys for 2FA](https://ww.9to5google.com/2020/01/14/iphone-google-security-key/) (9to5Google)
   * [Google acquires no-code app development platform AppSheet](https://venturebeat.com/2020/01/14/google-acquires-no-code-app-development-platform-appsheet/) (VentureBeat)
   * [Four years after being acquired, Hipmunk is shutting down](https://techcrunch.com/2020/01/14/four-years-after-being-acquired-hipmunk-is-shutting-down/) (TechCrunch)
@@ -3070,12 +3070,12 @@
 
 **Tuesday, January 14 2020 - The End of the Windows 7 Era**
 
-  * [Apple Said It Is Helping In The Pensacola Shooting Investigation, But It Won't Unlock The Shooter's iPhones](https://www.buzzfeednews.com/article/scottlucas/william-barr-apple-request-unlock-iphones) (Buzzfeed News)
+  * [Apple Said It Is Helping In The Pensacola Shooting Investigation, But It Won't Unlock The Shooter's iPhones](https://www.buzzfeednews.com/article/scottlucas/william-barr-apple-request-unlock-iphones) (BuzzFeed News)
   * [Visa to acquire Plaid, the fintech powering Venmo and other banking apps, in $5.3 billion deal](https://www.cnbc.com/2020/01/13/visa-to-acquire-plaid-the-fintech-powering-venmo-and-other-banking-apps-for-5point3-billion.html) (CNBC)
   * [Epic says its PC game store now has more than 100 million users](https://www.theverge.com/2020/1/14/21064951/epic-game-store-users-number-cross-play-revenue-valve-steam) (The Verge)
   * [macOS beta hints at future ‘Pro Mode’ to boost performance on portable Macs](https://ww.9to5mac.com/2020/01/13/macos-beta-hints-at-future-pro-mode-to-boost-performance-on-portable-macs/) (9to5Mac)
   * [PC shipments grew in 2019 ahead of bet on 5G and dual-screen devices](https://venturebeat.com/2020/01/13/pc-shipments-q4-2019/) (VentureBeat)
-  * [Cryptic Rumblings Ahead of First 2020 Patch Tuesday](https://krebsonsecurity.com/2020/01/cryptic-rumblings-ahead-of-first-2020-patch-tuesday/) (KrebsOnSecurity)
+  * [Cryptic Rumblings Ahead of First 2020 Patch Tuesday](https://krebsonsecurity.com/2020/01/cryptic-rumblings-ahead-of-first-2020-patch-tuesday/) (Krebs on Security)
   * [MICROSOFT BIDS FAREWELL TO WINDOWS 7 AND THE MILLIONS OF PCS THAT STILL RUN IT](https://www.theverge.com/2020/1/14/21065122/microsoft-windows-7-end-of-support-lifecycle-millions-pcs) (The Verge)
   * [Free Windows 10 upgrade still works for many Windows 7 users. Here's how to get it](https://www.cnet.com/how-to/free-windows-10-upgrade-still-works-many-windows-7-users-heres-how/) (CNET)
   * [(Potentially??) Free Windows 10 Upgrade Link](https://www.microsoft.com/en-us/software-download/windows10ISO)
@@ -3084,7 +3084,7 @@
 
 **Monday, January 13 2020 - Get Hyped For the Galaxy S20 Lineup!**
 
-  * [Exclusive: This is the Samsung Galaxy S20+](https://www.xda-developers.com/exclusive-samsung-galaxy-s20-5g-live-images/) (XDAdevelopers)
+  * [Exclusive: This is the Samsung Galaxy S20+](https://www.xda-developers.com/exclusive-samsung-galaxy-s20-5g-live-images/) (XDA Developers)
   * [Cookie consent tools are being used to undermine EU privacy rules, study suggests](https://techcrunch.com/2020/01/10/cookie-consent-tools-are-being-used-to-undermine-eu-privacy-rules-study-suggests/) (TechCrunch)
   * [A billion medical images are exposed online, as doctors ignore warnings](https://techcrunch.com/2020/01/10/medical-images-exposed-pacs/) (TechCrunch)
   * [Casper's IPO could be a bellwether for unprofitable startups in the post-We-Work era](https://techcrunch.com/2020/01/13/caspers-ipo-could-be-a-bellwether-for-unprofitable-startups-in-the-post-wework-era/) (TechCrunch)
@@ -3109,7 +3109,7 @@
   * [Firefox gets patch for critical 0-day that’s being actively exploited](https://arstechnica.com/information-technology/2020/01/firefox-gets-patch-for-critical-zeroday-thats-being-actively-exploited/) (Ars Technica)
   * [iPhone Hits Double-Digit Growth in China, Official Data Show](https://www.bloomberg.com/news/articles/2020-01-09/iphone-dials-up-double-digit-growth-in-china-official-data-show) (Bloomberg)
   * [Douyin, TikTok app in China, hits 400 million daily active users](https://techcrunch.com/2020/01/06/douyin-tiktok-app-in-china-hits-400-million-daily-active-users/) (TechCrunch)
-  * [Warner Bros. Signs Deal for AI-Driven Film Management System](https://www.hollywoodreporter.com/news/warner-bros-signs-deal-ai-driven-film-management-system-1268036) (Exclusive)
+  * [Warner Bros. Signs Deal for AI-Driven Film Management System](https://www.hollywoodreporter.com/news/warner-bros-signs-deal-ai-driven-film-management-system-1268036) (The Hollywood Reporter)
   * [At CES 2020, the AirPods Pro competitors arrived in droves](https://www.theverge.com/2020/1/8/21056494/ces-2020-true-wireless-noise-canceling-earbuds-anc-1more-klipsch-panasonic-technics-airpods-pro?utm_medium=email&utm_campaign=1-9-20%20quibi%20linklist&utm_content=1-9-20%20quibi%20linklist+CID_5293de7eb51e5fe9afee5fb8d3628c87&utm_source=cm_email&utm_term=At%20CES%202020%20the%20AirPods%20Pro%20competitors%20arrived%20in%20droves) (The Verge)
   * [Sex-Tech Companies Are Having More Fun Than the Rest of Us at CES](https://www.wired.com/story/sex-tech-at-ces-2020-lora-dicarlo-crave/) (Wired)
 
@@ -3135,7 +3135,7 @@
   * [Facebook bans deepfakes, but new policy may not cover controversial Pelosi video](https://www.washingtonpost.com/technology/2020/01/06/facebook-ban-deepfakes-sources-say-new-policy-may-not-cover-controversial-pelosi-video/) (Washington Post)
   * [Sony surprises with an electric concept car called the Vision-S](https://www.theverge.com/2020/1/6/21054270/sony-vision-s-electric-concept-car-ev-announcement-ces-2020) (The Verge)
   * [Mercedes-Benz unveils an Avatar-themed concept car with scales](https://www.theverge.com/2020/1/7/21054257/mercedes-benz-avatar-avtr-concept-ces-2020) (The Verge)
-  * [Lenovo's ThinkBook Plus Laptop Has a Second Screen on the Lid](https://www.tomshardware.com/news/lenovo-thinkbook-plus-e-ink-screen-specs-price) (TomsHardware)
+  * [Lenovo's ThinkBook Plus Laptop Has a Second Screen on the Lid](https://www.tomshardware.com/news/lenovo-thinkbook-plus-e-ink-screen-specs-price) (Tom's Hardware)
   * [Lenovo’s ThinkPad X1 Fold is a $2,499 PC with a folding OLED screen](https://www.theverge.com/circuitbreaker/2020/1/6/21051334/lenovo-thinkpad-x1-folding-pc-tablet-oled-price-specs-features-date-ces-2020) (The Verge)
   * [Lenovo's Yoga 5G laptop packs nine antennas and Snapdragon power](https://www.engadget.com/2020/01/06/lenovo-yoga-5g-laptop-mmwave-windows-snapdragon/) (Engadget)
   * [Ring adds privacy dashboard to app in response to security concerns](https://www.theverge.com/2020/1/6/21050426/ring-control-center-privacy-dashboard-app-police-security-two-factor-ces-2020) (The Verge)
@@ -3149,7 +3149,7 @@
   * [Roku TV adds 15 more brand partners plus a new 'Roku TV Ready' program](https://techcrunch.com/2020/01/06/roku-tv-adds-15-more-brand-partners-plus-a-new-roku-tv-ready-program/) (TechCrunch)
   * [THE SAMSUNG GALAXY CHROMEBOOK IS BEAUTIFUL, FAST, AND EXPENSIVE](https://www.theverge.com/2020/1/6/21051243/samsung-galaxy-chromebook-price-release-date-hands-on-chrome-os-photos-video) (The Verge)
   * [Scoop: SoftBank shafts startups](https://www.axios.com/softbank-walk-away-startups-honor-creator-seismic-8d4adc0c-dcfb-42d3-982e-f422a9963be8.html) (Axios)
-  * [News coverage gets geo-fragmented](https://www.niemanlab.org/2020/01/news-coverage-gets-geo-fragmented/) (NiemanLab)
+  * [News coverage gets geo-fragmented](https://www.niemanlab.org/2020/01/news-coverage-gets-geo-fragmented/) (Nieman Lab)
   * [Samsung details its stunning bezel-less 8K TV](https://www.theverge.com/2020/1/5/21050207/samsung-qled-8k-bezel-less-tv-q950ts-ces-2020) (The Verge)
   * [The 10 Neatest Things We've Seen at CES So Far](https://www.wired.com/story/ces-2020-photo-gallery-day-1/) (Wired)
   * [Intel just confirmed it’s building this tiny modular desktop gaming PC](https://www.theverge.com/2020/1/6/21051276/intel-ghost-canyon-nuc-9-extreme-confirmed-ces-2020-modular-gaming-desktop) (The Verge)
@@ -3173,7 +3173,7 @@
   * [Dell debuts 5G-ready Latitude 9510 laptop, adds iOS mirroring to PCs](https://venturebeat.com/2020/01/02/dell-debuts-5g-ready-latitude-9510-laptop-adds-ios-mirroring-to-pcs/) (VentureBeat)
   * [Apple restores Imagination GPU chip agreement after public dispute and employee poaching](https://ww.9to5mac.com/2020/01/01/apple-imagination-agreement/) (9to5Mac)
   * [IRS Reforms Free File Program, Drops Agreement Not to Compete With TurboTax](https://www.propublica.org/article/irs-reforms-free-file-program-drops-agreement-not-to-compete-with-turbotax) (ProPublica)
-  * [I Was Google’s Head of International Relations. Here’s Why I Left.](https://medium.com/@rossformaine/i-was-googles-head-of-international-relations-here-s-why-i-left-49313d23065) (Ross LaJeunesse)
+  * [I Was Google’s Head of International Relations. Here’s Why I Left.](https://medium.com/@rossformaine/i-was-googles-head-of-international-relations-here-s-why-i-left-49313d23065) (Medium)
   * [Google veterans: The company has become ‘unrecognizable’](https://www.cnbc.com/2019/12/31/google-veterans-the-company-has-become-unrecognizable.html) (CNBC)
 
 

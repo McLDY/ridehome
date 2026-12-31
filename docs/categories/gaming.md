@@ -50,7 +50,7 @@ layout: category
 ### March
 
 - [Sony is raising PS5 prices by $100 in April](https://www.theverge.com/games/902224/sony-ps5-playstation-price-hike) (The Verge)
-- [Nintendo confirms its US Switch 2 games will soon cost more as physical versions](https://www.videogameschronicle.com/news/nintendo-confirms-its-us-switch-2-games-will-soon-cost-more-as-physical-versions/) (VGC)
+- [Nintendo confirms its US Switch 2 games will soon cost more as physical versions](https://www.videogameschronicle.com/news/nintendo-confirms-its-us-switch-2-games-will-soon-cost-more-as-physical-versions/) (Video Games Chronicle)
 - [Epic Games Cuts About 1,000 Jobs Across Company Amid ‘Fortnite’ Slump](https://www.bloomberg.com/news/articles/2026-03-24/fortnite-maker-epic-games-cuts-about-1-000-jobs-across-company) (Bloomberg)
 - [Nintendo Cuts Switch 2 Output by Over 30% on Weak US Sales](https://www.bloomberg.com/news/articles/2026-03-24/nintendo-cuts-switch-2-output-by-over-30-on-weak-holiday-sales) (Bloomberg)
 - [Nintendo Shares Soar 10% as Surprise Hit Pokémon Game Lifts Mood](https://www.bloomberg.com/news/articles/2026-03-11/nintendo-shares-rally-10-as-new-pokemon-game-lifts-sentiment) (Bloomberg)
@@ -109,10 +109,10 @@ layout: category
 - [Amazon Misses Out on Switch 2 Sales After Nintendo Pulled Products From US Site](https://www.bloomberg.com/news/articles/2025-06-30/amazon-lost-right-to-sell-nintendo-switch-2-amid-sales-dispute) (Bloomberg)
 - [After a year of waiting, Microsoft's Meta Quest 3S "Xbox Edition" is here — our hands-on review of this (very) limited edition partnership](https://www.windowscentral.com/gaming/xbox/meta-quest-3s-xbox-edition-hands-on-review) (Windows Central)
 - [Generation Alpha’s FarmVille Is Growing Like Crazy in Roblox](https://www.nytimes.com/2025/06/17/arts/grow-garden-roblox-record.html) (NYTimes)
-- [Nintendo Switch 2 review: bigger, faster, and the best handheld since Game Boy](https://www.theshortcut.com/p/nintendo-switch-2-review)
+- [Nintendo Switch 2 review: bigger, faster, and the best handheld since Game Boy](https://www.theshortcut.com/p/nintendo-switch-2-review) (The Shortcut)
 - [Nintendo Switch 2 Sets Sales Record in Boon for Games Sector](https://www.bloomberg.com/news/articles/2025-06-11/nintendo-sells-record-3-5-million-switch-2-consoles-in-four-days?sref=Szq5ylDR) (Bloomberg)
 - [Hands-On With the Xbox Ally X, the New Gaming Handheld from Asus and Microsoft](https://www.ign.com/articles/hands-on-with-the-xbox-ally-x-the-new-gaming-handheld-from-asus-and-microsoft) (IGN)
-- [It’s official: There are no Nintendo Switch 2 reviews. Here’s what that means for us, and you](https://www.videogameschronicle.com/features/opinion/its-official-there-are-no-nintendo-switch-2-reviews-heres-what-that-means-for-us-and-you/) (VGC)
+- [It’s official: There are no Nintendo Switch 2 reviews. Here’s what that means for us, and you](https://www.videogameschronicle.com/features/opinion/its-official-there-are-no-nintendo-switch-2-reviews-heres-what-that-means-for-us-and-you/) (Video Games Chronicle)
 
 ### May
 
@@ -135,7 +135,7 @@ layout: category
 ### March
 
 - [‘Assassin’s Creed’ Maker Ubisoft Jumps After Games Carve Out](https://www.bloomberg.com/news/articles/2025-03-27/ubisoft-carves-out-top-games-tencent-invests-1-16-billion?sref=Szq5ylDR) (Bloomberg)
-- [‘Ne Zha 2’s $2B+ Box Office Run: How It Happened And What Does Blockbuster Behemoth Mean For China & Hollywood Ahead](https://deadline.com/2025/03/ne-zha-2-box-office-china-hollywood-analysis-1236324438/)
+- [‘Ne Zha 2’s $2B+ Box Office Run: How It Happened And What Does Blockbuster Behemoth Mean For China & Hollywood Ahead](https://deadline.com/2025/03/ne-zha-2-box-office-china-hollywood-analysis-1236324438/) (Deadline)
 - [Microsoft’s new Xbox Copilot will act as an AI gaming coach](https://www.theverge.com/news/628666/microsoft-xbox-copilot-for-gaming) (The Verge)
 - [Pokémon Go developer Niantic to sell gaming business to Saudi group](https://www.theverge.com/news/615267/niantic-pokemon-go-scopely-acquisition-deal) (The Verge)
 - [Saudi-owned Scopely buys Pokémon Go in $3.5bn gaming deal](https://www.ft.com/content/761bf407-2ef1-4aad-97e4-76d0916de057) (FT)
@@ -147,12 +147,12 @@ layout: category
 - [Sony drops PlayStation VR 2 price to $399](https://www.theverge.com/news/620565/sony-playstation-vr2-price-cut-march) (The Verge)
 - [Three years later, the Steam Deck has dominated handheld PC gaming](https://www.theverge.com/pc-gaming/618709/steam-deck-3-year-anniversary-handheld-gaming-shipments-idc) (The Verge)
 - [‘Pokémon Go’ Maker Nears $3.5 Billion Deal to Sell Games Unit](https://www.bloomberg.com/news/articles/2025-02-19/-pokemon-go-maker-nears-3-5-billion-deal-to-sell-games-unit?sref=Szq5ylDR) (Bloomberg)
-- [How is Fortnite's Attempt to Become the YouTube of Gaming Going?](https://postingnexus.substack.com/p/how-is-fortnites-attempt-to-become)
+- [How is Fortnite's Attempt to Become the YouTube of Gaming Going?](https://postingnexus.substack.com/p/how-is-fortnites-attempt-to-become) (Posting Nexus)
 - [The Sims Turned Players Into Gods. And Farmers. And Vampires. And Landlords.](https://www.nytimes.com/2025/02/04/arts/the-sims-25th-anniversary-will-wright.html?partner=slack&smid=sl-share) (NYTimes)
 
 ### January
 
-- [To release Animal Crossing in the West, Nintendo ‘had to change everything’](https://www.polygon.com/animal-crossing/484661/animal-crossing-localization-book-excerpt)
+- [To release Animal Crossing in the West, Nintendo ‘had to change everything’](https://www.polygon.com/animal-crossing/484661/animal-crossing-localization-book-excerpt) (Polygon)
 - [Here’s the Nintendo Switch 2](https://www.theverge.com/2025/1/16/23872810/nintendo-switch-2-next-generation-console-features-trailer) (The Verge)
 - [Call of Duty's massive development budgets revealed: $700 million for Black Ops Cold War](https://www.gamefile.news/p/call-of-duty-budgets-development-costs-black-ops-modern-warfare) (Game File)
 - [Razer Project Ava: would you pay an AI to help you get good at games?](https://www.theverge.com/24338016/razer-project-ava-ai-gaming-copilot-coach) (The Verge)
@@ -163,7 +163,7 @@ layout: category
 
 - [‘Grand Theft Auto VI’ set to break records despite gaming slowdown](https://www.ft.com/content/1413cdb1-aee9-422f-8b78-15aa0bf40dca) (FT)
 - [Video Games Can’t Afford to Look This Good](https://www.nytimes.com/2024/12/26/arts/video-games-graphics-budgets.html?unlocked_article_code=1.kU4.kZgi.GhLcvDdLUkB1) (NYTimes)
-- [PS5 Pro deep dive reaction: GPU and RT improvements, PSSR and Sony's new AMD Amethyst partnership](https://www.eurogamer.net/digitalfoundry-2024-ps5-pro-deep-dive) (EuroGamer)
+- [PS5 Pro deep dive reaction: GPU and RT improvements, PSSR and Sony's new AMD Amethyst partnership](https://www.eurogamer.net/digitalfoundry-2024-ps5-pro-deep-dive) (Eurogamer)
 - [Apple, Sony Discuss Teaming Up on Gaming Controllers for Vision Pro](https://www.bloomberg.com/news/newsletters/2024-12-08/apple-sony-talk-playstation-vr-ps-vr2-hand-controller-support-for-vision-pro?sref=Szq5ylDR) (Blooomberg)
 - [Ubisoft shutting down XDefiant in 2025, laying off half of its team](https://www.polygon.com/gaming/490491/ubsioft-xdefiant-shutting-down) (Polygon)
 
@@ -187,7 +187,7 @@ layout: category
 - [Analogue’s 4K Nintendo 64 launches next year for $249](https://www.theverge.com/2024/10/16/24265587/analogue-3d-nintendo-64-price-preorder-date) (The Verge)
 - [Meta Quest 3S review: Impressive VR for $300](https://www.engadget.com/ar-vr/meta-quest-3s-review-impressive-vr-for-300-130013596.html?guccounter=1) (Engadget)
 - [Xbox will sell games directly in the Android app next month](https://www.theverge.com/2024/10/10/24267339/microsoft-xbox-android-purchase-games-us-court-ruling) (The Verge)
-- [Saving Cyberpunk 2077: How CD Projekt Red recovered from one of video games' most disastrous launches](https://www.eurogamer.net/saving-cyberpunk-2077-how-cd-projekt-red-recovered-from-one-of-video-games-most-disastrous-launches)
+- [Saving Cyberpunk 2077: How CD Projekt Red recovered from one of video games' most disastrous launches](https://www.eurogamer.net/saving-cyberpunk-2077-how-cd-projekt-red-recovered-from-one-of-video-games-most-disastrous-launches) (Eurogamer)
 
 ### September
 
@@ -209,7 +209,7 @@ layout: category
 
 ### June
 
-- [Why are mobile game ads so weird and bad?](https://sherwood.news/business/mobile-game-ads-industry-fake-misleading/)
+- [Why are mobile game ads so weird and bad?](https://sherwood.news/business/mobile-game-ads-industry-fake-misleading/) (Sherwood)
 - [From Infocom to 80 Days: An oral history of text games and interactive fiction](https://arstechnica.com/gaming/2024/06/from-infocom-to-80-days-an-oral-history-of-text-games-and-interactive-fiction/) (Ars Technica)
 - [You’ll soon be able to join Discord calls directly from your PS5](https://www.theverge.com/2024/6/13/24177548/discord-ps5-integration-calls-from-console) (The Verge)
 - [Nintendo Switch Update 18.1.0 Pulls X/Twitter Support, Bringing It In-Line With PlayStation and Xbox](https://www.ign.com/articles/nintendo-switch-update-1810-pulls-xtwitter-support-bringing-it-in-line-with-playstation-and-xbox) (IGN)
@@ -222,7 +222,7 @@ layout: category
 
 - [YouTube’s free games catalog ‘Playables’ rolls out to all users](https://techcrunch.com/2024/05/28/youtubes-free-games-catalog-playables-rolls-out-to-all-users/) (TechCrunch)
 - [Grand Theft Auto VI is launching in fall 2025](https://www.theverge.com/2024/5/16/24158510/gta-6-release-date-fall-2025) (The Verge)
-- [Tom Warren's PS5 sales Tweet](https://twitter.com/tomwarren/status/1790279052806304013) (Twitter)
+- [Tom Warren's PS5 sales Tweet](https://twitter.com/tomwarren/status/1790279052806304013) (Twitter/X)
 - [Microsoft Plans Mobile-Game Store, Vying With Apple, Google](https://www.bloomberg.com/news/articles/2024-05-09/microsoft-to-launch-mobile-game-store-vying-with-apple-google?sref=Szq5ylDR) (Bloomberg)
 - [Microsoft’s Xbox Is Planning More Cuts After Studio Closings](https://www.bloomberg.com/news/articles/2024-05-08/xbox-studio-closures-microsoft-plans-more-cost-cutting-measures-after-layoffs?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTcxNTE5ODUzNywiZXhwIjoxNzE1ODAzMzM3LCJhcnRpY2xlSWQiOiJTRDZOSzZEV1gyUFMwMCIsImJjb25uZWN0SWQiOiJCMUVBQkI5NjQ2QUM0REZFQTJBRkI4MjI1MzgyQTJFQSJ9.Ae8Wc_YmUJla6VHol8aa5AIVOUAmdYTiRnQ2nKph6NY&sref=Szq5ylDR) (Bloomberg)
 - [Microsoft Closes Redfall Developer Arkane Austin, Hi-Fi Rush Developer Tango Gameworks, and More in Devastating Cuts at Bethesda](https://www.ign.com/articles/microsoft-closes-redfall-developer-arkane-austin-hifi-rush-developer-tango-gameworks-and-more-in-devastating-cuts-at-bethesda) (IGN)
@@ -279,7 +279,7 @@ layout: category
 
 ### November
 
-- [TikTok parent ByteDance to cut 1,000 gaming jobs in strategic shift](https://asia.nikkei.com/Business/China-tech/TikTok-parent-ByteDance-to-cut-1-000-gaming-jobs-in-strategic-shift) (NikkeiAsia)
+- [TikTok parent ByteDance to cut 1,000 gaming jobs in strategic shift](https://asia.nikkei.com/Business/China-tech/TikTok-parent-ByteDance-to-cut-1-000-gaming-jobs-in-strategic-shift) (Nikkei Asia)
 - [2023's Apparent Biggest Mobile Game Launch Is Not What You Expect](https://www.gamespot.com/articles/2023s-apparent-biggest-mobile-game-launch-is-not-what-you-expect/1100-6519222/) (GameSpot)
 - [Amazon Lays Off 180 Employees In Its Games Division](https://aftermath.site/amazon-lays-off-180-employees-in-its-games-division) (Aftermath)
 - [Sony PlayStation Portal Review](https://www.pcmag.com/reviews/sony-playstation-portal) (PCMag)
@@ -293,22 +293,22 @@ layout: category
 - [‘Wait, Netflix Has Games?’ Streaming Giant Plans New Videogames Based on Its Hit Shows](https://www.wsj.com/business/media/netflix-deepens-videogame-push-ripping-page-from-its-hollywood-script-40a8d72c?mod=followamazon) (WSJ)
 - [Minecraft has sold over 300 million copies](https://www.theverge.com/2023/10/15/23916349/minecraft-mojang-sold-300-million-copies-live-2023) (The Verge)
 - [Can EA’s FIFA-Free Soccer Game Win Fans?](https://www.bloomberg.com/features/2023-fc24-ea-sports-fifa/?sref=Szq5ylDR) (Bloomberg)
-- [PlayStation 5 cloud streaming launches this month](https://www.videogameschronicle.com/news/playstation-5-cloud-streaming-launches-this-month/) (VGC)
+- [PlayStation 5 cloud streaming launches this month](https://www.videogameschronicle.com/news/playstation-5-cloud-streaming-launches-this-month/) (Video Games Chronicle)
 - [Sony’s new PS5 with a removable disc drive launches in November](https://www.theverge.com/2023/10/10/23831415/new-ps5-model-removable-disc-drive-sony-price-release-date) (The Verge)
 
 ### September
 
 - [Microsoft’s Activision Deal Set to Clear Final UK Hurdle](https://www.bloomberg.com/news/articles/2023-09-22/microsoft-s-activision-deal-set-to-get-uk-s-cma-approval?sref=Szq5ylDR) (Bloomberg)
-- [Microsoft's Xbox plans revealed in emails tied to FTC case](https://www.nbcnews.com/tech/video-games/microsofts-xbox-plans-revealed-emails-tied-ftc-case-rcna105766) (NBCNews)
+- [Microsoft's Xbox plans revealed in emails tied to FTC case](https://www.nbcnews.com/tech/video-games/microsofts-xbox-plans-revealed-emails-tied-ftc-case-rcna105766) (NBC News)
 - [Microsoft’s next Xbox, coming 2028, envisions hybrid computing](https://www.theverge.com/2023/9/19/23880138/microsoft-xbox-2028-hybrid-cloud-games-platform) (The Verge)
 - [Video-Game Company Unity Closes Offices Following Death Threat](https://www.bloomberg.com/news/articles/2023-09-14/video-game-company-unity-closes-offices-following-death-threat?sref=Szq5ylDR) (Bloomberg)
 - [Unity Acknowledges 'Confusion and Frustration' Among Developers But Won't Walk Back Install Fee Plan](https://www.ign.com/articles/unity-install-fees-statement) (IGN)
 - [Unity has introduced new fees that could have dire effects on the entire game industry, from indies to Xbox Game Pass (UPDATE)](https://www.windowscentral.com/gaming/unity-drops-its-free-model-for-game-developers-requiring-a-fee-per-installation-it-could-have-a-big-negative-impact-on-xbox-game-pass-too) (Windows Central)
-- [Sony has launched a major PlayStation 5 system update](https://www.videogameschronicle.com/news/sony-has-launched-a-major-playstation-5-system-update/) (VGC)
+- [Sony has launched a major PlayStation 5 system update](https://www.videogameschronicle.com/news/sony-has-launched-a-major-playstation-5-system-update/) (Video Games Chronicle)
 
 ### August
 
-- [Call of Duty enlists AI to eavesdrop on voice chat and help ban toxic players starting today](https://www.pcgamer.com/call-of-duty-enlists-ai-to-eavesdrop-on-voice-chat-and-help-ban-toxic-players-starting-today/) (PCGamer)
+- [Call of Duty enlists AI to eavesdrop on voice chat and help ban toxic players starting today](https://www.pcgamer.com/call-of-duty-enlists-ai-to-eavesdrop-on-voice-chat-and-help-ban-toxic-players-starting-today/) (PC Gamer)
 - [Epic offers devs 100 percent of net revenue for six months of EGS exclusivity](https://www.engadget.com/epic-offers-devs-100-percent-of-net-revenue-for-six-months-of-egs-exclusivity-171021764.html?guccounter=1) (Engadget)
 - [Sony’s portable PlayStation Portal launches later this year for $199.99](https://www.theverge.com/2023/8/23/23842771/sony-playstation-portal-remote-player-specs-release-date-price) (The Verge)
 - [PlayStation Portal: Hands On With Sony's New Remote Play Handheld](https://www.ign.com/articles/playstation-portal-hands-on-with-sonys-new-remote-play-handheld) (IGN)
@@ -337,9 +337,9 @@ layout: category
 
 ### May
 
-- [Video of the NPC character demo](https://twitter.com/rowancheung/status/1663531335380508677?s=20) (Twitter)
+- [Video of the NPC character demo](https://twitter.com/rowancheung/status/1663531335380508677?s=20) (Twitter/X)
 - [Sony’s new Q handheld is official: 8-inch screen, streams PS5 games](https://www.theverge.com/2023/5/24/23736595/sony-project-q-playstation-handheld-official-showcase) (The Verge)
-- [PSVR2’s early sales beat the original, Sony claims](https://www.videogameschronicle.com/news/psvr2s-early-sales-beat-the-original-sony-claims/) (VideoGamesChronicle)
+- [PSVR2’s early sales beat the original, Sony claims](https://www.videogameschronicle.com/news/psvr2s-early-sales-beat-the-original-sony-claims/) (Video Games Chronicle)
 - [The E-Sports World Is Starting to Teeter](https://www.nytimes.com/2023/05/20/technology/e-sports-revenue-video-gaming.html) (NYTimes)
 - [Nintendo Warns of Big Slowdown in Switch Console Sales](https://www.bloomberg.com/news/articles/2023-05-09/nintendo-warns-switch-console-sales-to-slow-further-this-year?sref=Szq5ylDR) (Bloomberg)
 
@@ -356,7 +356,7 @@ layout: category
 - [E3 Has Been Canceled](https://www.ign.com/articles/e3-has-been-canceled) (IGN)
 - [Epic’s new motion-capture animation tech has to be seen to be believed](https://arstechnica.com/gaming/2023/03/epics-new-motion-capture-animation-tech-has-to-be-seen-to-be-believed/) (Ars Technica)
 - [Ubisoft’s new AI tool automatically generates dialogue for non-playable game characters](https://techcrunch.com/2023/03/22/ubisofts-new-ai-tool-automatically-generates-dialogue-for-non-playable-game-characters/) (TechCrunch)
-- [‘It changed the world’: 50 years on, the story of Pong's Bay Area origins](https://www.sfgate.com/local/article/bay-area-roots-pong-atari-17824939.php?IPID=SFGate-HP-CP-Spotlight?src=longreads)
+- [‘It changed the world’: 50 years on, the story of Pong's Bay Area origins](https://www.sfgate.com/local/article/bay-area-roots-pong-atari-17824939.php?IPID=SFGate-HP-CP-Spotlight?src=longreads) (SFGate)
 - [Microsoft details how it could get Call of Duty: Warzone running on Switch](https://www.theverge.com/2023/3/8/23631112/microsoft-call-of-duty-warzone-nintendo-switch-cma) (The Verge)
 - [I don’t think Meta knows it’s a game company](https://www.theverge.com/2023/3/4/23623081/meta-quest-3-ps3-xbox-one-video-games-yikes) (The Verge)
 
@@ -364,7 +364,7 @@ layout: category
 
 - [Microsoft inks binding contract with Nintendo for ‘Call of Duty’ as it defends Activision deal](https://www.geekwire.com/2023/microsoft-inks-binding-10-year-contract-with-nintendo-for-call-of-duty-as-it-defends-activision-deal/) (GeekWire)
 - [Almost-unbeatable AI comes to Gran Turismo 7](https://arstechnica.com/gaming/2023/02/almost-unbeatable-ai-comes-to-gran-turismo-7/) (Ars Technica)
-- [PlayStation VR2 is exciting, exhausting and a new standard for VR](https://www.washingtonpost.com/video-games/reviews/psvr2-review-playstation/) (Washington Post)
+- [PlayStation VR2 is exciting, exhausting and a new standard for VR](https://www.washingtonpost.com/video-games/reviews/psvr2-review-playstation/) (Launcher)
 - [Nintendo’s Zelda Price Hike Opens Door for More Expensive Games](https://www.bloomberg.com/news/articles/2023-02-09/nintendo-s-zelda-price-hike-opens-door-for-more-expensive-games?sref=Szq5ylDR) (Bloomberg)
 - [Google Stadia had less than 10% market share among cloud gaming services](https://9to5google.com/2023/02/08/google-stadia-market-share-cloud-gaming/) (9to5Google)
 - [Discord arrives on PS5 for beta testers today](https://www.theverge.com/2023/2/2/23582581/ps5-discord-voice-chat-support-beta) (The Verge)
@@ -391,7 +391,7 @@ layout: category
 
 - [Built-in Discord voice chat is now rolling out to all Xbox users](https://www.engadget.com/xbox-november-update-discord-twitch-181425153.html) (Engadget)
 - [PlayStation VR2 launches on February 22nd for $549.99](https://www.theverge.com/2022/11/2/23436550/sony-playstation-vr2-release-date-price-features-games) (The Verge)
-- [PlayStation Plus has lost nearly 2 million subscribers since its revamp](https://www.videogameschronicle.com/news/playstation-plus-has-lots-nearly-2-million-subscribers-since-its-revamp/) (VGC)
+- [PlayStation Plus has lost nearly 2 million subscribers since its revamp](https://www.videogameschronicle.com/news/playstation-plus-has-lots-nearly-2-million-subscribers-since-its-revamp/) (Video Games Chronicle)
 
 ### October
 
@@ -417,7 +417,7 @@ layout: category
 - [The Collectors Who Save Video-Game History from Oblivion](https://www.newyorker.com/tech/annals-of-technology/the-collectors-who-save-video-game-history-from-oblivion) (The New Yorker)
 - [EA will debut new anti-cheat tech with 'FIFA 23' on PC](https://www.engadget.com/ea-anti-cheat-tech-fifa-23-pc-kernel-191136885.html) (Engadget)
 - [We finally got our hands and eyes on the PlayStation VR2](https://www.theverge.com/2022/9/14/23351946/playstation-vr-psvr-2-hands-on-impressions-horizon-call-of-the-mountain-sony?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-- [Splatoon 3 has smashed Switch launch records in Japan](https://www.videogameschronicle.com/news/splatoon-3-has-smashed-switch-launch-records-in-japan/) (VideoGamesChronicle)
+- [Splatoon 3 has smashed Switch launch records in Japan](https://www.videogameschronicle.com/news/splatoon-3-has-smashed-switch-launch-records-in-japan/) (Video Games Chronicle)
 
 ### August
 
@@ -429,7 +429,7 @@ layout: category
 
 ### July
 
-- [RollerCoaster Tycoon taught me to be a ruthless capitalist](https://www.polygon.com/23220766/rollercoaster-tycoon-retrospective?utm_campaign=polygon&utm_content=chorus&utm_medium=social&utm_source=twitter)
+- [RollerCoaster Tycoon taught me to be a ruthless capitalist](https://www.polygon.com/23220766/rollercoaster-tycoon-retrospective?utm_campaign=polygon&utm_content=chorus&utm_medium=social&utm_source=twitter) (Polygon)
 - [Minecraft team says NFTs and blockchain are, well, blocked](https://www.polygon.com/23271975/minecraft-nfts-blockchain-mojang-usage-guidelines-rules?scrolla=5eb6d68b7fedc32c19ef33b4) (Polygon)
 - [Unity is merging with Ironsource in an all-stock deal valuing Ironsource at $4.4B in a big consolidation play for gaming](https://techcrunch.com/2022/07/13/sources-ironsource-and-unity-are-merging-in-a-big-consolidation-play-for-gaming-and-interactive-content/) (TechCrunch)
 
@@ -437,7 +437,7 @@ layout: category
 
 - [HOW ONE OF GAMING’S MOST INTIMIDATING GENRES SPAWNED A LEGION OF HITS](https://www.theverge.com/2022/6/30/23181999/roguelike-deckbuilder-genre-slay-the-spire-inscryption?utm_campaign=theverge&utm_content=chorus&utm_medium=social&utm_source=twitter) (The Verge)
 - [Sony targets PC gamers with new hardware brand, Inzone](https://www.washingtonpost.com/video-games/2022/06/28/sony-inzone-pc-monitor-headset/) (Washington Post)
-- [How Townscaper Works: A Story Four Games in the Making](https://www.gamedeveloper.com/blogs/how-townscaper-works-a-story-four-games-in-the-making)
+- [How Townscaper Works: A Story Four Games in the Making](https://www.gamedeveloper.com/blogs/how-townscaper-works-a-story-four-games-in-the-making) (Game Developer)
 - [Microsoft’s new Xbox TV app streams games without a console later this month](https://www.theverge.com/2022/6/9/23159460/microsoft-xbox-tv-app-samsung-2022-tv-xbox-cloud-gaming-streaming?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [The Xbox game streaming TV app feels almost like the real thing](https://www.theverge.com/2022/6/9/23132560/hands-on-xbox-cloud-game-streaming-game-pass-tv-app?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Xbox Project Moorcroft will bring early game demos to Xbox Game Pass](https://www.theverge.com/2022/6/9/23159500/xbox-project-moorcroft-game-demos-xbox-game-pass?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
@@ -455,9 +455,9 @@ layout: category
 - [PlayStation Wants Ads In Its Games, Too](https://www.ign.com/articles/playstation-wants-ads-in-games) (IGN)
 - [Microsoft reportedly wants to bring ads to free-to-play Xbox games](https://www.theverge.com/2022/4/16/23027934/microsoft-report-ads-free-to-play-xbox-games?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [In latest gaming crackdown, China bans livestreaming of unauthorised titles](https://www.reuters.com/world/china/chinas-broadcasting-regulator-ban-livestreaming-games-without-approval-2022-04-15/) (Reuters)
-- [Meta: 124 Quest Apps Have Earned More Than $1M, 8 Have Earned More Than $20M](https://www.roadtovr.com/oculus-quest-store-revenue-stats-data-apps-earning-1-million-meta-gdc/) (RoadToVR)
+- [Meta: 124 Quest Apps Have Earned More Than $1M, 8 Have Earned More Than $20M](https://www.roadtovr.com/oculus-quest-store-revenue-stats-data-apps-earning-1-million-meta-gdc/) (Road to VR)
 - [China Ends Game Freeze by Approving First Titles Since July](https://www.bloomberg.com/news/articles/2022-04-11/china-ends-game-freeze-by-handing-out-first-licenses-since-july?sref=Szq5ylDR) (Bloomberg)
-- [The Metaverse Has Bosses Too. Meet the ‘Managers’ of Axie Infinity](https://www.vice.com/en/article/88g3ag/the-metaverse-has-bosses-too-meet-the-managers-of-axie-infinity) (Vice)
+- [The Metaverse Has Bosses Too. Meet the ‘Managers’ of Axie Infinity](https://www.vice.com/en/article/88g3ag/the-metaverse-has-bosses-too-meet-the-managers-of-axie-infinity) (Motherboard)
 - [Lego and Epic Games partnership aims for a kid-friendly metaverse](https://www.washingtonpost.com/video-games/2022/04/07/lego-epic-metaverse-fortnite/) (Washington Post)
 - [Inside Epic's Unreal Engine 5—and What It Means for the Future of Gaming, Movies, and the Metaverse](https://time.com/6164332/epic-unreal-engine-5-launch/) (Time)
 - [How Epic Games is changing gaming—and maybe the metaverse](https://www.fastcompany.com/90736343/how-epic-games-is-changing-gaming-and-maybe-the-metaverse) (Fast Company)
@@ -472,9 +472,9 @@ layout: category
 - [Beating Japan at Its Own (Video) Game: A Smash Hit From China](https://www.nytimes.com/2022/03/16/business/genshin-impact-china-japan.html) (NYTimes)
 - [Google casually announces Steam for Chrome OS is coming in alpha for select Chromebooks](https://9to5google.com/2022/03/15/steam-alpha-chromebooks/) (9to5Google)
 - [Google Stadia is subtly reinventing itself to attract new games and gamers](https://www.theverge.com/2022/3/15/22978719/google-stadia-cloud-gaming-free-trial?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-- [Get Ready for Faster Game Load Times With DirectStorage for Windows](https://www.pcmag.com/news/get-ready-for-faster-game-load-times-with-directstorage-for-windows) (PC Mag)
+- [Get Ready for Faster Game Load Times With DirectStorage for Windows](https://www.pcmag.com/news/get-ready-for-faster-game-load-times-with-directstorage-for-windows) (PCMag)
 - [Epic Games Acquires Bandcamp as ‘Fortnite’ Maker Expands Into Music](https://variety.com/2022/digital/news/epic-games-acquires-bandcamp-1235194180/) (Variety)
-- [Netflix to buy mobile game developer Next Games to strengthen its games business](https://www.moneycontrol.com/news/technology/netflix-to-buy-mobile-game-developer-next-games-to-strengthen-its-games-business-8183551.html) (Money Control)
+- [Netflix to buy mobile game developer Next Games to strengthen its games business](https://www.moneycontrol.com/news/technology/netflix-to-buy-mobile-game-developer-next-games-to-strengthen-its-games-business-8183551.html) (Moneycontrol)
 - [Amazon Luna launches for anyone in the US, adds free games for Prime members and Twitch integration](https://www.theverge.com/2022/3/1/22955391/amazon-luna-launch-united-states-free-games-prime-members-twitch?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 
 ### February
@@ -482,7 +482,7 @@ layout: category
 - [Web3 Developers Have Found a Functioning Metaverse. It’s ‘Minecraft’.](https://www.vice.com/en/article/wxd4w5/web3-developers-have-discovered-a-functioning-metaverse-its-minecraft) (Vice)
 - [Gaming Company Backbone Reveals Series A Funding Backed by Ashton Kutcher, The Weeknd, Kevin Hart, Post Malone and More](https://www.hollywoodreporter.com/business/digital/gaming-company-backbone-funding-backed-by-celebrities-1235095928/) (The Hollywood Reporter)
 - [Sony finally reveals the PlayStation VR2’s design](https://www.theverge.com/2022/2/22/21437559/sony-playstation-vr2-psvr-announcement-design-reveal) (The Verge)
-- [Free your mind: Meditation could be VR's next killer app](https://www.protocol.com/entertainment/calm-tripp-evolvr-vr-meditation)
+- [Free your mind: Meditation could be VR's next killer app](https://www.protocol.com/entertainment/calm-tripp-evolvr-vr-meditation) (Protocol)
 - [The New York Times has changed Wordle’s solutions](https://www.theverge.com/2022/2/15/22934587/wordle-solutions-changed-new-york-times) (The Verge)
 - [Sony buying Bungie for $3.6 billion](https://www.gamesindustry.biz/articles/2022-01-31-sony-buying-bungie-for-usd3-6-billion) (GamesIndustry.biz)
 - [SONY’S BUNGIE ACQUISITION IS ALL ABOUT FORTNITE](https://www.theverge.com/2022/2/1/22912075/sony-bungie-acquisition-fortnite-playstation-destiny-live-service-games) (The Verge)
@@ -650,7 +650,7 @@ layout: category
 - [Nvidia’s GeForce Now cloud gaming service launches on iOS as a web app](https://www.theverge.com/2020/11/19/21573311/nvidia-geforce-now-ios-launch-beta-release-safari-mobile-web-app?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - ['Fortnite' now offers Houseparty video calls on PC, PS4 and PS5](https://www.engadget.com/houseparty-fortnite-video-chat-pc-ps4-ps5-announcement-110027836.html) (Engadget)
 - [PLAYSTATION 5 REVIEW: A BIG, CONFIDENT STEP INTO NEXT GEN](https://www.theverge.com/21550146/sony-playstation-5-ps5-review?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-- [Fortnite set to return to iPhones via Nvidia cloud gaming service](https://www.bbc.com/news/technology-54825891) (BBCNews)
+- [Fortnite set to return to iPhones via Nvidia cloud gaming service](https://www.bbc.com/news/technology-54825891) (BBC)
 - [XBOX SERIES X REVIEW: A NEXT-GEN PC](https://www.theverge.com/21548987/xbox-series-x-review?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Tencent claims record 100M daily users on mobile game Honor of Kings](https://techcrunch.com/2020/11/01/tencent-claims-record-100m-daily-users-on-mobile-game-honor-of-kings/) (TechCrunch)
 
@@ -660,7 +660,7 @@ layout: category
 - [Facebook launches cloud games but says Apple won’t allow it on iOS](https://www.cnbc.com/2020/10/26/facebook-launches-cloud-games-on-desktop-and-android-but-not-on-ios.html) (CNBC)
 - [Cloud gaming’s history of false starts and promising reboots](https://www.polygon.com/features/2020/10/15/21499273/cloud-gaming-history-onlive-stadia-google) (Polygon)
 - [XBOX SERIES X PREVIEW: THE NEXT GEN FEELS LIKE A PC](https://www.theverge.com/2020/10/15/21515790/xbox-series-x-preview-hardware-games-performance?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-- [Microsoft told employees it plans to release a browser-based app for the Xbox Game Pass streaming service next year that will get around Apple App Store rules: 'We absolutely will end up on iOS'](https://www.businessinsider.com/microsoft-xbox-game-pass-apple-iphone-ipad-2020-10?op=1&scrolla=5eb6d68b7fedc32c19ef33b4) (BusinessInsider)
+- [Microsoft told employees it plans to release a browser-based app for the Xbox Game Pass streaming service next year that will get around Apple App Store rules: 'We absolutely will end up on iOS'](https://www.businessinsider.com/microsoft-xbox-game-pass-apple-iphone-ipad-2020-10?op=1&scrolla=5eb6d68b7fedc32c19ef33b4) (Business Insider)
 - [The new Chromecast with Google TV won’t officially support Stadia at launch](https://www.theverge.com/2020/9/30/21492682/new-chromecast-google-tv-stadia-support-launch?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 
 ### September
@@ -684,9 +684,9 @@ layout: category
 - [Microsoft is adding EA Play to Xbox Game Pass](https://www.engadget.com/xbox-game-pass-ultimate-pc-ea-play-subscription-134007089.html) (Engadget)
 - [Nintendo Boosts Switch Production by Another 20%](https://www.bloomberg.com/news/articles/2020-09-09/nintendo-said-to-boost-switch-production-by-another-20?sref=MzDxCtkS) (Bloomberg)
 - [Fortnite is launching a concert series it hopes will become a ‘tour stop’ for artists](https://www.theverge.com/2020/9/8/21423004/fortnite-party-royale-concert-series-dominic-fike?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-- [Xbox Series X and Xbox Series S release date and price finally revealed](https://www.windowscentral.com/xbox-series-x-and-xbox-series-s-release-date-and-price-finally-revealed) (WindowsCentral)
+- [Xbox Series X and Xbox Series S release date and price finally revealed](https://www.windowscentral.com/xbox-series-x-and-xbox-series-s-release-date-and-price-finally-revealed) (Windows Central)
 - [Leaked Xbox Series S commercial reveals 1440p, ray tracing, and 512GB SSD](https://www.theverge.com/2020/9/8/21426947/microsoft-xbox-series-s-specs-pricing-release-date-trailer-leak?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-- [The Digital Future of Tabletop Games](https://a16z.com/2020/09/01/tabletop-games-go-digital/) (A16Z)
+- [The Digital Future of Tabletop Games](https://a16z.com/2020/09/01/tabletop-games-go-digital/) (a16z)
 - [How I hacked my Lego NES into a real console](https://www.inputmag.com/gaming/how-i-transformed-my-lego-nes-into-a-real-console-using-cheap-hdmi-display-nes-classic) (Input)
 - [The first battery-free Game Boy wants to power a gaming revolution](https://www.cnet.com/features/the-first-battery-free-game-boy-wants-to-power-a-gaming-revolution/) (CNET)
 - [Nvidia’s new RTX 3090 is a $1,499 monster GPU designed for 8K gaming](https://www.theverge.com/2020/9/1/21417048/nvidia-rtx-3090-gpu-flagship-8k-pc-gaming-price-specs?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
@@ -777,11 +777,11 @@ layout: category
 
 - [Xbox revenue falls 21% as Microsoft gears up for Xbox Series X debut](https://www.geekwire.com/2020/xbox-revenue-falls-21-microsoft-gears-xbox-series-x-debut/) (GeekWire)
 - [Nintendo upgrades fiscal-year forecast as Switch hits 52.5 million consoles sold](https://venturebeat.com/2020/01/29/nintendo-upgrades-fiscal-year-forecast-as-switch-hits-52-5-million-consoles-sold/) (VentureBeat)
-- [Atari is opening eight video game hotels across the U.S](https://www.inputmag.com/gaming/atari-is-opening-eight-video-game-hotels-across-the-us)
+- [Atari is opening eight video game hotels across the U.S](https://www.inputmag.com/gaming/atari-is-opening-eight-video-game-hotels-across-the-us) (Input)
 - [YouTube signs exclusive streaming deal for Activision e-sports like Call of Duty and Overwatch](https://www.theverge.com/2020/1/24/21080731/youtube-activision-blizzard-exclusive-streaming-e-sports-league) (The Verge)
 - [Esports Training Site ProGuides Raises $5 Million In Seed Funding](https://www.forbes.com/sites/mattperez/2020/01/24/esports-training-site-proguides-raises-5-million-in-seed-funding/#7e8fdd2f2b42) (Forbes)
 - [All the money in the world couldn’t make Kinect happen](https://www.polygon.com/2020/1/14/21064608/microsoft-kinect-history-rise-and-fall) (Polygon)
-- [The Promise of Cloud-Native Games](https://a16z.com/2020/01/14/cloud-native-games/) (A16Z)
+- [The Promise of Cloud-Native Games](https://a16z.com/2020/01/14/cloud-native-games/) (a16z)
 - [The Metaverse: What It Is, Where to Find it, Who Will Build It, and Fortnite](https://www.matthewball.vc/all/themetaverse) (MatthewBall.vc)
 - [Epic says its PC game store now has more than 100 million users](https://www.theverge.com/2020/1/14/21064951/epic-game-store-users-number-cross-play-revenue-valve-steam) (The Verge)
 - [The hidden world and overlooked problems of acting in video games](https://www.washingtonpost.com/video-games/2020/01/08/hidden-world-overlooked-problems-acting-video-games/) (Washington Post)
@@ -802,7 +802,7 @@ layout: category
 
 - [GOOGLE STADIA REVIEW: THE BEST OF CLOUD GAMING IS STILL JUST A BETA](https://www.theverge.com/2019/11/18/20970297/google-stadia-review-gaming-streaming-cloud-price-specs-features-chrome-pixel) (The Verge)
 - [Stadia the Technology? Awesome. Stadia the Service? Not So Much](https://www.vice.com/en_us/article/j5yzv8/stadia-the-technology-awesome-stadia-the-service-not-so-much) (Vice)
-- [Stadia tech review: the best game streaming yet, but far from ready](https://www.eurogamer.net/articles/digitalfoundry-2019-stadia-tech-review) (EuroGamer)
+- [Stadia tech review: the best game streaming yet, but far from ready](https://www.eurogamer.net/articles/digitalfoundry-2019-stadia-tech-review) (Eurogamer)
 - [November 2019 Xbox One Update Brings Xbox Action for the Google Assistant, Gamertag Updates, Text Filters and More](https://news.xbox.com/en-us/2019/11/15/november-2019-xbox-update-rolling-out-today/) (XBox Wire)
 - [Microsoft to launch xCloud in 2020, with PS4 controllers and PC streaming on the way](https://www.theverge.com/2019/11/14/20964434/microsoft-xcloud-preview-ps4-controller-windows-10-support-2020) (The Verge)
 - [Google demos Stadia UI and lists several missing launch features](https://www.engadget.com/2019/11/14/google-demos-stadia-ui-and-lists-several-missing-launch-features/) (Engadget)
@@ -888,7 +888,7 @@ layout: category
 - [Fortnite Is the Future, but Probably Not for the Reasons You Think](https://redef.com/original/5c599eb966c7bb710656c824) (Redef)
 - [Boring Game Plus New Orleans Rebellion Leads to Ratings Drop](https://www.nytimes.com/2019/02/04/sports/super-bowl-ratings.html) (NYTimes)
 - ['Fortnite' Had 10 Million Concurrent Players In The Marshmello Concert Event](https://www.forbes.com/sites/insertcoin/2019/02/03/fortnite-had-10-million-concurrent-players-in-the-marshmello-concert-event/#19b010af5f3a) (Forbes)
-- [Microsoft wants to bring Xbox Live cross-platform gaming to Android, iOS, Nintendo Switch, and more](https://www.windowscentral.com/microsoft-wants-bring-xbox-live-cross-platform-gaming-android-ios-nintendo-switch-and-more) (WindowsCentral)
+- [Microsoft wants to bring Xbox Live cross-platform gaming to Android, iOS, Nintendo Switch, and more](https://www.windowscentral.com/microsoft-wants-bring-xbox-live-cross-platform-gaming-android-ios-nintendo-switch-and-more) (Windows Central)
 
 ### January
 
@@ -920,7 +920,7 @@ layout: category
 
 - [Here are the 20 games shipping with the PlayStation Classic](https://techcrunch.com/2018/10/29/here-are-the-20-games-shipping-with-the-playstation-classic) (TechCrunch)
 - [Inside Rockstar Games' Culture Of Crunch](https://kotaku.com/inside-rockstar-games-culture-of-crunch-1829936466) (Kotaku)
-- [VIDEO: Joseph Saelee vs. Jonas Neubeauer in CTWC 2018 Finals](https://twitter.com/Wario64/status/1054157968948645888) (Twitter)
+- [VIDEO: Joseph Saelee vs. Jonas Neubeauer in CTWC 2018 Finals](https://twitter.com/Wario64/status/1054157968948645888) (Twitter/X)
 - [How the West Was Digitized: The Making of Rockstar Games’ Red Dead Redemption 2](http://www.vulture.com/2018/10/the-making-of-rockstar-games-red-dead-redemption-2.html) (Vulture)
 - [Fortnite, GTA V hackers face legal action for online cheating](https://arstechnica.com/gaming/2018/10/fortnite-gta-v-hackers-face-legal-action-for-online-cheating/?comments=1) (Ars Technica)
 - [Apple's dream of making the Apple TV a gaming console just took a major hit](https://www.businessinsider.com/minecraft-drops-support-for-apple-tv-2018-10?op=1) (Business Insider)
@@ -934,7 +934,7 @@ layout: category
 
 - [Sony is launching a PlayStation Classic console this December loaded with 20 games](https://www.theverge.com/2018/9/19/17877890/sony-playstation-classic-console-20-games-release-date-pricing) (The Verge)
 - [The Nintendo Switch online service is launching on September 18th](https://www.theverge.com/2018/9/12/17850516/nintendo-switch-online-service-release-date) (The Verge)
-- [You Will Soon Be Able to Control Your Xbox With Alexa and Cortana](https://www.thurrott.com/xbox/xbox-one/172797/you-will-soon-be-able-to-control-your-xbox-with-alexa-and-cortana) (Thurrott)
+- [You Will Soon Be Able to Control Your Xbox With Alexa and Cortana](https://www.thurrott.com/xbox/xbox-one/172797/you-will-soon-be-able-to-control-your-xbox-with-alexa-and-cortana) (Thurrott.com)
 - [Kids' gaming platform Roblox raises $150M](https://techcrunch.com/2018/09/05/roblox-series-f/) (TechCrunch)
 - [The video game turning teens into millionaires has raised a whopping $150 million, making it a $2.5 billion company](https://www.businessinsider.com/roblox-raises-150-million-at-25-billion-valuation-2018-9?op=1) (Business Insider)
 
@@ -957,7 +957,7 @@ layout: category
 ### June
 
 - [The NES Classic is back: here’s where you can pick one up](https://www.theverge.com/2018/6/29/17510528/nintendo-nes-classic-where-to-buy) (The Verge)
-- [Fortnite is generating more revenue than any other free game ever](https://www.recode.net/2018/6/26/17502072/fortnite-revenue-game-growth-318-million) (ReCode)
+- [Fortnite is generating more revenue than any other free game ever](https://www.recode.net/2018/6/26/17502072/fortnite-revenue-game-growth-318-million) (Recode)
 - [The Legend of Nintendo](https://www.bloomberg.com/news/features/2018-06-21/how-nintendo-s-switch-helped-the-japanese-gaming-giant-win-again) (Bloomberg)
 - [Video Game Addiction Tries to Move From Basement to Doctor’s Office](https://www.nytimes.com/2018/06/17/business/video-game-addiction.html) (NYTimes)
 - [THE SECRET HISTORY OF THE RACY MODULE THAT ALMOST RUINED D&D](https://www.wired.com/story/racy-dandd-module-oral-history/) (Wired)

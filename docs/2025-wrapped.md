@@ -44,7 +44,7 @@
 
 | Rank | Source | Articles |
 | --- | --- | --- |
-| 🥇 | **NYTimes** | 12 |
+| 🥇 | **NYTimes** | 11 |
 | 🥈 | **The Verge** | 11 |
 | 🥉 | **Bloomberg** | 9 |
 | 4 | FT | 9 |
@@ -99,7 +99,7 @@ Links whose title names the company in 2025:
 
 - 🏆 **Most Mentioned Company:** OpenAI, named in 198 titles
 - 📰 **Top Daily News Source:** Bloomberg with 267 links
-- 📖 **Top Longreads Source:** NYTimes (12 articles)
+- 📖 **Top Longreads Source:** NYTimes (11 articles)
 - 📊 **Links Per Episode:** An average of 6.2 daily links kept listeners informed
 - 📅 **Consistency:** 243 daily episodes means coverage on most weekdays throughout the year
 - 🎯 **Quality Curation:** 1,624 total links from premium sources
@@ -108,7 +108,7 @@ Links whose title names the company in 2025:
 
 ## 📈 Key Takeaways
 
-AI dominated 2025, which opened with China's DeepSeek rattling markets and moved on to enormous bets on chips and data centers, from OpenAI's Stargate venture to its deals with Nvidia and Oracle, with worries about an AI bubble growing louder by autumn. The race among AI labs intensified as Meta recruited aggressively for its new superintelligence team, OpenAI launched GPT-5 and completed its for-profit restructuring, and Google's Gemini 3 arrived shortly before reports of a "code red" at OpenAI. Trade and politics kept reshaping the industry, with tariffs squeezing Apple and other hardware sellers, U.S.-China fights over Nvidia's chips shifting repeatedly, and TikTok getting several reprieves before signing a deal for its U.S. unit in December. Courts also tested the biggest players, as Google avoided the worst penalties in its search antitrust case, Meta defeated the FTC's antitrust challenge, and Anthropic reached a $1.5 billion copyright settlement with authors. In entertainment, Netflix agreed to take over Warner Bros. Discovery, only for Paramount to counter with a hostile bid.
+AI dominated 2025, starting when China's DeepSeek topped iPhone downloads and set off a market selloff, and continuing as OpenAI pursued huge funding, data center and chip deals through Stargate and with Nvidia, Oracle and AMD, while worries about an AI bubble grew late in the year. The model race ran from Meta's costly hiring for its new superintelligence lab to OpenAI's GPT-5 launch, which drew a backlash over retired models, and Google's Gemini 3, with OpenAI declaring a "code red" as Google resurged. Trump's policies ran through the year, as tariffs pushed Apple to lean further on India, Nvidia's chip sales to China swung between curbs and approvals, the U.S. took a stake in Intel, and TikTok got repeated reprieves before signing a deal for its U.S. unit. Google avoided the worst penalties in its search antitrust case and Meta won its own, though Google also lost a ruling over its advertising monopoly. Late in the year, Netflix agreed to take over Warner Bros. Discovery, and Paramount answered with a hostile bid that Warner rejected.
 
 ---
 

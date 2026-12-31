@@ -81,7 +81,7 @@
   * [SSH protects the world’s most sensitive networks. It just got a lot weaker](https://arstechnica.com/security/2023/12/hackers-can-break-ssh-channel-integrity-using-novel-data-corruption-attack/) (Ars Technica)
   * [Microsoft Copilot gets a music creation feature via Suno integration](https://techcrunch.com/2023/12/19/microsoft-copilot-gets-a-music-creation-feature-via-suno-integration/) (TechCrunch)
   * [Scooter Company Bird Global Files Bankruptcy to Sell Itself](https://www.bloomberg.com/news/articles/2023-12-20/scooter-company-bird-global-files-for-chapter-11-bankruptcy?sref=Szq5ylDR) (Bloomberg)
-  * [What Do AI Companies Want With the Media?](https://nymag.com/intelligencer/2023/12/what-do-ai-companies-want-with-the-media.html) (NYMag)
+  * [What Do AI Companies Want With the Media?](https://nymag.com/intelligencer/2023/12/what-do-ai-companies-want-with-the-media.html) (New York Magazine)
 
 
 
@@ -92,7 +92,7 @@
   * [Figma Grew Fast Even as Executives Failed to Clinch Adobe Deal](https://www.theinformation.com/articles/figma-grew-fast-even-as-executives-failed-to-clinch-adobe-deal?rc=64g9cw) (The Information)
   * [Adobe Has $6 Billion for AI and Buybacks After Figma Deal Collapses](https://www.bloomberg.com/news/articles/2023-12-18/adobe-figma-collapse-leaves-billions-for-ai-buybacks?sref=Szq5ylDR) (Bloomberg)
   * [TikTok rolls out an enhanced app experience for tablets and foldables](https://techcrunch.com/2023/12/18/tiktok-rolls-out-an-enhanced-app-experience-for-tablets-and-foldables/) (TickTok)
-  * [Xfinity discloses data breach affecting over 35 million people](https://www.bleepingcomputer.com/news/security/xfinity-discloses-data-breach-affecting-over-35-million-people/) (Bleeping Computer)
+  * [Xfinity discloses data breach affecting over 35 million people](https://www.bleepingcomputer.com/news/security/xfinity-discloses-data-breach-affecting-over-35-million-people/) (BleepingComputer)
   * [OpenAI Says Board Can Overrule CEO on Safety of New AI Releases](https://www.bloomberg.com/news/articles/2023-12-18/openai-says-board-can-overrule-ceo-on-safety-of-new-ai-releases?sref=Szq5ylDR) (Bloomberg)
   * [Game preservationists dig for lost apps in TestFlight ‘teraleak’](https://www.theverge.com/2023/12/18/24006406/testflight-teraleak-game-preservationists) (The Verge)
 
@@ -111,10 +111,10 @@
 
 **Friday, December 15 2023 - Fri. 12/15 – Did Google Just Kill Geofence Warrants?**
 
-  * [Is This the End of Geofence Warrants?](https://www.eff.org/deeplinks/2023/12/end-geofence-warrants) (The EFF)
+  * [Is This the End of Geofence Warrants?](https://www.eff.org/deeplinks/2023/12/end-geofence-warrants) (EFF)
   * [Intel unveils new AI chip to compete with Nvidia and AMD](https://www.cnbc.com/2023/12/14/intel-unveils-gaudi3-ai-chip-to-compete-with-nvidia-and-amd.html) (CNBC)
   * [Report: Apple has ‘no concrete timeline’ for a foldable iPad, focused on OLED displays instead](https://9to5mac.com/2023/12/14/foldable-ipad-oled-screens-rumors/) (9to5Mac)
-  * [Marketing Company Claims That It Actually Is Listening to Your Phone and Smart Speakers to Target Ads](https://www.404media.co/cmg-cox-media-actually-listening-to-phones-smartspeakers-for-ads-marketing/) (404Media)
+  * [Marketing Company Claims That It Actually Is Listening to Your Phone and Smart Speakers to Target Ads](https://www.404media.co/cmg-cox-media-actually-listening-to-phones-smartspeakers-for-ads-marketing/) (404 Media)
   * [Cruise slashes 24% of self-driving car workforce in sweeping layoffs](https://techcrunch.com/2023/12/14/cruise-slashes-24-of-self-driving-car-workforce-in-sweeping-layoffs/) (TechCrunch)
   * [Grimes is working on an interactive AI toy for kids. Meet Grok.](https://www.washingtonpost.com/technology/2023/12/14/grok-grimes-curio-toy/) (Washington Post)
 
@@ -170,7 +170,7 @@
 
   * [Google’s Gemini Looks Remarkable, But It’s Still Behind OpenAI](https://www.bloomberg.com/opinion/articles/2023-12-07/google-s-gemini-ai-model-looks-remarkable-but-it-s-still-behind-openai-s-gpt-4?sref=Szq5ylDR) (Bloomberg)
   * [Early impressions of Google’s Gemini aren’t great](https://techcrunch.com/2023/12/07/early-impressions-of-googles-gemini-arent-great/) (TechCrunch)
-  * [Apple to move key iPad engineering resources to Vietnam](https://asia.nikkei.com/Spotlight/Supply-Chain/Apple-to-move-key-iPad-engineering-resources-to-Vietnam) (NikkeiAsia)
+  * [Apple to move key iPad engineering resources to Vietnam](https://asia.nikkei.com/Spotlight/Supply-Chain/Apple-to-move-key-iPad-engineering-resources-to-Vietnam) (Nikkei Asia)
   * [Microsoft, OpenAI Are Facing a Potential Antitrust Probe in UK](https://www.bloomberg.com/news/articles/2023-12-08/microsoft-open-ai-tie-up-facing-uk-antitrust-scrutiny?sref=Szq5ylDR) (Bloomberg)
   * [Google launches NotebookLM powered by Gemini Pro, drops waitlist](https://9to5google.com/2023/12/08/notebooklm-gemini-pro-launch/) (9to5Google)
 
@@ -227,7 +227,7 @@
 
   * [iPhone 16 to Include Action Button Across Entire Lineup](https://www.macrumors.com/2023/11/30/iphone-16-action-button-all-models/) (MacRumors)
   * [Apple and Paramount Discuss Bundling Their Streaming Services](https://www.wsj.com/business/media/apple-and-paramount-discuss-bundling-their-streaming-services-226972d1?mod=followamazon) (WSJ)
-  * [Apple fixes two new iOS zero-days in emergency updates](https://www.bleepingcomputer.com/news/apple/apple-fixes-two-new-ios-zero-days-in-emergency-updates/) (Bleeping Computer)
+  * [Apple fixes two new iOS zero-days in emergency updates](https://www.bleepingcomputer.com/news/apple/apple-fixes-two-new-ios-zero-days-in-emergency-updates/) (BleepingComputer)
   * [US judge blocks Montana from banning TikTok use in state](https://www.reuters.com/legal/us-judge-blocks-montana-banning-tiktok-use-state-2023-11-30/) (Reuters)
   * [Tiger Global’s Biggest Venture Fund Has 18% Loss After Markdowns](https://www.bloomberg.com/news/articles/2023-11-30/tiger-global-s-biggest-venture-fund-has-18-loss-after-markdowns?sref=Szq5ylDR) (Bloomberg)
   * [Xbox Talking to Partners for Mobile Store, CEO Spencer Says](https://www.bloomberg.com/news/articles/2023-11-30/xbox-talking-to-partners-for-mobile-store-ceo-spencer-says?sref=Szq5ylDR) (Bloomberg)
@@ -259,7 +259,7 @@
 
 **Tuesday, November 28 2023 - Tue. 11/28 – NameDrop Is Safe, Despite What Police Say**
 
-  * [AWS enhances AI services with foundation model capabilities for improved performance](https://siliconangle.com/2023/11/27/aws-enhances-ai-services-foundation-model-capabilities-improved-performance/) (SiliconAngle)
+  * [AWS enhances AI services with foundation model capabilities for improved performance](https://siliconangle.com/2023/11/27/aws-enhances-ai-services-foundation-model-capabilities-improved-performance/) (SiliconANGLE)
   * [Amazon wants businesses to use its palm-scanning tech to let employees into the office](https://www.cnbc.com/2023/11/28/amazon-rolls-out-palm-scanning-technology-for-office-workers.html) (CNBC)
   * [US Thanksgiving weekend sales hit record on big discounts, online boost](https://www.reuters.com/business/retail-consumer/us-cyber-monday-sales-hit-record-124-billion-big-discounts-report-2023-11-28/) (Reuters)
   * [NameDrop is safe. The fearmongering about it is not.](https://www.washingtonpost.com/technology/2023/11/27/namedrop-iphone-ios17-safety/) (Washington Post)
@@ -271,9 +271,9 @@
 
 **Monday, November 27 2023 - Mon. 11/27 – ByteDance Retrenches**
 
-  * [AWS debuts Amazon WorkSpaces Thin Client device for virtual desktop access](https://siliconangle.com/2023/11/26/aws-debuts-amazon-workspaces-thin-client-device-virtual-desktop-access/) (SiliconAngle)
+  * [AWS debuts Amazon WorkSpaces Thin Client device for virtual desktop access](https://siliconangle.com/2023/11/26/aws-debuts-amazon-workspaces-thin-client-device-virtual-desktop-access/) (SiliconANGLE)
   * [Salesforce Inks Deal to Sell on Amazon Web Services’ Marketplace](https://www.bloomberg.com/news/articles/2023-11-27/salesforce-to-sell-software-on-aws-marketplace-in-self-service-purchase-push?sref=Szq5ylDR) (Bloomberg)
-  * [TikTok parent ByteDance to cut 1,000 gaming jobs in strategic shift](https://asia.nikkei.com/Business/China-tech/TikTok-parent-ByteDance-to-cut-1-000-gaming-jobs-in-strategic-shift) (NikkeiAsia)
+  * [TikTok parent ByteDance to cut 1,000 gaming jobs in strategic shift](https://asia.nikkei.com/Business/China-tech/TikTok-parent-ByteDance-to-cut-1-000-gaming-jobs-in-strategic-shift) (Nikkei Asia)
   * [US, Britain, other countries ink agreement to make AI 'secure by design'](https://www.reuters.com/technology/us-britain-other-countries-ink-agreement-make-ai-secure-by-design-2023-11-27/) (Reuters)
   * [Instagram’s Algorithm Delivers Toxic Video Mix to Adults Who Follow Children](https://www.wsj.com/tech/meta-instagram-video-algorithm-children-adult-sexual-content-72874155?mod=followamazon) (WSJ)
   * [The Biggest Delivery Business in the U.S. Is No Longer UPS or FedEx](https://www.wsj.com/business/amazon-vans-outnumber-ups-fedex-750f3c04?mod=followamazon) (WSJ)
@@ -284,9 +284,9 @@
 
   * [Sam Altman is still trying to return as OpenAI CEO](https://www.theverge.com/2023/11/20/23969586/sam-altman-plotting-return-open-ai-microsoft) (The Verge)
   * [OpenAI’s Board Approached Anthropic About Merger](https://www.theinformation.com/articles/openai-approached-anthropic-about-merger?rc=64g9cw) (The Information)
-  * [@eastdakota's Tweet Thread on Microsoft and OpenAI](https://twitter.com/eastdakota/status/1726735785188073726) (Twitter)
+  * [@eastdakota's Tweet Thread on Microsoft and OpenAI](https://twitter.com/eastdakota/status/1726735785188073726) (Twitter/X)
   * [Elon Musk Sues Media Matters for ‘Knowingly and Maliciously’ Misrepresenting Amount of Antisemitic Content on X](https://www.thewrap.com/elon-musk-sues-media-matters-x-twitter/) (TheWrap)
-  * [YouTube is reportedly slowing down videos for Firefox users (Update: Statement)](https://www.androidauthority.com/youtube-reportedly-slowing-down-videos-firefox-3387206/) (AndroidAuthority)
+  * [YouTube is reportedly slowing down videos for Firefox users (Update: Statement)](https://www.androidauthority.com/youtube-reportedly-slowing-down-videos-firefox-3387206/) (Android Authority)
 
 
 
@@ -476,7 +476,7 @@
   * [Zuckerberg says Threads has almost 100 million monthly users](https://www.theverge.com/2023/10/25/23932473/mark-zuckerberg-threads-100-million-monthly-users-earnings) (The Verge)
   * [Apple Plans AirPods Overhaul With New Low- and High-End Models, USB-C Headphones](https://www.bloomberg.com/news/articles/2023-10-25/apple-airpods-plans-4th-generation-low-end-3rd-generation-pro-and-usb-c-max?sref=Szq5ylDR) (Bloomberg)
   * [Apple TV+, Apple Arcade, and Apple News+ Receiving Price Increases](https://www.macrumors.com/2023/10/25/apple-services-price-increases/) (MacRumors)
-  * [SPOTIFY IS CHANGING ITS ROYALTY MODEL TO CRUSH STREAMING FRAUD AND INTRODUCE A MINIMUM PAYMENT THRESHOLD. ITS PLAN? TO SHIFT $1 BILLION IN PAYOUTS TOWARDS ‘WORKING ARTISTS’ OVER THE NEXT 5 YEARS.](https://www.musicbusinessworldwide.com/spotify-is-changing-its-royalty-model-to-crush-streaming-fraud/) (MusicBusinessWorldwide)
+  * [SPOTIFY IS CHANGING ITS ROYALTY MODEL TO CRUSH STREAMING FRAUD AND INTRODUCE A MINIMUM PAYMENT THRESHOLD. ITS PLAN? TO SHIFT $1 BILLION IN PAYOUTS TOWARDS ‘WORKING ARTISTS’ OVER THE NEXT 5 YEARS.](https://www.musicbusinessworldwide.com/spotify-is-changing-its-royalty-model-to-crush-streaming-fraud/) (Music Business Worldwide)
   * [X is officially rolling out audio and video calls](https://www.theverge.com/2023/10/25/23932371/x-audio-video-calls-elon-musk) (The Verge)
   * [The Apple Watch’s double tap gesture points at a new way to use wearables](https://www.theverge.com/23928706/double-tap-apple-watch-series-9-ultra-2) (The Verge)
 
@@ -511,7 +511,7 @@
   * [Web Summit CEO Cosgrave Quits After Israel Controversy](https://www.bloomberg.com/news/articles/2023-10-21/web-summit-ceo-cosgrave-steps-down-after-israel-controversy?sref=Szq5ylDR) (Bloomberg)
   * [China launches investigation into iPhone maker Foxconn, says state media](https://www.ft.com/content/e6abcb86-1c80-4914-ae54-c7df94d7a9e0) (FT)
   * [Worldcoin to pay orb operators in WLD rather than USDC](https://www.theblock.co/post/258862/worldcoin-to-pay-orb-operators-in-wld-rather-than-usdc) (The Block)
-  * [Worldcoin to cease paying Orb operators in USDC as early as November](https://cointelegraph.com/news/worldcoin-cease-usdc-payments-native-token-wld) (CoinTelegraph)
+  * [Worldcoin to cease paying Orb operators in USDC as early as November](https://cointelegraph.com/news/worldcoin-cease-usdc-payments-native-token-wld) (Cointelegraph)
   * [Tinder now lets mom pick your next date](https://www.theverge.com/2023/10/23/23928363/tinder-matchmaker-dating-app-feature-recommendations) (The Verge)
   * [Teens Want Parents to Track Their Phones and Monitor Their Every Move](https://www.wsj.com/tech/personal-tech/track-my-phone-teens-feel-safer-when-parents-monitor-7ad437ff?mod=followamazon) (WSJ)
 
@@ -567,7 +567,7 @@
   * [Apple Renews Top Ranks With Wave of Executive Promotions](https://www.bloomberg.com/news/newsletters/2023-10-15/apple-october-2023-executive-promotions-new-vps-of-retail-software-operations-lnrh4t94?sref=Szq5ylDR) (Bloomberg)
   * [A New Protocol Vulnerability Will Haunt the Web for Years](https://www.wired.com/story/http-2-rapid-reset-flaw/) (Wired)
   * [Goldman Sachs Wants Out of Consumer Lending. Employees Say It Can’t Happen Fast Enough.](https://www.wsj.com/finance/goldman-sachs-wants-out-of-consumer-lending-employees-say-it-cant-happen-fast-enough-17e98a30?mod=followamazon) (WSJ)
-  * [Multi-modal prompt injection image attacks against GPT-4V](https://simonwillison.net/2023/Oct/14/multi-modal-prompt-injection/) (Simon Willison's Blog)
+  * [Multi-modal prompt injection image attacks against GPT-4V](https://simonwillison.net/2023/Oct/14/multi-modal-prompt-injection/) (Simon Willison)
   * [Minecraft has sold over 300 million copies](https://www.theverge.com/2023/10/15/23916349/minecraft-mojang-sold-300-million-copies-live-2023) (The Verge)
   * [Microsoft’s Activision Buy Extends Nadella’s Decade of Deals](https://www.wsj.com/tech/microsofts-activision-deal-gets-green-light-from-u-k-regulator-95fd688a?mod=followamazon) (WSJ)
   * [I’m Charging My Toothbrush With Wireless Power Over Distance—and It’s a Trip](https://www.wired.com/story/wi-charge-hands-on-wireless-power-over-distance/) (Wired)
@@ -589,7 +589,7 @@
   * [Linda Yaccarino responds to EU: 700 Community Notes, 5K+ images shared on Israel-Hamas war, ‘thousands’ of pieces of content removed](https://techcrunch.com/2023/10/12/x-yaccarino-breton-israel-hamas-warning/) (TechCrunch)
   * [Instagram head says Threads is ‘not going to amplify news on the platform’](https://techcrunch.com/2023/10/11/instagram-head-says-threads-is-not-going-to-amplify-news-on-the-platform/) (TechCrunch)
   * [Google pays Apple $18B to $20B a year to keep its search in iPhone](https://www.theregister.com/2023/10/10/google_pays_apple_18_20_claims_bernstein/) (The Register)
-  * [PlayStation 5 cloud streaming launches this month](https://www.videogameschronicle.com/news/playstation-5-cloud-streaming-launches-this-month/) (VGC)
+  * [PlayStation 5 cloud streaming launches this month](https://www.videogameschronicle.com/news/playstation-5-cloud-streaming-launches-this-month/) (Video Games Chronicle)
   * [YouTube passes Netflix as top video source for teens](https://www.cnbc.com/2023/10/11/youtube-passes-netflix-as-top-video-source-for-teens.html) (CNBC)
   * [iPhone Continues to Be Most Popular Smartphone Among Teens, Apple Watch Ownership Growing](https://www.macrumors.com/2023/10/10/iphone-teen-survey-2023/) (MacRumors)
   * [Character.AI introduces group chats where people and multiple AIs can talk to each other](https://techcrunch.com/2023/10/11/character-ai-introduces-group-chats-where-people-and-multiple-ais-can-talk-to-each-other/) (TechCrunch)
@@ -629,7 +629,7 @@
 **Thursday, October 05 2023 - Thu. 10/05 – Now The Regulators Are Coming For The Cloud Providers**
 
   * [Microsoft and Amazon face UK regulator investigation over cloud services](https://www.theverge.com/2023/10/5/23904375/uk-cma-microsoft-amazon-cloud-investigation) (The Verge)
-  * [Elon Musk Starts Stripping Headlines From Links Shared to X](https://www.thewrap.com/elon-musk-x-removes-article-headlines-links-shared/) (The Wrap)
+  * [Elon Musk Starts Stripping Headlines From Links Shared to X](https://www.thewrap.com/elon-musk-x-removes-article-headlines-links-shared/) (TheWrap)
   * [Galaxy SmartTag 2 launches next week for $30, still only works with Samsung devices](https://9to5google.com/2023/10/04/samsung-galaxy-smarttag-2-price-release-date/) (9to5Google)
   * [Android 14 is now available for Pixel phones](https://www.theverge.com/2023/10/4/23900207/android-14-update-download-google-pixel) (The Verge)
   * [Amazon Prepares to Challenge SpaceX’s Starlink With Maiden Satellite Launch](https://gizmodo.com/amazon-kuiper-bezos-spacex-starlink-musk-ula-internet-1850899420) (Gizmodo)
@@ -645,7 +645,7 @@
   * [Google’s Pixel 8 brings new camera tricks, better display and a thermometer](https://techcrunch.com/2023/10/04/googles-pixel-8-brings-new-camera-tricks-better-display-and-a-thermometer/) (TechCrunch)
   * [The Pixel 8 Pro has better cameras, a brighter screen, and a lot of new AI tricks](https://www.theverge.com/23900556/google-pixel-8-pro-hands-on-specs-price-launch) (The Verge)
   * [Google announces AI-powered photo-editing features for new Pixel phones](https://techcrunch.com/2023/10/04/google-announces-ai-powered-photo-editing-features-for-new-pixel-phones/) (TechCrunch)
-  * [The Galaxy S23 FE, Tab S9 FE, and Buds FE get you flagship specs at way lower prices](https://www.xda-developers.com/samsung-galaxy-s23-fe-tab-s9-fe-buds-fe-release/) (XDADevelopers)
+  * [The Galaxy S23 FE, Tab S9 FE, and Buds FE get you flagship specs at way lower prices](https://www.xda-developers.com/samsung-galaxy-s23-fe-tab-s9-fe-buds-fe-release/) (XDA Developers)
   * [Google is making big changes to prevent Gmail spam](https://www.cnbc.com/2023/10/03/googles-making-big-changes-to-prevent-gmail-spam.html) (CNBC)
   * [Anthropic in Talks to Raise $2 Billion From Google and Others Just Days After Amazon Investment](https://www.theinformation.com/articles/openai-rival-anthropic-in-talks-to-raise-2-billion-from-google-others-as-ai-arms-race-accelerates?rc=64g9cw) (The Information)
   * [Netflix Plans to Raise Prices After Actors Strike Ends](https://www.wsj.com/business/media/netflix-price-increase-actors-strike-792de9be) (WSJ)
@@ -658,7 +658,7 @@
   * [TikTok Confirms It Is Testing an Ad-Free Subscription Tier](https://variety.com/2023/digital/news/tiktok-test-ad-free-subscription-tier-1235742672/) (Variety)
   * [Frec steps out of stealth with $26M in funding, aiming to democratize sophisticated investing with AI](https://venturebeat.com/ai/frec-steps-out-of-stealth-with-26m-in-funding-aiming-to-democratize-sophisticated-investing-with-ai/) (VentureBeat)
   * [Microsoft CEO Says Google’s Agreements With Apple Unfairly Harmed Bing](https://www.wsj.com/tech/ai/microsoft-ceo-testifies-about-limits-of-ai-at-google-antitrust-trial-32d032a9) (WSJ)
-  * [US issues first ever fine for space junk to Dish Network](https://www.bbc.com/news/technology-66993647) (BBCNews)
+  * [US issues first ever fine for space junk to Dish Network](https://www.bbc.com/news/technology-66993647) (BBC)
   * [Instagram Looks for Ways to Revive Interest in Threads](https://www.theinformation.com/articles/instagram-looks-for-ways-to-revive-interest-in-threads?rc=64g9cw) (The Information)
 
 
@@ -669,7 +669,7 @@
   * [Apple Has What It Needs to Launch Its Own Google Replacement](https://www.bloomberg.com/news/newsletters/2023-10-01/could-apple-replace-google-with-own-search-engine-it-s-possible-but-unlikely-ln7gywed?sref=Szq5ylDR) (Bloomberg)
   * [Chromebook Plus is Google’s new certification for premium Chromebooks](https://www.theverge.com/2023/10/2/23897416/google-chromebook-plus-certification-announcement) (The Verge)
   * [The synthetic social network is coming](https://www.platformer.news/p/the-synthetic-social-network-is-coming) (Platformer)
-  * [Humane shows off its wearable AI pin at Paris Fashion Week](https://appleinsider.com/articles/23/10/02/humane-shows-off-its-wearable-ai-pin-at-paris-fashion-week) (Apple Insider)
+  * [Humane shows off its wearable AI pin at Paris Fashion Week](https://appleinsider.com/articles/23/10/02/humane-shows-off-its-wearable-ai-pin-at-paris-fashion-week) (AppleInsider)
 
 
 
@@ -700,7 +700,7 @@
   * [FTC and 17 states sue Amazon on antitrust charges](https://www.cnbc.com/2023/09/26/ftc-and-17-states-sue-amazon-on-antitrust-charges.html) (CNBC)
   * [Designer Jony Ive and OpenAI’s Sam Altman Discuss AI Hardware Project](https://www.theinformation.com/articles/designer-jony-ive-and-open-ais-sam-altman-discuss-ai-hardware-project?rc=64g9cw) (The Information)
   * [OpenAI Seeks New Valuation of Up to $90 Billion in Sale of Existing Shares](https://www.wsj.com/tech/ai/openai-seeks-new-valuation-of-up-to-90-billion-in-sale-of-existing-shares-ed6229e0) (WSJ)
-  * [The iPhone 15 Pro series overheating issues are unrelated to TSMC’s advanced 3nm node / iPhone 15 Pro](https://medium.com/@mingchikuo/the-iphone-15-pro-series-overheating-issues-are-unrelated-to-tsmcs-advanced-3nm-node-iphone-15-5f354b1ab155) (Ming)
+  * [The iPhone 15 Pro series overheating issues are unrelated to TSMC’s advanced 3nm node / iPhone 15 Pro](https://medium.com/@mingchikuo/the-iphone-15-pro-series-overheating-issues-are-unrelated-to-tsmcs-advanced-3nm-node-iphone-15-5f354b1ab155) (Ming-Chi Kuo)
   * [The new WGA contract will change how Hollywood works](https://www.theverge.com/2023/9/26/23891835/wga-contract-summary-ai-streaming-data) (The Verge)
   * [Hollywood Studios Can Train AI Models on Writers’ Work Under Tentative Deal](https://www.wsj.com/business/media/hollywood-studios-can-train-ai-models-on-writers-work-under-tentative-deal-aedae589) (WSJ)
   * [We put our blind faith in Mercedes-Benz’s first-of-its-kind autonomous Drive Pilot feature](https://www.theverge.com/2023/9/27/23892154/mercedes-benz-drive-pilot-autonomous-level-3-test) (The Verge)
@@ -767,7 +767,7 @@
 
 **Tuesday, September 19 2023 - Tue. 09/19 – Bunch Of Microsoft Roadmaps Leak**
 
-  * [Microsoft's Xbox plans revealed in emails tied to FTC case](https://www.nbcnews.com/tech/video-games/microsofts-xbox-plans-revealed-emails-tied-ftc-case-rcna105766) (NBCNews)
+  * [Microsoft's Xbox plans revealed in emails tied to FTC case](https://www.nbcnews.com/tech/video-games/microsofts-xbox-plans-revealed-emails-tied-ftc-case-rcna105766) (NBC News)
   * [Microsoft’s next Xbox, coming 2028, envisions hybrid computing](https://www.theverge.com/2023/9/19/23880138/microsoft-xbox-2028-hybrid-cloud-games-platform) (The Verge)
   * [Amazon Is Poised to Hire Departing Microsoft Product Chief](https://www.bloomberg.com/news/articles/2023-09-18/amazon-is-poised-to-hire-departing-microsoft-product-chief?sref=Szq5ylDR) (Bloomberg)
   * [Google’s Bard chatbot can now find answers in your Gmail, Docs, Drive](https://www.theverge.com/2023/9/19/23878999/google-bard-ai-chatbot-gmail-docs-drive-extensions) (The Verge)
@@ -780,7 +780,7 @@
 
   * [Google won’t repair cracked Pixel Watch screens](https://www.theverge.com/23874281/google-pixel-watch-cracks-no-repairs-warranty) (The Verge)
   * [Google Extends Lifespan of Chromebooks With 10-Year Update Policy](https://www.wsj.com/tech/personal-tech/google-extends-lifespan-of-chromebooks-with-10-year-update-policy-38910da1) (WSJ)
-  * [How the Lazarus Group is stepping up crypto hacks and changing its tactics (Elliptic)](https://www.bloomberg.com/news/articles/2023-09-18/ai-startup-writer-raises-100-million-to-pen-corporate-content?sref=Szq5ylDR) (Bloomberg)
+  * [How the Lazarus Group is stepping up crypto hacks and changing its tactics (Elliptic)](https://www.bloomberg.com/news/articles/2023-09-18/ai-startup-writer-raises-100-million-to-pen-corporate-content?sref=Szq5ylDR) (Elliptic)
   * [Streaming Is Changing the Sound of Music](https://www.wsj.com/arts-culture/music/streaming-is-changing-the-sound-of-music-182dc907) (WSJ)
   * [Apple’s AirPods Pro just got much better — no matter what port is on the case](https://www.theverge.com/23878402/apple-airpods-pro-usb-c-adaptive-audio-conversation-awareness-test-review) (The Verge)
 
@@ -811,7 +811,7 @@
 **Wednesday, September 13 2023 - Wed. 09/13 – Unity Plays A Dangerous Game (Get It?)**
 
   * [Unity has introduced new fees that could have dire effects on the entire game industry, from indies to Xbox Game Pass (UPDATE)](https://www.windowscentral.com/gaming/unity-drops-its-free-model-for-game-developers-requiring-a-fee-per-installation-it-could-have-a-big-negative-impact-on-xbox-game-pass-too) (Windows Central)
-  * [Sony has launched a major PlayStation 5 system update](https://www.videogameschronicle.com/news/sony-has-launched-a-major-playstation-5-system-update/) (VGC)
+  * [Sony has launched a major PlayStation 5 system update](https://www.videogameschronicle.com/news/sony-has-launched-a-major-playstation-5-system-update/) (Video Games Chronicle)
   * [Apple disputes French findings, says iPhone 12 meets radiation rules](https://www.reuters.com/technology/apple-disputes-french-findings-says-iphone-12-complies-with-radiation-standards-2023-09-13/) (Reuters)
   * [Apple’s iPhone 15 Pro Max Pushes Up the Price](https://www.wsj.com/tech/personal-tech/apple-iphone-15-pro-max-price-872a74ad) (WSJ)
   * [iPhone 15 Pro and Pro Max hands-on](https://www.theverge.com/23859793/iphone-15-pro-max-hands-on-pictures-video-apple) (The Verge)
@@ -848,7 +848,7 @@
 
   * [Apple discloses zero-days linked to NSO Group spyware](https://therecord.media/apple-discloses-two-zero-days-in-new-updates) (The Record)
   * [Ex-FTX Executive Ryan Salame Could Forfeit $1.5B as Part of Guilty Plea](https://www.coindesk.com/policy/2023/09/07/ex-ftx-executive-ryan-salame-pleads-guilty-to-us-criminal-charges/) (CoinDesk)
-  * [China turns to AI in hopes of creating viral online propaganda, Microsoft researchers say](https://cyberscoop.com/chinese-ai-ops-microsoft/) (Cyberscoop)
+  * [China turns to AI in hopes of creating viral online propaganda, Microsoft researchers say](https://cyberscoop.com/chinese-ai-ops-microsoft/) (CyberScoop)
   * [Microsoft Says It Will Protect Customers from AI Copyright Lawsuits](https://www.bloomberg.com/news/articles/2023-09-07/microsoft-says-it-will-protect-customers-from-ai-copyright-lawsuits?sref=Szq5ylDR) (Bloomberg)
   * [Exclusive: ChatGPT traffic slips again for third month in a row](https://www.reuters.com/technology/chatgpt-traffic-slips-again-third-month-row-2023-09-07/) (Reuters)
 
@@ -894,7 +894,7 @@
   * [Microsoft Fends Off EU Antitrust Probe With Teams Deal](https://www.bloomberg.com/news/articles/2023-08-31/microsoft-tries-to-ward-off-eu-antitrust-probe-into-teams-app?sref=Szq5ylDR) (Bloomberg)
   * [Microsoft is unbundling Teams from Office in Europe to address regulator concerns](https://www.theverge.com/2023/8/31/23853517/microsoft-teams-unbundling-europe) (The Verge)
   * [X Plans to Collect Biometric Data, Job and School History](https://www.bloomberg.com/news/articles/2023-08-31/x-plans-to-collect-user-biometric-data-job-and-education-history?sref=Szq5ylDR) (Bloomberg)
-  * [Call of Duty enlists AI to eavesdrop on voice chat and help ban toxic players starting today](https://www.pcgamer.com/call-of-duty-enlists-ai-to-eavesdrop-on-voice-chat-and-help-ban-toxic-players-starting-today/) (PCGamer)
+  * [Call of Duty enlists AI to eavesdrop on voice chat and help ban toxic players starting today](https://www.pcgamer.com/call-of-duty-enlists-ai-to-eavesdrop-on-voice-chat-and-help-ban-toxic-players-starting-today/) (PC Gamer)
   * [Bonfire of the groceries](https://www.ft.com/content/73875ad1-9a18-44da-be54-6dbbfec3583c) (FT)
 
 
@@ -918,7 +918,7 @@
   * [OpenAI launches a ChatGPT plan for enterprise customers](https://techcrunch.com/2023/08/28/openai-launches-a-chatgpt-plan-for-enterprise-customers/) (TechCrunch)
   * [Musk, tech CEOs to attend Schumer’s AI Senate forum](https://thehill.com/policy/technology/4175551-musk-tech-ceos-to-attend-schumers-ai-senate-forum/) (The Hill)
   * [SEC takes first action against an NFT project as an unregistered security](https://www.theverge.com/2023/8/28/23849104/sec-nft-action-securities-impact-theory) (The Verge)
-  * [Twitch competitor Kick is dividing the internet's top streamers](https://www.nbcnews.com/tech/social-media/twitch-kick-streamer-gambling-deals-rcna95672) (NBCNews)
+  * [Twitch competitor Kick is dividing the internet's top streamers](https://www.nbcnews.com/tech/social-media/twitch-kick-streamer-gambling-deals-rcna95672) (NBC News)
   * [Robotaxis hit the accelerator in growing list of cities nationwide](https://www.axios.com/2023/08/29/cities-testing-self-driving-driverless-taxis-robotaxi-waymo?utm_medium=social&utm_campaign=editorial&utm_source=twitter) (Axios)
 
 
@@ -1026,7 +1026,7 @@
 
   * [Amazon’s Leader on Alexa, Echo and Other Devices Plans to Leave](https://www.wsj.com/articles/amazons-leader-on-alexa-echo-and-other-devices-plans-to-leave-cde4f689?mod=djemalertNEWS) (WSJ)
   * [Scoop: X shuts down $100M promoted accounts ad business](https://www.axios.com/2023/08/15/x-twitter-shuts-100m-promoted-accounts-ad-biz) (Axios)
-  * [Setapp plans to launch EU-only alternative iOS App Store](https://appleinsider.com/articles/23/08/15/setapp-plans-to-launch-eu-only-alternative-ios-app-store) (Apple Insider)
+  * [Setapp plans to launch EU-only alternative iOS App Store](https://appleinsider.com/articles/23/08/15/setapp-plans-to-launch-eu-only-alternative-ios-app-store) (AppleInsider)
   * [Saudi Arabia and UAE race to buy Nvidia chips to power AI ambitions](https://www.ft.com/content/c93d2a76-16f3-4585-af61-86667c5090ba) (FT)
   * [Linear TV Falls Below 50 Percent of Viewing for First Time](https://www.hollywoodreporter.com/tv/tv-news/broadcast-cable-lows-july-2023-tv-platform-rankings-1235566545/) (The Hollywood Reporter)
   * [iPhone 14 Pro users complain of major drops in battery health and capacity after less than a year](https://9to5mac.com/2023/08/11/iphone-14-pro-battery-health-capacity/) (9to5Mac)
@@ -1079,8 +1079,8 @@
 **Tuesday, August 08 2023 - Tue. 08/08 – UK Election Hack?**
 
   * [Millions of UK voters’ data accessible in cyber-attack, says Electoral Commission](https://www.theguardian.com/technology/2023/aug/08/uk-electoral-commission-registers-targeted-by-hostile-hackers) (The Guardian)
-  * [Apple, Samsung to invest in Arm as it eyes September IPO](https://asia.nikkei.com/Business/Tech/Semiconductors/Apple-Samsung-to-invest-in-Arm-as-it-eyes-September-IPO) (NikkeiAsia)
-  * [OpenAI Launches GPTBot With Details On How To Restrict Access](https://www.searchenginejournal.com/openai-launches-gptbot-how-to-restrict-access/493394/) (SearchEngineJournal)
+  * [Apple, Samsung to invest in Arm as it eyes September IPO](https://asia.nikkei.com/Business/Tech/Semiconductors/Apple-Samsung-to-invest-in-Arm-as-it-eyes-September-IPO) (Nikkei Asia)
+  * [OpenAI Launches GPTBot With Details On How To Restrict Access](https://www.searchenginejournal.com/openai-launches-gptbot-how-to-restrict-access/493394/) (Search Engine Journal)
   * [Zoom can now train its A.I. using some customer data, according to updated terms](https://www.cnbc.com/2023/08/07/zoom-ai-tools-trained-using-some-customer-data.html) (CNBC)
   * [Even Zoom Is Making People Return to the Office](https://www.nytimes.com/2023/08/07/business/zoom-return-to-office.html) (NYTimes)
   * [Apple Tests M3 Max Chip, Setting Stage for Most Powerful MacBook Pro Yet](https://www.bloomberg.com/news/articles/2023-08-07/apple-tests-2024-m3-max-macbook-pro-chip-with-16-cpu-cores-40-gpu-cores?sref=Szq5ylDR) (Bloomberg)
@@ -1100,8 +1100,8 @@
 
 **Friday, August 04 2023 - Fri. 08/04 – HUGE Show News**
 
-  * [Apple reports third quarter results](https://www.businesswire.com/news/home/20230803893875/en/) (BusinessWire)
-  * [Amazon.com Announces Second Quarter Results](https://www.businesswire.com/news/home/20230802612401/en/) (BusinessWire)
+  * [Apple reports third quarter results](https://www.businesswire.com/news/home/20230803893875/en/) (Business Wire)
+  * [Amazon.com Announces Second Quarter Results](https://www.businesswire.com/news/home/20230802612401/en/) (Business Wire)
   * [Coinbase argues it doesn’t trade securities, so the SEC’s lawsuit should be dismissed](https://www.theverge.com/2023/8/4/23819919/coinbase-securities-sec-lawsuit-dismissed) (The Verge)
   * [Bitcoin launderer pleads guilty, admits to massive Bitfinex hack](https://www.cnbc.com/2023/08/03/new-york-man-admits-being-original-bitfinex-hacker-during-guilty-plea-in-dc-to-bitcoin-money-laundering.html) (CNBC)
   * [Threads user count falls to new lows, highlighting retention challenges](https://www.cnn.com/2023/08/03/tech/threads-user-count-falls/) (CNN)
@@ -1113,7 +1113,7 @@
   * [Johnny Boufarhat steps down as CEO of Hopin](https://sifted.eu/articles/hopin-sells-off-its-original-events-platform-news) (Sifted)
   * [‘A Nice Bike, When It Works’: Riders Fret After E-Bike Maker Goes Bust](https://www.nytimes.com/2023/08/03/business/vanmoof-bankruptcy-ebikes.html) (NYTimes)
   * [IRS expects faster refunds in 2024 for people who stop using paper](https://www.washingtonpost.com/business/2023/08/02/tax-refund-paperless/) (Washington Post)
-  * [NFT Trading Volume Is Sinking, But It’s Not Stopping Developers From Entering Web3](https://www.coindesk.com/web3/2023/08/03/nft-trading-volume-is-sinking-but-its-not-stopping-developers-from-entering-web3/) (Coindesk)
+  * [NFT Trading Volume Is Sinking, But It’s Not Stopping Developers From Entering Web3](https://www.coindesk.com/web3/2023/08/03/nft-trading-volume-is-sinking-but-its-not-stopping-developers-from-entering-web3/) (CoinDesk)
   * [Kenya suspends Worldcoin's crypto project over safety concerns](https://www.reuters.com/world/africa/kenyan-government-suspends-activities-worldcoin-country-2023-08-02/) (Reuters)
   * [Why are people lining up for Worldcoin eyeball scans? “Easy $50”](https://restofworld.org/2023/worldcoin-orb-around-the-world/) (Rest of World)
   * [How the Partnership Between Apple and Goldman Sachs Soured](https://www.theinformation.com/articles/how-the-partnership-between-apple-and-goldman-soured?rc=64g9cw) (The Information)
@@ -1189,7 +1189,7 @@
 
 **Tuesday, July 25 2023 - Tue. 07/25 – X Fallout Continues (Insert Xander Cage Joke Here)**
 
-  * [AMD 'Zenbleed' Bug Leaks Data From Ryzen, EPYC CPUs: Most Patches Coming Q4 (Updated)](https://www.tomshardware.com/news/zenbleed-bug-allows-data-theft-from-amds-zen-2-processors-patches-released) (TomsHardware)
+  * [AMD 'Zenbleed' Bug Leaks Data From Ryzen, EPYC CPUs: Most Patches Coming Q4 (Updated)](https://www.tomshardware.com/news/zenbleed-bug-allows-data-theft-from-amds-zen-2-processors-patches-released) (Tom's Hardware)
   * [Musk Explains Why He’s Axing Twitter Name, Iconic Bird Logo](https://www.bloomberg.com/news/articles/2023-07-25/musk-explains-why-he-s-dumping-twitter-name-and-iconic-bird-logo?sref=Szq5ylDR) (Bloomberg)
   * [TikTok is adding support for text posts](https://techcrunch.com/2023/07/24/tiktok-is-adding-support-for-text-posts/) (TechCrunch)
   * [The excellent Arc browser is now available for anyone to download](https://www.theverge.com/2023/7/25/23802843/arc-browser-mac-ios-waitlist-availability) (The Verge)
@@ -1227,8 +1227,8 @@
   * [Apple Tests ‘Apple GPT,’ Develops Generative AI Tools to Catch OpenAI](https://www.bloomberg.com/news/articles/2023-07-19/apple-preps-ajax-generative-ai-apple-gpt-to-rival-openai-and-google?sref=Szq5ylDR) (Bloomberg)
   * [Google Tests A.I. Tool That Is Able to Write News Articles](https://www.nytimes.com/2023/07/19/business/google-artificial-intelligence-news-articles.html) (NYTimes)
   * [Study claims ChatGPT is losing capability, but some experts aren’t convinced](https://arstechnica.com/information-technology/2023/07/is-chatgpt-getting-worse-over-time-study-claims-yes-but-others-arent-sure/) (Ars Technica)
-  * [Meta open-sources Llama 2, but with strings attached](https://www.moneycontrol.com/news/technology/meta-open-sources-llama-2-but-with-strings-attached-10989681.html) (MoneyControl)
-  * [Apple slams UK surveillance-bill proposals](https://www.bbc.com/news/technology-66256081) (BBC News)
+  * [Meta open-sources Llama 2, but with strings attached](https://www.moneycontrol.com/news/technology/meta-open-sources-llama-2-but-with-strings-attached-10989681.html) (Moneycontrol)
+  * [Apple slams UK surveillance-bill proposals](https://www.bbc.com/news/technology-66256081) (BBC)
   * [Google raising price of YouTube Premium to $13.99 per month](https://9to5google.com/2023/07/19/youtube-premium-price-increase/) (9to5Google)
   * [Microsoft Poised to Deliver Improved Combat Goggles, US Army Says](https://www.bloomberg.com/news/articles/2023-07-19/microsoft-is-on-track-to-deliver-improved-goggles-us-army-says?sref=Szq5ylDR) (Bloomberg)
 
@@ -1260,7 +1260,7 @@
 **Monday, July 17 2023 - Mon. 07/17 – Sony And Microsoft Stop Fragging Each Other Over Call Of Duty**
 
   * [Sony agrees to 10-year Call of Duty deal with Microsoft](https://www.theverge.com/2023/7/16/23792215/sony-microsoft-call-of-duty-cod-deal-signed) (The Verge)
-  * [SEC accepts BlackRock’s Bitcoin ETF application, signaling regulatory review](https://cointelegraph.com/news/sec-accepts-black-rock-bitcoin-etf-application-signaling-regulatory-review) (CoinTelegraph)
+  * [SEC accepts BlackRock’s Bitcoin ETF application, signaling regulatory review](https://cointelegraph.com/news/sec-accepts-black-rock-bitcoin-etf-application-signaling-regulatory-review) (Cointelegraph)
   * [The shady world of Brave selling copyrighted data for AI training](https://stackdiary.com/brave-selling-copyrighted-data-for-ai-training/) (StackDiary)
   * [Hacker News Thread On The Brave Thing](https://news.ycombinator.com/item?id=36735777)
   * [Typo leaks millions of US military emails to Mali web operator](https://www.ft.com/content/ab62af67-ed2a-42d0-87eb-c762ac163cf0) (FT)
@@ -1438,7 +1438,7 @@
 
   * [Dropbox’s AI tools can help you find your stuff — from everywhere on the internet](https://www.theverge.com/2023/6/21/23767248/dropbox-ai-dash-universal-search) (The Verge)
   * [Twitch will require new labels for streams with sexual themes, gambling and M-rated games](https://techcrunch.com/2023/06/20/twitch-mature-content-labels/) (TechCrunch)
-  * [Netflix Tweaks Its Top 10 Rankings, Adds View Count](https://www.hollywoodreporter.com/tv/tv-news/wednesday-stranger-things-netflix-changes-top-10-rankings-1235519752/) (THR)
+  * [Netflix Tweaks Its Top 10 Rankings, Adds View Count](https://www.hollywoodreporter.com/tv/tv-news/wednesday-stranger-things-netflix-changes-top-10-rankings-1235519752/) (The Hollywood Reporter)
   * [Amazon will hold Prime Day 2023 on July 11-12, adding invite-only deals and ‘Buy with Prime’ sites](https://www.geekwire.com/2023/amazon-will-hold-prime-day-2023-on-july-11-12-adding-invite-only-deals-and-buy-with-prime-sites/) (GeekWire)
   * [What Apple Didn’t Reveal About the Vision Pro](https://www.theinformation.com/articles/what-apple-didnt-reveal-about-the-vision-pro?utm_campaign=Editorial&utm_content=Article&utm_medium=organic_social&utm_source=twitter&rc=64g9cw) (The Information)
 
@@ -1485,7 +1485,7 @@
   * [OpenAI intros new generative text features while reducing pricing](https://techcrunch.com/2023/06/13/openai-intros-new-generative-text-features-while-reducing-pricing/) (TechCrunch)
   * [Cyber Insurance Premiums Surge by 50% as Ransomware Attacks Increase](https://www.bloomberg.com/news/articles/2023-06-14/cyber-insurance-premiums-surge-by-50-amid-ransomware-attacks?sref=Szq5ylDR) (Bloomberg)
   * [Spotify Takes a Sharp Turn With Its $1 Billion Podcast Division](https://www.bloomberg.com/news/articles/2023-06-14/parcast-and-gimlet-layoffs-reflect-a-bigger-spotify-podcast-pivot?sref=Szq5ylDR) (Bloomberg)
-  * [Meta AI researchers unveil I-JEPA, a computer vision model that learns more like humans do](https://siliconangle.com/2023/06/13/meta-ai-researchers-unveil-jepa-computer-vision-model-learns-like-humans/) (SiliconAngle)
+  * [Meta AI researchers unveil I-JEPA, a computer vision model that learns more like humans do](https://siliconangle.com/2023/06/13/meta-ai-researchers-unveil-jepa-computer-vision-model-learns-like-humans/) (SiliconANGLE)
   * [Layoffs and AI Are Changing Tech’s Once-Invincible Job Market](https://www.bloomberg.com/news/features/2023-06-13/2023-tech-layoffs-end-the-myth-of-infinite-silicon-valley-jobs?sref=Szq5ylDR) (Bloomberg)
 
 
@@ -1609,7 +1609,7 @@
 
   * [How Nvidia created the chip powering the generative AI boom](https://www.ft.com/content/315d804a-6ce1-4fb7-a86a-1fa222b77266) (FT)
   * [World’s Most Valuable Chipmaker Nvidia Unveils More AI Products After $184 Billion Rally](https://www.bloomberg.com/news/articles/2023-05-29/nvidia-nvda-unveils-more-ai-products-to-further-capitalize-on-frenzy?sref=Szq5ylDR) (Bloomberg)
-  * [Video of the NPC character demo](https://twitter.com/rowancheung/status/1663531335380508677?s=20) (Twitter)
+  * [Video of the NPC character demo](https://twitter.com/rowancheung/status/1663531335380508677?s=20) (Twitter/X)
   * [Arm Unveils 2023 Mobile CPU Core Designs](https://www.anandtech.com/show/18871/arm-unveils-armv92-mobile-architecture-cortex-x4-a720-and-a520-64bit-exclusive) (AnandTech)
   * [A First Look at the Headset That Could Be Apple’s Biggest Competition](https://www.bloomberg.com/news/newsletters/2023-05-28/meta-quest-3-real-life-hands-on-how-it-compares-to-apple-mixed-reality-headset-li7h3suy?sref=Szq5ylDR) (Bloomberg)
   * [Captcha Is Asking Users to Identify Objects That Don't Exist](https://www.vice.com/en/article/xgwy5n/captcha-is-asking-users-to-identify-objects-that-dont-exist) (Motherboard)
@@ -1643,7 +1643,7 @@
   * [Sony’s new Q handheld is official: 8-inch screen, streams PS5 games](https://www.theverge.com/2023/5/24/23736595/sony-project-q-playstation-handheld-official-showcase) (The Verge)
   * [Apple Plans to Turn Locked iPhones Into Smart Displays With iOS 17](https://www.bloomberg.com/news/articles/2023-05-24/apple-aapl-plans-to-turn-locked-iphones-into-smart-displays-with-ios-17?sref=Szq5ylDR) (Bloomberg)
   * [A Paralyzed Man Can Walk Naturally Again With Brain and Spine Implants](https://www.nytimes.com/2023/05/24/science/paralysis-brain-implants-ai.html) (NYTimes)
-  * [Indonesian agritech firm eFishery hits unicorn status with $108m series D](https://www.techinasia.com/indonesian-agritech-efishery-hits-unicorn-status-with-108m-series-d) (TechInAsia)
+  * [Indonesian agritech firm eFishery hits unicorn status with $108m series D](https://www.techinasia.com/indonesian-agritech-efishery-hits-unicorn-status-with-108m-series-d) (Tech in Asia)
 
 
 
@@ -1654,7 +1654,7 @@
   * [Netflix’s password-sharing crackdown is here — and it costs $7.99 per month](https://www.theverge.com/2023/5/23/23734725/netflix-password-sharing-us-pricing-streaming) (The Verge)
   * [Elon Musk’s right-wing media venture scores another big win](https://www.washingtonpost.com/politics/2023/05/23/musk-desantis-analysis/) (Washington Post)
   * [Uber teams up with Waymo to add robotaxis to its app](https://www.theverge.com/2023/5/23/23733547/uber-waymo-robotaxi-phoenix-delivery-autonomous-ridehail) (The Verge)
-  * [PSVR2’s early sales beat the original, Sony claims](https://www.videogameschronicle.com/news/psvr2s-early-sales-beat-the-original-sony-claims/) (VideoGamesChronicle)
+  * [PSVR2’s early sales beat the original, Sony claims](https://www.videogameschronicle.com/news/psvr2s-early-sales-beat-the-original-sony-claims/) (Video Games Chronicle)
   * [That podcast ad you're listening to may soon be AI. Spotify is reportedly developing bots to mimic your favorite hosts.](https://www.businessinsider.com/spotify-developing-ai-bots-ads-based-on-podcast-hosts-report-2023-5?op=1) (Insider)
   * [Final Cut Pro for the iPad is slick but limited](https://www.theverge.com/23734143/final-cut-pro-ipad-review) (The Verge)
 
@@ -1822,7 +1822,7 @@
   * [Meta Is Trying to Push Attackers to the Brink](https://www.wired.com/story/meta-attacker-tactics-business-tool/) (Wired)
   * [Bluesky showed everyone’s ass](https://www.theverge.com/2023/5/2/23708385/bluesky-weather-report-moderation-app-store) (The Verge)
   * [Quantum computing could break the internet. This is how](https://ig.ft.com/quantum-computing/) (FT)
-  * [You can blame this Pixies song for Assistant canceling your alarm](https://www.androidpolice.com/pixies-where-is-my-mind-dismissing-alarms/) (AndroidPolice)
+  * [You can blame this Pixies song for Assistant canceling your alarm](https://www.androidpolice.com/pixies-where-is-my-mind-dismissing-alarms/) (Android Police)
 
 
 
@@ -1923,7 +1923,7 @@
 
   * [Microsoft drops Twitter from its advertising platform](https://mashable.com/article/microsoft-drops-twitter-from-advertising-platform) (Mashable)
   * [Elon Musk Threatens to Sue Microsoft After it Drops Twitter From Ad Platform](https://www.pcmag.com/news/elon-musk-threatens-to-sue-microsoft-after-it-drops-twitter-from-ad-platform) (PCMag)
-  * [Coinbase gets Bermuda license, plans to launch offshore exchange in coming weeks](https://fortune.com/crypto/2023/04/19/coinbase-gets-bermuda-license-plans-to-launch-offshore-exchange-in-coming-weeks/) (FortuneCrypto)
+  * [Coinbase gets Bermuda license, plans to launch offshore exchange in coming weeks](https://fortune.com/crypto/2023/04/19/coinbase-gets-bermuda-license-plans-to-launch-offshore-exchange-in-coming-weeks/) (Fortune Crypto)
   * [First EU-Wide Crypto Regulations Clear Final Parliament Vote](https://www.bloomberg.com/news/articles/2023-04-20/eu-s-mica-crypto-regulations-clear-final-parliament-vote?sref=Szq5ylDR) (Bloomberg)
   * [OpenAI’s hunger for data is coming back to bite it](https://www.technologyreview.com/2023/04/19/1071789/openais-hunger-for-data-is-coming-back-to-bite-it/) (MIT Technology Review)
   * [Google to deploy generative AI to create sophisticated ad campaigns](https://www.ft.com/content/36d09d32-8735-466a-97a6-868dfa34bdd5) (FT)
@@ -1947,7 +1947,7 @@
   * [Microsoft Readies AI Chip as Machine Learning Costs Surge](https://www.theinformation.com/articles/microsoft-readies-ai-chip-as-machine-learning-costs-surge?rc=64g9cw) (The Information)
   * [Coinbase Could Move Away From U.S. if No Regulatory Clarity: CEO Brian Armstrong](https://www.coindesk.com/business/2023/04/18/coinbase-could-move-away-from-us-if-no-regulatory-clarity-ceo-brian-armstrong/) (CoinDesk)
   * [Major Photography Prize Winner Reveals Image Is AI-Generated, Rejects Award](https://www.vice.com/en/article/dy3vxy/sony-world-photography-awards-ai-generated) (Motherboard)
-  * [Apple finally launches high-yield Apple Savings account](https://appleinsider.com/articles/23/04/17/apple-finally-launches-high-yield-apple-savings-account) (Apple Insider)
+  * [Apple finally launches high-yield Apple Savings account](https://appleinsider.com/articles/23/04/17/apple-finally-launches-high-yield-apple-savings-account) (AppleInsider)
   * [Bluesky’s CEO wants to build a Musk-proof, decentralized version of Twitter](https://www.theverge.com/23686778/bluesky-ceo-jay-graber-interview-decentralized-social-media-twitter-mastodon) (The Verge)
   * [Hype grows over “autonomous” AI agents that loop GPT-4 outputs](https://arstechnica.com/information-technology/2023/04/hype-grows-over-autonomous-ai-agents-that-loop-gpt-4-outputs/) (Ars Technica)
 
@@ -1958,7 +1958,7 @@
   * [Google Devising Radical Search Changes to Beat Back A.I. Rivals](https://www.nytimes.com/2023/04/16/technology/google-search-engine-ai.html) (NYTimes)
   * [Sega to acquire Angry Birds maker Rovio for $776 million](https://www.cnbc.com/2023/04/17/sega-to-acquire-angry-birds-maker-rovio-for-776-million.html) (CNBC)
   * [U.S. House Committee Publishes Draft Stablecoin Bill](https://www.coindesk.com/policy/2023/04/15/us-house-committee-publishes-draft-stablecoin-bill/) (CoinDesk)
-  * [Elon Musk just shut down automation for important public safety account](https://mashable.com/article/twitter-api-removal-public-safety-twitter-accounts)
+  * [Elon Musk just shut down automation for important public safety account](https://mashable.com/article/twitter-api-removal-public-safety-twitter-accounts) (Mashable)
   * [Is Twitter finally dying?](https://www.vox.com/technology/2023/4/15/23683554/twitter-dying-elon-musk-x-company) (Vox)
   * [Meta Tries to Lure Advertisers With Reels Discounts, AI Tools](https://www.theinformation.com/articles/meta-tries-to-lure-advertisers-with-reels-discounts-ai-tools?rc=64g9cw) (The Information)
   * [Spotify will drop paywall for Gimlet podcasts](https://www.semafor.com/article/04/16/2023/spotify-will-drop-paywall-for-gimlet-podcasts) (Semafor)
@@ -1982,7 +1982,7 @@
 **Thursday, April 13 2023 - They're Trying Their Damnedest To Ruin The HBO Brand**
 
   * [Apple reportedly nixes iPhone 15 button upgrade, sending supplier stock down 12%](https://www.cnbc.com/2023/04/12/apple-nixes-iphone-15-button-upgrade-sending-supplier-shares-down.html) (CNBC)
-  * [iPhone 15 Pro may not have new solid-state volume buttons after all](https://9to5mac.com/2023/04/11/iphone-15-pro-may-not-have-new-volume-buttons/) (9to5 Mac)
+  * [iPhone 15 Pro may not have new solid-state volume buttons after all](https://9to5mac.com/2023/04/11/iphone-15-pro-may-not-have-new-volume-buttons/) (9to5Mac)
   * [IBM Explores Sale of Weather Business](https://www.wsj.com/articles/ibm-explores-sale-of-weather-business-c174f75c) (WSJ)
   * [IBM Mulling Sale of Weather Technology Assets](https://www.theinformation.com/briefings/ibm-mulling-sale-of-weather-technology-assets) (The Information)
   * [LinkedIn rolls out ways to verify your identity and employment, without a price tag](https://techcrunch.com/2023/04/12/linkedin-rolls-out-ways-to-verify-your-identity-and-employment-without-a-price-tag/) (TechCrunch)
@@ -2000,7 +2000,7 @@
   * [Six things we learned from Elon Musk interview](https://www.bbc.co.uk/news/world-us-canada-65251160) (BBC)
   * [Crypto VC Funding Plunges by 80% in Dire Quarter for Startups](https://www.bloomberg.com/news/articles/2023-04-12/crypto-vc-funding-plunges-by-80-in-dire-quarter-for-startups?sref=Szq5ylDR) (Bloomberg)
   * [AI is already taking video game illustrators' jobs in China](https://restofworld.org/2023/ai-image-china-video-game-layoffs/) (Rest of World)
-  * [Reddit Moderators Brace for a ChatGPT Spam Apocalypse](https://www.vice.com/en/article/jg5qy8/reddit-moderators-brace-for-a-chatgpt-spam-apocalypse) (VICE)
+  * [Reddit Moderators Brace for a ChatGPT Spam Apocalypse](https://www.vice.com/en/article/jg5qy8/reddit-moderators-brace-for-a-chatgpt-spam-apocalypse) (Vice)
   * [NPR to Suspend Twitter Use After ‘Government-Funded’ Label](https://www.nytimes.com/2023/04/12/business/npr-twitter-suspension.html) (NYTimes)
 
 
@@ -2033,7 +2033,7 @@
   * [Twitter now disables likes, replies, and retweets if a tweet has Substack links](https://www.theverge.com/2023/4/6/23673043/twitter-substack-embeds-bots-tools-api) (The Verge)
   * [Special Report: Tesla workers shared sensitive images recorded by customer cars](https://www.reuters.com/technology/tesla-workers-shared-sensitive-images-recorded-by-customer-cars-2023-04-06/) (Reuters)
   * [A third of organizations admit to covering up data breaches](https://venturebeat.com/security/a-third-of-organizations-admit-to-covering-up-data-breaches/) (VentureBeat)
-  * [Global VC Funding Falls Dramatically Across All Stages In Rocky Q1, Despite Massive OpenAI And Stripe Deals](https://news.crunchbase.com/venture/global-vc-funding-falls-q1-2023/) (CrunchBase News)
+  * [Global VC Funding Falls Dramatically Across All Stages In Rocky Q1, Despite Massive OpenAI And Stripe Deals](https://news.crunchbase.com/venture/global-vc-funding-falls-q1-2023/) (Crunchbase News)
 
 
 
@@ -2053,16 +2053,16 @@
   * [EXCLUSIVE – SONY’S NEXT PLAYSTATION HANDHELD](https://insider-gaming.com/playstation-handheld/) (Insider Gaming)
   * [Bob Lee, creator of Cash App and former CTO of Square, stabbed to death](https://techcrunch.com/2023/04/05/bob-lee-creator-of-cash-app-and-former-cto-of-square-stabbed-to-death/) (TechCrunch)
   * [Google says its AI supercomputer is faster, greener than Nvidia A100 chip](https://www.reuters.com/technology/google-says-its-ai-supercomputer-is-faster-greener-than-nvidia-2023-04-05/) (Reuters)
-  * [Meta to debut ad-creating generative AI this year, CTO says](https://asia.nikkei.com/Business/Technology/Meta-to-debut-ad-creating-generative-AI-this-year-CTO-says) (NikkeiAsia)
+  * [Meta to debut ad-creating generative AI this year, CTO says](https://asia.nikkei.com/Business/Technology/Meta-to-debut-ad-creating-generative-AI-this-year-CTO-says) (Nikkei Asia)
   * [American teens aren’t excited about virtual reality, with only 4% using it daily](https://www.cnbc.com/2023/04/04/american-teens-not-into-virtual-reality-only-4percent-use-it-daily-.html) (CNBC)
-  * [What if ChatGPT was trained on decades of financial news and data? BloombergGPT aims to be a domain-specific AI for business news](https://www.niemanlab.org/2023/04/what-if-chatgpt-was-trained-on-decades-of-financial-news-and-data-bloomberggpt-aims-to-be-a-domain-specific-ai-for-business-news/) (NeimanLab)
+  * [What if ChatGPT was trained on decades of financial news and data? BloombergGPT aims to be a domain-specific AI for business news](https://www.niemanlab.org/2023/04/what-if-chatgpt-was-trained-on-decades-of-financial-news-and-data-bloomberggpt-aims-to-be-a-domain-specific-ai-for-business-news/) (Nieman Lab)
 
 
 
 **Tuesday, April 04 2023 - Tue. 04/04 – Dogecoin Twitter Logo (Cause Why Not?)**
 
   * [Twitter’s new dog icon is sending dogecoin — sigh — to the moon](https://techcrunch.com/2023/04/03/twitters-new-dog-icon-is-sending-dogecoin-sigh-to-the-moon/) (TechCrunch)
-  * [Spotify shuts down its Clubhouse-style audio app Spotify Live](https://musically.com/2023/04/03/spotify-shuts-down-clubhouse-app-spotify-live/) (Musically)
+  * [Spotify shuts down its Clubhouse-style audio app Spotify Live](https://musically.com/2023/04/03/spotify-shuts-down-clubhouse-app-spotify-live/) (Music Ally)
   * [Google to cut down on employee laptops, services and staplers for ‘multi-year’ savings](https://www.cnbc.com/2023/04/03/google-to-cut-down-on-employee-laptops-services-and-staplers-to-save.html) (CNBC)
   * [Apple to Cut Jobs in Some Corporate Retail Teams in First Known Layoffs](https://www.bloomberg.com/news/articles/2023-04-03/apple-to-make-small-number-of-job-cuts-in-some-corporate-retail-teams?sref=Szq5ylDR) (Bloomberg)
   * [Apple Weather forecasts suffer rare outage](https://appleinsider.com/articles/23/04/04/apple-weather-forecasts-suffer-rare-outage) (AppleInsider)
@@ -2110,7 +2110,7 @@
   * [North Korea Is Now Mining Crypto to Launder Its Stolen Loot](https://www.wired.com/story/north-korea-apt43-crypto-mining-laundering/) (Wired)
   * [Google Search is adding new ‘Perspectives’ and ‘About this author’ features to help users verify info](https://techcrunch.com/2023/03/28/google-search-is-adding-new-perspectives-and-about-this-author-features-to-help-users-verify-info/) (TechCrunch)
   * [TikTok ban backup plan? ByteDance-owned Instagram rival Lemon8 hits the US App Store’s Top 10](https://techcrunch.com/2023/03/28/tiktok-ban-backup-plan-bytedance-owned-instagram-rival-lemon8-hits-the-u-s-app-stores-top-10/) (TechCrunch)
-  * [Cerebras releases seven large language models for generative AI, trained on its specialized hardware](https://siliconangle.com/2023/03/28/cerebras-releases-seven-large-language-models-generative-ai-trained-specialized-hardware/) (SiliconAngle)
+  * [Cerebras releases seven large language models for generative AI, trained on its specialized hardware](https://siliconangle.com/2023/03/28/cerebras-releases-seven-large-language-models-generative-ai-trained-specialized-hardware/) (SiliconANGLE)
   * [Google Partners with AI Startup Replit to Take on Microsoft’s GitHub](https://www.bloomberg.com/news/articles/2023-03-28/google-partners-with-ai-startup-replit-to-take-on-microsoft-s-github?sref=Szq5ylDR) (Bloomberg)
   * [Microsoft Security Copilot is a new GPT-4 AI assistant for cybersecurity](https://www.theverge.com/2023/3/28/23659711/microsoft-security-copilot-gpt-4-ai-tool-features) (The Verge)
 
@@ -2122,7 +2122,7 @@
   * [The secret list of Twitter VIPs getting boosted over everyone else](https://www.platformer.news/p/the-secret-list-of-twitter-vips-getting) (Platformer)
   * [Binance and founder Changpeng Zhao violated compliance rules to attract U.S. users, CFTC alleges](https://www.cnbc.com/2023/03/27/binance-and-founder-changpeng-zhao-sued-by-cftc-for-allegedly-violating-trading-rules.html) (CNBC)
   * [Disney Eliminates Its Metaverse Division as Part of Company’s Layoffs Plan](https://www.wsj.com/articles/disney-eliminates-its-metaverse-division-as-part-of-companys-layoffs-plan-94b03650) (WSJ)
-  * [NFT: Plans for Royal Mint produced token dropped](https://www.bbc.com/news/uk-politics-65094297) (BBC News)
+  * [NFT: Plans for Royal Mint produced token dropped](https://www.bbc.com/news/uk-politics-65094297) (BBC)
   * [Lyft CEO and president to step down, former Amazon exec David Risher named as replacement](https://www.cnbc.com/2023/03/27/lyft-ceo-president-to-step-down-ex-amazon-exec-risher-named-as-ceo.html) (CNBC)
   * [Amazon just opened up its Sidewalk network for anyone to build connected gadgets on](https://www.theverge.com/2023/3/28/23659191/amazon-sidewalk-network-coverage) (The Verge)
 
@@ -2177,7 +2177,7 @@
 
 **Tuesday, March 21 2023 - Tue. 03/21 – TikTok Showdown**
 
-  * [TikTok says it now has 150m monthly active users in the US](https://musically.com/2023/03/21/tiktok-says-it-now-has-150m-monthly-active-users-in-the-us/) (MusicAlly)
+  * [TikTok says it now has 150m monthly active users in the US](https://musically.com/2023/03/21/tiktok-says-it-now-has-150m-monthly-active-users-in-the-us/) (Music Ally)
   * [TikTok bans deepfakes of nonpublic figures and fake endorsements in rule refresh](https://www.theverge.com/2023/3/21/23648099/tiktok-content-moderation-rules-deepfakes-ai) (The Verge)
   * [Google flags apps made by popular Chinese e-commerce giant as malware](https://techcrunch.com/2023/03/20/google-flags-apps-made-by-popular-chinese-e-commerce-giant-as-malware/?guccounter=1) (TechCrunch)
   * [OpenAI Shut Down ChatGPT to Fix Bug Exposing User Chat Titles](https://www.bloomberg.com/news/articles/2023-03-21/openai-shut-down-chatgpt-to-fix-bug-exposing-user-chat-titles?sref=Szq5ylDR) (Bloomberg)
@@ -2251,7 +2251,7 @@
   * [Regulators close crypto-focused Signature Bank, citing systemic risk](https://www.cnbc.com/2023/03/12/regulators-close-new-yorks-signature-bank-citing-systemic-risk.html) (CNBC)
   * [Tim Cook bets on Apple’s mixed-reality headset to secure his legacy](https://www.ft.com/content/86b99549-0648-4c23-ab6e-642a4ba51dff) (FT)
   * [Microsoft Strung Together Tens of Thousands of Chips in a Pricey Supercomputer for OpenAI](https://www.bloomberg.com/news/articles/2023-03-13/microsoft-built-an-expensive-supercomputer-to-power-openai-s-chatgpt?sref=Szq5ylDR) (Bloomberg)
-  * [Large language models are having their Stable Diffusion moment](https://simonwillison.net/2023/Mar/11/llama/) (Simon Willison's Blog)
+  * [Large language models are having their Stable Diffusion moment](https://simonwillison.net/2023/Mar/11/llama/) (Simon Willison)
   * [Self Radicalization with open sourced AI-Systems](https://goodinternet.substack.com/p/self-radicalization-with-open-sourced) (Good Internet)
 
 
@@ -2388,7 +2388,7 @@
 
 **Wednesday, February 22 2023 - Wed. 02/22 – ChatGPT Hits A Chinese Wall**
 
-  * [China tells big tech companies not to offer ChatGPT services](https://asia.nikkei.com/Business/China-tech/China-tells-big-tech-companies-not-to-offer-ChatGPT-services) (NikkeiAsia)
+  * [China tells big tech companies not to offer ChatGPT services](https://asia.nikkei.com/Business/China-tech/China-tells-big-tech-companies-not-to-offer-ChatGPT-services) (Nikkei Asia)
   * [ChatGPT launches boom in AI-written e-books on Amazon](https://www.reuters.com/technology/chatgpt-launches-boom-ai-written-e-books-amazon-2023-02-21/) (Reuters)
   * [Sci-Fi Mag Pauses Submissions Amid Flood of AI-Generated Short Stories](https://www.pcmag.com/news/sci-fi-mag-pauses-submissions-amid-flood-of-ai-generated-short-stories) (PCMag)
   * [Spotify launches ‘DJ,’ a new feature offering personalized music with AI-powered commentary](https://techcrunch.com/2023/02/22/spotify-launches-dj-a-new-personalized-music-lineup-that-includes-ai-powered-commentary/) (TechCrunch)
@@ -2401,7 +2401,7 @@
 
   * [Microsoft inks binding contract with Nintendo for ‘Call of Duty’ as it defends Activision deal](https://www.geekwire.com/2023/microsoft-inks-binding-10-year-contract-with-nintendo-for-call-of-duty-as-it-defends-activision-deal/) (GeekWire)
   * [Linux 6.2: The first mainstream Linux kernel for Apple M1 chips arrives](https://www.zdnet.com/article/linux-6-2-the-first-mainstream-linux-kernel-for-apple-m1-chips-arrives/) (ZDNet)
-  * [Google Chrome rolls out long awaited battery saving features](https://www.androidpolice.com/google-chrome-110-energy-saver-memory-features/) (AndroidPolice)
+  * [Google Chrome rolls out long awaited battery saving features](https://www.androidpolice.com/google-chrome-110-energy-saver-memory-features/) (Android Police)
   * [Facebook and Instagram are testing selling you blue checks for $12 a month](https://www.theverge.com/2023/2/19/23606268/meta-instagram-facebook-test-paid-verification) (The Verge)
   * [Official: Twitter will now charge for SMS two-factor authentication](https://www.theverge.com/2023/2/17/23605073/twitter-blue-charge-sms-2fa) (The Verge)
   * [Almost-unbeatable AI comes to Gran Turismo 7](https://arstechnica.com/gaming/2023/02/almost-unbeatable-ai-comes-to-gran-turismo-7/) (Ars Technica)
@@ -2551,7 +2551,7 @@
   * [Google is asking employees to test potential ChatGPT competitors, including a chatbot called ‘Apprentice Bard’](https://www.cnbc.com/2023/01/31/google-testing-chatgpt-like-chatbot-apprentice-bard-with-employees.html) (CNBC)
   * [Confirmed: Netflix Unveils First Details of New Anti-Password Sharing Measures](https://thestreamable.com/news/confirmed-netflix-unveils-first-details-of-new-anti-password-sharing-measures) (The Streamable)
   * [Meta Wins Court Nod to Buy Virtual Reality Startup in Loss for Khan’s FTC](https://www.bloomberg.com/news/articles/2023-02-01/meta-wins-court-nod-to-buy-virtual-reality-startup-in-loss-for-lina-khan-s-ftc?sref=Szq5ylDR) (Bloomberg)
-  * [Meta Plans to Shut Down One of Its Most Popular and Long-standing Multiplayer VR Games](https://www.roadtovr.com/meta-echo-vr-shut-down-announcement-ready-at-dawn/) (Road To VR)
+  * [Meta Plans to Shut Down One of Its Most Popular and Long-standing Multiplayer VR Games](https://www.roadtovr.com/meta-echo-vr-shut-down-announcement-ready-at-dawn/) (Road to VR)
   * [Instagram's co-founders are mounting a comeback](https://www.platformer.news/p/instagrams-co-founders-are-mounting) (Platformer)
 
 
@@ -2573,8 +2573,8 @@
   * [Amazon adding new fees for grocery delivery](https://www.geekwire.com/2023/amazon-adding-new-fees-for-prime-members-who-get-less-than-150-worth-of-groceries-delivered/) (GeekWire)
   * [Apple Supplier in India Begins Making Components for AirPods](https://www.bloomberg.com/news/articles/2023-01-30/apple-supplier-in-india-begins-making-airpods-parts-for-export?sref=Szq5ylDR) (Bloomberg)
   * [Foldable iPad could arrive as early as next year, claims noted Apple analyst](https://www.theverge.com/2023/1/30/23577407/apple-ipad-foldable-analyst-ming-chi-kuo-2024-release-date) (The Verge)
-  * [Two companies race to deploy robotaxis in San Francisco. The city wants them to hit the brakes.](https://www.nbcnews.com/tech/tech-news/san-francisco-looks-hit-brakes-self-driving-cars-rcna66204) (NBCNews)
-  * [Scientists at Salesforce develop proteins with AI that can eat trash](https://www.neowin.net/news/scientists-at-salesforce-develop-proteins-with-ai-that-can-eat-trash/) (NeoWin)
+  * [Two companies race to deploy robotaxis in San Francisco. The city wants them to hit the brakes.](https://www.nbcnews.com/tech/tech-news/san-francisco-looks-hit-brakes-self-driving-cars-rcna66204) (NBC News)
+  * [Scientists at Salesforce develop proteins with AI that can eat trash](https://www.neowin.net/news/scientists-at-salesforce-develop-proteins-with-ai-that-can-eat-trash/) (Neowin)
   * [AI has designed bacteria-killing proteins from scratch – and they work](https://www.newscientist.com/article/2356597-ai-has-designed-bacteria-killing-proteins-from-scratch-and-they-work/) (New Scientist)
 
 
@@ -2695,7 +2695,7 @@
   * [Apple Maps’ business listings are about to get more detailed with launch of ‘Apple Business Connect’](https://techcrunch.com/2023/01/11/apple-maps-business-listings-are-about-to-get-more-detailed-with-launch-of-apple-business-connect/) (TechCrunch)
   * [Twitter Said to Consider Selling User Names to Boost Revenue](https://www.nytimes.com/2023/01/11/technology/twitter-user-names-elon-musk.html) (NYTimes)
   * [Carta lays off 10% as CTO lawsuit looms](https://techcrunch.com/2023/01/11/carta-lays-off-10-as-cto-lawsuit-looms/) (TechCrunch)
-  * [CNET IS QUIETLY PUBLISHING ENTIRE ARTICLES GENERATED BY AI](https://futurism.com/the-byte/cnet-publishing-articles-by-ai) (The Byte)
+  * [CNET IS QUIETLY PUBLISHING ENTIRE ARTICLES GENERATED BY AI](https://futurism.com/the-byte/cnet-publishing-articles-by-ai) (Futurism)
   * [OpenAI begins piloting ChatGPT Professional, a premium version of its viral chatbot](https://techcrunch.com/2023/01/11/openai-begins-piloting-chatgpt-professional-a-premium-version-of-its-viral-chatbot/) (TechCrunch)
 
 

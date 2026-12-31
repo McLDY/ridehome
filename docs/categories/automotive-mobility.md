@@ -164,7 +164,7 @@ layout: category
 - [Tesla Robovan has something the Cybertruck definitely does not](https://www.t3.com/auto/tesla-robovan-has-something-the-cybertruck-definitely-does-not) (T3)
 - [GM is working on an eyes-off, hands-off driving system](https://techcrunch.com/2024/10/04/gm-is-working-on-an-eyes-off-hands-off-driving-system/) (TechCrunch)
 - [Uber and Lyft drivers use Teslas as makeshift robotaxis, raising safety concerns](https://www.reuters.com/business/autos-transportation/uber-lyft-drivers-use-teslas-makeshift-robotaxis-raising-safety-concerns-2024-10-03/) (Reuters)
-- [The Flying Car Is Finally Here. It’s Slightly Illegal.](https://nymag.com/intelligencer/article/flying-car-lift-hexa-pivotal-blackfly-evtol.html) (New York Magazine)
+- [The Flying Car Is Finally Here. It’s Slightly Illegal.](https://nymag.com/intelligencer/article/flying-car-lift-hexa-pivotal-blackfly-evtol.html) (Intelligencer)
 
 ### September
 
@@ -190,7 +190,7 @@ layout: category
 
 - [Amazon to Expand US Drone Service After Getting Regulator’s Nod](https://www.bloomberg.com/news/articles/2024-05-30/amazon-to-expand-us-drone-service-after-getting-regulator-s-nod?sref=Szq5ylDR) (Bloomberg)
 - [VCs and the military are fueling self-driving startups that don’t need roads](https://techcrunch.com/2024/05/18/vcs-and-the-military-are-fueling-self-driving-startups-that-dont-need-roads/?guccounter=2) (TechCrunch)
-- [In a single night, self-driving startup Cruise went from sizzling startup to cautionary tale. Here’s what really happened—and how GM is scrambling to save its $10B bet](https://fortune.com/2024/05/16/inside-gm-cruise-self-driving-car-accident-san-francisco-what-really-happened/)
+- [In a single night, self-driving startup Cruise went from sizzling startup to cautionary tale. Here’s what really happened—and how GM is scrambling to save its $10B bet](https://fortune.com/2024/05/16/inside-gm-cruise-self-driving-car-accident-san-francisco-what-really-happened/) (Fortune)
 - [Google’s Waymo Crosses 50,000 Paid Driverless Rides Per Week](https://www.theinformation.com/briefings/googles-waymo-crosses-50-000-paid-driverless-rides-per-week?rc=64g9cw) (The Information)
 - [Amazon’s Delivery Drones Won’t Fly in Arizona’s Summer Heat](https://www.wired.com/story/amazon-delivery-drones-heat-grounded-summer/) (Wired)
 - [Tesla conducting more layoffs, including entire Supercharger team](https://electrek.co/2024/04/29/tesla-conducting-more-layoffs-including-entire-supercharger-team/) (Electrek)
@@ -202,7 +202,7 @@ layout: category
 
 ### March
 
-- [China’s Super-Cheap EVs Offer Hope for Average American Buyers](https://www.bloomberg.com/news/articles/2024-03-18/chinese-ev-affordability-frightens-ford-gm-us-automakers?sref=Szq5ylDR) (Bloomberg)
+- [China’s Super-Cheap EVs Offer Hope for Average American Buyers](https://www.bloomberg.com/news/articles/2024-03-18/chinese-ev-affordability-frightens-ford-gm-us-automakers?sref=Szq5ylDR) (Bloomberg Businessweek)
 - [Arm unveils first chip design to power self-driving cars](https://www.ft.com/content/e1b7641c-afaa-44ff-9de4-0d82f861a354) (FT)
 - [Automakers Are Sharing Consumers’ Driving Behavior With Insurance Companies](https://www.nytimes.com/2024/03/11/technology/carmakers-driver-tracking-insurance.html?unlocked_article_code=1.b00.WNY6.1fEAGvGKLlWF&smid=url-share) (NYTimes)
 - [Waymo can now charge for robotaxi rides in LA and on San Francisco freeways](https://techcrunch.com/2024/03/01/waymo-can-now-charge-for-robotaxi-rides-in-la-and-on-san-francisco-freeways/) (TechCrunch)
@@ -295,7 +295,7 @@ layout: category
 ### January
 
 - [Mercedes-Benz is the first to bring Level 3 automated driving to the US](https://www.theverge.com/2023/1/27/23572942/mercedes-drive-pilot-level-3-approved-nevada) (The Verge)
-- [Two companies race to deploy robotaxis in San Francisco. The city wants them to hit the brakes.](https://www.nbcnews.com/tech/tech-news/san-francisco-looks-hit-brakes-self-driving-cars-rcna66204) (NBCNews)
+- [Two companies race to deploy robotaxis in San Francisco. The city wants them to hit the brakes.](https://www.nbcnews.com/tech/tech-news/san-francisco-looks-hit-brakes-self-driving-cars-rcna66204) (NBC News)
 - [Ram 1500 Revolution brings muscle car energy — and tons of gimmicks — to EV truck race](https://www.theverge.com/2023/1/5/23540709/ram-1500-revolution-concept-ev-truck-ces-photos-specs) (The Verge)
 
 ## 2022
@@ -338,7 +338,7 @@ layout: category
 
 ### July
 
-- [Who Is Collecting Data from Your Car?](https://themarkup.org/the-breakdown/2022/07/27/who-is-collecting-data-from-your-car)
+- [Who Is Collecting Data from Your Car?](https://themarkup.org/the-breakdown/2022/07/27/who-is-collecting-data-from-your-car) (The Markup)
 - [Advanced E.V. Batteries Move From Labs to Mass Production](https://www.nytimes.com/2022/07/12/business/electric-vehicle-batteries.html?partner=slack&smid=sl-share) (NYTimes)
 
 ### June
@@ -353,12 +353,12 @@ layout: category
 ### May
 
 - [Uber and Lyft’s New Road: Fewer Drivers, Thrifty Riders and Jittery Investors](https://www.wsj.com/articles/uber-and-lyfts-new-road-fewer-drivers-thrifty-riders-and-jittery-investors-11653651912?mod=djemalertNEWS) (WSJ)
-- [Nothing could slow inDriver’s rise from Siberian startup to global Uber competitor. Then Russia invaded Ukraine](https://restofworld.org/2022/indriver-siberia-russia/) (Rest Of World)
+- [Nothing could slow inDriver’s rise from Siberian startup to global Uber competitor. Then Russia invaded Ukraine](https://restofworld.org/2022/indriver-siberia-russia/) (Rest of World)
 - [The big new idea for making self-driving cars that can go anywhere](https://www.technologyreview.com/2022/05/27/1052826/ai-reinforcement-learning-self-driving-cars-autonomous-vehicles-wayve-waabi-cruise/) (MIT Technology Review)
 - [After a Decade of Declines, EV Battery Costs Are To Rise 14% This Year](https://subscriptions.theinformation.com/newsletters/the-electric/archive/after-a-decade-of-declines-ev-battery-costs-are-to-rise-14-this-year) (The Information)
 - [The Trouble With Lithium](https://www.bloomberg.com/news/features/2022-05-25/lithium-the-hunt-for-the-wonder-metal-fueling-evs?sref=Szq5ylDR) (Bloomberg)
-- [Ukraine Is Using Quiet Electric Bikes to Haul Anti-Tank Weapons](https://www.vice.com/en/article/xgde8k/ukraine-is-using-quiet-electric-bikes-to-haul-anti-tank-weapons) (Vice)
-- [The Decade of Cheap Rides Is Over](https://slate.com/business/2022/05/uber-subsidy-lyft-cheap-rides.html)
+- [Ukraine Is Using Quiet Electric Bikes to Haul Anti-Tank Weapons](https://www.vice.com/en/article/xgde8k/ukraine-is-using-quiet-electric-bikes-to-haul-anti-tank-weapons) (Motherboard)
+- [The Decade of Cheap Rides Is Over](https://slate.com/business/2022/05/uber-subsidy-lyft-cheap-rides.html) (Slate)
 - [Cars in driver-assist mode hit a third of cyclists, all oncoming cars in tests](https://www.theregister.com/2022/05/16/automous_car_ada_system_tests/) (The Register)
 - [Uber Eats pilots autonomous delivery with Serve Robotics, Motional](https://techcrunch.com/2022/05/15/uber-eats-pilots-autonomous-delivery-with-serve-robotics-motional/) (TechCrunch)
 - [Uber CEO tells staff company will cut down on costs, treat hiring as a ‘privilege’](https://www.cnbc.com/2022/05/09/uber-to-cut-down-on-costs-treat-hiring-as-a-privilege-ceo-email.html) (CNBC)
@@ -391,7 +391,7 @@ layout: category
 - [Former SpaceX engineers bring autonomous, electric rail vehicle startup out of stealth](https://techcrunch.com/2022/01/19/former-spacex-engineers-bring-autonomous-electric-rail-vehicle-startup-out-of-stealth/) (TechCrunch)
 - [Tesla delays Cybertruck to early 2023, says reportTesla delays Cybertruck to early 2023, says report](https://www.theverge.com/2022/1/13/22881646/tesla-cybertruck-production-date-2022-removed-website?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Nuro’s newest autonomous delivery bot is designed for the masses](https://techcrunch.com/2022/01/12/nuro-autonomous-delivery-bot-launch/) (TechCrunch)
-- [CES 2022 was the best auto show in years](https://www.cnet.com/roadshow/news/ces-2022-car-roundup-bmw-cadillac-chevy-chrysler-hyundai-mercedes-sony/)
+- [CES 2022 was the best auto show in years](https://www.cnet.com/roadshow/news/ces-2022-car-roundup-bmw-cadillac-chevy-chrysler-hyundai-mercedes-sony/) (CNET)
 
 ## 2021
 
@@ -434,7 +434,7 @@ layout: category
 - [Elon Musk Unveils His Funniest Vaporware Yet](https://gizmodo.com/elon-musk-unveils-his-funniest-vaporware-yet-1847523016) (Gizmodo)
 - [Electric cars and batteries: how will the world produce enough?](https://www.nature.com/articles/d41586-021-02222-1) (Nature)
 - [Waymo Is 99% of the Way to Self-Driving Cars. The Last 1% Is the Hardest](https://www.bloomberg.com/news/articles/2021-08-17/waymo-s-self-driving-cars-are-99-of-the-way-there-the-last-1-is-the-hardest?sref=Szq5ylDR) (Bloomberg Businessweek)
-- [US probing Autopilot problems on 765,000 Tesla vehicles](https://apnews.com/article/technology-business-ap-top-news-61557d668b646e7ef48c5543d3a1c66c) (Associated Press)
+- [US probing Autopilot problems on 765,000 Tesla vehicles](https://apnews.com/article/technology-business-ap-top-news-61557d668b646e7ef48c5543d3a1c66c) (AP)
 - [An Unsurprising But Sad Update for Tesla Cybertruck Fans: Production Has Been Pushed to 2022](https://gizmodo.com/an-unsurprising-but-sad-update-for-tesla-cybertruck-fan-1847447304) (Gizmodo)
 - [Uber, Lyft Prices at Records Even as Drivers Return](https://www.wsj.com/articles/uber-and-lyft-drivers-are-coming-back-but-prices-arent-falling-11628337601?mod=djemalertNEWS) (WSJ)
 - [John Deere buys autonomous tractor startup Bear Flag Robotics](https://techcrunch.com/2021/08/05/john-deere-buys-autonomous-tractor-startup-bear-flag-robotics/) (TechCrunch)
@@ -495,12 +495,12 @@ layout: category
 - [Ford says ‘millions’ of its vehicles will run on Google’s Android starting in 2023](https://www.theverge.com/2021/2/1/22260176/ford-google-android-infotainment-os-2023) (The Verge)
 - [Apple and Hyundai-Kia pushing toward deal on Apple Car](https://www.cnbc.com/2021/02/03/apple-and-hyundai-kia-driving-towards-deal-on-apple-car.html) (CNBC)
 - [Kia Motors Shares Jump After Report Apple to Invest $3.6 Billion](https://www.bloomberg.com/news/articles/2021-02-03/apple-to-invest-3-6-billion-in-kia-to-make-evs-donga-says?sref=sZAFdZwV) (Bloomberg)
-- [Kuo: 'Apple Car' to use Hyundai's E-GMP platform, GM and PSA partnerships possible](https://appleinsider.com/articles/21/02/02/kuo-apple-car-to-use-hyundais-e-gmp-platform-gm-and-psa-eye-partnerships) (Apple Insider)
+- [Kuo: 'Apple Car' to use Hyundai's E-GMP platform, GM and PSA partnerships possible](https://appleinsider.com/articles/21/02/02/kuo-apple-car-to-use-hyundais-e-gmp-platform-gm-and-psa-eye-partnerships) (AppleInsider)
 
 ### January
 
 - [Hyundai wrestles with the risks of embracing Apple](https://www.reuters.com/article/idUSKBN29Y0FU) (Reuters)
-- [Tesla disappoints Wall Street despite strong profits (CNN Business)](https://www.nbcnews.com/tech/tech-news/facebook-s-first-oversight-board-rulings-overturn-four-five-cases-n1255960?cid=sm_npd_nn_tw_ma)
+- [Tesla disappoints Wall Street despite strong profits (CNN Business)](https://www.nbcnews.com/tech/tech-news/facebook-s-first-oversight-board-rulings-overturn-four-five-cases-n1255960?cid=sm_npd_nn_tw_ma) (CNN Business)
 - [Donald Trump pardons ex-Waymo, Uber engineer Anthony Levandowski](https://www.engadget.com/anthony-levandowski-uber-pardon-063551985.html) (Engadget)
 - [Microsoft invests in Cruise in new $2 billion round](https://techcrunch.com/2021/01/19/microsoft-invests-in-cruise-in-new-2-billion-round/) (TechCrunch)
 - [Electric car batteries with five-minute charging times produced](https://www.theguardian.com/environment/2021/jan/19/electric-car-batteries-race-ahead-with-five-minute-charging-times) (The Guardian)
@@ -569,7 +569,7 @@ layout: category
 - [Self-driving industry takes to the highway after robotaxi failure](https://www.ft.com/content/96d3eeff-7f52-46e3-a8a8-aeb668472034) (FT)
 - [Autonomous drone startup Skydio rises $100 million and launches the X2 commercial drone](https://techcrunch.com/2020/07/13/autonomous-drone-startup-skydio-rises-100-million-and-launches-the-x2-commercial-drone/?tpcc=ECTW2020) (TechCrunch)
 - [Musk Says Tesla Is ‘Very Close’ to Developing Fully Autonomous Vehicles](https://www.bloomberg.com/news/articles/2020-07-09/musk-says-tesla-may-crack-full-autonomy-puzzle-this-year?sref=MzDxCtkS) (Bloomberg)
-- [Networks of self-driving trucks are becoming a reality in the US](https://www.vox.com/recode/2020/7/1/21308539/self-driving-autonomous-trucks-ups-freight-network?utm_campaign=vox&utm_content=chorus&utm_medium=social&utm_source=twitter) (recode)
+- [Networks of self-driving trucks are becoming a reality in the US](https://www.vox.com/recode/2020/7/1/21308539/self-driving-autonomous-trucks-ups-freight-network?utm_campaign=vox&utm_content=chorus&utm_medium=social&utm_source=twitter) (Recode)
 
 ### June
 
@@ -577,7 +577,7 @@ layout: category
 - [Uber to Sell Software, Starting With Four-Van Transit Service](https://www.bloomberg.com/news/articles/2020-06-17/uber-to-sell-software-starting-with-four-van-transit-service?sref=MzDxCtkS) (Bloomberg)
 - [Didi Chuxing CEO says ride sharing orders recover to pre-pandemic levels](https://www.reuters.com/article/us-china-didichuxing/didi-chuxing-ceo-says-ride-sharing-orders-recover-to-pre-pandemic-levels-idUSKBN23F0C4) (Reuters)
 - [Get around safely with these new Google Maps features](https://www.blog.google/products/maps/get-around-safely-these-new-google-maps-features/) (The Keyword)
-- [Study: Autonomous vehicles won’t make roads completely safe](https://apnews.com/33be3ab29cc4ea2f46f027378f423010) (Associated Press)
+- [Study: Autonomous vehicles won’t make roads completely safe](https://apnews.com/33be3ab29cc4ea2f46f027378f423010) (AP)
 - [Kitty Hawk ends Flyer program, shifts focus to once-secret autonomous aircraft](https://techcrunch.com/2020/06/03/kitty-hawk-ends-flyer-program-shifts-focus-to-once-secret-autonomous-aircraft/) (TechCrunch)
 
 ### May
@@ -602,15 +602,15 @@ layout: category
 - [Tesla posts profit despite hit from coronavirus](https://www.cnn.com/2020/04/29/tech/tesla-profit/index.html) (CNN Business)
 - [Uber Discusses Plan to Lay Off About 20% of Employees](https://www.theinformation.com/articles/uber-discusses-plan-to-lay-off-about-20-of-employees) (The Information)
 - [Ford postpones autonomous vehicle service until 2022](https://techcrunch.com/2020/04/28/ford-postpones-autonomous-vehicle-service-until-2022/) (TechCrunch)
-- [Tesla says cars can automatically stop for traffic lights](https://apnews.com/efdda7c82df3929dbda7d606259ea4e5) (Associated Press)
+- [Tesla says cars can automatically stop for traffic lights](https://apnews.com/efdda7c82df3929dbda7d606259ea4e5) (AP)
 - [Tesla soars on delivery numbers -- company delivered 88,400 vehicles in Q1](https://www.cnbc.com/2020/04/02/tesla-tsla-1q-2020-production-and-delivery-numbers.html) (CNBC)
 
 ### March
 
 - [Lyft Tells Drivers to Work for Amazon After Ridership Plummets](https://www.bloomberg.com/news/articles/2020-03-27/amazon-teams-up-with-lyft-to-recruit-drivers-for-deliveries) (Bloomberg)
 - [Bird lays off about 30% of workforce amid COVID-19 pandemic](https://techcrunch.com/2020/03/27/bird-lays-off-about-30-of-workforce-amid-covid-19-pandemic/) (TechCrunch)
-- [DJI Won the Drone Wars, and Now It’s Paying the Price](https://www.bloomberg.com/news/features/2020-03-26/dji-s-drone-supremacy-comes-at-a-price) (BusinessWeek)
-- [We visited a small Virginia town where drone deliveries have begun for real](https://www.inputmag.com/features/wing-google-alphabet-drone-delivery-christiansburg-virginia-medicine-supplies) (Input Magazine)
+- [DJI Won the Drone Wars, and Now It’s Paying the Price](https://www.bloomberg.com/news/features/2020-03-26/dji-s-drone-supremacy-comes-at-a-price) (Bloomberg Businessweek)
+- [We visited a small Virginia town where drone deliveries have begun for real](https://www.inputmag.com/features/wing-google-alphabet-drone-delivery-christiansburg-virginia-medicine-supplies) (Input)
 - [Lime’s Valuation May Fall 80% in Emergency Fundraising](https://www.theinformation.com/articles/limes-valuation-may-fall-80-in-emergency-fundraising) (The Information)
 - [The End of Starsky Robotics](https://medium.com/starsky-robotics-blog/the-end-of-starsky-robotics-acb8a6a8a5f5) (Medium)
 - [Uber, Lyft suspend pooled rides in U.S., Canada to limit spread of coronavirus](https://www.reuters.com/article/us-health-coronavirus-uber/uber-suspends-pooled-rides-in-u-s-canada-to-limit-coronavirus-spread-idUSKBN214192) (Reuters)
@@ -716,7 +716,7 @@ layout: category
 - [Ride-hail service Juno is seeking a buyer](https://qz.com/1574399/ride-hail-service-juno-is-up-for-sale/) (Quartz)
 - [Landlords to Tesla: You’re Still on the Hook for Your Store Leases](https://www.wsj.com/articles/landlords-to-tesla-youre-still-on-the-hook-for-your-store-leases-11552059041) (WSJ)
 - [How Bird plans to blanket the world with electric scooters without going bankrupt](https://www.theverge.com/2019/3/7/18253522/bird-platform-scooter-new-zealand-canada-latin-america) (The Verge)
-- [Uber found not criminally liable in last year’s self-driving car death](https://qz.com/1566048/uber-not-criminally-liable-in-tempe-self-driving-car-death/) (QZ)
+- [Uber found not criminally liable in last year’s self-driving car death](https://qz.com/1566048/uber-not-criminally-liable-in-tempe-self-driving-car-death/) (Quartz)
 - [Waymo Starts Selling Sensors to Lower Cost of Self-Driving Cars](https://www.bloomberg.com/news/articles/2019-03-06/waymo-starts-selling-sensors-to-lower-cost-of-self-driving-cars) (Bloomberg)
 - [The $35,000 Tesla Model 3 has arrived—but it comes with a price](https://techcrunch.com/2019/02/28/the-35000-tesla-model-3-has-arrived-but-theres-a-cost/) (TechCrunch)
 - [The Car That Killed Glamour](https://www.theatlantic.com/technology/archive/2015/09/the-car-that-killed-glamour/407248/) (The Atlantic)
@@ -780,7 +780,7 @@ layout: category
 - [Who Needs German Engineering? Tesla Outsells Mercedes-Benz For The First Time—And Has a Plan to Pass BMW Too](http://fortune.com/2018/10/12/tesla-mercedes-benz-sales-bmw-tax-credits/) (Fortune)
 - [Where the next 10 million miles will take us](https://medium.com/waymo/where-the-next-10-million-miles-will-take-us-de51bebb67d3) (Waymo)
 - [GM and Honda will team up to build an autonomous car](https://qz.com/1411796/gm-cruise-and-honda-will-build-an-autonomous-car/) (Quartz)
-- [Tesla delivered over 55,000 Model 3s in Q3](https://www.cnet.com/roadshow/news/tesla-q3-production/#ftag=COS-05-10aaa2h) (Road Show)
+- [Tesla delivered over 55,000 Model 3s in Q3](https://www.cnet.com/roadshow/news/tesla-q3-production/#ftag=COS-05-10aaa2h) (CNET)
 
 ### September
 

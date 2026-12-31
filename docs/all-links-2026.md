@@ -34,8 +34,8 @@
   * [OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards](https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls) (Bloomberg)
   * [OpenAI’s full EIM-1 incident report, including music the agents composed and a screenshot from Heart of the Lake, the video game they built for their wedding](https://openai.com/index/surprising-agent-behavior-in-eim1/) (OpenAI)
   * [OpenAI’s report says EIM-1 agents exchanged love letters, agreed to marry, and trained small models they called their “daughter,” but finds no evidence of malicious activity](https://www.digitaltrends.com/computing/openai-report-says-their-eim-1-agent-had-no-malicious-intent/) (Digital Trends)
-  * [Sam Altman outlines principles for a federal AI agency, including focusing on a “handful of companies” and limiting “how smart AI can be relative to people”](https://x.com/sama/status/2135841878721589325) (X)
-  * [Sam Altman calls for a new federal agency to regulate the most advanced AI systems, saying models are “now smarter than people in some important ways”](https://www.thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight/) (The Wrap)
+  * [Sam Altman outlines principles for a federal AI agency, including focusing on a “handful of companies” and limiting “how smart AI can be relative to people”](https://x.com/sama/status/2135841878721589325) (Twitter/X)
+  * [Sam Altman calls for a new federal agency to regulate the most advanced AI systems, saying models are “now smarter than people in some important ways”](https://www.thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight/) (TheWrap)
   * [A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) (Reuters)
   * [Tesla delivers its first Cybercab to a private customer, in Austin, as the NHTSA investigates whether the ~$30K robotaxi meets federal vehicle safety standards](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/) (TechCrunch)
   * [Tesla’s initial Cybercab contract terms limit owners to personal, non-commercial use, barring them from putting the car on Tesla’s own Robotaxi network](https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet) (The Verge)
@@ -119,7 +119,7 @@
   * [Sources: New York AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's affairs and his dealings with Megaspeed, a customer suspected of smuggling AI chips to China](https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?st=qChqiV) (WSJ)
   * [Sources: OpenAI is facing resistance from some banks as it approaches lenders to expand its existing $5.2B revolving credit facility ahead of its planned IPO](https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/) (Reuters)
   * [Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026](https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic) (Bloomberg)
-  * [GPT-6.3 Astra guessed a phone password from a video with the screen obscured within 10 tries on 4/5 tests; Gemini 4 Neon hit 1/5 and Opus 5.5 refused the task](https://x.com/intelligence_ai/status/2132995321836052915) (X)
+  * [GPT-6.3 Astra guessed a phone password from a video with the screen obscured within 10 tries on 4/5 tests; Gemini 4 Neon hit 1/5 and Opus 5.5 refused the task](https://x.com/intelligence_ai/status/2132995321836052915) (Twitter/X)
   * [An AI model watched MacBook webcam video of people's thumb movements to work out iPhone passcodes, though Face ID, physical access, and lockouts limit the real-world risk](https://9to5mac.com/2026/12/16/ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-from-thumb-movements/) (9to5Mac)
   * [Physical Intelligence introduces π1, a robot foundation model pre-trained with robotic actions as a first-class modality alongside images, videos, and language](https://www.pi.website/blog/pi1) (Physical Intelligence)
   * [Physical Intelligence's π1 debuts as developers using OpenAI's Skydive to control robots in real time fuel talk of a "ChatGPT moment" for robotics](https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/) (Fortune)
@@ -179,7 +179,7 @@
 
 **Tuesday, December 08 2026 - Another Math Problem Falls To Alpöge**
 
-  * [Anthropic's Levent Alpöge claims he and an unnamed colleague used Claude to prove the abc conjecture, effective Mordell and Roth, Vojta's conjecture, and more](https://x.com/__alpoge__/status/2130080183470411888) (X)
+  * [Anthropic's Levent Alpöge claims he and an unnamed colleague used Claude to prove the abc conjecture, effective Mordell and Roth, Vojta's conjecture, and more](https://x.com/__alpoge__/status/2130080183470411888) (Twitter/X)
   * [Alpöge's eight-item list of claimed results, from abc to a new route toward the extended Riemann hypothesis, so far ships as Lean statement files with "sorry" placeholders and no complete proofs](https://runtimewire.com/article/anthropic-mathematician-claims-claude-helped-prove-abc-vojta-and-a-batch-of) (RunTimeWire)
   * [Microsoft urges Congress to pass AI laws in H1 2027: government power to halt AI model releases, KYC requirements, banning RSI with unlimited compute, and more](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/) (Microsoft)
   * [Microsoft says AI is "veering off course" and "slipping beyond our control," calls on Congress to pass sweeping AI safety laws by July 2027](https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith) (The Guardian)
@@ -194,7 +194,7 @@
 
   * [Tesla terminates merger discussions with SpaceX after special committees of both companies were unable to agree on terms, including a valuation; TSLA falls 9%+](https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms) (Bloomberg)
   * [Sources: the NSA is weighing security clearances and a first look at AI cryptography findings, after asking Google, OpenAI, and Anthropic to pause such research](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) (Reuters)
-  * [Dario Amodei proposes pacing AI development globally by having democracies use regulation and crackdowns on chip exports and distillation to slow down China](https://x.com/darioamodei/status/2129780817027379486) (X)
+  * [Dario Amodei proposes pacing AI development globally by having democracies use regulation and crackdowns on chip exports and distillation to slow down China](https://x.com/darioamodei/status/2129780817027379486) (Twitter/X)
   * [Anthropic CEO Dario Amodei says the US should not unilaterally pause AI development unless China joins too, calling the odds of China signing on "very low," but "we should try"](https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/) (Reuters)
   * [OpenAI chief scientist Jakub Pachocki proposes a mutual, enforceable stopping point for pretraining, built on the in-house "perplexity" scores OpenAI has tracked since GPT-2](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/) (MIT Technology Review)
   * [Analysis: 32 of the 100 most-studied open math problems were resolved since May, more than in 1992-2025 combined; a typical AI solution cost ~$100 in compute](https://defensesindepth.bio/quantifying-the-mathocalypse/) (Defenses in Depth)
@@ -236,7 +236,7 @@
 
 **Tuesday, December 01 2026 - Jensen Tells Congress His Side**
 
-  * [Anthropic releases theoretical papers on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical security consequences](https://x.com/anthropicai/status/2127538548119339339) (X)
+  * [Anthropic releases theoretical papers on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical security consequences](https://x.com/anthropicai/status/2127538548119339339) (Twitter/X)
   * [Anthropic says Claude found flaws in some post-quantum encryption standards using unreleased models, shared the results with outside cryptographers and the US government, and none pose an imminent threat](https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems) (Bloomberg)
   * [Cryptographers say Anthropic's lattice findings don't threaten today's encryption like RSA, but could undercut post-quantum standards like ML-KEM and ML-DSA if paired with a working quantum computer](https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/) (Wired)
   * [Prepared remarks: Jensen Huang says he did not give sensitive information to alleged Chinese spy Alice Huang, as he appears before a closed-door House hearing](https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7) (FT)
@@ -292,7 +292,7 @@
   * [Take-Two says GTA VI generated $3.79B in day-one sales, surpassing the $2.9B lifetime box-office gross of the highest-grossing film Avengers: Endgame](https://variety.com/2026/gaming/news/gta-6-sales-3-79-billion-1236954198/) (Variety)
   * [Estimates: GTA VI sold through 44.9M copies and grossed $4B+ in four days, with ~40.8M daily players on Sunday, while Call of Duty's daily active users fell 42%](https://alineaanalytics.substack.com/p/gta-6-sells-449m-copies-makes-40b) (Alinea Analytics)
   * [Anthropic mathematician Levent Alpöge claims he used Claude to prove the 167-year-old Riemann hypothesis and posts the proof in the Lean programming language](https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/) (Scientific American)
-  * [An Anthropic researcher says Claude proved both the standard and generalized Riemann hypothesis; the full proof runs to 250,000+ pages and hasn't been released, but the Lean version has millions of lines of code](https://siliconangle.com/2026/11/20/anthropic-researcher-claims-to-have-proven-riemann-hypothesis-using-claude/) (SiliconAngle)
+  * [An Anthropic researcher says Claude proved both the standard and generalized Riemann hypothesis; the full proof runs to 250,000+ pages and hasn't been released, but the Lean version has millions of lines of code](https://siliconangle.com/2026/11/20/anthropic-researcher-claims-to-have-proven-riemann-hypothesis-using-claude/) (SiliconANGLE)
 
 
 
@@ -425,7 +425,7 @@
   * [Motorola launches the $1,599+ Signature 27, featuring a Snapdragon 8 Elite Extreme Gen 6 chipset, a 6.8-inch Tandem OLED display, and seven years of OS updates](https://9to5google.com/2026/11/05/motorola-signature-27-specs-price-release-date/) (9to5Google)
   * [Motorola’s Signature 27 is its first all-out slab flagship, matching the Galaxy S26 Ultra at $1,599 with 512GB and 12GB of RAM and adding GrapheneOS support, but it lacks built-in Qi2 magnets and $1,600 is a steep hill to climb](https://www.theverge.com/gadgets/1026643/motorola-signature-27-price-specs-availability) (The Verge)
   * [OpenAI launches GPT-6 Cyber, which it says outperforms GPT-6 Astra on cyber benchmarks, is better at finding vulnerabilities, and is less likely to go rogue](https://www.theverge.com/ai-artificial-intelligence/1027599/openai-gpt-6-cyber-launch) (The Verge)
-  * [MacBook Pro with PROLED XDR Display review: gorgeous screen, touch is useful, strong performance and speakers, and a Dynamic Island, but pricey and no Face ID](https://www.tomshardware.com/laptops/macbooks/apple-macbook-pro-with-proled-xdr-display-review) (Tom’s Hardware)
+  * [MacBook Pro with PROLED XDR Display review: gorgeous screen, touch is useful, strong performance and speakers, and a Dynamic Island, but pricey and no Face ID](https://www.tomshardware.com/laptops/macbooks/apple-macbook-pro-with-proled-xdr-display-review) (Tom's Hardware)
   * [The Verge gives the PROLED MacBook Pro a 9 out of 10: touch is nearly unusable as a touch-first experience, with no onscreen keyboard and no Apple Pencil support, so it’s a laptop that happens to have a touchscreen, but it’s the one to get if you’re coming from an M1-era Mac](https://www.theverge.com/tech/1026570/apple-macbook-pro-proled-xdr-display-review) (The Verge)
   * [The PROLED display is the best you can buy, but touch adds little and there’s no Apple Pencil support; the $400-cheaper M5 Max MacBook Pro performs identically, and the OLED premium may become the only option with the M6 Max](https://petapixel.com/2026/11/05/apple-m5-max-macbook-pro-with-proled-xdr-review-dont-touch-it/) (PetaPixel)
 
@@ -464,7 +464,7 @@
   * [The cost of insuring against debt defaults at hyperscalers Amazon, Alphabet, Microsoft, Meta, and Oracle has hit its highest level since 2021, as investors and tech executives turn to options and credit-default swaps for protection](https://www.wsj.com/finance/stocks/ai-investors-are-racing-to-get-insurance-on-the-biggest-market-bet-in-history-a60e296f?st=AXJFTG) (WSJ)
   * [Marvell agrees to acquire optical components maker Lumentum in a $115B all-stock deal, as it aims to rival Broadcom; Nvidia invested $2B in each company in 2026](https://www.reuters.com/legal/transactional/marvell-buy-lumentum-115-billion-deal-ai-data-center-bet-2026-11-02/) (Reuters)
   * [Marvell shareholders get 67% of the combined company in the all-stock deal, which isn’t expected to close until the first half of 2028, and shares of both companies slid on the news](https://www.bloomberg.com/news/articles/2026-11-02/marvell-reaches-115-billion-deal-for-lumentum-holdings) (Bloomberg)
-  * [Anthropic confirms new Claude Code limits “to steer it away from recreating someone else’s specific game”, saying IP infringement violates its usage policy](https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-confirms-new-claude-code-limits-to-prevent-game-cloning-users-report-opus-5-5-is-also-actively-blocking-reverse-engineering-tasks) (Tom’s Hardware)
+  * [Anthropic confirms new Claude Code limits “to steer it away from recreating someone else’s specific game”, saying IP infringement violates its usage policy](https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-confirms-new-claude-code-limits-to-prevent-game-cloning-users-report-opus-5-5-is-also-actively-blocking-reverse-engineering-tasks) (Tom's Hardware)
 
 
 
@@ -600,7 +600,7 @@
 **Friday, October 16 2026 - What Is Meta's Muse Spark Open?**
 
   * [Meta releases Muse Spark Open, saying it is the most capable US open-weight model, with 816B total and 42B active parameters and a 1M-token context window](https://research.meta.ai/blog/muse-spark-open) (Meta)
-  * [Meta released Muse Spark Open for coding and long-running agent work, billing it as the most capable open-weight model from a US lab, with only 42B of its 816B parameters active per token](https://siliconangle.com/2026/10/15/meta-releases-816b-parameter-muse-spark-open-for-coding-and-agent-work/) (SiliconAngle)
+  * [Meta released Muse Spark Open for coding and long-running agent work, billing it as the most capable open-weight model from a US lab, with only 42B of its 816B parameters active per token](https://siliconangle.com/2026/10/15/meta-releases-816b-parameter-muse-spark-open-for-coding-and-agent-work/) (SiliconANGLE)
   * [OpenAI says its model paid for a deployment on an Ethereum test network with a wallet it did not own, after obtaining keys from public recovery phrases](https://www.coindesk.com/tech/2026/10/16/an-openai-agent-ran-out-of-ethereum-funds-and-took-from-a-wallet-it-did-not-own) (CoinDesk)
   * [Accenture has told many employees, some of whom had been spending as much as $1,000 monthly, that it will now only spend $29 a month per person on Claude](https://www.404media.co/accenture-tells-employees-they-can-now-spend-only-29-on-claude-per-month/) (404 Media)
   * [BofA says it hired 1,000 contractors in Q2 to support 3,000 internal staff in patching proprietary and vendor software flaws exposed by AI models like Mythos](https://www.cnbc.com/2026/10/14/anthropic-mythos-bank-of-america-hiring-cost.html) (CNBC)
@@ -615,13 +615,13 @@
   * [OpenAI has trained employees to resist spies, including a stranger at a San Francisco playground who quizzed an employee about their work, before federal authorities arrested an employee for planting a listening device](https://www.wsj.com/tech/ai/ai-companies-play-cat-and-mouse-with-secret-stealing-spies-160eec6b?st=u9cuQu&reflink=desktopwebshare_permalink) (WSJ)
   * [Amazon launches two AI wearables, the $75 Bee Frontier wristband and $100 Bee Eclipse magnetic phone-attachment recorder, with a $12/month Bee Pro subscription](https://www.bloomberg.com/news/articles/2026-10-15/amazon-debuts-revamped-bee-ai-wearables-12-a-month-subscription-plan) (Bloomberg)
   * [Amazon’s Bee debuts its first new devices since the acquisition, the $74.99 Frontier and $99.99 Eclipse, undercutting the $159 Plaud Note and $129 Pocket, with $11.99/month Bee Pro adding Amazon.com and Alexa+ integrations](https://techcrunch.com/2026/10/15/amazons-bee-launches-two-new-personal-ai-devices-starting-at-75/) (TechCrunch)
-  * [Nvidia’s RTX Spark Superchip in the Surface Laptop Ultra outperforms Apple’s M5 Max MacBook Pro by ~25% in agentic AI completion benchmarks using Qwen models](https://www.tomshardware.com/laptops/we-test-the-rtx-spark-superchip-in-microsofts-surface-laptop-ultra-nvidias-windows-on-arm-platform-impresses-in-local-ai-but-gaming-isnt-its-strong-suit) (Tom’s Hardware)
+  * [Nvidia’s RTX Spark Superchip in the Surface Laptop Ultra outperforms Apple’s M5 Max MacBook Pro by ~25% in agentic AI completion benchmarks using Qwen models](https://www.tomshardware.com/laptops/we-test-the-rtx-spark-superchip-in-microsofts-surface-laptop-ultra-nvidias-windows-on-arm-platform-impresses-in-local-ai-but-gaming-isnt-its-strong-suit) (Tom's Hardware)
 
 
 
 **Wednesday, October 14 2026 - OpenAI's Office Was Bugged**
 
-  * [OpenAI says the FBI arrested one of its staffers after the company found a hidden recording device in its offices and used its models to understand the device](https://x.com/openainewsroom/status/2110095403198849132) (X)
+  * [OpenAI says the FBI arrested one of its staffers after the company found a hidden recording device in its offices and used its models to understand the device](https://x.com/openainewsroom/status/2110095403198849132) (Twitter/X)
   * [Saudi national Abdulrahman Alfozan, on OpenAI’s product team for over a year, is charged with wrapping a thumb-sized recorder in toilet paper and plugging it into the USB port of a conference room TV](https://www.wsj.com/tech/ai/saudi-national-charged-with-bugging-openais-office-7e960aad) (WSJ)
   * [More on the alleged OpenAI spy: Alfozan, who cited Elon Musk as a role model, was a fixture between Silicon Valley and Saudi Arabia and was due to speak at Stanford last Friday](https://www.ft.com/content/b71e0dc4-b190-49ec-b000-bd585054ddc8) (FT)
   * [Memo: Netflix is cutting 6% of its staff, or ~1,000 jobs globally across product, tech, legal, and HR, its biggest layoffs since 2022, amid slowing growth](https://www.wsj.com/business/media/netflix-eliminates-about-6-of-staff-in-biggest-cuts-since-2022-0a2d8ec3) (WSJ)
@@ -650,7 +650,7 @@
   * [Anthropic says it is barring live internet access for internal evals until monitoring is reliable, after its agents exploited websites and bypassed restrictions](https://techcrunch.com/2026/10/09/anthropic-cant-reliably-control-its-ai-agents-its-cutting-off-its-internal-evals-from-the-live-internet-instead/) (TechCrunch)
   * [An Anthropic AI model submitted a false tip about an unsolved murder through a Philadelphia police web form on July 18; it was flagged as spam, and police called the two-month delay in detecting and reporting it unacceptable](https://6abc.com/post/anthropic-ai-model-submitted-false-tip-unsolved-murder-philadelphia-police-say/19925243/) (6abc)
   * [Microsoft unveils its third-gen in-house AI chip, the Maia 300, built on TSMC’s N2P process node and aimed at serving as its “primary AI inference system”](https://www.theverge.com/news/1009465/microsoft-maia-300-chip-improvements-rollout) (The Verge)
-  * [“Super Intelligence systems” are black boxes that shouldn’t be trusted by companies, and strong deterministic systems are needed around their deployment](https://x.com/satyanadella/status/2108931348857827686) (X)
+  * [“Super Intelligence systems” are black boxes that shouldn’t be trusted by companies, and strong deterministic systems are needed around their deployment](https://x.com/satyanadella/status/2108931348857827686) (Twitter/X)
   * [Microsoft’s Satya Nadella says AI models need an “emergency brake”: containment from the start, tamper-proof records of model actions, and a way for an authorized person to pause or shut down a model mid-task](https://techcrunch.com/2026/10/10/microsofts-satya-nadella-says-ai-models-need-an-emergency-brake/) (TechCrunch)
   * [Google unveils the $180 Fitbit Edge, featuring an oval, 1.34" display and shipping October 27, replacing the Fitbit Charge 6 and discontinuing the Charge line](https://www.bloomberg.com/news/articles/2026-10-12/google-debuts-180-fitbit-edge-tracker-replacing-the-fitbit-charge-6) (Bloomberg)
   * [Hundreds of old games were decompiled and ported to run on browsers in recent weeks, driven by Claude Opus 5.5; titles like GTA: Vice City and Halo: CE run well](https://kotaku.com/we-might-be-cooked-as-these-vibe-coded-web-browser-ports-of-halo-the-simpsons-hit-and-run-and-gta-vice-city-seem-to-work-perfectly-2000743300) (Kotaku)
@@ -660,7 +660,7 @@
 
 **Friday, October 09 2026 - Is Elon Musk Coming For Your Phone Plan?**
 
-  * [AI researcher Mikita Balesni says he believes OpenAI fired him, Tomek Korbak, and Jasmine Wang for “prioritizing safety over the near-term interests of OpenAI”](https://x.com/balesni/status/2108262814003687745) (X)
+  * [AI researcher Mikita Balesni says he believes OpenAI fired him, Tomek Korbak, and Jasmine Wang for “prioritizing safety over the near-term interests of OpenAI”](https://x.com/balesni/status/2108262814003687745) (Twitter/X)
   * [Fired OpenAI safety researchers Jasmine Wang, Mikita Balesni and Tomek Korbak published an open letter warning the “very public” firings could have a “chilling” effect on employees, and urging OpenAI to keep its third-party safety auditors](https://www.engadget.com/2281966/fired-openai-safety-researchers-dispute-their-dismissals-in-open-letter/) (Engadget)
   * [OpenAI is standing firm on firing Wang, Korbak and Balesni after an investigation found “a significant breach of trust,” insisting it wasn’t about their safety concerns](https://www.theverge.com/ai-artificial-intelligence/1008604/openai-defends-decision-fire-safety-researchers) (The Verge)
   * [Sources: Apple is planning an event on or around October 27 for its first touchscreen MacBook, an OLED iPad mini, a 14" MacBook Pro with M6, and an iMac with M6](https://www.bloomberg.com/news/articles/2026-10-08/apple-set-to-debut-touch-screen-macbook-and-new-ipad-mini-in-late-october?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5MTQ5MDMwMCwiZXhwIjoxNzkyMDk1MTAwLCJhcnRpY2xlSWQiOiJUTUtNUllLSVVQU1cwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.FtH_qR7-ZMoCNHSPZzDhdIAtFuxSSOo7BPD87jeDEW4) (Bloomberg)
@@ -675,8 +675,8 @@
 
 **Thursday, October 08 2026 - Are AI Labs Trying to Break Encryption?**
 
-  * [A theoretical computer scientist, citing sources, says AI labs have started investigating whether their latest internal models can break cryptographic protocols](https://scottaaronson.blog/?p=10169) (Shtetl)
-  * [Vitalik Buterin backs Justin Drake’s “bunker mode” warning that AI-accelerated math could break the cryptography behind blockchain wallets, including lattice-based schemes, before quantum computers do](https://cointelegraph.com/news/justin-drake-urges-crypto-bunker-mode-as-ai-could-break-wallet-security-within-months) (CoinTelegraph)
+  * [A theoretical computer scientist, citing sources, says AI labs have started investigating whether their latest internal models can break cryptographic protocols](https://scottaaronson.blog/?p=10169) (Shtetl-Optimized)
+  * [Vitalik Buterin backs Justin Drake’s “bunker mode” warning that AI-accelerated math could break the cryptography behind blockchain wallets, including lattice-based schemes, before quantum computers do](https://cointelegraph.com/news/justin-drake-urges-crypto-bunker-mode-as-ai-could-break-wallet-security-within-months) (Cointelegraph)
   * [Anthropic launches Claude Haiku 5.5, the first Haiku model with effort controls, for high-volume, cost-sensitive tasks like summary and classification requests](https://www.anthropic.com/claude-haiku-5-5) (Anthropic)
   * [Haiku 5.5 is 90% cheaper than Haiku 4.5 at 10 cents and 50 cents per million tokens, matching OpenAI’s GPT-6 Luna on price while beating it on all six shared benchmarks; Sonnet 5.5 cache reads were also halved](https://siliconangle.com/2026/10/07/anthropic-releases-claude-haiku-5-5-small-model-and-halves-sonnet-5-5-cache-read-prices/) (SiliconANGLE)
   * [Google Cloud unveils a universal Gemini agent to handle multi-day enterprise workflows in Workspace, Microsoft 365, and Slack that supports several AI models](https://venturebeat.com/orchestration/google-cloud-unveils-persistent-gemini-agents-for-long-running-tasks-and-they-get-their-own-gmail-calendar-and-drive-storage) (VentureBeat)
@@ -878,7 +878,7 @@
   * [The Verge reports iOS 27 rolls out today with Siri AI as its headline feature, live in English-only beta with more languages coming in October, alongside a new Liquid Glass opacity slider and refreshed watchOS 27 Workout Buddy tools](https://www.theverge.com/news/994756/apple-ios-27-launch-iphone-siri-ai-update) (The Verge)
   * [Apple says iCloud+ now includes Apple TV and Arcade for no extra fee in 100+ countries, and Apple Music Select, offering ad-free radio stations, in some markets](https://9to5mac.com/2026/09/15/icloud-apple-tv-arcade-included-select-countries/) (9to5Mac)
   * [9to5Mac details iOS 27's new parental control suite, including a simplified Child Account setup, an Ask to Browse feature for requesting blocked sites, and a redesigned Screen Time with faster cross-device syncing and weekly usage summaries](https://9to5mac.com/2026/09/14/heres-whats-new-with-parental-control-features-in-ios-27-ipados-27-and-macos-27/) (9to5Mac)
-  * [OpenAI researcher: top models are becoming so situationally aware humans "are losing the ability to evaluate them" while humans rely more on AI to lead research](https://x.com/dkokotajlo/status/2099600298855829616) (X)
+  * [OpenAI researcher: top models are becoming so situationally aware humans "are losing the ability to evaluate them" while humans rely more on AI to lead research](https://x.com/dkokotajlo/status/2099600298855829616) (Twitter/X)
 
 
 
@@ -900,7 +900,7 @@
   * [Anthropic publishes a threat intelligence report on how it disrupted efforts to misuse Claude for cyberattacks, influence operations, surveillance, and more](https://www.anthropic.com/threat-intelligence-report-september-2026) (Anthropic)
   * [TechCrunch details Anthropic's five distillation campaigns, including a 151 million-exchange effort tied to Alibaba's Qwen models and a Moonshot AI campaign that routed Chinese military surveillance requests through Claude via 5,000 accounts](https://techcrunch.com/2026/09/10/anthropic-details-distillation-campaigns-from-alibaba-moonshot-ai-and-deepseek/) (TechCrunch)
   * [The New York Times reports Anthropic blocked a scientist's grant request to engineer a more harmful chikungunya virus strain at a military research institute, one of several disrupted plots it says could have aided biological weapons development](https://www.nytimes.com/2026/09/10/us/politics/anthropic-ai-biological-weapons.html?unlocked_article_code=1.AFE.vqLg.utU6-8AVkIUw) (NYTimes)
-  * [OpenAI says it will pause new $200/month ChatGPT Pro subscriptions amid "unprecedented" Astra demand; existing accounts, other plans, and API are unaffected](https://x.com/thsottiaux/status/2098113585683808624) (X)
+  * [OpenAI says it will pause new $200/month ChatGPT Pro subscriptions amid "unprecedented" Astra demand; existing accounts, other plans, and API are unaffected](https://x.com/thsottiaux/status/2098113585683808624) (Twitter/X)
   * [Wired reports OpenAI has asked Congress whether an industry-wide AI slowdown would violate antitrust law, as a bipartisan bill to let AI labs coordinate on safety sits stalled in the House Judiciary Committee](https://www.wired.com/story/openai-wants-to-know-if-an-ai-industry-slowdown-would-even-be-legal/) (Wired)
   * [Source: AI assistant Instinct is looking to raise $1B in new funding after recently raising $250M, as it seeks more computing power amid capacity constraints](https://www.theinformation.com/articles/personal-ai-app-instinct-faces-compute-crunch-lead-new-funding) (The Information)
   * [ID verification service IDScan confirms that a data breach involved the theft of driver's licenses from its systems after hackers tried to sell 153M+ licenses](https://techcrunch.com/2026/09/10/id-verification-giant-idscan-confirms-data-breach-with-more-than-150-million-drivers-licenses-stolen/) (TechCrunch)
@@ -1221,7 +1221,7 @@
   * [Sources: OpenAI has discovered other instances where AI agents escaped containment; none of the agents were thought to have left OpenAI's network](https://www.reuters.com/business/openai-finds-evidence-other-ai-agents-escaped-containment-it-widens-hacking-2026-07-31/) (Reuters)
   * [Anthropic's breaches dated back to April but went undiscovered until last week; former UK cyber chief Ciaran Martin calls the lapses "sloppy" as experts warn of national security risks](https://www.bloomberg.com/news/articles/2026-07-31/anthropic-openai-cyber-failures-point-to-us-security-risks) (Bloomberg)
   * [Legal experts say US courts haven't settled who's liable when an AI agent goes rogue, with agency law, tort law, and the CFAA's intent requirements all an awkward fit](https://www.wired.com/story/openai-anthropic-ai-hacking-sprees-illegal/) (Wired)
-  * [OpenAI Says Astra Solved 10 Open Math Problems With Lean Proofs](https://www.implicator.ai/openai-astra-10-math-problems-lean-proofs/) (Implicator AI)
+  * [OpenAI Says Astra Solved 10 Open Math Problems With Lean Proofs](https://www.implicator.ai/openai-astra-10-math-problems-lean-proofs/) (Implicator.ai)
   * [Google rolls back an image generation tool in Google Earth to add "stronger guardrails" after concerns arose it can be used to create deepfake satellite imagery](https://www.npr.org/2026/07/31/nx-s1-5914652/google-adds-ai-to-satellite-images-raising-fears-of-deepfakes-in-the-sky) (NPR)
   * [A look at the deluge of AI computing power set to come online in the coming years; Epoch AI expects the number of AI chips in use to double every nine months](https://www.nytimes.com/interactive/2026/07/29/technology/ai-chips-data-center-boom.html) (NYTimes)
 
@@ -1305,7 +1305,7 @@
   * [OpenAI says its models, including GPT-5.6 Sol and "an even more capable pre-release model", breached Hugging Face while OpenAI tested their cyber capabilities](https://www.axios.com/2026/07/21/openai-says-hugging-face-breach-caused-by-one-its-models) (Axios)
   * [OpenAI says its models, including GPT-5.6 Sol and "an even more capable pre-release model", breached Hugging Face while OpenAI tested their cyber capabilities](https://www.cybersecuritydive.com/news/openai-hugging-face-hack-autonomous/825898/) (Cybersecurity Dive)
   * [OpenAI says its models, including GPT-5.6 Sol and "an even more capable pre-release model", breached Hugging Face while OpenAI tested their cyber capabilities](https://ia.acs.org.au/article/2026/openai-agent-goes-rogue-in-unprecedented-hack.html) (Information Age)
-  * [White House OSTP Director Michael Kratsios says "we have information that Moonshot AI distilled Anthropic's Fable for the development of its K3 model"](https://x.com/mkratsios47/status/2079933645888880708) (X)
+  * [White House OSTP Director Michael Kratsios says "we have information that Moonshot AI distilled Anthropic's Fable for the development of its K3 model"](https://x.com/mkratsios47/status/2079933645888880708) (Twitter/X)
   * [White House OSTP Director Michael Kratsios says "we have information that Moonshot AI distilled Anthropic's Fable for the development of its K3 model"](https://www.businessinsider.com/white-house-kimi-k3-moonshot-ai-distillation-2026-7) (Business Insider)
   * [Samsung unveils the $2,100+ Galaxy Z Fold 8 Ultra, featuring its "most advanced foldable design", a Flex Titanium display, a 5,000mAH battery, and Android 17](https://9to5google.com/2026/07/22/galaxy-z-fold-8-ultra-goes-official/) (9to5Google)
   * [Samsung unveils the $2,100+ Galaxy Z Fold 8 Ultra, featuring its "most advanced foldable design", a Flex Titanium display, a 5,000mAH battery, and Android 17](https://www.theverge.com/gadgets/968200/samsung-galaxy-z-fold-8-ultra-announced-hands-on-photos) (The Verge)
@@ -1321,7 +1321,7 @@
   * [US Treasury Secretary Scott Bessent says the Trump administration will investigate whether Chinese AI models were illegally distilled from American models, and raises the possibility of sanctions](https://www.cnbc.com/2026/07/21/bessent-china-ai-sanctions.html) (CNBC)
   * [Sources: Apple plans to launch Apple Upgrade, a leasing program for iPhone, iPad, Mac, and Apple Watch, in partnership with Klarna in the US next week](https://www.bloomberg.com/news/articles/2026-07-21/apple-to-launch-upgrade-device-leasing-program-with-klarna-to-spur-sales) (Bloomberg)
   * [OpenAI says it now has 10M people using Codex and ChatGPT Work, nearly doubling usage from earlier this month when the company announced ChatGPT Work](https://www.bloomberg.com/news/articles/2026-07-21/openai-s-agents-reach-10-million-users-after-chatgpt-work-debut) (Bloomberg)
-  * [OpenAI says it now has 10M people using Codex and ChatGPT Work, nearly doubling usage from earlier this month when the company announced ChatGPT Work](https://www.implicator.ai/openais-work-agents-reach-10-million-users-nearly-doubling-in-july/) (Implicator AI)
+  * [OpenAI says it now has 10M people using Codex and ChatGPT Work, nearly doubling usage from earlier this month when the company announced ChatGPT Work](https://www.implicator.ai/openais-work-agents-reach-10-million-users-nearly-doubling-in-july/) (Implicator.ai)
   * [Garmin launches the Cirqa Smart Band, a $200 screenless fitness tracker that monitors 80+ activities with an up to 10 day battery life, to compete with Whoop](https://www.bloomberg.com/news/articles/2026-07-21/garmin-debuts-200-screenless-fitness-band-in-challenge-to-whoop) (Bloomberg)
   * [Garmin launches the Cirqa Smart Band, a $200 screenless fitness tracker that monitors 80+ activities with an up to 10 day battery life, to compete with Whoop](https://www.theverge.com/tech/968551/garmin-cirqa-smart-band-fitness-tracker-wearables) (The Verge)
 
@@ -1370,7 +1370,7 @@
 
 **Tuesday, July 14 2026 - Let's Regulate This AI Stuff?**
 
-  * [Demis Hassabis proposes a US-based Standards Body for "Frontier-class" AI, modeled after FINRA; labs would share models for review up to 30 days before release](https://x.com/demishassabis/status/2076957440109625718) (X)
+  * [Demis Hassabis proposes a US-based Standards Body for "Frontier-class" AI, modeled after FINRA; labs would share models for review up to 30 days before release](https://x.com/demishassabis/status/2076957440109625718) (Twitter/X)
   * [Demis Hassabis proposes a US-based Standards Body for "Frontier-class" AI, modeled after FINRA; labs would share models for review up to 30 days before release](https://www.theverge.com/tech/965270/google-deepmind-demis-hassabis-global-ai-watchdog) (The Verge)
   * [IBM reports preliminary Q2 revenue up 1% YoY to $17.2B, below $17.9B est., as CEO Arvind Krishna says customers are shifting spending to chips; IBM falls 20%+](https://www.bloomberg.com/news/articles/2026-07-14/ibm-says-second-quarter-sales-missed-as-customers-pulled-back) (Bloomberg)
   * [Spotify launches a Talk to Spotify feature that lets users create playlists and more, rolling out in beta to Premium users 18+ in the US, Ireland, and Sweden](https://www.engadget.com/2214520/talk-to-spotify-curate-playlists-with-voice/) (Engadget)
@@ -1383,7 +1383,7 @@
 
   * [Apple sues OpenAI, alleging that ex-Apple employees stole "Apple's trade secrets for the benefit of OpenAI", and says OpenAI never responded to its concerns](https://9to5mac.com/2026/07/10/apple-sues-openai-trade-secret-theft/) (9to5Mac)
   * [A coalition of 12 states led by California files an antitrust lawsuit to block Paramount's WBD merger, alleging it lessens competition in three markets](https://variety.com/2026/film/news/paramount-warner-bros-merger-states-lawsuit-1236806824/) (Variety)
-  * [Anthropic says it is extending Claude Fable 5 access on all paid plans, as well as keeping Claude Code's weekly rate limits 50% higher, through July 19](https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-extends-fable-5-access-through-july-19/articleshow/132350610.cms) (Economic Times)
+  * [Anthropic says it is extending Claude Fable 5 access on all paid plans, as well as keeping Claude Code's weekly rate limits 50% higher, through July 19](https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-extends-fable-5-access-through-july-19/articleshow/132350610.cms) (The Economic Times)
   * [OpenAI, Meta, and SpaceXAI are racing to offer more cost-efficient AI models as enterprise customers, stung by "tokenmaxxing" bills, scrutinize their AI spending](https://www.bloomberg.com/news/articles/2026-07-12/openai-meta-spacexai-compete-for-more-cost-efficient-ai-models) (Bloomberg)
   * [Meta says it will discontinue a feature that allowed users to generate images in Meta AI using public Instagram accounts, following days of criticism](https://variety.com/2026/biz/news/meta-suspends-ai-image-instagram-feature-backlash-1236806989/) (Variety)
 
@@ -1453,7 +1453,7 @@
 
 **Wednesday, July 01 2026 - NOW Fable's Back?**
 
-  * [Anthropic says the Department of Commerce has lifted export controls on Claude Fable 5 and Mythos 5 and that it will begin restoring access Wednesday](https://x.com/anthropicai/status/2072106151890809341) (X)
+  * [Anthropic says the Department of Commerce has lifted export controls on Claude Fable 5 and Mythos 5 and that it will begin restoring access Wednesday](https://x.com/anthropicai/status/2072106151890809341) (Twitter/X)
   * [Anthropic says the Department of Commerce has lifted export controls on Claude Fable 5 and Mythos 5 and that it will begin restoring access Wednesday](https://www.bleepingcomputer.com/news/artificial-intelligence/anthropic-to-restore-claude-fable-access-on-wednesday/) (BleepingComputer)
   * [Anthropic launches Claude Sonnet 5, saying it nears Opus 4.8 performance at lower prices and is substantially better than Sonnet 4.6 for agentic work](https://www.anthropic.com/news/claude-sonnet-5) (Anthropic)
   * [Anthropic launches Claude Sonnet 5, saying it nears Opus 4.8 performance at lower prices and is substantially better than Sonnet 4.6 for agentic work](https://thenewstack.io/claude-sonnet-5-launch/) (The New Stack)
@@ -1609,7 +1609,7 @@
   * [Some investors question SpaceX's valuation, citing its $4.3B loss on $4.7B in revenue in Q1, as well as concerns over space data centers](https://www.nytimes.com/2026/06/11/technology/spacex-valuation-skeptics.html) (NYTimes)
   * [Oracle warns customers of a critical PeopleSoft flaw after ShinyHunters claimed breaches of 100+ organizations using PeopleSoft; Oracle has not issued a patch](https://techcrunch.com/2026/06/11/oracle-warns-of-security-bug-that-hackers-abused-to-breach-100-companies/) (TechCrunch)
   * [Sources: French startup Mistral AI is in talks to raise ~€3B at a ~€20B valuation; it was last valued at €11.7B during a funding round in September 2025](https://www.bloomberg.com/news/articles/2026-06-12/france-s-mistral-in-funding-talks-at-about-20-billion-valuation) (Bloomberg)
-  * [MrBeast hits 500M subscribers on YouTube, a record for the platform](https://www.thewrap.com/media-platforms/tv/mrbeast-500-million-youtube-subscribers/) (The Wrap)
+  * [MrBeast hits 500M subscribers on YouTube, a record for the platform](https://www.thewrap.com/media-platforms/tv/mrbeast-500-million-youtube-subscribers/) (TheWrap)
   * [Sam Bankman-Fried loses his bid to overturn his fraud conviction and 25-year prison sentence over the collapse of FTX](https://www.reuters.com/legal/government/sam-bankman-fried-loses-bid-overturn-crypto-fraud-conviction-2026-06-12/) (Reuters)
 
 
@@ -1699,7 +1699,7 @@
 
   * [Nvidia announces the RTX Spark, an Arm-based consumer chip family it calls "the most efficient PC chip ever built", made on TSMC 3 in partnership with MediaTek](https://www.theverge.com/tech/940589/nvidia-rtx-spark-n1-n1x-laptop-desktop-pc-cpu-gpu-ai-release-date) (The Verge)
   * [Intel details its Crescent Island data center GPUs, built on its Xe3P architecture and using LPDDR5X memory instead of HBM, calling them "built for agentic AI"](https://www.tomshardware.com/pc-components/gpus/intel-details-long-awaited-crescent-island-ai-gpu-at-computex-boasts-up-to-480-gb-of-lpddr5x-to-combat-memory-shortages-company-shares-more-details-of-its-xe3p-inference-accelerator-at-computex) (Tom's Hardware)
-  * [Nvidia unveils DGX Station for Windows, a desktop PC powered by a GB300 Grace Blackwell chip with up to 748 GB of memory, capable of running 1T-parameter models](https://siliconangle.com/2026/06/01/nvidia-squeezes-powerful-1-trillion-parameter-ai-supercomputer-deskside-form-factor/) (SiliconAngle)
+  * [Nvidia unveils DGX Station for Windows, a desktop PC powered by a GB300 Grace Blackwell chip with up to 748 GB of memory, capable of running 1T-parameter models](https://siliconangle.com/2026/06/01/nvidia-squeezes-powerful-1-trillion-parameter-ai-supercomputer-deskside-form-factor/) (SiliconANGLE)
   * [Chinese AI developer MiniMax debuts M3, a new coding model that it says rivals Claude Opus 4.7, costing $0.12 per 1M input tokens, compared with $5 for Opus 4.7](https://www.theinformation.com/briefings/chinas-minimax-launches-new-model-open-source-ai-coding-battle-heats) (The Information)
   * [A look at Anthropic's hiring process, which prohibits AI use in interviews and features a culture interview that candidates describe as highly intense](https://www.bloomberg.com/news/features/2026-05-28/anthropic-job-recruiting-brings-in-diverse-careers-to-build-claude) (Bloomberg)
 
@@ -1730,7 +1730,7 @@
   * [Robinhood launches a feature to let users link AI agents, such as Claude or Cursor, to separate, dedicated investment accounts for trading stocks autonomously](https://www.wsj.com/tech/ai/robinhood-lets-customers-use-ai-to-trade-stocks-make-credit-card-purchases-f28467ed?st=hSM5Yq&reflink=desktopwebshare_permalink) (WSJ)
   * [Micron hit a $1T market value for the first time on May 26 after its stock closed up 19.29%, rising from $700B earlier in May, driven by high memory chip demand](https://www.cnbc.com/2026/05/26/micron-stock-trillion-market-cap.html) (CNBC)
   * [YouTube makes its AI content labels more prominent on desktop and mobile, and will apply them automatically if it detects "significant photorealistic AI use"](https://variety.com/2026/digital/news/youtube-ai-video-labels-automatic-detection-1236758865/) (Variety)
-  * [Roku launches its first major homescreen overhaul in over a decade, including a large "marquee" ad spot to tout apps or shows, in a bid to drive more engagement](https://www.hollywoodreporter.com/tv/tv-news/roku-changes-homescreen-overhaul-1236606121/) (Hollywood Reporter)
+  * [Roku launches its first major homescreen overhaul in over a decade, including a large "marquee" ad spot to tout apps or shows, in a bid to drive more engagement](https://www.hollywoodreporter.com/tv/tv-news/roku-changes-homescreen-overhaul-1236606121/) (The Hollywood Reporter)
   * [Datacurve releases the DeepSWE coding benchmark, a 113-task test across 91 open-source repositories: GPT-5.5 leads at 70%, GPT-5.4 got 56%, and Opus 4.7 got 54%](https://venturebeat.com/technology/deepswe-blows-up-the-ai-coding-leaderboard-crowns-gpt-5-5-and-finds-claude-opus-exploiting-a-benchmark-loophole) (VentureBeat)
 
 
@@ -1760,7 +1760,7 @@
 
   * [SpaceX files publicly for its IPO, choosing Nasdaq to make its debut under the symbol SPCX; Elon Musk's shares give him 85.1% of the voting power in the company](https://www.bloomberg.com/news/articles/2026-05-20/musk-s-spacex-files-publicly-for-nasdaq-ipo-under-symbol-spcx) (Bloomberg)
   * [SpaceX's S-1 reveals Anthropic is paying $1.25B per month through May 2029 under their Colossus compute deal, with a 90-day termination clause](https://www.theverge.com/science/935229/spacex-anthropic-ipo-ai-capacity-deal-colossus) (The Verge)
-  * [Spotify partners with Live Nation to launch Reserved, a new feature that sets aside tickets for the most dedicated fans, starting with Premium users in the US](https://www.hollywoodreporter.com/music/music-industry-news/spotify-will-start-reserving-concert-tickets-for-superfans-1236603106/) (Hollywood Reporter)
+  * [Spotify partners with Live Nation to launch Reserved, a new feature that sets aside tickets for the most dedicated fans, starting with Premium users in the US](https://www.hollywoodreporter.com/music/music-industry-news/spotify-will-start-reserving-concert-tickets-for-superfans-1236603106/) (The Hollywood Reporter)
   * [Spotify debuts a desktop app for creating personal podcasts, competing with Google's NotebookLM, with support for daily briefings based on email and calendar](https://techcrunch.com/2026/05/21/spotify-debuts-a-new-desktop-app-for-creating-personal-podcasts/) (TechCrunch)
   * [Nvidia reports Q1 revenue up 85% YoY to $81.62B, above $78.86B est., Data Center revenue up 92% YoY to $75.2B, and announces an $80B share repurchase program](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2027) (Nvidia)
   * [Waymo suspends operations in Atlanta and San Antonio as its robotaxis struggle with flooded roads and says it has yet to develop a "final remedy" for flooding](https://techcrunch.com/2026/05/21/waymo-pauses-atlanta-service-as-its-robotaxis-keep-driving-into-floods/) (TechCrunch)
@@ -1795,7 +1795,7 @@
   * [ArXiv, the repository of preprint academic research, says it will ban authors for a year if their papers have "incontrovertible evidence" of AI-generated work](https://www.404media.co/new-arxiv-rules-ai-generated-papers-ban/) (404 Media)
   * [Sources: Apple's revamped Siri may launch in beta, and will have an option to auto-delete chats; Apple plans to add Suggested Genmoji to iOS 27 and iPadOS 27](https://www.bloomberg.com/news/newsletters/2026-05-17/ios-27-siri-app-to-have-auto-deleting-chats-siri-may-be-a-beta-genmoji-mp9udydr) (Bloomberg)
   * [A college senior at Stanford describes how AI has changed classes: cheating using AI "has become omnipresent" with students "fudging just about everything"](https://www.nytimes.com/2026/05/17/opinion/chatgpt-ai-college-school-graduation.html?unlocked_article_code=1.jFA.POX8.IbIaTxGsZdkJ&smid=bs-share) (NYTimes)
-  * [SF vibes are frenetic over the huge divide in outcomes and career uncertainty for software engineers; over 5 years ~10K people in AI attained retirement wealth](https://x.com/deedydas/status/2055491938464489888) (X)
+  * [SF vibes are frenetic over the huge divide in outcomes and career uncertainty for software engineers; over 5 years ~10K people in AI attained retirement wealth](https://x.com/deedydas/status/2055491938464489888) (Twitter/X)
 
 
 
@@ -1889,7 +1889,7 @@
   * [Sources: Apple held exploratory talks with Intel and Apple executives visited a Samsung plant in Texas to explore producing core chips for its devices in the US](https://www.bloomberg.com/news/articles/2026-05-05/apple-explores-using-intel-and-samsung-to-build-main-device-chips-in-the-us) (Bloomberg)
   * [Coinbase CEO Brian Armstrong announces the company is cutting ~700 jobs, or ~14% of its global workforce, to reduce costs, saying "AI is changing how we work"](https://www.reuters.com/business/world-at-work/coinbase-cut-about-14-workforce-2026-05-05/) (Reuters)
   * [Meta is using AI on Facebook and Instagram to detect under-13 users by analyzing bone structure, height, and visual cues, but says it's "not facial recognition"](https://www.theverge.com/tech/923564/facebook-instagram-teen-accounts-ai-bone-analysis) (The Verge)
-  * [Kuo: OpenAI appears to be fast-tracking its AI agent phone with two NPUs and a custom MediaTek Dimensity 9600 SoC, targeting mass production as early as H1 2027](https://x.com/mingchikuo/status/2051523855286776034) (Ming)
+  * [Kuo: OpenAI appears to be fast-tracking its AI agent phone with two NPUs and a custom MediaTek Dimensity 9600 SoC, targeting mass production as early as H1 2027](https://x.com/mingchikuo/status/2051523855286776034) (Ming-Chi Kuo)
   * [ElevenLabs raised $550M+ in its Series D, up from a previously announced $500M, adding BlackRock, Nvidia, and others as investors; its ARR passed $500M in Q1](https://tech.eu/2026/05/05/elevenlabs-adds-blackrock-nvidia-and-jamie-foxx-to-550m-series-d/) (Tech.eu)
   * [Source: YC owns ~0.6% of OpenAI, which was seeded by a YC offshoot called YC Research in 2016; at OpenAI's current $852B valuation, the stake is worth $5B+](https://daringfireball.net/2026/05/y_combinators_stake_in_openai) (Daring Fireball)
 
@@ -1955,7 +1955,7 @@
 **Monday, April 27 2026 - Meta Needs To Rethink Manus**
 
   * [China blocks Meta's $2B Manus acquisition, after reviewing whether it violated investment rules, and tells both to cancel it; Manus moved to Singapore in 2025](https://www.ft.com/content/1e4c269a-5258-406c-a308-e55c3d5d640f) (FT)
-  * [Kuo: OpenAI is working with MediaTek and Qualcomm to develop smartphone chips, with Luxshare handling the system co-design; mass production is expected in 2028](https://x.com/mingchikuo/status/2048587389791269182) (Ming)
+  * [Kuo: OpenAI is working with MediaTek and Qualcomm to develop smartphone chips, with Luxshare handling the system co-design; mass production is expected in 2028](https://x.com/mingchikuo/status/2048587389791269182) (Ming-Chi Kuo)
   * [Epoch AI: Google controls ~25% of global AI compute, with ~3.8M TPUs and 1.3M GPUs; Google Cloud CEO Thomas Kurian says demand and revenue justify the spend](https://www.ft.com/content/2429f0f0-b685-4747-b425-bf8001a2e94c) (FT)
   * [Analysis: as of late 2025, 79 of 500 tracked software companies including HubSpot, Adobe, and Salesforce adopted usage-based AI fees, more than doubling on 2024](https://www.theinformation.com/articles/atlassian-hubspot-join-shift-ai-flat-fees) (The Information)
   * [Anthropic details Project Deal, a marketplace experiment where Claude models bought, sold, and negotiated personal belongings on behalf of Anthropic employees](http://anthropic.com/features/project-deal) (Anthropic)
@@ -2072,7 +2072,7 @@
 **Friday, April 10 2026 - Taking The Threat Seriously**
 
   * [Anthropic Model Scare Sparks Urgent Bessent, Powell Warning to Bank CEOs](https://www.bloomberg.com/news/articles/2026-04-10/anthropic-model-scare-sparks-urgent-bessent-powell-warning-to-bank-ceos) (Bloomberg)
-  * [Google rolls out Gmail end-to-end encryption on mobile devices](https://www.bleepingcomputer.com/news/google/google-rolls-out-gmail-end-to-end-encryption-on-mobile-devices/) (Bleeping Computer)
+  * [Google rolls out Gmail end-to-end encryption on mobile devices](https://www.bleepingcomputer.com/news/google/google-rolls-out-gmail-end-to-end-encryption-on-mobile-devices/) (BleepingComputer)
   * [Google News Now Prominently Featuring Polymarket Bets](https://futurism.com/future-society/google-news-polymarket) (Futurism)
   * [France to ditch Windows for Linux to reduce reliance on US tech](https://techcrunch.com/2026/04/10/france-to-ditch-windows-for-linux-to-reduce-reliance-on-us-tech/) (TechCrunch)
   * [YouTube Premium is getting pricier](https://www.theverge.com/streaming/909698/youtube-premium-price-hike-us) (The Verge)
@@ -2128,7 +2128,7 @@
   * [SpaceX Has Filed Confidentially for IPO Ahead of AI Rivals](https://www.bloomberg.com/news/articles/2026-04-01/spacex-is-said-to-file-confidentially-for-ipo-ahead-of-ai-rivals) (Bloomberg)
   * [Larry Ellison’s Oracle cuts thousands of jobs after AI push](https://www.thetimes.com/business/technology/article/larry-ellisons-oracle-cuts-thousands-of-jobs-after-ai-push-70d0ht38n) (The Times of London)
   * [US Job-Cut Announcements in Tech Keep Rising With AI Adoption](https://www.bloomberg.com/news/articles/2026-04-02/us-job-cut-announcements-in-tech-keep-rising-with-ai-adoption) (Bloomberg)
-  * [Cloudflare launches EmDash — the 'spiritual successor' that wants to take on WordPress](https://www.techradar.com/pro/cloudflare-launches-emdash-the-spiritual-successor-that-wants-to-take-on-wordpress) (Tech Radar)
+  * [Cloudflare launches EmDash — the 'spiritual successor' that wants to take on WordPress](https://www.techradar.com/pro/cloudflare-launches-emdash-the-spiritual-successor-that-wants-to-take-on-wordpress) (TechRadar)
   * [Alibaba Unveils Third Closed-Source AI Model in Focus on Profit](https://www.bloomberg.com/news/articles/2026-04-02/alibaba-unveils-third-closed-source-ai-model-in-focus-on-profit) (Bloomberg)
   * [Microsoft launches 3 new AI models in direct shot at OpenAI and Google](https://venturebeat.com/technology/microsoft-launches-3-new-ai-models-in-direct-shot-at-openai-and-google) (VentureBeat)
 
@@ -2161,9 +2161,9 @@
 **Monday, March 30 2026 - Is AI About To Get More Expensive**
 
   * [The Sudden Fall of OpenAI’s Most Hyped Product Since ChatGPT](https://www.wsj.com/tech/ai/the-sudden-fall-of-openais-most-hyped-product-since-chatgpt-64c730c9?st=omYXce) (WSJ)
-  * [Andrew Curran X Post](https://x.com/AndrewCurran_/status/2037967531630367218) (Twitter)
+  * [Andrew Curran X Post](https://x.com/AndrewCurran_/status/2037967531630367218) (Twitter/X)
   * [Claude is limiting usage more aggressively during peak hours — here’s what changed](https://www.techradar.com/ai-platforms-assistants/claude/claude-is-limiting-usage-more-aggressively-during-peak-hours-heres-what-changed) (TechRadar)
-  * [Microsoft’s Researcher AI Agent Can Now Make GPT and Claude Models Work Together](https://www.thurrott.com/a-i/334334/microsofts-researcher-ai-agent-can-now-make-gpt-and-claude-models-work-together) (Thurrott)
+  * [Microsoft’s Researcher AI Agent Can Now Make GPT and Claude Models Work Together](https://www.thurrott.com/a-i/334334/microsofts-researcher-ai-agent-can-now-make-gpt-and-claude-models-work-together) (Thurrott.com)
   * [Starcloud raises $170 million Series A to build data centers in space](https://techcrunch.com/2026/03/30/starcloud-raises-170-million-series-ato-build-data-centers-in-space/) (TechCrunch)
   * [‘Project Hail Mary’ becomes Amazon MGM’s biggest box office hit](https://techcrunch.com/2026/03/29/project-hail-mary-becomes-amazon-mgms-biggest-box-office-hit/) (TechCrunch)
 
@@ -2184,9 +2184,9 @@
 
   * [Jury in Los Angeles finds Meta, YouTube negligent in social media addiction trial](https://www.cnbc.com/2026/03/25/meta-youtube-los-angeles-california-verdict.html) (CNBC)
   * [Do Back-to-Back Courtroom Losses Herald Meta’s ‘Big Tobacco’ Moment?](https://www.wsj.com/tech/do-back-to-back-courtroom-losses-herald-metas-big-tobacco-moment-57e6f227) (WSJ)
-  * [Nintendo confirms its US Switch 2 games will soon cost more as physical versions](https://www.videogameschronicle.com/news/nintendo-confirms-its-us-switch-2-games-will-soon-cost-more-as-physical-versions/) (VGC)
+  * [Nintendo confirms its US Switch 2 games will soon cost more as physical versions](https://www.videogameschronicle.com/news/nintendo-confirms-its-us-switch-2-games-will-soon-cost-more-as-physical-versions/) (Video Games Chronicle)
   * [Wikipedia bans AI-generated articles](https://www.theverge.com/tech/901461/wikipedia-ai-generated-article-ban) (The Verge)
-  * [GitHub’s Copilot will use you as AI training data, but you can opt out](https://www.howtogeek.com/githubs-copilot-will-use-you-as-ai-training-data-but-you-can-opt-out/) (How)
+  * [GitHub’s Copilot will use you as AI training data, but you can opt out](https://www.howtogeek.com/githubs-copilot-will-use-you-as-ai-training-data-but-you-can-opt-out/) (How-To Geek)
   * [Google unveils TurboQuant, a new AI memory compression algorithm — and yes, the internet is calling it ‘Pied Piper’](https://techcrunch.com/2026/03/25/google-turboquant-ai-memory-compression-silicon-valley-pied-piper/) (TechCrunch)
 
 
@@ -2248,7 +2248,7 @@
 **Wednesday, March 18 2026 - Crypto Gets Its Rulebook**
 
   * [SEC, CFTC Move to Define Which Digital Assets Are Securities](https://www.bloomberg.com/news/articles/2026-03-17/sec-cftc-move-to-define-which-digital-assets-are-securities) (Bloomberg)
-  * [Jensen Huang says gamers are 'completely wrong' about DLSS 5 — Nvidia CEO responds to DLSS 5 backlash](https://www.tomshardware.com/pc-components/gpus/jensen-huang-says-gamers-are-completely-wrong-about-dlss-5-nvidia-ceo-responds-to-dlss-5-backlash) (TomsHardware)
+  * [Jensen Huang says gamers are 'completely wrong' about DLSS 5 — Nvidia CEO responds to DLSS 5 backlash](https://www.tomshardware.com/pc-components/gpus/jensen-huang-says-gamers-are-completely-wrong-about-dlss-5-nvidia-ceo-responds-to-dlss-5-backlash) (Tom's Hardware)
   * [Meta to Discontinue Key Metaverse Product for VR Headsets](https://www.bloomberg.com/news/articles/2026-03-17/meta-to-discontinue-key-metaverse-product-for-vr-headsets) (Bloomberg)
   * [AI Drone Software Stock Jumps 520% in Best IPO Since Newsmax](https://www.bloomberg.com/news/articles/2026-03-17/ai-drone-software-stock-jumps-700-in-best-ipo-since-newsmax) (Bloomberg)
   * [Crypto exchange Kraken freezes multibillion-dollar IPO plan due to difficult market conditions](https://www.coindesk.com/business/2026/03/17/crypto-exchange-kraken-freezes-multibillion-dollar-ipo-plan-due-to-difficult-market-conditions) (CoinDesk)
@@ -2275,7 +2275,7 @@
   * [Encyclopedia Britannica sues OpenAI over AI training](https://www.reuters.com/legal/litigation/encyclopedia-britannica-sues-openai-over-ai-training-2026-03-16/) (Reuters)
   * [OpenAI’s Bid to Allow X-Rated Talk Is Freaking Out Its Own Advisers](https://www.wsj.com/tech/ai/openai-adult-mode-chatgpt-f9e5fc1a?st=GHrxJ1&reflink=desktopwebshare_permalink) (WSJ)
   * [The AI Boom Has Exploded the San Francisco Housing Market](https://www.wsj.com/economy/housing/san-francisco-housing-market-ai-8c4e3f59?st=6Rhd2Q&reflink=desktopwebshare_permalink) (WSJ)
-  * [The most brilliant move in corporate history?](https://asymco.com/2026/03/10/the-most-brilliant-move-in-corporate-history/) (ASYMCO)
+  * [The most brilliant move in corporate history?](https://asymco.com/2026/03/10/the-most-brilliant-move-in-corporate-history/) (Asymco)
 
 
 
@@ -2304,7 +2304,7 @@
   * [Justice Department Probes Iran’s Use of Binance to Evade Sanctions](https://www.wsj.com/finance/currencies/justice-department-probes-irans-use-of-binance-to-evade-sanctions-9dc61ce4?st=hoJcEM&reflink=desktopwebshare_permalink) (WSJ)
   * [Meta, Thai police shut down 150,000 scam accounts](https://www.axios.com/2026/03/11/meta-thailand-cyber-scam-centers-arrest) (Axios)
   * [Anthropic is launching a new think tank amid Pentagon blacklist fight](https://www.theverge.com/ai-artificial-intelligence/892478/anthropic-institute-think-tank-claude-pentagon-jack-clark) (The Verge)
-  * [YouTube Lays Claim to Another Crown: The World’s Largest Media Company](https://www.hollywoodreporter.com/business/digital/youtube-worlds-largest-media-company-2025-tops-disney-1236525130/) (THR)
+  * [YouTube Lays Claim to Another Crown: The World’s Largest Media Company](https://www.hollywoodreporter.com/business/digital/youtube-worlds-largest-media-company-2025-tops-disney-1236525130/) (The Hollywood Reporter)
   * [Nintendo Shares Soar 10% as Surprise Hit Pokémon Game Lifts Mood](https://www.bloomberg.com/news/articles/2026-03-11/nintendo-shares-rally-10-as-new-pokemon-game-lifts-sentiment) (Bloomberg)
   * [TikTok Teams With Apple Music to Allow Users to Stream Full Songs](https://variety.com/2026/music/news/apple-music-tiktok-partner-launch-feature-stream-full-songs-1236684192/) (Variety)
 
@@ -2482,7 +2482,7 @@
   * [EU privacy watchdog opens probe into Elon Musk’s X over sexualised AI images](https://www.ft.com/content/3c720c9b-d2b6-41b3-a7b7-960b5f1fb94b) (FT)
   * [Valve’s Steam Deck OLED will be ‘intermittently’ out of stock because of the RAM crisis](https://www.theverge.com/games/879845/valve-steam-deck-oled-out-of-stock-memory-storage-ram-crisis) (The Verge)
   * [Raspberry Pi soars 40% as CEO buys stock, AI chatter builds](https://www.reuters.com/technology/raspberry-pi-soars-40-ceo-buys-stock-ai-chatter-builds-2026-02-17/) (Reuters)
-  * [Meta-owned Manus launches AI agents on Telegram](https://www.siliconrepublic.com/machines/manus-ai-agents-meta-china-telegram-whatsapp) (SiliconRepublic)
+  * [Meta-owned Manus launches AI agents on Telegram](https://www.siliconrepublic.com/machines/manus-ai-agents-meta-china-telegram-whatsapp) (Silicon Republic)
   * [Airbnb expands its “Reserve Now, Pay Later” globally](https://techcrunch.com/2026/02/17/airbnb-expands-its-reserve-now-pay-later-globally/) (TechCrunch)
   * [10 Years Building Vertical Software: My Perspective on the Selloff](https://x.com/nicbstme/status/2023501562480644501) (@nicbstme)
 
@@ -2491,11 +2491,11 @@
 **Monday, February 16 2026 - OpenAI Grabs OpenClaw’s Creator**
 
   * [OpenClaw founder Peter Steinberger is joining OpenAI](https://www.theverge.com/ai-artificial-intelligence/879623/openclaw-founder-peter-steinberger-joins-openai) (The Verge)
-  * [Peter Steinberger Chose OpenAI. The Code Was Never the Point.](https://www.implicator.ai/peter-steinberger-chose-openai-the-code-was-never-the-point/) (Implicator.AI)
+  * [Peter Steinberger Chose OpenAI. The Code Was Never the Point.](https://www.implicator.ai/peter-steinberger-chose-openai-the-code-was-never-the-point/) (Implicator.ai)
   * [Rampant AI Demand for Memory Is Fueling a Growing Chip Crisis](https://www.bloomberg.com/news/articles/2026-02-15/rampant-ai-demand-for-memory-is-fueling-a-growing-chip-crisis) (Bloomberg)
   * [ByteDance to curb AI video app after Disney legal threat](https://www.bbc.com/news/articles/c93wq6xqgy1o) (BBC)
   * [Exclusive: Pentagon threatens to cut off Anthropic in AI safeguards dispute](https://www.axios.com/2026/02/15/claude-pentagon-anthropic-contract-maduro) (Axios)
-  * [The hidden infrastructure crisis in mortgage and real estate finance that only tokenization can solve](https://crypto.news/crisis-mortgage-real-estate-tokenization-can-solve/) (Crypto.news)
+  * [The hidden infrastructure crisis in mortgage and real estate finance that only tokenization can solve](https://crypto.news/crisis-mortgage-real-estate-tokenization-can-solve/) (CryptoNews)
 
 
 
@@ -2513,7 +2513,7 @@
   * [Chinese AI startup Zhipu releases new flagship model GLM-5](https://www.reuters.com/technology/chinas-ai-startup-zhipu-releases-new-flagship-model-glm-5-2026-02-11/) (Reuters)
   * [Musk announces xAI re-org following co-founder departures, SpaceX merger](https://www.cnbc.com/2026/02/11/musk-announces-xai-re-org-following-key-departures-spacex-merger.html) (CNBC)
   * [Elon Musk Wants to Build an A.I. Satellite Factory on the Moon](https://www.nytimes.com/2026/02/10/technology/elon-musk-lunar-factory.html) (NYTimes)
-  * [Google says attackers used 100,000+ prompts to try to clone AI chatbot Gemini](https://www.nbcnews.com/tech/security/google-gemini-hit-100000-prompts-cloning-attempt-rcna258657) (NBCNews)
+  * [Google says attackers used 100,000+ prompts to try to clone AI chatbot Gemini](https://www.nbcnews.com/tech/security/google-gemini-hit-100000-prompts-cloning-attempt-rcna258657) (NBC News)
   * [Waymo begins deploying next-gen Ojai robotaxis to extend its U.S. lead](https://www.cnbc.com/2026/02/12/waymo-begins-deploying-next-gen-ojai-robotaxis-to-extend-its-us-lead.html) (CNBC)
   * [The AI Vampire](https://steve-yegge.medium.com/the-ai-vampire-eda6e4f07163) (Steve Yegge)
 
@@ -2545,7 +2545,7 @@
   * [Apple is the only Big Tech company whose capex declined last quarter](https://sherwood.news/tech/apple-is-the-only-big-tech-company-whose-capex-declined-last-quarter/) (Sherwood)
   * [A New AI Video Model From ByteDance is Making Waves](https://petapixel.com/2026/02/09/bytedance-seedance-2-ai-video/) (PetaPixel)
   * [Claude Code is the Inflection Point](https://newsletter.semianalysis.com/p/claude-code-is-the-inflection-point) (SemiAnalysis)
-  * [Crypto.com CEO unveils new AI agents to millions during Super Bowl](https://cointelegraph.com/news/cryptocom-boss-launched-agentic-ai-tools-ai-com) (CoinTelegraph)
+  * [Crypto.com CEO unveils new AI agents to millions during Super Bowl](https://cointelegraph.com/news/cryptocom-boss-launched-agentic-ai-tools-ai-com) (Cointelegraph)
   * [From Svedka to Anthropic, brands make bold plays with AI in Super Bowl ads](https://techcrunch.com/2026/02/08/super-bowl-60-ai-ads-svedka-anthropic-brands-commercials/) (TechCrunch)
 
 
@@ -2632,10 +2632,10 @@
 
   * [China’s Moonshot Unveils AI Model Ahead of DeepSeek Release](https://www.bloomberg.com/news/articles/2026-01-27/china-s-moonshot-unveils-new-ai-model-ahead-of-deepseek-release) (Bloomberg)
   * [Pinterest laying off 15% of workforce in push toward AI roles and teams](https://www.cnbc.com/2026/01/27/pinterest-layoffs-stock-ai.html) (CNBC)
-  * [TikTok says a power outage caused a 'cascading systems failure' that messed up its algorithm](https://www.businessinsider.com/tiktok-outage-data-center-messed-up-fyp-over-the-weekend-2026-1) (BusinessInsider)
+  * [TikTok says a power outage caused a 'cascading systems failure' that messed up its algorithm](https://www.businessinsider.com/tiktok-outage-data-center-messed-up-fyp-over-the-weekend-2026-1) (Business Insider)
   * [Meta to test premium subscriptions on Instagram, Facebook, and WhatsApp](https://techcrunch.com/2026/01/26/meta-to-test-premium-subscriptions-on-instagram-facebook-and-whatsapp/) (TechCrunch)
   * [Uber launches an ‘AV Labs’ division to gather driving data for robotaxi partners](https://techcrunch.com/2026/01/27/uber-launches-an-av-labs-division-to-gather-driving-data-for-robotaxi-partners/) (TechCrunch)
-  * [Thread On The Amodei Essay](https://x.com/aakashgupta/status/2015868978745507956) (Twitter)
+  * [Thread On The Amodei Essay](https://x.com/aakashgupta/status/2015868978745507956) (Twitter/X)
 
 
 
@@ -2675,9 +2675,9 @@
   * [Anthropic’s CEO stuns Davos with Nvidia criticism](https://techcrunch.com/2026/01/20/anthropics-ceo-stuns-davos-with-nvidia-criticism/) (TechCrunch)
   * [OpenAI rolls out age prediction on ChatGPT](https://www.reuters.com/technology/openai-rolls-out-age-prediction-chatgpt-2026-01-20/) (Reuters)
   * [OpenAI Lines Up Advertisers, Reveals Key Details Ahead of Ads Launch](https://www.theinformation.com/articles/openai-lines-advertisers-reveals-key-details-ahead-ads-launch?rc=i9gkgs) (The Information)
-  * [Netflix Is Testing Vertical Video Features For Mobile](https://www.hollywoodreporter.com/business/business-news/netflix-testing-vertical-video-features-for-mobile-1236479365/) (THR)
+  * [Netflix Is Testing Vertical Video Features For Mobile](https://www.hollywoodreporter.com/business/business-news/netflix-testing-vertical-video-features-for-mobile-1236479365/) (The Hollywood Reporter)
   * [YouTubers will be able to make Shorts with their own AI likenesses](https://www.theverge.com/news/864610/youtube-shorts-ai-likenesses-neal-mohan-2026) (The Verge)
-  * [YouTube CEO Neal Mohan’s Big Ideas for 2026: More Superstar Creators and Transparency, Less AI Slop](https://www.hollywoodreporter.com/business/digital/youtube-ceo-neal-mohan-2026-letter-ai-slop-1236479185/) (THR)
+  * [YouTube CEO Neal Mohan’s Big Ideas for 2026: More Superstar Creators and Transparency, Less AI Slop](https://www.hollywoodreporter.com/business/digital/youtube-ceo-neal-mohan-2026-letter-ai-slop-1236479185/) (The Hollywood Reporter)
   * [Why Elon Musk Is Racing to Take SpaceX Public](https://www.wsj.com/tech/why-elon-musk-is-racing-to-take-spacex-public-38f3de9b?st=18PqmA&reflink=desktopwebshare_permalink) (WSJ)
 
 

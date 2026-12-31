@@ -42,7 +42,7 @@ layout: category
 
 - [Robinhood launches a feature to let users link AI agents, such as Claude or Cursor, to separate, dedicated investment accounts for trading stocks autonomously](https://www.wsj.com/tech/ai/robinhood-lets-customers-use-ai-to-trade-stocks-make-credit-card-purchases-f28467ed?st=hSM5Yq&reflink=desktopwebshare_permalink) (WSJ)
 - [OpenAI debuts personal finance tools for US ChatGPT Pro users, partnering with Plaid to give access to 12K+ financial institutions to analyze spending and more](https://techcrunch.com/2026/05/15/openai-launches-chatgpt-for-personal-finance-will-let-you-connect-bank-accounts/) (TechCrunch)
-- [How Delta SkyMiles and airline loyalty programs turned carriers into fintech companies with wings, and why most airlines couldn't survive without them](https://nymag.com/intelligencer/article/delta-air-lines-loyalty-program-travel-industry.html) (NY Mag)
+- [How Delta SkyMiles and airline loyalty programs turned carriers into fintech companies with wings, and why most airlines couldn't survive without them](https://nymag.com/intelligencer/article/delta-air-lines-loyalty-program-travel-industry.html) (New York Magazine)
 - [Coinbase CEO Brian Armstrong announces the company is cutting ~700 jobs, or ~14% of its global workforce, to reduce costs, saying "AI is changing how we work"](https://www.reuters.com/business/world-at-work/coinbase-cut-about-14-workforce-2026-05-05/) (Reuters)
 
 ### April
@@ -57,7 +57,7 @@ layout: category
 
 - [Payments Processor Stripe Expresses Interest in PayPal](https://www.bloomberg.com/news/articles/2026-02-24/payments-processor-stripe-expresses-interest-in-paypal) (Bloomberg)
 - [Airbnb expands its “Reserve Now, Pay Later” globally](https://techcrunch.com/2026/02/17/airbnb-expands-its-reserve-now-pay-later-globally/) (TechCrunch)
-- [The hidden infrastructure crisis in mortgage and real estate finance that only tokenization can solve](https://crypto.news/crisis-mortgage-real-estate-tokenization-can-solve/) (Crypto.news)
+- [The hidden infrastructure crisis in mortgage and real estate finance that only tokenization can solve](https://crypto.news/crisis-mortgage-real-estate-tokenization-can-solve/) (CryptoNews)
 
 ### January
 
@@ -124,7 +124,7 @@ layout: category
 
 ### January
 
-- [Fintech startup Oxygen raises $17M in Series A round](https://siliconangle.com/2021/01/04/fintech-startup-oxygen-raises-17m-series-round-digital-banking-app/) (SiliconAngle)
+- [Fintech startup Oxygen raises $17M in Series A round](https://siliconangle.com/2021/01/04/fintech-startup-oxygen-raises-17m-series-round-digital-banking-app/) (SiliconANGLE)
 - [Walmart to create fintech start-up with investment firm behind Robinhood](https://www.cnbc.com/2021/01/11/walmart-to-create-fintech-start-up-with-investment-firm-behind-robinhood.html) (CNBC)
 
 ## 2020
@@ -135,7 +135,7 @@ layout: category
 
 ### January
 
-- [Every Company Will Be a Fintech Company](https://a16z.com/2020/01/21/every-company-will-be-a-fintech-company/) (Angela Strange)
+- [Every Company Will Be a Fintech Company](https://a16z.com/2020/01/21/every-company-will-be-a-fintech-company/) (a16z)
 - [Islamic fintechs are on the rise — but how viable is this tailored offering?](https://sifted.eu/articles/islamic-fintechs-europe-survive/) (Sifted)
 - [Visa to acquire Plaid, the fintech powering Venmo and other banking apps, in $5.3 billion deal](https://www.cnbc.com/2020/01/13/visa-to-acquire-plaid-the-fintech-powering-venmo-and-other-banking-apps-for-5point3-billion.html) (CNBC)
 

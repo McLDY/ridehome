@@ -29,12 +29,12 @@
 | --- | --- | --- |
 | 🥇 | **The Verge** | 112 |
 | 🥈 | **TechCrunch** | 94 |
-| 🥉 | **Bloomberg** | 78 |
+| 🥉 | **Bloomberg** | 79 |
 | 4 | WSJ | 61 |
 | 5 | NYTimes | 47 |
 | 6 | CNBC | 46 |
 | 7 | Wired | 30 |
-| 8 | Recode | 21 |
+| 8 | Recode | 25 |
 | 9 | Engadget | 20 |
 | 10 | Axios | 18 |
 
@@ -105,7 +105,7 @@ Links whose title names the company in 2018:
 
 ## 📈 Key Takeaways
 
-Facebook spent 2018 moving from the Cambridge Analytica fallout through disclosures about data access for device makers and other tech companies, a security breach, and the departures of the WhatsApp and Instagram founders, while Europe's GDPR and Congressional hearings added to the scrutiny of tech. Google showed off its human-sounding Duplex AI, then faced employee resignations over a Pentagon contract, internal conflict over a censored search project for China, and a walkout over its handling of sexual misconduct. Elon Musk's tweet about taking Tesla private led to an SEC settlement that cost him the chairman role, and Amazon's long HQ2 contest ended with a split between New York City and Northern Virginia amid local pushback. Tensions with China grew through tariffs, hacking accusations and the arrest of Huawei's finance chief in Canada, while a crypto slump and falling tech stocks left a gloomier mood by late in the year.
+Facebook spent 2018 moving from the Cambridge Analytica fallout and Europe's new privacy rules to congressional testimony, a security breach, the departure of Instagram's founders and the UK Parliament's seizure of internal papers, while Google went from unveiling its Duplex calling AI to facing employee protests over a censored China search project and its handling of sexual misconduct. Apple and Amazon both reached trillion-dollar valuations, but Apple later faced worries about iPhone demand and Microsoft caught up with it in value, as Amazon raised its minimum wage to $15 and ended its HQ2 contest by picking New York and Northern Virginia. Elon Musk's tweet about taking Tesla private led to an SEC settlement that cost him the chairman role, and cryptocurrencies slid into a deep slump. By December, tensions with China had sharpened around tariffs, the arrest of Huawei's finance chief in Canada and investigators linking the Marriott data breach to Chinese hackers.
 
 ---
 

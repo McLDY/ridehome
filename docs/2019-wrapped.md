@@ -36,7 +36,7 @@
 | 7 | VentureBeat | 45 |
 | 8 | Engadget | 34 |
 | 9 | Washington Post | 32 |
-| 10 | Reuters | 29 |
+| 10 | Wired | 29 |
 
 ---
 
@@ -48,12 +48,12 @@
 | 🥈 | **Wired** | 15 |
 | 🥉 | **NYTimes** | 14 |
 | 4 | The Atlantic | 14 |
-| 5 | Bloomberg Businessweek | 11 |
-| 6 | Fast Company | 10 |
+| 5 | Fast Company | 12 |
+| 6 | Bloomberg Businessweek | 11 |
 | 7 | Ars Technica | 9 |
 | 8 | Forbes | 9 |
 | 9 | OneZero | 9 |
-| 10 | Bloomberg | 7 |
+| 10 | BuzzFeed News | 8 |
 
 ---
 
@@ -106,7 +106,7 @@ Links whose title names the company in 2019:
 
 ## 📈 Key Takeaways
 
-In 2019, Facebook faced repeated privacy controversies, a $5 billion U.S. fine and widening antitrust scrutiny that also reached Google, while partners including PayPal, Visa and Mastercard backed away from its Libra cryptocurrency project. Uber and Lyft went public, but WeWork pulled its IPO filing after investors balked, Adam Neumann stepped down as CEO and SoftBank took control. The streaming contest intensified as Apple launched Apple TV+, Disney rolled out Disney+, and HBO Max and NBCUniversal's Peacock lined up their own services. Huawei, charged by U.S. prosecutors early in the year, went on to unveil its HarmonyOS operating system and a Mate 30 Pro without Google apps, and TikTok's Chinese roots drew a U.S. national security investigation. Foldable phones also arrived with trouble, as Samsung reworked its Galaxy Fold before releasing it in September.
+In 2019, Facebook moved from revelations about a VPN app that spied on teens to a $5 billion fine for privacy violations, then saw PayPal, Visa, Mastercard and others back away from its Libra cryptocurrency, while antitrust scrutiny widened to take in Google, Amazon and Apple as well. The streaming fight intensified as Apple TV+ and Disney+ launched to compete with Netflix, HBO Max and NBCUniversal's Peacock lined up behind them, and Google pushed into cloud gaming with Stadia. WeWork went from filing for an IPO to pulling it, with Adam Neumann stepping down as CEO and SoftBank taking control, after Lyft and Uber had made their own moves to the public markets. Huawei faced U.S. criminal charges and unveiled HarmonyOS and a phone without Google apps, while Samsung had to fix its Galaxy Fold before releasing it in a year when 5G service began reaching U.S. cities.
 
 ---
 

@@ -57,13 +57,13 @@ layout: category
 - [Comcast plans to spin off its media and entertainment assets, including NBCUniversal and Sky, into a new publicly traded entity, set to close by mid-2027](https://variety.com/2026/tv/news/comcast-split-nbcuniversal-cable-two-companies-1236798205/) (Variety)
 - [Sports clips' rise on platforms like YouTube has left broadcasters debating whether to use them to attract younger viewers or protect their subscription revenue](https://www.cnbc.com/2026/06/25/tiktok-youtube-sports-viewership.html) (CNBC)
 - [Fox says it is acquiring Roku in its largest deal yet, valued at ~$22B including debt, giving it access to 100M+ streaming households globally; FOX drops 10%+](https://www.wsj.com/business/deals/fox-roku-deal-f6e564f9?st=FjSwPa) (WSJ)
-- [MrBeast hits 500M subscribers on YouTube, a record for the platform](https://www.thewrap.com/media-platforms/tv/mrbeast-500-million-youtube-subscribers/) (The Wrap)
+- [MrBeast hits 500M subscribers on YouTube, a record for the platform](https://www.thewrap.com/media-platforms/tv/mrbeast-500-million-youtube-subscribers/) (TheWrap)
 
 ### May
 
-- [Roku launches its first major homescreen overhaul in over a decade, including a large "marquee" ad spot to tout apps or shows, in a bid to drive more engagement](https://www.hollywoodreporter.com/tv/tv-news/roku-changes-homescreen-overhaul-1236606121/) (Hollywood Reporter)
+- [Roku launches its first major homescreen overhaul in over a decade, including a large "marquee" ad spot to tout apps or shows, in a bid to drive more engagement](https://www.hollywoodreporter.com/tv/tv-news/roku-changes-homescreen-overhaul-1236606121/) (The Hollywood Reporter)
 - [Spotify closed up 13% on Thursday after announcing new features and 2030 guidance, forecasting a compound annual growth rate in the mid-teens](https://www.cnbc.com/2026/05/21/spotify-spot-stock-guidance-investor-day-ai.html) (CNBC)
-- [Spotify partners with Live Nation to launch Reserved, a new feature that sets aside tickets for the most dedicated fans, starting with Premium users in the US](https://www.hollywoodreporter.com/music/music-industry-news/spotify-will-start-reserving-concert-tickets-for-superfans-1236603106/) (Hollywood Reporter)
+- [Spotify partners with Live Nation to launch Reserved, a new feature that sets aside tickets for the most dedicated fans, starting with Premium users in the US](https://www.hollywoodreporter.com/music/music-industry-news/spotify-will-start-reserving-concert-tickets-for-superfans-1236603106/) (The Hollywood Reporter)
 - [Spotify debuts a desktop app for creating personal podcasts, competing with Google's NotebookLM, with support for daily briefings based on email and calendar](https://techcrunch.com/2026/05/21/spotify-debuts-a-new-desktop-app-for-creating-personal-podcasts/) (TechCrunch)
 
 ### April
@@ -72,7 +72,7 @@ layout: category
 - [Spotify celebrates its 20th anniversary with a first-ever list of its 20 most streamed artists, albums, songs, podcasts, and audiobooks](https://www.billboard.com/business/streaming/spotify-most-streamed-artists-songs-albums-swift-bad-bunny-1236229726/) (Billboard)
 - [Deezer says AI-generated tracks now account for 44% of daily uploads, totaling ~75K tracks per day and 2M+ per month, but account for just 1-3% of consumption](https://techcrunch.com/2026/04/20/deezer-says-44-of-songs-uploaded-to-its-platform-daily-are-ai-generated/) (TechCrunch)
 - [Netflix reports Q1 revenue up 16% YoY to $12.25B, vs. $12.2B est., net income up 83% YoY to $5.28B, and forecasts Q2 EPS and revenue below est.; NFLX drops 10%+](https://www.bloomberg.com/news/articles/2026-04-16/netflix-revenue-beats-estimates-as-hastings-steps-down) (Bloomberg)
-- [Doug Liman's $70M movie Bitcoin: Killing Satoshi uses AI for sets, lighting, and more in post-production, cutting costs from an estimated $300M](https://www.thewrap.com/creative-content/movies/ai-movie-bitcoin-killing-satoshi-gal-gadot-casey-affleck-doug-liman/) (The Wrap)
+- [Doug Liman's $70M movie Bitcoin: Killing Satoshi uses AI for sets, lighting, and more in post-production, cutting costs from an estimated $300M](https://www.thewrap.com/creative-content/movies/ai-movie-bitcoin-killing-satoshi-gal-gadot-casey-affleck-doug-liman/) (TheWrap)
 - [YouTube Premium is getting pricier](https://www.theverge.com/streaming/909698/youtube-premium-price-hike-us) (The Verge)
 
 ### March
@@ -81,7 +81,7 @@ layout: category
 - [I met Olaf — the Frozen robot who might be the future of Disney Parks](https://www.theverge.com/tech/895369/olaf-disney-imagineering-frozen-robot-up-close) (The Verge)
 - [Peacock expands into AI-driven video, mobile-first live sports, and gaming](https://techcrunch.com/2026/03/13/peacock-expands-into-ai-driven-video-mobile-first-live-sports-and-gaming/) (TechCrunch)
 - [Disney+ is rolling out its TikTok-like ‘Verts’ short-form video feed](https://techcrunch.com/2026/03/12/disney-is-rolling-out-its-tiktok-like-verts-short-form-video-feed/) (TechCrunch)
-- [YouTube Lays Claim to Another Crown: The World’s Largest Media Company](https://www.hollywoodreporter.com/business/digital/youtube-worlds-largest-media-company-2025-tops-disney-1236525130/) (THR)
+- [YouTube Lays Claim to Another Crown: The World’s Largest Media Company](https://www.hollywoodreporter.com/business/digital/youtube-worlds-largest-media-company-2025-tops-disney-1236525130/) (The Hollywood Reporter)
 - [TikTok Teams With Apple Music to Allow Users to Stream Full Songs](https://variety.com/2026/music/news/apple-music-tiktok-partner-launch-feature-stream-full-songs-1236684192/) (Variety)
 - [Audible Launches Cheaper Plan to Appeal to Streaming Audiences](https://www.bloomberg.com/news/articles/2026-03-03/audible-launches-cheaper-plan-to-appeal-to-streaming-audiences) (Bloomberg)
 
@@ -93,8 +93,8 @@ layout: category
 
 ### January
 
-- [Netflix Is Testing Vertical Video Features For Mobile](https://www.hollywoodreporter.com/business/business-news/netflix-testing-vertical-video-features-for-mobile-1236479365/) (THR)
-- [YouTube CEO Neal Mohan’s Big Ideas for 2026: More Superstar Creators and Transparency, Less AI Slop](https://www.hollywoodreporter.com/business/digital/youtube-ceo-neal-mohan-2026-letter-ai-slop-1236479185/) (THR)
+- [Netflix Is Testing Vertical Video Features For Mobile](https://www.hollywoodreporter.com/business/business-news/netflix-testing-vertical-video-features-for-mobile-1236479365/) (The Hollywood Reporter)
+- [YouTube CEO Neal Mohan’s Big Ideas for 2026: More Superstar Creators and Transparency, Less AI Slop](https://www.hollywoodreporter.com/business/digital/youtube-ceo-neal-mohan-2026-letter-ai-slop-1236479185/) (The Hollywood Reporter)
 - [Netflix revises its offer for Warner Bros. Discovery. Now, it’s all cash](https://www.cnn.com/2026/01/20/media/netflix-all-cash-offer-warner-bros-discovery) (CNN)
 - [There’s a Hit Movie Set Deep Inside an AI Lab—and It Will Give You Goosebumps](https://www.wsj.com/tech/ai/google-deepmind-documentary-youtube-thinking-game-732bfa06?st=NkQ8Hp&reflink=desktopwebshare_permalink) (WSJ)
 - [Spotify Raises Premium Subscription Prices in US to $13 a Month](https://www.bloomberg.com/news/articles/2026-01-15/spotify-raises-premium-subscription-prices-in-us-to-13-month) (Bloomberg)
@@ -108,7 +108,7 @@ layout: category
 - [YouTube Has a Firm Grip on Daytime TV](https://www.nytimes.com/2025/12/23/business/media/youtube-has-a-firm-grip-on-daytime-tv.html?unlocked_article_code=1._E8.OkVe.QXcnwmsajwuM&smid=url-share) (NYTimes)
 - [Netflix and the Hollywood End Game (Stratechery)](https://stratechery.com/2025/netflix-and-the-hollywood-end-game/) (Stratechery)
 - [Netflix agrees $83bn takeover of Warner Bros Discovery](https://www.ft.com/content/6532be94-c0bf-4101-8126-f249aa6be3c5) (FT)
-- [The ‘Mad Men’ 4K Stream on HBO Max Had So Many Problems (Not All of Which Involved a Barf Machine)](https://www.hollywoodreporter.com/tv/tv-news/mad-men-hbo-max-4k-stream-roger-sterling-barf-tube-errors-1236439517/) (THR)
+- [The ‘Mad Men’ 4K Stream on HBO Max Had So Many Problems (Not All of Which Involved a Barf Machine)](https://www.hollywoodreporter.com/tv/tv-news/mad-men-hbo-max-4k-stream-roger-sterling-barf-tube-errors-1236439517/) (The Hollywood Reporter)
 - [Netflix kills casting from phones](https://www.theverge.com/news/834655/netflix-phone-casting-chromecast-support-killed) (The Verge)
 
 ### November
@@ -127,7 +127,7 @@ layout: category
 ### September
 
 - [Spotify Founder Daniel Ek Leaving CEO Job](https://www.wsj.com/business/media/spotify-ceo-daniel-ek-founder-58a43d20) (WSJ)
-- [Disney+, Hulu, ESPN to Hike Prices Again in October](https://www.thewrap.com/disney-plus-hulu-espn-price-increases-october-2025/) (The Wrap)
+- [Disney+, Hulu, ESPN to Hike Prices Again in October](https://www.thewrap.com/disney-plus-hulu-espn-price-increases-october-2025/) (TheWrap)
 - [Meta is bringing an all-in-one movie and TV streaming hub to Quest headsets](https://www.theverge.com/news/780492/meta-quest-headset-horizon-tv-streaming) (The Verge)
 - [Spotify will now let free users pick and play tracks](https://techcrunch.com/2025/09/15/spotify-will-now-let-free-users-pick-and-play-tracks/) (TechCrunch)
 - [YouTube’s multi-language audio feature for dubbing videos rolls out to all creators](https://techcrunch.com/2025/09/10/youtubes-multi-language-audio-feature-for-dubbing-videos-rolls-out-to-all-creators/) (TechCrunch)
@@ -155,7 +155,7 @@ layout: category
 - [iPhone customers upset by Apple Wallet ad pushing ‘F1’ movie](https://techcrunch.com/2025/06/24/iphone-customers-upset-by-apple-wallet-ad-pushing-f1-movie/) (TechCrunch)
 - [It’s Official: Streaming Is Now the King of TV](https://www.nytimes.com/2025/06/17/business/media/streaming-beats-cable-broadcast.html?unlocked_article_code=1.Pk8.iLxL.MXfJEMlel9VJ&smid=url-share) (NYTimes)
 - [Amazon Ads & Roku Set Landmark Pact Giving Brands Access To 80% Of Connected-TV Households](https://deadline.com/2025/06/amazon-ads-roku-set-landmark-pact-connected-tv-streaming-1236432615/) (Deadline)
-- [EXCLUSIVE: Amazon Doubles Prime Video Ads to 6 Minutes Per Hour](https://www.adweek.com/media/amazon-doubles-prime-video-ad-load/) (AdWeek)
+- [EXCLUSIVE: Amazon Doubles Prime Video Ads to 6 Minutes Per Hour](https://www.adweek.com/media/amazon-doubles-prime-video-ad-load/) (Adweek)
 - [Meta Talks to Disney, A24 About Content for New VR Headset](https://www.wsj.com/business/media/meta-seeks-hollywood-deals-for-new-virtual-reality-headset-ef3db942) (WSJ)
 
 ### May
@@ -184,7 +184,7 @@ layout: category
 
 - ['Bond' Producers Stepping Back From Iconic Franchise As Amazon MGM Studios Takes Creative Control](https://deadline.com/2025/02/james-bond-amazon-mgm-studios-takes-control-1236295821/) (Deadline)
 - [The Apple TV app is now available on Android: watch Apple TV+ and MLS Season Pass](https://9to5mac.com/2025/02/12/apple-tv-app-on-android/) (9to5Mac)
-- [YouTube Surprise: CEO Says TV Overtakes Mobile as “Primary Device” for Viewing](https://www.hollywoodreporter.com/business/business-news/youtube-tv-viewing-overtakes-mobile-ceo-neal-mohan-1236132074/) (THR)
+- [YouTube Surprise: CEO Says TV Overtakes Mobile as “Primary Device” for Viewing](https://www.hollywoodreporter.com/business/business-news/youtube-tv-viewing-overtakes-mobile-ceo-neal-mohan-1236132074/) (The Hollywood Reporter)
 - [Spotify Reports First Full-Year Profit](https://www.wsj.com/business/earnings/spotify-spot-q4-earnings-report-2024-f8d63d4e?st=QWJbhZ&reflink=desktopwebshare_permalink) (WSJ)
 
 ### January
@@ -192,10 +192,10 @@ layout: category
 - [Streaming prices climb in 2025 after already surpassing inflation rates](https://arstechnica.com/gadgets/2025/01/streaming-prices-climb-in-2025-after-already-surpassing-inflation-rates/) (Ars Technica)
 - [Netflix won the streaming wars, and we’re all about to pay for it](https://www.theverge.com/2025/1/26/24351302/netflix-price-increase-streaming-wars) (The Verge)
 - [Spotify Paid Out $10 Billion to the Music Industry in 2024 — $1 Billion More Than Last Year — and $60 Billion Total](https://variety.com/2025/digital/news/spotify-paid-out-10-billion-to-music-industry-2024-1236287781/) (Variety)
-- [As Netflix stock surges, an ‘anti-ESPN’ sports strategy emerges](https://www.nytimes.com/athletic/6080706/2025/01/22/netflix-espn-nfl-jake-paul-beyonce-wwe-ufc-earnings-nflx/) (NYTimes)
+- [As Netflix stock surges, an ‘anti-ESPN’ sports strategy emerges](https://www.nytimes.com/athletic/6080706/2025/01/22/netflix-espn-nfl-jake-paul-beyonce-wwe-ufc-earnings-nflx/) (The Athletic)
 - [Oscar Nomination Scorecard: Netflix Leads Among Studios With 16, A24 Close Behind With 14](https://variety.com/2025/film/news/oscar-nomination-scorecard-netflix-leads-emilia-perez-1236283054/) (Variety)
 - [Netflix Adds 19 Million Subscribers in Latest Quarter](https://www.nytimes.com/2025/01/21/business/media/netflix-earnings.html) (NYTimes)
-- [Disney, Warner Bros. Discovery and Fox Pull the Plug on Venu Sports Streaming Venture](https://www.hollywoodreporter.com/business/business-news/venu-sports-dead-streaming-service-pulled-before-launch-1236106145/) (THR)
+- [Disney, Warner Bros. Discovery and Fox Pull the Plug on Venu Sports Streaming Venture](https://www.hollywoodreporter.com/business/business-news/venu-sports-dead-streaming-service-pulled-before-launch-1236106145/) (The Hollywood Reporter)
 - [Disney, Fox and Warner Bros. Discovery call off plans to launch Venu sports streaming service](https://www.cnbc.com/2025/01/10/disney-fox-and-warner-bros-discovery-call-off-plans-to-launch-venu-sports-streaming-service.html) (CNBC)
 - [Google’s ‘Daily Listen’ lab is a personalized podcast based on your Discover feed](https://9to5google.com/2025/01/08/google-discover-daily-listen/) (9to5Google)
 - [TiVo-powered TVs are coming to the US](https://www.theverge.com/2025/1/6/24330498/tivo-tv-us-launch-platform-ces-sharp) (The Verge)
@@ -238,8 +238,8 @@ layout: category
 - [Report: “FAST correcting issues that VoD created”](https://advanced-television.com/2024/08/22/report-fast-correcting-issues-that-vod-created/) (Advanced Television)
 - [The Little Streamer That Could](https://www.nytimes.com/2024/08/13/business/media/tubi-movies-tv-streaming.html) (NYTimes)
 - [Sonos considers relaunching its old app](https://www.theverge.com/2024/8/14/24220421/sonos-s2-app-relaunch) (The Verge)
-- [Crunchyroll Passes 15 Million Monthly Paid Subscribers](https://www.thewrap.com/crunchyroll-15-million-subscribers/) (The Wrap)
-- [Crunchyroll Is Thriving Thanks to Gen Z and Appointment Anime Viewing, COO Says](https://www.thewrap.com/crunchyroll-gita-rebbapragada-coo-interview/) (The Wrap)
+- [Crunchyroll Passes 15 Million Monthly Paid Subscribers](https://www.thewrap.com/crunchyroll-15-million-subscribers/) (TheWrap)
+- [Crunchyroll Is Thriving Thanks to Gen Z and Appointment Anime Viewing, COO Says](https://www.thewrap.com/crunchyroll-gita-rebbapragada-coo-interview/) (TheWrap)
 - [The Google TV Streamer might be the Apple TV 4K rival we’ve been waiting for](https://www.theverge.com/2024/8/6/24214055/google-tv-streamer-features-price-matter-thread) (The Verge)
 - [Disney, Fox and Warner Bros. Discovery’s Sports Streamer Venu to Launch at $42.99 per Month](https://variety.com/2024/tv/news/venu-launch-42-99-per-month-disney-fox-warner-bros-discovery-1236092585/) (Variety)
 - [How the NBA’s Slam-Dunk Deals Will Reshape TV](https://www.hollywoodreporter.com/business/business-news/nba-tv-rights-deals-1235962457/) (The Hollywood Reporter)
@@ -248,7 +248,7 @@ layout: category
 
 - [The Rise of ByteDance’s CapCut Threatens Adobe and Canva](https://www.bloomberg.com/news/articles/2024-07-29/adobe-canva-losing-users-to-bytedance-s-capcut-especially-on-tiktok?sref=Szq5ylDR) (Bloomberg)
 - [Amazon Paid Almost $1 Billion for Twitch in 2014. It’s Still Losing Money.](https://www.wsj.com/tech/twitch-amazon-video-games-investment-9020db87) (WSJ)
-- [Netflix Q2 Profits Surge 44% to $2.15 Billion As Streamer Adds 8 Million Subscribers](https://www.thewrap.com/netflix-earnings-q2-2024/) (The Wrap)
+- [Netflix Q2 Profits Surge 44% to $2.15 Billion As Streamer Adds 8 Million Subscribers](https://www.thewrap.com/netflix-earnings-q2-2024/) (TheWrap)
 - [A One-Man Telemundo on TikTok](https://www.nytimes.com/2024/07/18/business/media/carlos-espina-tiktok.html) (NYTimes)
 - [Spotify is going to let you leave comments on podcast episodes](https://www.theverge.com/2024/7/9/24194612/spotify-podcast-comments) (The Verge)
 
@@ -256,7 +256,7 @@ layout: category
 
 - [An AI version of Al Michaels will deliver Olympic recaps on Peacock](https://www.theverge.com/2024/6/26/24185774/olympics-ai-al-michaels-voice-recaps) (The Verge)
 - [YouTube dominates streaming, forcing media companies to decide whether it’s friend or foe](https://www.cnbc.com/2024/06/26/youtube-streaming-dominance-media-strategy.html) (CNBC)
-- [The song Stevie Nicks wrote to “haunt” Lindsey Buckingham](https://faroutmagazine.co.uk/song-stevie-nicks-wrote-haunt-lindsey-buckingham/)
+- [The song Stevie Nicks wrote to “haunt” Lindsey Buckingham](https://faroutmagazine.co.uk/song-stevie-nicks-wrote-haunt-lindsey-buckingham/) (Far Out)
 - [As streaming becomes more expensive, Tubi cashes in on the value of free](https://www.latimes.com/entertainment-arts/business/story/2024-06-13/amid-streaming-inflation-tubi-cashes-in-on-the-value-of-free-fox) (LA Times)
 - [Spotify to Introduce More Expensive Subscription Tier for Music Lovers](https://www.bloomberg.com/news/articles/2024-06-11/spotify-to-introduce-more-expensive-subscription-tier-for-music-lovers?sref=Szq5ylDR) (Bloomberg)
 - [Twitch is raising US subscription prices for the first time](https://www.engadget.com/twitch-is-raising-us-subscription-prices-for-the-first-time-193204538.html) (Engadget)
@@ -265,7 +265,7 @@ layout: category
 ### May
 
 - [Spotify offers Car Thing refunds as it faces lawsuit over bricking the streaming device](https://techcrunch.com/2024/05/30/spotify-begins-offering-car-thing-refunds-as-it-faces-lawsuit-over-bricking-the-streaming-device/) (TechCrunch)
-- [Disney Is Banking On Sequels to Help Get Pixar Back on Track](https://www.bloomberg.com/news/features/2024-05-30/disney-s-inside-out-2-could-hold-key-to-pixar-restoring-movie-magic?sref=Szq5ylDR) (Bloomberg)
+- [Disney Is Banking On Sequels to Help Get Pixar Back on Track](https://www.bloomberg.com/news/features/2024-05-30/disney-s-inside-out-2-could-hold-key-to-pixar-restoring-movie-magic?sref=Szq5ylDR) (Bloomberg Businessweek)
 - [Apple Signals That It’s Working on TV+ App for Android Phones](https://www.bloomberg.com/news/articles/2024-05-29/apple-signals-that-it-s-working-on-tv-app-for-android-phones?sref=Szq5ylDR) (Bloomberg)
 - [What Happened to Our Ad-Free TV?](https://www.nytimes.com/2024/05/26/business/media/ads-tv-streaming.html?unlocked_article_code=1.u00.-NgX._JWeWd_10adI&smid=url-share) (NYTimes)
 - [Spotify is going to break every Car Thing gadget it ever sold](https://www.theverge.com/2024/5/23/24163383/spotify-car-thing-discontinued-december-2024) (The Verge)
@@ -276,7 +276,7 @@ layout: category
 
 - [Peacock Hikes Subscription Prices Ahead of 2024 Paris Olympics](https://www.hollywoodreporter.com/business/business-news/peacock-price-hike-2024-paris-olympics-1235885906/) (The Hollywood Reporter)
 - [Americans’ New TV Habit: Subscribe. Watch. Cancel. Repeat.](https://www.nytimes.com/2024/04/20/business/media/streaming-subscription-jumping.html?unlocked_article_code=1.mE0.gkYN.ZVETPZsd24_K&smid=url-share) (NYTimes)
-- [The Life and Death of Hollywood](https://harpers.org/archive/2024/05/the-life-and-death-of-hollywood-daniel-bessner/)
+- [The Life and Death of Hollywood](https://harpers.org/archive/2024/05/the-life-and-death-of-hollywood-daniel-bessner/) (Harper's Magazine)
 - [To Keep Viewers, Disney Plans a New Streaming Concept: Old-Style TV Channels](https://www.theinformation.com/articles/to-keep-viewers-disney-plans-a-new-streaming-concept-old-style-tv-channels?rc=64g9cw) (The Information)
 - [YouTube cracking down on third-party apps that block ads](https://9to5google.com/2024/04/15/youtube-app-block-ads/) (9to5Google)
 - [YouTube Accounted for Nearly 10% of All TV Viewing in March, Nielsen Says](https://www.thewrap.com/nielsen-march-2024-gauge-report-youtube-ratings/) (TheWrap)
@@ -345,7 +345,7 @@ layout: category
 ### November
 
 - [Inside Spotify Wrapped, an Annual Song of Ourselves](https://www.wsj.com/tech/personal-tech/spotify-wrapped-2023-cc946538?mod=followamazon) (WSJ)
-- [YouTube is reportedly slowing down videos for Firefox users (Update: Statement)](https://www.androidauthority.com/youtube-reportedly-slowing-down-videos-firefox-3387206/) (AndroidAuthority)
+- [YouTube is reportedly slowing down videos for Firefox users (Update: Statement)](https://www.androidauthority.com/youtube-reportedly-slowing-down-videos-firefox-3387206/) (Android Authority)
 - [A Quibi-like app called ReelShort hit record downloads and revenue this month](https://techcrunch.com/2023/11/16/a-quibi-like-app-called-reelshort-hit-record-downloads-and-revenue-this-month/) (TechCrunch)
 - [Disney+, Hulu Merged App to Launch Next Month for Bundle Subscribers, Bob Iger Says](https://variety.com/2023/digital/news/disney-hulu-merged-app-launch-december-1235784927/) (Variety)
 - [Disney Says It Will Take Full Control of Hulu](https://www.nytimes.com/2023/11/01/business/media/disney-hulu-purchase.html) (NYTimes)
@@ -354,7 +354,7 @@ layout: category
 ### October
 
 - [Apple TV+, Apple Arcade, and Apple News+ Receiving Price Increases](https://www.macrumors.com/2023/10/25/apple-services-price-increases/) (MacRumors)
-- [SPOTIFY IS CHANGING ITS ROYALTY MODEL TO CRUSH STREAMING FRAUD AND INTRODUCE A MINIMUM PAYMENT THRESHOLD. ITS PLAN? TO SHIFT $1 BILLION IN PAYOUTS TOWARDS ‘WORKING ARTISTS’ OVER THE NEXT 5 YEARS.](https://www.musicbusinessworldwide.com/spotify-is-changing-its-royalty-model-to-crush-streaming-fraud/) (MusicBusinessWorldwide)
+- [SPOTIFY IS CHANGING ITS ROYALTY MODEL TO CRUSH STREAMING FRAUD AND INTRODUCE A MINIMUM PAYMENT THRESHOLD. ITS PLAN? TO SHIFT $1 BILLION IN PAYOUTS TOWARDS ‘WORKING ARTISTS’ OVER THE NEXT 5 YEARS.](https://www.musicbusinessworldwide.com/spotify-is-changing-its-royalty-model-to-crush-streaming-fraud/) (Music Business Worldwide)
 - [‘Pause Ads’ Creep Onto Hulu, Peacock and Max as Streamers Seek New Revenue](https://variety.com/2023/tv/news/pause-ads-hulu-max-peacock-streaming-1235764850/) (Variety)
 - [Netflix Plans Price Increase as Password-Sharing Crackdown Boosts Subscriber Growth](https://www.wsj.com/business/earnings/netflix-nflx-q3-earnings-report-2023-565748d5?mod=followamazon) (WSJ)
 - [Twitch launches stories for streamers](https://techcrunch.com/2023/10/16/twitch-launches-stories-streamers/) (TechCrunch)
@@ -375,7 +375,7 @@ layout: category
 
 ### August
 
-- [Twitch competitor Kick is dividing the internet's top streamers](https://www.nbcnews.com/tech/social-media/twitch-kick-streamer-gambling-deals-rcna95672) (NBCNews)
+- [Twitch competitor Kick is dividing the internet's top streamers](https://www.nbcnews.com/tech/social-media/twitch-kick-streamer-gambling-deals-rcna95672) (NBC News)
 - [Amazon in Talks With Disney About ESPN Streaming Partnership](https://www.theinformation.com/articles/amazon-in-talks-with-disney-about-espn-streaming-partnership?rc=64g9cw) (The Information)
 - [Spotify Looked to Ban White Noise Podcasts to Become More Profitable](https://www.bloomberg.com/news/newsletters/2023-08-17/white-noise-podcasters-are-costing-spotify-38-million-a-year?sref=Szq5ylDR) (Bloomberg)
 - [Linear TV Falls Below 50 Percent of Viewing for First Time](https://www.hollywoodreporter.com/tv/tv-news/broadcast-cable-lows-july-2023-tv-platform-rankings-1235566545/) (The Hollywood Reporter)
@@ -399,9 +399,9 @@ layout: category
 
 - [Mixtape Sites Like DatPiff Propelled Rap. Can They Be Preserved?](https://www.nytimes.com/2023/06/28/arts/music/rap-mixtape-websites-datpiff.html) (NYTimes)
 - [Twitch will require new labels for streams with sexual themes, gambling and M-rated games](https://techcrunch.com/2023/06/20/twitch-mature-content-labels/) (TechCrunch)
-- [Netflix Tweaks Its Top 10 Rankings, Adds View Count](https://www.hollywoodreporter.com/tv/tv-news/wednesday-stranger-things-netflix-changes-top-10-rankings-1235519752/) (THR)
+- [Netflix Tweaks Its Top 10 Rankings, Adds View Count](https://www.hollywoodreporter.com/tv/tv-news/wednesday-stranger-things-netflix-changes-top-10-rankings-1235519752/) (The Hollywood Reporter)
 - [Spotify Plans New Premium Tier, Expected to Include HiFi Audio](https://www.bloomberg.com/news/articles/2023-06-20/spotify-plans-new-premium-tier-expected-to-include-hifi-audio?sref=Szq5ylDR) (Bloomberg)
-- [How MrBeast Became the Willy Wonka of YouTube](https://www.nytimes.com/2023/06/12/magazine/mrbeast-youtube.html) (NYTimes)
+- [How MrBeast Became the Willy Wonka of YouTube](https://www.nytimes.com/2023/06/12/magazine/mrbeast-youtube.html) (NYTimes Magazine)
 - [Spotify Takes a Sharp Turn With Its $1 Billion Podcast Division](https://www.bloomberg.com/news/articles/2023-06-14/parcast-and-gimlet-layoffs-reflect-a-bigger-spotify-podcast-pivot?sref=Szq5ylDR) (Bloomberg)
 - [Netflix to Enter Live-Streamed Sports With Celebrity Golf Event](https://www.wsj.com/articles/netflix-plans-first-live-streamed-sports-event-with-celebrity-golf-tournament-cd76c2c1?mod=djemalertNEWS) (WSJ)
 - [Spotify says it’s testing an ‘offline mix’ for when your connection’s patchy](https://www.theverge.com/2023/6/9/23755097/spotify-offline-mix-test) (The Verge)
@@ -432,7 +432,7 @@ layout: category
 - [YouTube Premium adds more perks with SharePlay support, higher quality video and more](https://techcrunch.com/2023/04/10/youtube-premium-adds-more-perks-with-shareplay-support-higher-quality-video-and-more/) (TechCrunch)
 - [NFL Sunday Ticket on YouTube starts at $249 for the 2023 season](https://www.theverge.com/23677643/nfl-sunday-ticket-2023-youtube-price-tv) (The Verge)
 - [Blockbuster pushed HBO to start investing in original content, cable giant’s ex-chief says](https://www.cnbc.com/2023/04/05/blockbuster-pushed-hbo-to-invest-in-original-content-ex-chief.html) (CNBC)
-- [Spotify shuts down its Clubhouse-style audio app Spotify Live](https://musically.com/2023/04/03/spotify-shuts-down-clubhouse-app-spotify-live/) (Musically)
+- [Spotify shuts down its Clubhouse-style audio app Spotify Live](https://musically.com/2023/04/03/spotify-shuts-down-clubhouse-app-spotify-live/) (Music Ally)
 
 ### March
 
@@ -451,7 +451,7 @@ layout: category
 - [Meta Targets Teen Users in Broader Horizon Metaverse App Revamp](https://www.wsj.com/articles/meta-to-revamp-horizon-metaverse-app-plans-to-open-for-teen-use-as-soon-as-march-11675749223?mod=djemalertNEWS) (WSJ)
 - [Netflix hasn’t confirmed its plans to stop password sharing just yet](https://www.theverge.com/2023/2/1/23581421/netflix-password-sharing-home-setting-block-devices) (The Verge)
 - [Confirmed: Netflix Unveils First Details of New Anti-Password Sharing Measures](https://thestreamable.com/news/confirmed-netflix-unveils-first-details-of-new-anti-password-sharing-measures) (The Streamable)
-- [Meta Plans to Shut Down One of Its Most Popular and Long-standing Multiplayer VR Games](https://www.roadtovr.com/meta-echo-vr-shut-down-announcement-ready-at-dawn/) (Road To VR)
+- [Meta Plans to Shut Down One of Its Most Popular and Long-standing Multiplayer VR Games](https://www.roadtovr.com/meta-echo-vr-shut-down-announcement-ready-at-dawn/) (Road to VR)
 
 ### January
 
@@ -470,11 +470,11 @@ layout: category
 - [Netflix’s Ad-Supported Tier Was Its Least Popular Plan, Analytics Firm Estimates](https://www.wsj.com/articles/netflixs-ad-supported-tier-was-its-least-popular-plan-in-launch-month-analytics-firm-estimates-11671539939?mod=djemalertNEWS) (WSJ)
 - [Netflix lets advertisers take their money back after missing viewership targets](https://digiday.com/future-of-tv/netflix-lets-advertisers-take-their-money-back-after-missing-viewership-targets/) (Digiday)
 - [YouTube Stars Cash In Video Rights for Millions of Dollars](https://www.wsj.com/articles/youtube-stars-cash-in-video-rights-for-millions-of-dollars-11670883441?mod=djemalertNEWS) (WSJ)
-- [The Grown-Up Art of Andor](https://newrepublic.com/article/169206/grown-up-art-andor)
+- [The Grown-Up Art of Andor](https://newrepublic.com/article/169206/grown-up-art-andor) (The New Republic)
 
 ### November
 
-- [Apple Music reveals top music in 2022 and listener charts](https://apnews.com/article/technology-entertainment-music-elton-john-cd536b3a09f22565bbeb26fe0d75d03a) (AP News)
+- [Apple Music reveals top music in 2022 and listener charts](https://apnews.com/article/technology-entertainment-music-elton-john-cd536b3a09f22565bbeb26fe0d75d03a) (AP)
 - [Robert Iger Returns to Disney Facing Radically Different Streaming Landscape](https://www.wsj.com/articles/robert-iger-returns-to-disney-facing-radically-different-streaming-landscape-11669150125?mod=djemalertNEWS) (WSJ)
 - [Disney Shocker: Bob Iger Returning as CEO, Bob Chapek Exits](https://www.hollywoodreporter.com/business/business-news/disney-bob-iger-returning-ceo-bob-chapek-exits-1235266823/) (The Hollywood Reporter)
 - [Apple Kicks Off Major League Soccer Plans With Pricing & Launch Details](https://deadline.com/2022/11/apple-major-league-soccer-price-launch-details-1235174066/) (Deadline)
@@ -489,7 +489,7 @@ layout: category
 ### October
 
 - [YouTube redesign gives long-form videos, Shorts and Live videos their own tabs on channel pages](https://techcrunch.com/2022/10/27/youtube-redesign-gives-long-form-videos-shorts-and-live-videos-their-own-tabs-on-channel-pages/) (TechCrunch)
-- [The beginning of the monster Game of Thrones Twitter Thread](https://twitter.com/rejectedjokes/status/1575550274369777664?s=12&t=Ug37XoK-uxxYl2v5lqIV9w) (Twitter)
+- [The beginning of the monster Game of Thrones Twitter Thread](https://twitter.com/rejectedjokes/status/1575550274369777664?s=12&t=Ug37XoK-uxxYl2v5lqIV9w) (Ben Schwartz)
 - [Spotify Boosts Subscribers and Revenue, Says 2023 Price Increases Likely](https://www.wsj.com/articles/spotify-spot-q3-earnings-report-2022-11666728321?mod=djemalertNEWS) (WSJ)
 - [Alphabet misses on earnings as YouTube shrinks; company will cut headcount growth by half in Q4](https://www.cnbc.com/2022/10/25/alphabet-googl-q3-2022-earnings-.html) (CNBC)
 - [Apple is raising the price of Apple Music, Apple TV+ and Apple One from today](https://9to5mac.com/2022/10/24/apple-music-tv-prices-going-up/) (9to5Mac)
@@ -502,7 +502,7 @@ layout: category
 
 ### September
 
-- [Here’s Why Movie Dialogue Has Gotten More Difficult To Understand (And Three Ways To Fix It)](https://www.slashfilm.com/673162/heres-why-movie-dialogue-has-gotten-more-difficult-to-understand-and-three-ways-to-fix-it/)
+- [Here’s Why Movie Dialogue Has Gotten More Difficult To Understand (And Three Ways To Fix It)](https://www.slashfilm.com/673162/heres-why-movie-dialogue-has-gotten-more-difficult-to-understand-and-three-ways-to-fix-it/) (SlashFilm)
 - [Amazon Scores Big With First ‘Thursday Night Football’ Game](https://www.hollywoodreporter.com/tv/tv-news/nfl-amazon-debut-tv-ratings-1235224042/) (The Hollywood Reporter)
 - [Twitch to ban Stake.com streams and other unlicensed gambling content](https://www.theverge.com/2022/9/20/23364080/twitch-gambling-ban-stake-slots-roulette-dice-games?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [YouTube will share ad revenue with Shorts creators](https://www.engadget.com/youtube-revenue-sharing-shorts-creators-170137275.html) (Engadget)
@@ -546,12 +546,12 @@ layout: category
 - [Apple, Major League Soccer Strike 10-Year Streaming Deal for All MLS Games](https://www.wsj.com/articles/apple-major-league-soccer-strike-10-year-streaming-deal-for-all-mls-games-11655222431?mod=djemalertNEWS) (WSJ)
 - [Some Ads Play on Streaming Services Even When the TV Is Off, Study Finds](https://www.wsj.com/articles/some-ads-play-on-streaming-services-even-when-the-tv-is-off-study-finds-11655042401?mod=djemalertNEWS) (WSJ)
 - [Inside Roku, talk is heating up about an acquisition by Netflix](https://www.businessinsider.com/roku-employees-talk-possible-acquisition-by-netflix-2022-6?r=US&IR=T) (Insider)
-- [Record Labels Dig Their Own Grave. And the Shovel is Called TikTok.](https://tedgioia.substack.com/p/record-labels-dig-their-own-grave?s=r)
+- [Record Labels Dig Their Own Grave. And the Shovel is Called TikTok.](https://tedgioia.substack.com/p/record-labels-dig-their-own-grave?s=r) (The Honest Broker)
 
 ### May
 
 - [Can Paramount Go It Alone?](https://www.nytimes.com/2022/05/29/business/media/paramount-streaming.html) (NYTimes)
-- [Star Wars: The Rebellion Will Be Televised](https://www.vanityfair.com/hollywood/2022/05/star-wars-cover-the-rebellion-will-be-televised)
+- [Star Wars: The Rebellion Will Be Televised](https://www.vanityfair.com/hollywood/2022/05/star-wars-cover-the-rebellion-will-be-televised) (Vanity Fair)
 - [Netflix Hit By Layoffs; About 150 Mostly U.S.-Based Employees Affected](https://deadline.com/2022/05/netflix-layoffs-us-employees-1235026085/) (Deadline)
 - [Netflix Exploring Live Streaming For First Time; Plans To Roll Out For Unscripted Series & Stand-Up Specials](https://deadline.com/2022/05/netflix-live-streaming-1235023539/) (Deadline)
 - [Disney+ Hits 137.7M Subscribers, Beating Wall Street Expectations in Streaming](https://www.hollywoodreporter.com/business/business-news/disney-q2-2022-earnings-streaming-1235144837/) (The Hollywood Reporter)
@@ -564,7 +564,7 @@ layout: category
 - [Netflix and Facebook have given up most of the last few years’ gains since tech’s November peak](https://www.cnbc.com/2022/04/22/netflix-and-facebook-stock-have-plunged-since-techs-november-peak.html) (CNBC)
 - [The Netflix Nightmare: What Happens When an Industry Becomes a Squid Game](https://www.vanityfair.com/hollywood/2022/04/the-netflix-nightmare-what-happens-when-an-industry-becomes-a-squid-game) (Vanity Fair)
 - [CNN+ Streaming Service Will Shut Down Weeks After Its Start](https://www.nytimes.com/2022/04/21/business/cnn-plus-shutting-down.html) (NYTimes)
-- [Netflix Q1 net subscribers unexpectedly decline, revenue misses expectations](https://finance.yahoo.com/news/netflix-earnings-preview-q1-2022-subscribers-145328663.html) (Yahoo!Finance)
+- [Netflix Q1 net subscribers unexpectedly decline, revenue misses expectations](https://finance.yahoo.com/news/netflix-earnings-preview-q1-2022-subscribers-145328663.html) (Yahoo Finance)
 - [Netflix Plans to Launch Cheaper Ad-Supported Plans](https://www.hollywoodreporter.com/business/digital/netflix-launching-ad-supported-plans-1235132378/) (The Hollywood Reporter)
 - [CNN+ struggles to lure viewers in its early days, drawing fewer than 10,000 daily users](https://www.cnbc.com/2022/04/12/cnn-plus-low-viewership-numbers-warner-bros-discovery.html) (CNBC)
 - [How Netflix tests Netflix: The story behind the service’s new two-thumbs-up feature](https://www.protocol.com/entertainment/netflix-abtesting-two-thumbs-up) (Protocol)
@@ -575,7 +575,7 @@ layout: category
 - [NFL considers creating a streaming service of its own](https://theathletic.com/3213873/2022/03/28/nfl-considers-creating-a-streaming-service-of-its-own/) (The Athletic)
 - [Apple Is First Streamer to Win Best Picture Oscar for ‘CODA’](https://variety.com/2022/film/news/apple-best-picture-oscar-coda-1235213717/) (Variety)
 - [YouTube is taking on over-the-air TV with nearly 4,000 free episodes of TV](https://www.theverge.com/2022/3/23/22991810/youtube-free-tv-shows-with-ads?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-- [TV, merchant media and the unbundling of advertising](https://www.ben-evans.com/benedictevans/2022/3/18/unbundling-advertising) (Ben)
+- [TV, merchant media and the unbundling of advertising](https://www.ben-evans.com/benedictevans/2022/3/18/unbundling-advertising) (Ben-Evans.com)
 - [Netflix Will Prompt Subscribers to Pay for Users Outside Their Households in New Test to Address Unauthorized Password Sharing (EXCLUSIVE)](https://variety.com/2022/digital/news/netflix-subscribers-pay-users-outside-households-1235206575/) (Variety)
 - [Vimeo is telling creators to suddenly pay thousands of dollars — or leave the platform](https://www.theverge.com/2022/3/15/22979126/vimeo-patreon-creators-price-increase?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [FC Barcelona agree to sponsorship deal with Spotify, will rebrand stadium as 'Spotify Camp Nou'](https://www.cbssports.com/soccer/news/fc-barcelona-agree-to-sponsorship-deal-with-spotify-will-rebrand-stadium-as-spotify-camp-nou/) (CBS Sports)
@@ -593,7 +593,7 @@ layout: category
 - [Spotter raises $200M to invest $1 billion into YouTubers’ back catalogs](https://techcrunch.com/2022/02/16/spotter-invest-youtubers-back-catalog/) (TechCrunch)
 - [ViacomCBS rebrands to Paramount in focus on streaming](https://www.theverge.com/2022/2/15/22936147/viacomcbs-rebrands-paramount-streaming-focus) (The Verge)
 - [The Little Streaming Comedy Platform That Couldn’t](https://www.vulture.com/article/seeso-oral-history.html?utm_source=tw&utm_medium=s1&utm_campaign=vulture) (Vulture)
-- [Amazon’s Lord of the Rings Series Rises: Inside The Rings of Power](https://www.vanityfair.com/hollywood/2022/02/amazon-the-rings-of-power-series-first-look)
+- [Amazon’s Lord of the Rings Series Rises: Inside The Rings of Power](https://www.vanityfair.com/hollywood/2022/02/amazon-the-rings-of-power-series-first-look) (Vanity Fair)
 - [Spotify CEO Addresses Joe Rogan’s N-Word Use, Doubles Down on Keeping Podcaster on Platform](https://www.hollywoodreporter.com/business/digital/spotify-joe-rogan-daniel-ek-1235087928/) (The Hollywood Reporter)
 - [Spotify CEO defends Joe Rogan deal in tense company town hall](https://www.theverge.com/2022/2/3/22915456/spotify-ceo-joe-rogan-daniel-ek-town-hall-speech-platform-podcast) (The Verge)
 
@@ -615,12 +615,12 @@ layout: category
 - [Here’s why streaming services are always duking it out over channels](https://www.theverge.com/2021/12/20/22846634/youtube-tv-disney-streaming-channels-dispute-espn-fx?utm_campaign=theverge&utm_content=chorus&utm_medium=social&utm_source=twitter) (The Verge)
 - [On “Succession,” Jeremy Strong Doesn’t Get the Joke](https://www.newyorker.com/magazine/2021/12/13/on-succession-jeremy-strong-doesnt-get-the-joke) (The New Yorker)
 - [Roku, Google settle messy battle over YouTube distribution](https://www.axios.com/roku-youtube-google-deal-57c4193f-a350-4af8-bbe0-f465c9ced762.html) (Axios)
-- [Why the Beatles’ ‘Get Back’ May Stand as the Best Rock Doc Ever](https://variety.com/2021/music/opinion/get-back-beatles-essential-rock-documentary-peter-jackson-1235120784/) (Column)
+- [Why the Beatles’ ‘Get Back’ May Stand as the Best Rock Doc Ever](https://variety.com/2021/music/opinion/get-back-beatles-essential-rock-documentary-peter-jackson-1235120784/) (Variety)
 - [The art and science of Spotify Wrapped](https://www.protocol.com/newsletters/sourcecode/spotify-wrapped) (Protocol)
 
 ### November
 
-- [Adele gets Spotify to take shuffle button off all album pages](https://www.bbc.com/news/entertainment-arts-59365019) (BBC News)
+- [Adele gets Spotify to take shuffle button off all album pages](https://www.bbc.com/news/entertainment-arts-59365019) (BBC)
 - [Netflix’s Expanded Viewing Data Move Is Mainly a Flex](https://variety.com/2021/digital/news/netflix-expanded-top-10-viewing-data-flex-1235113030/) (Variety)
 - [Amazon will let you easily share clips from its Prime Video content](https://www.theverge.com/2021/11/11/22776572/amazon-prime-video-share-clip-social-media-iphone-ipad?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Spotify expands into audiobooks with acquisition of Findaway](https://techcrunch.com/2021/11/11/spotify-expands-into-audiobooks-with-acquisition-of-findaway/) (TechCrunch)
@@ -730,7 +730,7 @@ layout: category
 - [Netflix Begins Test to Crack Down on Password Sharing Outside Your Household](https://thestreamable.com/news/netflix-begins-test-to-crack-down-on-password-sharing-outside-your-household) (The Streamable)
 - [I guess I have to watch ads everywhere on my $1,500 LG TV now](https://www.theverge.com/tldr/2021/3/10/22323790/lg-oled-tv-commercials-content-store) (The Verge)
 - ['Follow our podcast': Apple Podcasts to stop using 'subscribe'](https://podnews.net/update/follow-not-subscribe) (Podnews)
-- [Why popular YouTubers are building their own sites](https://www.bbc.com/news/technology-55349255) (BBC News)
+- [Why popular YouTubers are building their own sites](https://www.bbc.com/news/technology-55349255) (BBC)
 - [Turntable.fm is back from the dead — and now there are two](https://www.theverge.com/2021/3/4/22313793/turntable-fm-return-two-versions-original?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [The problem for Paramount+ (and every other streamer)? Everyone already has Netflix.](https://www.vox.com/recode/22311987/paramount-netflix-streaming-wars-charts-antenna) (Recode)
 - [How a tiny startup is reinventing the DVR for the cord-cutter era](https://www.fastcompany.com/90609133/channels-dvr-playon-record-streaming-tv-video?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss) (Fast Company)
@@ -816,7 +816,7 @@ layout: category
 - [Why Spotify Has So Many Bizarre, Generic Artists Like ‘White Noise Baby Sleep’](https://onezero.medium.com/why-spotify-has-so-many-bizarre-generic-artists-like-white-noise-baby-sleep-c9ce09dc9002) (OneZero)
 - [Quibi Explores Strategic Options Including Possible Sale](https://www.wsj.com/articles/quibi-explores-strategic-options-including-a-possible-sale-11600707806?mod=djemalertNEWS) (WSJ)
 - [Amazon Music Joins Podcasting Fray](https://www.wsj.com/articles/amazon-music-joins-podcasting-fray-11600261201?mod=djemalertNEWS) (WSJ)
-- [Spotify says Apple One bundle is a 'threat to collective freedom'](https://appleinsider.com/articles/20/09/15/spotify-says-apple-one-bundle-is-a-threat-to-collective-freedom) (Apple Insider)
+- [Spotify says Apple One bundle is a 'threat to collective freedom'](https://appleinsider.com/articles/20/09/15/spotify-says-apple-one-bundle-is-a-threat-to-collective-freedom) (AppleInsider)
 - [AT&T Plans Lower-Priced Version of HBO Max With Advertising](https://www.bloomberg.com/news/articles/2020-09-15/at-t-plans-a-lower-priced-version-of-hbo-max-with-advertising?sref=MzDxCtkS) (Bloomberg)
 - [‘Apple One’ subscription bundle confirmed by Apple Music for Android ahead of Sept. 15 event](https://9to5google.com/2020/09/10/apple-one-music-unified-subscription-apk-insight/) (9to5Google)
 - [How Netflix's Reed Hastings Rewrote the Hollywood Script](https://www.forbes.com/sites/dawnchmielewski/2020/09/07/how-netflixs-reed-hastings-rewrote-the-hollywood-script/#7d62fff215df) (Forbes)
@@ -869,12 +869,12 @@ layout: category
 - ['We had no idea how to do it': YouTube's founders, investors, and first employees tell the chaotic inside story of how it rose from failed dating site to $1.65 billion video behemoth](https://www.businessinsider.com/youtube-oral-history-early-days-founded-investors-employees-started-google-2020-5) (Business Insider)
 - [Apple TV Plus acquires past Fraggle Rock seasons ahead of reboot](https://www.theverge.com/21271931/fraggle-rock-apple-tv-plus-new-series-licensed-strategy) (The Verge)
 - [Advertisers Seek to Revise Deal Terms With Streamer Quibi](https://www.wsj.com/articles/advertisers-seek-to-revise-deal-terms-with-streamer-quibi-11590519825?mod=djemalertNEWS) (WSJ)
-- [HBO Max debuts without the two most popular streaming platforms, Roku or Amazon](https://www.usatoday.com/story/tech/2020/05/27/no-roku-amazon-fire-tv-hbo-maxs-debut-apple-and-google-in/5262019002/) (USAToday)
+- [HBO Max debuts without the two most popular streaming platforms, Roku or Amazon](https://www.usatoday.com/story/tech/2020/05/27/no-roku-amazon-fire-tv-hbo-maxs-debut-apple-and-google-in/5262019002/) (USA Today)
 - [ScreenHits TV to Launch Streaming Aggregator to Combat "Subscription Fatigue"](https://www.hollywoodreporter.com/news/screenhits-tv-launch-streaming-aggregator-combat-fatigue-1295272) (The Hollywood Reporter)
 - [Spotify signs 'The Joe Rogan Experience" to an exclusive multi-year deal](https://techcrunch.com/2020/05/19/spotify-signs-the-joe-rogan-experience-to-an-exclusive-multi-year-deal/) (TechCrunch)
 - [Bill Simmons Just Wants to Win](https://www.vulture.com/article/bill-simmons-spotify-podcasts-ringer-interview.html) (Vulture)
 - [With its Joe Rogan exclusive, Spotify’s new podcast strategy is to kill podcasts](https://www.digitaltrends.com/news/spotify-joe-rogan-exclusive-will-kill-podcasts/?utm_source=podnews.net&utm_medium=email&utm_campaign=podnews.net:2020-05-20) (Digital Trends)
-- [Apple Buys Older Shows for TV+, Stepping Up Netflix Challenge](https://www.bloomberg.com/news/articles/2020-05-19/apple-buys-older-shows-for-tv-stepping-up-netflix-challenge) (Bloomberg News)
+- [Apple Buys Older Shows for TV+, Stepping Up Netflix Challenge](https://www.bloomberg.com/news/articles/2020-05-19/apple-buys-older-shows-for-tv-stepping-up-netflix-challenge) (Bloomberg)
 - [Inside HBO Max, the $4 Billion Bet to Stand Out in the Streaming Wars](https://variety.com/2020/tv/features/hbo-max-launch-streaming-friends-warnermedia-1234604475/) (Variety)
 - [Apple plans to add audio versions of publisher articles to Apple News+](https://digiday.com/media/apple-plans-to-add-audio-versions-of-publisher-articles-to-apple-news/) (Digiday)
 - [Apple releases 'major' update to Logic Pro X](https://appleinsider.com/articles/20/05/12/apple-releases-major-update-to-logic-pro-x) (AppleInsider)
@@ -907,7 +907,7 @@ layout: category
 - [HQ Trivia Returns Thanks to Anonymous Investor](https://www.wsj.com/articles/hq-trivia-to-return-sunday-night-thanks-to-anonymous-investor-11585526725) (WSJ)
 - [Google Podcasts is finally available of iOS](https://techcrunch.com/2020/03/25/google-podcasts-is-finally-available-on-ios/) (TechCrunch)
 - [Exclusive: Disney+ Sees Huge Subscription Spike As Homebound Audiences Clamor For Content](https://www.forbes.com/sites/arielshapiro/2020/03/23/exclusive-disney-sees-huge-subscription-spike-as-homebound-audiences-clamor-for-content/#43ecf99d17c4) (Forbes)
-- [Music streaming may actually be falling because of coronavirus](https://qz.com/1820896/music-streaming-may-actually-be-falling-because-of-coronavirus/) (QZ)
+- [Music streaming may actually be falling because of coronavirus](https://qz.com/1820896/music-streaming-may-actually-be-falling-because-of-coronavirus/) (Quartz)
 - [With Movie Theater Shutdown, Universal Pictures to Stream New Release Films on Prime Video, iTunes, & More](https://thestreamable.com/news/universal-pictures-to-stream-new-release-films-on-prime-video-itunes-more) (The Streamable)
 - [Movie Crowds Stay Away. Theaters Hope It’s Not for Good.](https://www.nytimes.com/2020/03/15/business/media/movie-theaters-coronavirus.html) (NYTimes)
 - [Coronavirus Impact: Netflix Shuts Down Film, TV Work in U.S. and Canada as Production Nears Standstill](https://www.hollywoodreporter.com/live-feed/tv-productions-flux-coronavirus-concerns-1284398) (The Hollywood Reporter)
@@ -935,7 +935,7 @@ layout: category
 - [ViacomCBS to launch new streaming service blending CBS All Access with Paramount films, Viacom channels](https://www.cnbc.com/2020/02/06/viacomcbs-new-streaming-service-to-include-paramount-cbs-all-access.html) (CNBC)
 - [Netflix will now let you disable its awful autoplaying feature](https://www.theverge.com/2020/2/6/21126867/netflix-autoplay-feature-disable-homepage-episodes-series) (The Verge)
 - [Spotify is buying Bill Simmons’s The Ringer to boost its podcast business](https://www.vox.com/2020/2/5/21123904/spotify-bill-simmons-ringer-deal) (Recode)
-- [Disney earnings beat expectations, fueled by strong Disney+ subscriptions](https://finance.yahoo.com/news/disney-reports-1q-2020-earnings-results-182425354.html) (Yahoo! Finance)
+- [Disney earnings beat expectations, fueled by strong Disney+ subscriptions](https://finance.yahoo.com/news/disney-reports-1q-2020-earnings-results-182425354.html) (Yahoo Finance)
 - [YouTube is a $15 billion-a-year business, Google reveals for the first time](https://www.theverge.com/2020/2/3/21121207/youtube-google-alphabet-earnings-revenue-first-time-reveal-q4-2019) (The Verge)
 - [Disney Takes Tighter Control of Hulu After Disney+ Bundle Revs Up Growth](https://www.bloomberg.com/news/articles/2020-02-03/disney-takes-tighter-control-of-hulu-after-bundle-revs-up-growth) (Bloomberg)
 - [Spotify, Apple Music Trail Little-Known Rival in Music-Obsessed India](https://www.wsj.com/articles/spotify-apple-music-trail-little-known-rival-in-music-obsessed-india-11580652352?mod=e2tw) (WSJ)
@@ -1110,9 +1110,9 @@ layout: category
 - [Rotten Tomatoes tweaks audience ratings system to thwart online trolls](https://www.latimes.com/business/hollywood/la-fi-ct-rotten-tomatoes-audience-ratings-20190226-story.html) (LA Times)
 - [Apple Music Integration Possibly Coming to Google Home Devices](https://www.macrumors.com/2019/02/25/google-home-apple-music-integration-possible/) (MacRumors)
 - [Close Enough](https://slate.com/technology/2019/02/reverse-location-search-warrants-google-police.html) (Slate)
-- [Can Subscriptions Save All Media Companies, or Just the New York Times?](http://nymag.com/intelligencer/2019/02/new-york-times-subscription-revenue-is-mixed-news-for-media.html) (NYMag)
+- [Can Subscriptions Save All Media Companies, or Just the New York Times?](http://nymag.com/intelligencer/2019/02/new-york-times-subscription-revenue-is-mixed-news-for-media.html) (New York Magazine)
 - [“Do We Want to Be in Business?” The Strange, Never-Ending Saga of MoviePass](https://www.theringer.com/movies/2019/2/6/18212482/moviepass-mitch-lowe-khalid-itum-interview-2019) (The Ringer)
-- [Spotify has bought two podcast startups and it wants to buy more](https://www.recode.net/2019/2/6/18213456/spotify-podcast-gimlet-anchor-q4-results) (ReCode)
+- [Spotify has bought two podcast startups and it wants to buy more](https://www.recode.net/2019/2/6/18213456/spotify-podcast-gimlet-anchor-q4-results) (Recode)
 - [Amazon Alexa Now Lets You Choose Your Own Adventure](https://www.geek.com/tech/amazon-alexa-now-lets-you-choose-your-own-adventure-1773028/?source) (Geek.com)
 - [Locast, a Free App Streaming Network TV, Would Love to Get Sued](https://www.nytimes.com/2019/01/31/business/locast-streaming-free-network-tv.html) (NYTimes)
 - [Why the Outlook for Digital Media Behemoths is Worse than You Think](https://talkingpointsmemo.com/edblog/why-the-outlook-for-digital-behemoths-is-worse-than-you-think) (Talking Points Memo)
@@ -1126,13 +1126,13 @@ layout: category
 - [YouTube TV finally goes nationwide almost two years after launch](https://www.TheVerge.com/2019/1/23/18193994/youtube-tv-now-available-nationwide) (The Verge)
 - [Hulu drops to just $5.99 per month after Netflix’s price hikes](https://www.TheVerge.com/2019/1/23/18193539/hulu-price-change-subscription-ads-live-tv-2019) (The Verge)
 - [Spotify Will Soon Let You Block Artists](https://www.thurrott.com/cloud/social/198104/spotify-will-soon-let-you-block-artists) (Thurrot.com)
-- [The economics of streaming is making songs shorter](https://qz.com/1519823/is-spotify-making-songs-shorter/?utm_source=reddit.com) (QZ)
+- [The economics of streaming is making songs shorter](https://qz.com/1519823/is-spotify-making-songs-shorter/?utm_source=reddit.com) (Quartz)
 - [Is Spotify’s Model Wiping Out Music’s Middle Class?](https://www.theringer.com/tech/2019/1/16/18184314/spotify-music-streaming-service-royalty-payout-model) (The Ringer)
 - [Netflix beats on subscriber growth, but misses slightly on revenue — stock falls after hours](https://www.cnbc.com/2019/01/16/netflix-earnings-q4-2018.html) (CNBC)
 - [Netflix will raise prices for US subscribers, with its most popular plan going up to $13 per month](https://techcrunch.com/2019/01/15/netflix-price-hike/) (TechCrunch)
 - [Twitter hopes you want to watch NBA games from a camera focused on just one player](https://www.recode.net/2019/1/9/18172629/nba-twitter-stream-live-partnership-turner-tnt) (Recode)
 - [Apple is putting iTunes on Samsung TVs](https://www.theverge.com/2019/1/6/18170797/samsung-2019-tvs-itunes-support-airplay-2) (The Verge)
-- [Keeping up with Netflix originals is basically a part-time job now](https://qz.com/1505030/keeping-up-with-netflix-originals-is-basically-a-part-time-job-now/) (QZ)
+- [Keeping up with Netflix originals is basically a part-time job now](https://qz.com/1505030/keeping-up-with-netflix-originals-is-basically-a-part-time-job-now/) (Quartz)
 - [BLACK MIRROR: BANDERSNATCH COULD BECOME NETFLIX’S SECRET MARKETING WEAPON](https://www.theverge.com/2019/1/2/18165182/black-mirror-bandersnatch-netflix-interactive-strategy-marketing) (The Verge)
 - [The Bird Box Effect: How Memes Drive Users to Netflix](https://www.theringer.com/movies/2019/1/3/18167278/bird-box-memes-netflix-bots-marketing) (The Ringer)
 - [HOW THE SURPRISE NEW INTERACTIVE BLACK MIRROR CAME TOGETHER](https://www.wired.com/story/black-mirror-bandersnatch-interactive-episode/) (Wired)
@@ -1141,7 +1141,7 @@ layout: category
 
 ### December
 
-- [Bird Box Is the First Great Monster Movie About This Poisonous Invention](https://paleofuture.gizmodo.com/bird-box-is-the-first-great-monster-movie-about-this-po-1831318490) (PaleoFuture)
+- [Bird Box Is the First Great Monster Movie About This Poisonous Invention](https://paleofuture.gizmodo.com/bird-box-is-the-first-great-monster-movie-about-this-po-1831318490) (Paleofuture)
 - [Movie Theaters Bounce Back: What’s Behind the 2018 Rebound](https://variety.com/2018/film/news/box-office-2018-review-theaters-bounce-back-1203095729/) (Variety)
 - [Watch the trailer for Black Mirror: Bandersnatch, releasing Friday 28th on Netflix](https://www.theverge.com/2018/12/27/18157399/black-mirror-netflix-special-bandersnatch-trailer-release-date) (The Verge)
 - [Apple Music removes ability for artists to post to Connect, posts removed from Artist Pages and For You](https://9to5mac.com/2018/12/13/apple-music-connect-ping/) (9to5Mac)
@@ -1161,7 +1161,7 @@ layout: category
 - [The Tricky—but Potentially Lucrative—Task of Streaming Videogames](https://www.wsj.com/articles/the-trickybut-potentially-lucrativetask-of-streaming-videogames-1541673000) (WSJ)
 - [Netflix to Test Lower-Price Plans as It Seeks More Asian Users](https://www.bloomberg.com/news/articles/2018-11-12/netflix-to-test-lower-price-plans-as-it-seeks-more-asian-users) (Bloomberg)
 - [At Netflix, Who Wins When It’s Hollywood vs. the Algorithm?](https://www.wsj.com/articles/at-netflix-who-wins-when-its-hollywood-vs-the-algorithm-1541826015) (WSJ)
-- [HQ Trivia was a blockbuster hit — but internal turmoil and a shrinking audience have pushed its company to the brink](https://www.recode.net/2018/11/4/17965380/hq-trivia-colin-kroll-rus-yusupov-ceo-change-employee-complaint-new-game) (ReCode)
+- [HQ Trivia was a blockbuster hit — but internal turmoil and a shrinking audience have pushed its company to the brink](https://www.recode.net/2018/11/4/17965380/hq-trivia-colin-kroll-rus-yusupov-ceo-change-employee-complaint-new-game) (Recode)
 - [Comcast is developing a video-streaming platform for broadband-only customers](https://www.cnbc.com/2018/11/07/comcast-making-video-streaming-box-for-broadband-only-customers.html) (CNBC)
 - [Flickr will end 1TB of free storage and limit free users to 1,000 photos](https://www.theverge.com/2018/11/1/18051950/flickr-1000-photo-limit-free-accounts-changes-pro-subscription-smugmug) (The Verge)
 - [The Cartoon That Invented Internet Culture Gets a High-Definition Rerelease](http://nymag.com/intelligencer/2018/11/don-hertzfeldts-famous-cartoon-rejected-is-in-hd.html) (Intelligencer)
@@ -1212,7 +1212,7 @@ layout: category
 - [Verizon Is Seeking Google or Apple as 5G TV Provider](https://www.bloomberg.com/news/articles/2018-07-23/verizon-is-said-to-seek-google-or-apple-as-5g-tv-provider) (Bloomberg)
 - [What Netflix's big miss means for the new tech economy](https://www.axios.com/netflix-big-miss-subscribers-stock-share-growth-40443540-1238-4a0f-a23c-4719030a8948.html) (Axios)
 - [THE ONLY GOOD ONLINE FANDOM LEFT IS DUNE](https://theoutline.com/post/5333/dune-revival-2018-david-lynch?zd=2&zi=odt3zeom) (The Outline)
-- [Netflix Isn’t Being Reckless, It’s Just Playing a Game No One Else Dares (Netflix Misunderstandings, Pt. 3)](https://redef.com/original/netflix-isnt-being-reckless-its-just-playing-a-game-no-one-else-dares-netflix-misunderstandings-pt-3) (Matthew Ball)
+- [Netflix Isn’t Being Reckless, It’s Just Playing a Game No One Else Dares (Netflix Misunderstandings, Pt. 3)](https://redef.com/original/netflix-isnt-being-reckless-its-just-playing-a-game-no-one-else-dares-netflix-misunderstandings-pt-3) (Matthew Ball/Redef)
 - [European Networks Are Joining Forces to Take On Netflix and Amazon](https://www.hollywoodreporter.com/news/european-networks-are-joining-forces-take-netflix-amazon-1125563) (The Hollywood Reporter)
 - [Netflix Binge-Watching Just Got Even Easier: Now It Automatically Downloads New Episodes To Watch Offline](https://www.buzzfeed.com/pranavdixit/netflix-smart-downloads-feature?utm_term=.ho2qvYBMP#.dwRXeVdjZ) (BuzzFeed)
 - [Apple slices into Spotify’s lead in the US music market](https://www.cnbc.com/2018/07/09/apple-slices-into-spotifys-lead-in-the-us-music-market.html) (CNBC)
@@ -1225,7 +1225,7 @@ layout: category
 - [SBS to screen World Cup games after Optus fail](https://www.smh.com.au/business/companies/turnbull-seeks-answers-on-optus-world-cup-streaming-fail-20180618-p4zm6d.html) (Sydney Morning Herald)
 - [APPLE’S ORIGINAL CONTENT IS FURTHER ALONG THAN YOU THINK](http://loupventures.com/apples-original-content-is-further-along-than-you-think/) (LoupVentures)
 - [Netflix’s latest hit ‘The Kissing Booth’ is a Wattpad success story](https://techcrunch.com/2018/06/14/netflixs-latest-hit-the-kissing-booth-is-a-wattpad-success-story/) (TechCrunch)
-- [Inside the Binge Factory](http://www.vulture.com/2018/06/how-netflix-swallowed-tv-industry.html) (NYMag)
+- [Inside the Binge Factory](http://www.vulture.com/2018/06/how-netflix-swallowed-tv-industry.html) (New York Magazine)
 
 ### May
 

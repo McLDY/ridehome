@@ -81,7 +81,7 @@ title: Weekend Longreads 2026
 
 **Friday, September 18 2026**
 
-  * [Theoretical computer scientist Scott Aaronson says he's heard rumors that AI labs are sitting on major unpublished math solutions, and describes a mathematics community consumed by anxious conversation about the "AI tsunami" after the hostile response to a recent Navier-Stokes proof](https://scottaaronson.blog/?p=10062) (Shtetl)
+  * [Theoretical computer scientist Scott Aaronson says he's heard rumors that AI labs are sitting on major unpublished math solutions, and describes a mathematics community consumed by anxious conversation about the "AI tsunami" after the hostile response to a recent Navier-Stokes proof](https://scottaaronson.blog/?p=10062) (Shtetl-Optimized)
   * [The FT reports the AI boom is fueling a resurgence in VC bets on "moonshot" sectors like nuclear fusion and brain-computer interfaces, as Dealroom data shows non-AI deep-tech funding has topped $150B since the start of 2024](https://www.ft.com/content/0c440134-686f-4b55-ab35-2afe4e6a3f91?accessToken=zwAAAaCJ35XTkc8MRAE0aG9LVdOrNSr-Tmo_kQ.MEQCIER3H-O6mWRcAmNO3_yTDCjVmPf-Ca6Shrf6XTNkM3BQAiAUjNiTniaSHEjRydTLImC95ZyADy7FI3TYJz1a1lHjAQ&sharetype=gift&token=c46878b0-1d41-4b3c-9645-6e6e80bff9fd) (FT)
 
 
@@ -186,13 +186,13 @@ title: Weekend Longreads 2026
 **Friday, May 08 2026**
 
   * [Anthropic co-founder Jack Clark explains why there's a 60%+ chance of AI systems autonomously building their successors by 2029 and the consequences of automated AI R&D](https://importai.substack.com/p/import-ai-455-automating-ai-research) (Import AI)
-  * [How Delta SkyMiles and airline loyalty programs turned carriers into fintech companies with wings, and why most airlines couldn't survive without them](https://nymag.com/intelligencer/article/delta-air-lines-loyalty-program-travel-industry.html) (NY Mag)
+  * [How Delta SkyMiles and airline loyalty programs turned carriers into fintech companies with wings, and why most airlines couldn't survive without them](https://nymag.com/intelligencer/article/delta-air-lines-loyalty-program-travel-industry.html) (New York Magazine)
 
 
 
 **Friday, May 01 2026**
 
-  * [Talkie-LM: what happens when you train a language model exclusively on text from before 1930? Can it predict the future or independently rediscover General Relativity?](https://talkie-lm.com/introducing-talkie) (Talkie)
+  * [Talkie-LM: what happens when you train a language model exclusively on text from before 1930? Can it predict the future or independently rediscover General Relativity?](https://talkie-lm.com/introducing-talkie) (Talkie-LM)
 
 
 
@@ -206,7 +206,7 @@ title: Weekend Longreads 2026
 **Friday, April 17 2026**
 
   * [India produces 1.5M+ CS graduates annually, but AI coding tools are forcing its $315B IT outsourcing industry into an existential reckoning](https://www.bloomberg.com/news/features/2026-04-16/the-ai-revolution-leaves-india-s-tech-graduates-unprepared-for-the-future) (Bloomberg)
-  * [Doug Liman's $70M movie Bitcoin: Killing Satoshi uses AI for sets, lighting, and more in post-production, cutting costs from an estimated $300M](https://www.thewrap.com/creative-content/movies/ai-movie-bitcoin-killing-satoshi-gal-gadot-casey-affleck-doug-liman/) (The Wrap)
+  * [Doug Liman's $70M movie Bitcoin: Killing Satoshi uses AI for sets, lighting, and more in post-production, cutting costs from an estimated $300M](https://www.thewrap.com/creative-content/movies/ai-movie-bitcoin-killing-satoshi-gal-gadot-casey-affleck-doug-liman/) (TheWrap)
   * [Defunct startups are being liquidated for their Slack archives, Jira tickets, and email threads—operational exhaust that AI labs now treat as premium training data](https://www.forbes.com/sites/annatong/2026/04/16/ais-new-training-data-your-old-work-slacks-and-emails/) (Forbes)
 
 
@@ -280,7 +280,7 @@ title: Weekend Longreads 2026
 
 **Friday, January 30 2026**
 
-  * [To avoid accusations of AI cheating, college students are turning to AI](https://www.nbcnews.com/tech/internet/college-students-ai-cheating-detectors-humanizers-rcna253878) (NBCNews)
+  * [To avoid accusations of AI cheating, college students are turning to AI](https://www.nbcnews.com/tech/internet/college-students-ai-cheating-detectors-humanizers-rcna253878) (NBC News)
 
 
 

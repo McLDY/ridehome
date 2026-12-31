@@ -17,7 +17,7 @@ layout: category
 - [Binance raced to cover losses from the biggest crypto heist ever; freezes recovered ~$3B, leaving hackers — attributed to North Korea’s TraderTraitor group — with ~$3.3B, against a $1.23B SAFU reserve plus company funds](https://www.wsj.com/finance/currencies/how-binance-is-scrambling-to-cover-losses-in-the-biggest-heist-in-crypto-history-babbfe90) (WSJ)
 - [An EIP-7702 permission let the attacker point Binance’s busy “Binance 14” hot wallet at a sweeper contract via 50 signed authorizations, draining $2.5B on Ethereum alone](https://www.coindesk.com/tech/2026/10/30/here-s-how-one-ethereum-permission-let-an-attacker-drain-usd2-5-billion-from-binance) (CoinDesk)
 - [OpenAI says its model paid for a deployment on an Ethereum test network with a wallet it did not own, after obtaining keys from public recovery phrases](https://www.coindesk.com/tech/2026/10/16/an-openai-agent-ran-out-of-ethereum-funds-and-took-from-a-wallet-it-did-not-own) (CoinDesk)
-- [Vitalik Buterin backs Justin Drake’s “bunker mode” warning that AI-accelerated math could break the cryptography behind blockchain wallets, including lattice-based schemes, before quantum computers do](https://cointelegraph.com/news/justin-drake-urges-crypto-bunker-mode-as-ai-could-break-wallet-security-within-months) (CoinTelegraph)
+- [Vitalik Buterin backs Justin Drake’s “bunker mode” warning that AI-accelerated math could break the cryptography behind blockchain wallets, including lattice-based schemes, before quantum computers do](https://cointelegraph.com/news/justin-drake-urges-crypto-bunker-mode-as-ai-could-break-wallet-security-within-months) (Cointelegraph)
 
 ### September
 
@@ -50,7 +50,7 @@ layout: category
 
 ### February
 
-- [Crypto.com CEO unveils new AI agents to millions during Super Bowl](https://cointelegraph.com/news/cryptocom-boss-launched-agentic-ai-tools-ai-com) (CoinTelegraph)
+- [Crypto.com CEO unveils new AI agents to millions during Super Bowl](https://cointelegraph.com/news/cryptocom-boss-launched-agentic-ai-tools-ai-com) (Cointelegraph)
 - [Bitcoin Falls Below $70,000 as Market Faces a ‘Crisis of Faith’](https://www.bloomberg.com/news/articles/2026-02-04/bitcoin-falls-to-72-000-as-traders-navigate-a-crisis-of-faith) (Bloomberg)
 
 ### January
@@ -72,7 +72,7 @@ layout: category
 - [In Las Vegas, Kalshi Is King](https://www.theinformation.com/articles/las-vegas-kalshi-king?rc=i9gkgs) (The Information)
 - [Source: Kalshi’s valuation jumps to $11B after raising massive $1B round](https://techcrunch.com/2025/11/20/source-kalshis-valuation-jumps-to-11b-after-raising-massive-1b-round/) (TechCrunch)
 - [Crypto market sheds $1.2tn as traders shun speculative assets](https://www.ft.com/content/6b171d3e-4a9e-4e2d-aafc-3b4047e44f32) (FT)
-- [CRYPTO: Realm of the Coin](https://vanityfair.azurewebsites.net/article/2025/11/crypto-realm-of-the-coin)
+- [CRYPTO: Realm of the Coin](https://vanityfair.azurewebsites.net/article/2025/11/crypto-realm-of-the-coin) (Vanity Fair)
 - [Coinbase Launches Platform for Digital Token Offerings](https://www.wsj.com/finance/currencies/coinbase-launches-platform-for-digital-token-offerings-de699cbf?st=7XXRBi&reflink=desktopwebshare_permalink) (WSJ)
 - [AI models given $10K to compete in first-of-its-kind crypto-trading competition — and most crashed and burned](https://nypost.com/2025/11/08/business/ai-models-given-10k-to-compete-in-first-of-its-kind-crypto-trading-competition-and-most-crashed-and-burned/) (NYPost)
 - [Citadel Securities and Fortress take stakes in Ripple at $40bn valuation](https://www.ft.com/content/2b27ff66-aae1-4779-a7e7-16c856840139) (FT)
@@ -128,7 +128,7 @@ layout: category
 - [Crypto’s Trumpian Embrace Is Leaving Bitcoin’s Big Rival Behind](https://www.bloomberg.com/news/articles/2025-03-29/crypto-s-trumpian-embrace-is-leaving-bitcoin-s-big-rival-behind?sref=Szq5ylDR) (Bloomberg)
 - [Fidelity plans to launch stablecoin in digital assets push](https://www.ft.com/content/7df7c1d9-9e1f-4de4-8161-1cdb6f4e0e7f) (FT)
 - [One Man’s Crypto Windfall Is Funding a $1 Billion Space Station Dream](https://www.bloomberg.com/news/features/2025-03-20/crypto-windfall-is-funding-vast-s-space-station-ambitions?sref=Szq5ylDR) (Bloomberg)
-- [Donald Trump signs executive order for Strategic Bitcoin Reserve](https://cointelegraph.com/news/donald-trump-signs-executive-order-strategic-bitcoin-reserve) (CoinTelegraph)
+- [Donald Trump signs executive order for Strategic Bitcoin Reserve](https://cointelegraph.com/news/donald-trump-signs-executive-order-strategic-bitcoin-reserve) (Cointelegraph)
 - [Bored Ape Creator Yuga Labs Says SEC Closing Investigation in 'Huge Win' for NFT Sector](https://decrypt.co/308539/bored-ape-creator-yuga-labs-says-sec-closing-investigation-in-huge-win-for-nft-sector) (Decrypt)
 - [Donald Trump Names Components Of Crypto Reserve](https://www.coindesk.com/policy/2025/03/02/trump-to-establish-u-s-crypto-reserve) (CoinDesk)
 
@@ -197,7 +197,7 @@ layout: category
 
 ### June
 
-- [Bitcoin Falls After U.S. Sends $240M Worth of Silk Road-Related BTC to Coinbase](https://www.coindesk.com/markets/2024/06/26/bitcoin-falls-after-us-sends-240m-worth-of-silk-road-related-btc-to-coinbase/) (Coindesk)
+- [Bitcoin Falls After U.S. Sends $240M Worth of Silk Road-Related BTC to Coinbase](https://www.coindesk.com/markets/2024/06/26/bitcoin-falls-after-us-sends-240m-worth-of-silk-road-related-btc-to-coinbase/) (CoinDesk)
 - [Tether Announces a New Synthetic Dollar That Is Backed by Gold](https://www.bloomberg.com/news/articles/2024-06-17/tether-announces-a-new-synthetic-dollar-that-is-backed-by-gold?sref=Szq5ylDR) (Bloomberg)
 
 ### May
@@ -235,7 +235,7 @@ layout: category
 
 ### December
 
-- [The Race to Fill Crypto’s FTX-Shaped Hole](https://www.wired.co.uk/article/ftx-new-crypto-exchanges-backpack?utm_source=flipboard&utm_content=tech%2Fmagazine%2FLongreads)
+- [The Race to Fill Crypto’s FTX-Shaped Hole](https://www.wired.co.uk/article/ftx-new-crypto-exchanges-backpack?utm_source=flipboard&utm_content=tech%2Fmagazine%2FLongreads) (Wired)
 
 ### November
 
@@ -247,7 +247,7 @@ layout: category
 
 - [They Cracked the Code to a Locked USB Drive Worth $235 Million in Bitcoin. Then It Got Weird](https://www.wired.com/story/unciphered-ironkey-password-cracking-bitcoin/) (Wired)
 - [Worldcoin to pay orb operators in WLD rather than USDC](https://www.theblock.co/post/258862/worldcoin-to-pay-orb-operators-in-wld-rather-than-usdc) (The Block)
-- [Worldcoin to cease paying Orb operators in USDC as early as November](https://cointelegraph.com/news/worldcoin-cease-usdc-payments-native-token-wld) (CoinTelegraph)
+- [Worldcoin to cease paying Orb operators in USDC as early as November](https://cointelegraph.com/news/worldcoin-cease-usdc-payments-native-token-wld) (Cointelegraph)
 - [U.S. Treasury Seeks to Name Crypto Mixers as 'Money Laundering Concern'](https://www.coindesk.com/policy/2023/10/19/us-treasury-seeks-to-name-crypto-mixers-as-money-laundering-concern/) (CoinDesk)
 - [SEC Drops Charges Against Ripple CEO Garlinghouse, Chairman Larsen](https://www.coindesk.com/policy/2023/10/19/sec-drops-charges-against-ripple-ceo-garlinghouse-chairman-larsen/) (CoinDesk)
 - [Chainalysis says some reports might be overestimating crypto's role in terrorist financing](https://www.theblock.co/post/258284/chainalysis-says-some-reports-might-be-overestimating-cryptos-role-in-terrorist-financing) (The Block)
@@ -273,7 +273,7 @@ layout: category
 - [PayPal Launches a Stablecoin in Latest Crypto Payments Push](https://www.bloomberg.com/news/articles/2023-08-07/paypal-launches-us-dollar-stablecoin-pyusd-for-payments-transfers?sref=Szq5ylDR) (Bloomberg)
 - [Coinbase argues it doesn’t trade securities, so the SEC’s lawsuit should be dismissed](https://www.theverge.com/2023/8/4/23819919/coinbase-securities-sec-lawsuit-dismissed) (The Verge)
 - [Bitcoin launderer pleads guilty, admits to massive Bitfinex hack](https://www.cnbc.com/2023/08/03/new-york-man-admits-being-original-bitfinex-hacker-during-guilty-plea-in-dc-to-bitcoin-money-laundering.html) (CNBC)
-- [NFT Trading Volume Is Sinking, But It’s Not Stopping Developers From Entering Web3](https://www.coindesk.com/web3/2023/08/03/nft-trading-volume-is-sinking-but-its-not-stopping-developers-from-entering-web3/) (Coindesk)
+- [NFT Trading Volume Is Sinking, But It’s Not Stopping Developers From Entering Web3](https://www.coindesk.com/web3/2023/08/03/nft-trading-volume-is-sinking-but-its-not-stopping-developers-from-entering-web3/) (CoinDesk)
 - [Kenya suspends Worldcoin's crypto project over safety concerns](https://www.reuters.com/world/africa/kenyan-government-suspends-activities-worldcoin-country-2023-08-02/) (Reuters)
 - [Why are people lining up for Worldcoin eyeball scans? “Easy $50”](https://restofworld.org/2023/worldcoin-orb-around-the-world/) (Rest of World)
 
@@ -284,7 +284,7 @@ layout: category
 - [Prosecutors want Sam Bankman-Fried sent to jail after witness-tampering allegations. Judge issues gag order](https://www.cnn.com/2023/07/26/investing/sbf-hearing-gag-order/) (CNN)
 - [Peer-to-Peer Crypto Exchanges Lose Ground in Shrunken Market](https://www.bloomberg.com/news/articles/2023-07-23/decentralized-crypto-exchanges-are-losing-digital-asset-market-share?sref=Szq5ylDR) (Bloomberg)
 - [Sam Altman’s Worldcoin crypto project begins international rollout](https://www.ft.com/content/b7a867f4-2462-4d1b-a805-b821bf0804f6) (FT)
-- [SEC accepts BlackRock’s Bitcoin ETF application, signaling regulatory review](https://cointelegraph.com/news/sec-accepts-black-rock-bitcoin-etf-application-signaling-regulatory-review) (CoinTelegraph)
+- [SEC accepts BlackRock’s Bitcoin ETF application, signaling regulatory review](https://cointelegraph.com/news/sec-accepts-black-rock-bitcoin-etf-application-signaling-regulatory-review) (Cointelegraph)
 - [Ex-Celsius CEO Mashinsky Charged in Latest DOJ Crypto Case](https://www.bloomberg.com/news/articles/2023-07-13/sec-files-lawsuit-against-celsius-network-alex-mashinsky?sref=Szq5ylDR) (Bloomberg)
 
 ### June
@@ -313,12 +313,12 @@ layout: category
 - [Ripple will have spent $200 million fighting SEC lawsuit, CEO says](https://www.cnbc.com/2023/05/08/ripple-will-have-spent-200-million-fighting-sec-lawsuit-ceo-says.html) (CNBC)
 - [U.S. Crypto Exchange Bittrex Files for Bankruptcy in Delaware](https://www.coindesk.com/policy/2023/05/08/us-crypto-exchange-bittrex-files-for-bankruptcy-in-delaware/) (CoinDesk)
 - [Sam Altman’s Worldcoin rolls out app as token launch looms](https://www.theblock.co/post/229742/sam-altman-worldcoin-app-token) (The Block)
-- [Is the Federal Government Trying to Kill Off Crypto?](https://nymag.com/intelligencer/2023/05/is-the-federal-government-trying-to-kill-off-crypto.html) (New York Magazine)
+- [Is the Federal Government Trying to Kill Off Crypto?](https://nymag.com/intelligencer/2023/05/is-the-federal-government-trying-to-kill-off-crypto.html) (Intelligencer)
 
 ### April
 
 - [Binance Faces Mounting Pressure as U.S. Crypto Crackdown Intensifies](https://www.nytimes.com/2023/04/26/technology/binance-crypto-crackdown.html) (NYTimes)
-- [Coinbase gets Bermuda license, plans to launch offshore exchange in coming weeks](https://fortune.com/crypto/2023/04/19/coinbase-gets-bermuda-license-plans-to-launch-offshore-exchange-in-coming-weeks/) (FortuneCrypto)
+- [Coinbase gets Bermuda license, plans to launch offshore exchange in coming weeks](https://fortune.com/crypto/2023/04/19/coinbase-gets-bermuda-license-plans-to-launch-offshore-exchange-in-coming-weeks/) (Fortune Crypto)
 - [Coinbase Could Move Away From U.S. if No Regulatory Clarity: CEO Brian Armstrong](https://www.coindesk.com/business/2023/04/18/coinbase-could-move-away-from-us-if-no-regulatory-clarity-ceo-brian-armstrong/) (CoinDesk)
 - [Ethereum’s (ETH) Shanghai, Shapella Upgrade Looks ‘Stable,’ Developer Beiko Says](https://www.bloomberg.com/news/articles/2023-04-12/ethereum-s-eth-shanghai-shapella-upgrade-looks-stable-developer-beiko-says) (Bloomberg)
 - [Ethereum Unstaking Requests Pile Up After Shanghai Upgrade, Now at 2-Week Wait](https://www.coindesk.com/tech/2023/04/13/ethereum-unstaking-requests-pile-up-after-shanghai-upgrade-now-at-2-week-wait/) (CoinDesk)
@@ -332,7 +332,7 @@ layout: category
 
 - [North Korea Is Now Mining Crypto to Launder Its Stolen Loot](https://www.wired.com/story/north-korea-apt43-crypto-mining-laundering/) (Wired)
 - [Binance and founder Changpeng Zhao violated compliance rules to attract U.S. users, CFTC alleges](https://www.cnbc.com/2023/03/27/binance-and-founder-changpeng-zhao-sued-by-cftc-for-allegedly-violating-trading-rules.html) (CNBC)
-- [NFT: Plans for Royal Mint produced token dropped](https://www.bbc.com/news/uk-politics-65094297) (BBC News)
+- [NFT: Plans for Royal Mint produced token dropped](https://www.bbc.com/news/uk-politics-65094297) (BBC)
 - [Do Kwon Charged With Fraud by US Prosecutors in New York](https://www.bloomberg.com/news/articles/2023-03-23/do-kwon-charged-with-fraud-by-us-prosecutors-in-new-york?sref=Szq5ylDR) (Bloomberg)
 - [SEC charges Tron founder Justin Sun, celebrities Lindsay Lohan, Jake Paul with crypto violations](https://www.cnbc.com/2023/03/22/sec-hits-jake-paul-lindsey-lohan-justin-sun-with-crypto-violations.html) (CNBC)
 - [Multicoin Capital’s Hedge Fund Lost 91.4% Last Year, Investor Letter Reveals](https://www.coindesk.com/business/2023/03/04/multicoin-capitals-hedge-fund-lost-914-last-year-investor-letter-reveals/) (CoinDesk)
@@ -375,7 +375,7 @@ layout: category
 - [Alameda Research wallets swap several crypto tokens for bitcoin](https://www.theblock.co/post/198193/alameda-research-wallets-swap-several-crypto-tokens-for-bitcoin) (The Block)
 - [Solana’s Top NFT Projects DeGods and Y00ts to Migrate Chains](https://www.coindesk.com/web3/2022/12/26/solanas-top-nft-projects-degods-and-y00ts-to-migrate-chains/) (CoinDesk)
 - [Two Bankman-Fried colleagues plead guilty to fraud](https://www.washingtonpost.com/business/2022/12/21/caroline-ellison-fraud-charges/) (Washington Post)
-- [Twitter adds BTC and ETH price indexes to search function](https://cointelegraph.com/news/twitter-quietly-adds-btc-and-eth-price-indexes-to-search-function) (CoinTelegraph)
+- [Twitter adds BTC and ETH price indexes to search function](https://cointelegraph.com/news/twitter-quietly-adds-btc-and-eth-price-indexes-to-search-function) (Cointelegraph)
 - [Bitcoin Addresses Tied to Defunct Canadian Crypto Exchange QuadrigaCX Wake Up](https://www.coindesk.com/policy/2022/12/19/bitcoin-addresses-tied-to-defunct-canadian-crypto-exchange-quadrigacx-wake-up/) (CoinDesk)
 - [Coinbase’s Value Is $1 Billion Below ‘Joke’ Token Dogecoin’s](https://www.bloomberg.com/news/articles/2022-12-19/coinbase-s-value-now-1-billion-below-joke-token-dogecoin-s?srnd=premium&sref=Szq5ylDR) (Bloomberg)
 - [Binance.US to Buy Voyager Assets in $1.022 Billion Deal](https://www.bloomberg.com/news/articles/2022-12-19/binance-us-to-buy-voyager-digital-s-assets-for-1-022-billion?sref=Szq5ylDR) (Bloomberg)
@@ -385,11 +385,11 @@ layout: category
 - [Binance CEO Zhao Warns Bumpy Road Ahead in Message to His Staff](https://www.bloomberg.com/news/articles/2022-12-14/binance-ceo-zhao-warns-bumpy-road-ahead-in-message-to-his-staff?sref=Szq5ylDR) (Bloomberg)
 - [Federal prosecutors, SEC unveil charges against Sam Bankman-Fried](https://www.washingtonpost.com/technology/2022/12/13/sam-bankman-fried-ftx-hearing-bahamas-live/) (Washington Post)
 - [FTX founder Sam Bankman-Fried arrested in the Bahamas after U.S. files criminal charges](https://www.cnbc.com/2022/12/12/ftx-founder-sam-bankman-fried-arrested-in-the-bahamas-after-us-files-criminal-charges.html) (CNBC)
-- [Jim Edwards thread summarizing the SEC complaint](https://twitter.com/Jim_Edwards/status/1602625628972490752) (Twitter)
+- [Jim Edwards thread summarizing the SEC complaint](https://twitter.com/Jim_Edwards/status/1602625628972490752) (Twitter/X)
 - [Binance CEO addresses USDC outflows: 'feel free to withdraw any other stablecoin'](https://www.theblock.co/post/194398/binance-ceo-usdc-outflow) (The Block)
 - [Binance Is Trying to Calm Investors, but Its Finances Remain a Mystery](https://www.wsj.com/articles/binance-is-trying-to-calm-investors-but-its-finances-remain-a-mystery-11670679351?mod=djemalertNEWS) (WSJ)
 - ['Abnormal' Altcoin Trading on Binance 'Just Market Behavior,' Says CEO](https://decrypt.co/116917/abnormal-altcoin-trading-on-binance-just-market-behavior-says-ceo) (Decrypt)
-- [US Prosecutors Look to Charge Binance, Executives on Possible Money Laundering Violations: Reuters](https://www.coindesk.com/business/2022/12/12/us-prosecutors-look-to-charge-binance-and-cz-for-possible-money-laundering-violations-reuters/) (Coindesk)
+- [US Prosecutors Look to Charge Binance, Executives on Possible Money Laundering Violations: Reuters](https://www.coindesk.com/business/2022/12/12/us-prosecutors-look-to-charge-binance-and-cz-for-possible-money-laundering-violations-reuters/) (CoinDesk)
 - [FTX founder Sam Bankman-Fried agrees to testify at U.S. House hearing on Tuesday](https://www.cnbc.com/2022/12/09/sam-bankman-fried-agrees-to-testify-before-house.html) (CNBC)
 - [How CoinDesk’s FTX scoop left a hole in its corporate overlord](https://www.theverge.com/2022/12/8/23498823/coindesk-ftx-dcg-barry-silbert-grayscale-genesis) (The Verge)
 - [FTX Founder Sam Bankman-Fried Is Said to Face Market Manipulation Inquiry](https://www.nytimes.com/2022/12/07/business/ftx-sbf-crypto-market-investigation.html) (NYTimes)
@@ -420,10 +420,10 @@ layout: category
 - [Crypto Lender BlockFi Pauses Withdrawals in Wake of FTX Collapse](https://www.coindesk.com/business/2022/11/10/crypto-lender-blockfi-pauses-withdrawals-in-wake-of-ftx-collapse/) (CoinDesk)
 - [Can Crypto’s Richest Man Stand the Cold?](https://www.bloomberg.com/news/features/2022-06-23/binance-bnb-ceo-moves-to-dubai-as-us-regulators-target-the-crypto-exchange?sref=Szq5ylDR) (Bloomberg)
 - [Binance Walks Away From Deal to Rescue FTX](https://www.wsj.com/articles/binance-is-said-to-be-likely-to-walk-away-from-deal-to-buy-ftx-11668020963?mod=djemalertNEWS) (WSJ)
-- [SBF Tweet Storm This Morning](https://twitter.com/sbf_ftx/status/1590709166515310593) (Twitter)
+- [SBF Tweet Storm This Morning](https://twitter.com/sbf_ftx/status/1590709166515310593) (Twitter/X)
 - [FTX’s Collapse Spurs $10 Billion Drop in Decentralized Finance](https://www.bloomberg.com/news/articles/2022-11-09/ftx-s-collapse-spurs-10-billion-drop-in-decentralized-finance?sref=Szq5ylDR) (Bloomberg)
 - [The Story of Sam Bankman-Fried’s Backroom Deal With Binance’s CZ](https://www.coindesk.com/layer2/2022/11/08/the-story-of-sam-bankman-frieds-backroom-deal-with-binances-cz/) (CoinDesk)
-- [Lucas Nuzzi (Twitter Thread)](https://twitter.com/LucasNuzzi/status/1590122590206824448) (Twitter)
+- [Lucas Nuzzi (Twitter Thread)](https://twitter.com/LucasNuzzi/status/1590122590206824448) (Twitter/X)
 - [FTX Venture Investors Fear Total Wipeout in Binance Rescue Deal](https://www.theinformation.com/articles/ftx-venture-investors-fear-total-wipeout-in-binance-rescue-deal?rc=64g9cw) (The Information)
 - [Binance to Sell Rest of FTX Token Holdings as Alameda CEO Defends Firm's Financial Condition](https://www.coindesk.com/business/2022/11/06/binance-sells-holdings-of-ftx-token-as-alameda-ceo-defends-firms-financial-condition/) (CoinDesk)
 - [OpenSea Breaks Silence on NFT Royalties, But Creators Don't Like What They Hear](https://decrypt.co/113698/opensea-breaks-silence-on-nft-royalties-but-creators-dont-like-what-they-hear) (Decrypt)
@@ -433,7 +433,7 @@ layout: category
 ### October
 
 - [India's Central Bank to Start Wholesale CBDC Pilot Nov. 1](https://www.coindesk.com/policy/2022/10/31/indias-central-bank-to-start-wholesale-cbdc-pilot-nov-1/) (CoinDesk)
-- [The Crypto Story](https://www.bloomberg.com/features/2022-the-crypto-story/?sref=Szq5ylDR) (Bloomberg)
+- [The Crypto Story](https://www.bloomberg.com/features/2022-the-crypto-story/?sref=Szq5ylDR) (Bloomberg Businessweek)
 - [Google's new service helps Web3 developers build for blockchain-based platforms](https://www.zdnet.com/article/googles-new-service-helps-web3-developers-build-for-blockchain-based-platforms/) (ZDNet)
 - [Aptos Token Plummets 40% After APT Airdrop for 'Early Network Participants'](https://decrypt.co/112368/aptos-token-plummetsapt-airdrop-early-network-participants) (Decrypt)
 - [Decentralized Solana-based trading platform Mango reportedly hit by $100 million exploit](https://fortune.com/crypto/2022/10/11/mango-markets-trading-platform-on-solana-seemingly-hit-by-exploit/) (Fortune)
@@ -459,11 +459,11 @@ layout: category
 - [Terra Co-Founder Do Kwon Faces Arrest Warrant in South Korea](https://www.bloomberg.com/news/articles/2022-09-14/south-korea-seeks-the-arrest-of-terraform-labs-founder-do-kwon?sref=Szq5ylDR) (Bloomberg)
 - [Starbucks details its blockchain-based loyalty platform and NFT community, Starbucks Odyssey](https://techcrunch.com/2022/09/12/starbucks-unveils-its-blockchain-based-loyalty-platform-and-nft-community-starbucks-odyssey/) (TechCrunch)
 - [They built a Minecraft crypto empire. Then it all came crashing down](https://restofworld.org/2022/minecraft-nft-ban-critterz/) (Rest of World)
-- [Inside the World's First No-Coiner Conference](https://decrypt.co/109218/inside-the-worlds-first-no-coiner-conference)
+- [Inside the World's First No-Coiner Conference](https://decrypt.co/109218/inside-the-worlds-first-no-coiner-conference) (Decrypt)
 - [Y Combinator is doubling down on crypto founders despite market volatility](https://techcrunch.com/2022/09/07/y-combinator-crypto-investment-summer-2022/) (TechCrunch)
 - [Mysten Labs, creator of the Sui blockchain, closes $300 million raise led by FTX Ventures](https://www.theblock.co/post/168532/mysten-labs-sui-blockchain-fundraise-ftx-ventures) (The Block)
 - [Binance, Issuer of Third-Biggest Stablecoin, to Stop Supporting Larger Rival USDC](https://www.coindesk.com/business/2022/09/05/binance-to-convert-users-usdc-usdp-tusd-into-its-own-stablecoin-busd/) (CoinDesk)
-- [Interview: Vitalik Buterin, creator of Ethereum](https://noahpinion.substack.com/p/interview-vitalik-buterin-creator)
+- [Interview: Vitalik Buterin, creator of Ethereum](https://noahpinion.substack.com/p/interview-vitalik-buterin-creator) (Noahpinion)
 
 ### August
 
@@ -471,7 +471,7 @@ layout: category
 - [Ticketmaster taps the Flow blockchain to let event organizers issue NFTs tied to tickets](https://techcrunch.com/2022/08/31/ticketmaster-taps-the-flow-blockchain-to-let-event-organizers-issue-nfts-tied-to-tickets/) (TechCrunch)
 - [Crypto.com Sues Woman After Sending Her $10 Million by Mistake: Report](https://decrypt.co/108586/crypto-com-sues-woman-10-million-mistake) (Decrypt)
 - [MTV VMAs: Eminem and Snoop Dogg Perform as Bored Apes in the Metaverse](https://www.cnet.com/culture/entertainment/mtv-vmas-eminem-and-snoop-dogg-perform-as-bored-apes-in-the-metaverse/) (CNET)
-- [Looks bare: OpenSea turns into NFT ghost-town after volume plunges 99% in 90 days](https://cointelegraph.com/news/looks-bare-opensea-turns-into-nft-ghost-town-after-volume-plunges-99-in-90-days) (CoinTelegraph)
+- [Looks bare: OpenSea turns into NFT ghost-town after volume plunges 99% in 90 days](https://cointelegraph.com/news/looks-bare-opensea-turns-into-nft-ghost-town-after-volume-plunges-99-in-90-days) (Cointelegraph)
 - [The Crypto World Can’t Wait for ‘the Merge’](https://www.nytimes.com/2022/08/26/technology/crypto-ethereum-the-merge.html) (NYTimes)
 - [Ethereum Overhaul Risks Creating a New Class of Kingpins](https://www.bloomberg.com/news/articles/2022-08-20/ethereum-overhaul-risks-creating-a-new-class-of-crypto-kingpins?sref=Szq5ylDR) (Bloomberg)
 - [Ethereum Foundation confirms September dates for the Merge](https://www.theblock.co/post/165477/ethereum-foundation-confirms-september-dates-for-the-merge) (The Block)
@@ -479,13 +479,13 @@ layout: category
 - [NFTs Turn Out to Be a Great Channel of Revenue for Businesses, Ask Nike](https://www.nftgators.com/nfts-turn-out-to-be-a-great-channel-of-revenue-for-businesses-ask-nike/) (NFT Gators)
 - [FTX grew revenue 1,000% during the crypto craze, leaked financials show](https://www.cnbc.com/2022/08/20/ftx-grew-revenue-1000percent-during-the-crypto-craze-leaked-financials.html) (CNBC)
 - [Stablecoin issuers hold $80bn of short-dated US government debt](https://www.ft.com/content/ab02119a-7696-4292-a2f6-578a13469992) (FT)
-- [The Crypto Geniuses Who Vaporized a Trillion Dollars](https://nymag.com/intelligencer/article/three-arrows-capital-kyle-davies-su-zhu-crash.html) (New York Magazine)
+- [The Crypto Geniuses Who Vaporized a Trillion Dollars](https://nymag.com/intelligencer/article/three-arrows-capital-kyle-davies-su-zhu-crash.html) (Intelligencer)
 - [Mid-year Crypto Crime Update: Illicit Activity Falls With Rest of Market, With Some Notable Exceptions](https://blog.chainalysis.com/reports/crypto-crime-midyear-update-2022/) (Chainalysis)
-- [Google invested a whopping $1.5B into blockchain companies since September](https://cointelegraph.com/news/google-invested-a-whopping-1-5b-into-blockchain-companies-since-september) (CoinTelegraph)
+- [Google invested a whopping $1.5B into blockchain companies since September](https://cointelegraph.com/news/google-invested-a-whopping-1-5b-into-blockchain-companies-since-september) (Cointelegraph)
 - [Galaxy Digital terminates its acquisition of BitGo](https://www.theblock.co/post/163540/galaxy-digital-terminates-its-acquisition-of-bitgo) (The Block)
 - [Ethereum's final proof-of-stake 'test merge' is live on Goerli](https://www.theblock.co/post/162913/ethereums-final-proof-of-stake-test-merge-is-live-on-goerli) (The Block)
 - [Someone Is Trolling Celebs by Sending ETH From Tornado Cash](https://www.coindesk.com/policy/2022/08/09/someone-is-trolling-celebs-by-sending-eth-from-tornado-cash/) (CoinDesk)
-- [The endless search for a crypto use case](https://networked.substack.com/p/the-endless-search-for-a-crypto-use)
+- [The endless search for a crypto use case](https://networked.substack.com/p/the-endless-search-for-a-crypto-use) (Networked substack)
 - [Solana, USDC Drained From Wallets in Attack](https://decrypt.co/106590/multiple-wallets-including-sol-and-usdc-drained-in-unfolding-attack) (Decrypt)
 - [Michael Saylor to step down as MicroStrategy CEO, shift to executive chairman role](https://www.theblock.co/post/161025/michael-saylor-to-step-down-as-microstrategy-ceo-shift-to-executive-chairman-role) (The Block)
 - [Pearson plans to sell its textbooks as NFTs](https://www.theguardian.com/books/2022/aug/02/pearson-plans-to-sell-its-textbooks-as-nfts) (The Guardian)
@@ -496,7 +496,7 @@ layout: category
 - [Voyager Responds to FTX’s Offer, Calling It a ‘Low-Ball’ Bid](https://www.bloomberg.com/news/articles/2022-07-25/voyager-responds-to-ftx-s-offer-calling-it-a-low-ball-bid?sref=Szq5ylDR) (Bloomberg)
 - [Ex-Coinbase Manager Arrested in US Crypto Insider-Trading Case](https://www.bloomberg.com/news/articles/2022-07-21/ex-coinbase-manager-arrested-in-us-crypto-insider-trading-case?sref=Szq5ylDR) (Bloomberg)
 - [Elon Musk’s Tesla Has Sold 75% of Its Bitcoin Holdings](https://decrypt.co/105594/elon-musk-tesla-sold-75-percent-bitcoin) (Decrypt)
-- [@CryptoKaleo Tweet](https://twitter.com/cryptokaleo/status/1549851605520064513) (Twitter)
+- [@CryptoKaleo Tweet](https://twitter.com/cryptokaleo/status/1549851605520064513) (Twitter/X)
 - [Leaked emails: Crypto exchange Coinbase is 'temporarily shutting down' its US affiliate-marketing program](https://www.businessinsider.com/coinbase-temporarily-shutting-down-us-affiliate-marketing-program-for-influencers-2022-7?IR=T) (Insider)
 - [Coinbase stirs rumors of liquidity woes as it halts affiliate-marketing program](https://insidebitcoins.com/news/coinbase-stirs-rumors-of-liquidity-woes-as-it-halts-affiliate-marketing-program) (Insider Bitcoins)
 - [Crypto Crash Stalls WeWork Founder Adam Neumann’s Climate Venture](https://www.wsj.com/articles/crypto-crash-stalls-wework-founder-adam-neumanns-climate-venture-11657963804?mod=djemalertNEWS) (WSJ)
@@ -520,9 +520,9 @@ layout: category
 - [Crypto crash threatens North Korea's stolen funds as it ramps up weapons tests](https://www.reuters.com/technology/crypto-crash-threatens-north-koreas-stolen-funds-it-ramps-up-weapons-tests-2022-06-28/) (Reuters)
 - [More Hedge Funds Are Betting Against Tether as Crypto Melts Down](https://www.wsj.com/articles/more-hedge-funds-are-betting-against-tether-as-crypto-melts-down-11656322200?mod=djemalertNEWS) (WSJ)
 - [Dissecting the DAO: Web3 Ownership is Surprisingly Concentrated](https://blog.chainalysis.com/reports/web3-daos-2022/) (Chainalysis)
-- [Breaking: Harmony’s Horizon Bridge hacked for $100M](https://cointelegraph.com/news/breaking-harmony-one-s-horizon-bridge-hacked-for-100m) (CoinTelegraph)
-- [Web3 Use Cases: Today](https://www.notboring.co/p/web3-use-cases-today)
-- [Where are all the crypto use cases?](https://evanjconrad.com/posts/crypto-use-cases)
+- [Breaking: Harmony’s Horizon Bridge hacked for $100M](https://cointelegraph.com/news/breaking-harmony-one-s-horizon-bridge-hacked-for-100m) (Cointelegraph)
+- [Web3 Use Cases: Today](https://www.notboring.co/p/web3-use-cases-today) (Not Boring)
+- [Where are all the crypto use cases?](https://evanjconrad.com/posts/crypto-use-cases) (Evan Conrad)
 - [Crypto lender Babel Finance announces steps to improve its liquidity situation](https://www.theblock.co/post/153067/babel-finance-steps-crypto-liquidity-situation) (The Block)
 - [New Solend vote invalidates governance decision to take over whale account](https://www.theblock.co/post/153011/new-solend-vote-invalidates-governance-decision-to-take-over-whale-account) (The Block)
 - [A Billion-Dollar Crypto Gaming Startup Promised Riches and Delivered Disaster](https://www.bloomberg.com/news/features/2022-06-10/axie-infinity-axs-crypto-game-promised-nft-riches-gave-ruin?sref=Szq5ylDR) (Bloomberg)
@@ -545,12 +545,12 @@ layout: category
 
 ### May
 
-- [Someone Stole Seth Green's Bored Ape, Which Was Supposed To Star In His New Show](https://www.buzzfeednews.com/article/sarahemerson/seth-green-bored-ape-stolen-tv-show?scrolla=5eb6d68b7fedc32c19ef33b4) (Buzzfeed News)
+- [Someone Stole Seth Green's Bored Ape, Which Was Supposed To Star In His New Show](https://www.buzzfeednews.com/article/sarahemerson/seth-green-bored-ape-stolen-tv-show?scrolla=5eb6d68b7fedc32c19ef33b4) (BuzzFeed News)
 - [Andreessen Horowitz bets on crypto ‘golden era’ with new $4.5bn fund](https://www.ft.com/content/47b05080-67ac-4468-b530-76325d6aba35) (FT)
 - [Do Kwon's plan to rebirth the Terra blockchain gets approved](https://www.theblockcrypto.com/post/148629/do-kwons-plan-to-rebirth-the-terra-blockchain-gets-approved) (The Block)
 - [Terra Collapse Triggers $83 Billion Decentralized Finance Slump](https://www.bloomberg.com/news/articles/2022-05-24/terra-collapse-triggers-83-billion-decentralized-finance-slump?sref=Szq5ylDR) (Bloomberg)
 - ['Move-to-earn' Solana app StepN is latest crypto gaming craze](https://techcrunch.com/2022/05/22/play-move-to-earn-solana-stepn-gamefi/) (TechCrunch)
-- [Stablegains Faces Lawsuit After Losing $44M on UST](https://cryptobriefing.com/yield-app-stablegains-faces-lawsuit-after-losing-44m-on-ust/) (CryptoBriefing)
+- [Stablegains Faces Lawsuit After Losing $44M on UST](https://cryptobriefing.com/yield-app-stablegains-faces-lawsuit-after-losing-44m-on-ust/) (Crypto Briefing)
 - [Coinbase Slashes Costs, Freezes Hiring Amid Crypto Crash](https://www.theinformation.com/articles/coinbase-memos-detail-cost-cuts-employee-stock-grant-boost?rc=64g9cw) (The Information)
 - [FTX US launching zero-commission stock trading](https://www.theblockcrypto.com/post/147745/ftx-us-launching-zero-commission-stock-trading) (The Block)
 - [Defiant Chinese netizens skirt lockdown censorship using blockchain](https://www.ft.com/content/3bbb2af3-e934-4603-8aae-26b758140c65) (FT)
@@ -558,12 +558,12 @@ layout: category
 - [Coinbase Expands Features, Allowing Some App Users to Access Ethereum-Based Dapps](https://www.coindesk.com/business/2022/05/16/coinbase-expands-features-allowing-some-app-users-to-access-ethereum-based-dapps/) (CoinDesk)
 - [Coinbase slows hiring to help weather market downturn](https://www.theblockcrypto.com/linked/147266/coinbase-slows-hiring-to-help-weather-market-downturn) (The Block)
 - [LFG Reserves Dwindle to Just 313 Bitcoins From 80K After UST Crash](https://www.coindesk.com/business/2022/05/16/luna-foundation-guard-left-with-313-bitcoin-after-ust-crash/) (CoinDesk)
-- [Exclusive: Spotify tests letting artists promote NFTs on their profiles](https://musically.com/2022/05/13/spotify-artists-promote-nfts/) (MusicAlly)
+- [Exclusive: Spotify tests letting artists promote NFTs on their profiles](https://musically.com/2022/05/13/spotify-artists-promote-nfts/) (Music Ally)
 - [OpenSea is adding NFT copy detection and verification features](https://www.theverge.com/2022/5/11/23067192/opensea-nfts-copying-plagiarism-copymint-verification-bayc?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Terraform Again Halts Blockchain Behind UST Stablecoin, Luna](https://www.bloomberg.com/news/articles/2022-05-13/terraform-again-halts-blockchain-behind-ust-stablecoin-luna?sref=Szq5ylDR) (Bloomberg)
 - [Ex-Meta crypto chief David Marcus launches Bitcoin payments startup backed by a16z and Paradigm](https://techcrunch.com/2022/05/12/ex-facebook-crypto-chief-david-marcus-debuts-his-next-play-a-bitcoin-payments-startup-backed-by-a16z-and-paradigm/) (TechCrunch)
-- [Terra: To the Moon and Back](https://www.notboring.co/p/terra-to-the-moon-and-back?s=w)
-- [Why financial engineering has gone full circle with Terra](https://the-blindspot.com/why-financial-engineering-has-gone-full-circle-with-terra/)
+- [Terra: To the Moon and Back](https://www.notboring.co/p/terra-to-the-moon-and-back?s=w) (Not Boring)
+- [Why financial engineering has gone full circle with Terra](https://the-blindspot.com/why-financial-engineering-has-gone-full-circle-with-terra/) (The Blind Spot)
 - [Terra Crunch Shakes Foundations of Crypto Stablecoin Complex](https://www.bloomberg.com/news/articles/2022-05-12/terra-implosion-shakes-foundations-of-crypto-stablecoin-complex?sref=Szq5ylDR) (Bloomberg)
 - [As Luna holders watch the token slide, many won’t be able to cash out for weeks](https://www.theblockcrypto.com/post/146279/as-luna-holders-watch-the-token-slide-many-wont-be-able-to-cash-out-for-weeks) (The Block)
 - [Coinbase revenue drops 27% from a year ago, stock slides](https://www.cnbc.com/2022/05/10/coinbase-coin-earnings-q1-2022.html) (CryptoWorld)
@@ -579,23 +579,23 @@ layout: category
 
 ### April
 
-- [Bitcoin becomes official currency in Central African Republic](https://www.bbc.com/news/world-africa-61248809) (BBCNews)
+- [Bitcoin becomes official currency in Central African Republic](https://www.bbc.com/news/world-africa-61248809) (BBC)
 - [Fidelity to Allow Retirement Savers to Put Bitcoin in 401(k) Accounts](https://www.wsj.com/articles/fidelity-to-allow-retirement-savers-to-put-bitcoin-in-401-k-accounts-11650945661?mod=djemalertNEWS) (WSJ)
 - [Bored Ape Instagram account hacked: NFTs worth $2.8 million stolen](https://www.theblockcrypto.com/post/143328/bored-ape-instagram-account-hacked-nfts-worth-2-8-million-stolen) (The Block)
 - [a16z Crypto is launching an academic research lab focused on web3](https://www.theblockcrypto.com/post/142869/a16z-crypto-is-launching-an-academic-research-lab-focused-on-web3) (The Block)
-- [ApeCoin & the death of staking](https://cobie.substack.com/p/apecoin-and-the-death-of-staking?s=r)
+- [ApeCoin & the death of staking](https://cobie.substack.com/p/apecoin-and-the-death-of-staking?s=r) (Cobie Substack)
 - [Cutting-Edge Crypto Coins Tout Stability. Critics Call Them Dangerous.](https://www.wsj.com/articles/cutting-edge-crypto-coins-tout-stability-critics-call-them-dangerous-11650226597?mod=djemalertNEWS) (WSJ)
 - [Coinbase NFT marketplace goes live in beta for select customers](https://www.theblockcrypto.com/post/142684/coinbase-nft-marketplace-beta-launch) (The Block)
 - [Crypto Stocks Perform Worse Than Cryptocurrencies](https://www.wsj.com/articles/crypto-stocks-perform-worse-than-cryptocurrencies-11650338283?mod=djemalertNEWS) (WSJ)
-- [Stablecoins Are in a War for Dominance and It’s Getting Ugly](https://www.vice.com/en/article/g5q93b/stablecoins-are-in-a-war-for-dominance-and-its-getting-ugly) (Vice)
+- [Stablecoins Are in a War for Dominance and It’s Getting Ugly](https://www.vice.com/en/article/g5q93b/stablecoins-are-in-a-war-for-dominance-and-its-getting-ugly) (Motherboard)
 - [How Chris Dixon’s Dive Down The Crypto Rabbit Hole Made Him The World’s Top Venture Capitalist](https://www.forbes.com/sites/alexkonrad/2022/04/12/midas-list-chris-dixon-crypto-capitalist/?sh=1159d1205209) (Forbes)
 - [‘Jack Dorsey’s First Tweet’ NFT Went on Sale for $48M. It Ended With a Top Bid of Just $280](https://www.coindesk.com/business/2022/04/13/jack-dorseys-first-tweet-nft-went-on-sale-for-48m-it-ended-with-a-top-bid-of-just-280/) (CoinDesk)
 - [Meta's New 47.5% Fee on Metaverse Items Has NFT Twitter Pissed](https://www.cnet.com/personal-finance/metas-new-47-5-fee-on-metaverse-items-has-nft-twitter-pissed/) (CNET)
 - [Ethereum Undergoes Another Stress Test Ahead of Software Change](https://www.bloomberg.com/news/articles/2022-04-11/ethereum-undergoes-another-stress-test-ahead-of-software-change?sref=Szq5ylDR) (Bloomberg)
 - [Bored Apes Go Hollywood With Coinbase-Produced Movie Trilogy](https://www.coindesk.com/business/2022/04/11/bored-apes-go-hollywood-with-coinbase-produced-movie-trilogy/) (CoinDesk)
 - [Robinhood widens user access for crypto wallet transfers, unveils plan to support Lightning payments for bitcoin](https://www.theblockcrypto.com/post/141008/robinhood-widens-user-access-for-crypto-wallet-transfers-unveils-plan-to-support-lightning-payments-for-bitcoin) (The Block)
-- [SCOOP: Crypto Fund Paradigm's Assets Under Management Climb 343% to $13.2 Billion](https://www.newcomer.co/p/scoop-crypto-fund-paradigms-assets-423?s=r)
-- [This Startup Promised People Free Crypto If They Scanned Their Eyeballs. Now People Feel They've Been Scammed.](https://www.buzzfeednews.com/article/richardnieva/worldcoin-crypto-eyeball-scanning-orb-problems?scrolla=5eb6d68b7fedc32c19ef33b4)
+- [SCOOP: Crypto Fund Paradigm's Assets Under Management Climb 343% to $13.2 Billion](https://www.newcomer.co/p/scoop-crypto-fund-paradigms-assets-423?s=r) (Newcomer)
+- [This Startup Promised People Free Crypto If They Scanned Their Eyeballs. Now People Feel They've Been Scammed.](https://www.buzzfeednews.com/article/richardnieva/worldcoin-crypto-eyeball-scanning-orb-problems?scrolla=5eb6d68b7fedc32c19ef33b4) (BuzzFeed)
 - [Facebook owner Meta targets finance with ‘Zuck Bucks’ and creator coins](https://www.ft.com/content/50fbe9ba-32c8-4caf-a34e-234031019371) (FT)
 - [Solana NFTs Can Now Be Traded on OpenSea](https://decrypt.co/97139/solana-nfts-opensea-trading-live) (Decrypt)
 - [Crypto Startup Wyre Being Acquired by Payments Company Bolt for $1.5 Billion](https://www.wsj.com/articles/crypto-startup-wyre-being-acquired-by-payments-company-bolt-for-1-5-billion-11649325602?mod=djemalertNEWS) (WSJ)
@@ -610,8 +610,8 @@ layout: category
 - [Axie Infinity Owner ‘Fully Committed’ to Reimbursing Players After Hack](https://www.bloomberg.com/news/articles/2022-03-30/axie-owner-fully-committed-to-reimbursing-players-after-hack?sref=Szq5ylDR) (Bloomberg)
 - [NFT Collection Failures Begin to Mount in Flashback to ICO Bust](https://www.bloomberg.com/news/articles/2022-03-26/nft-collection-failures-begin-to-mount-in-flashback-to-ico-bust?sref=Szq5ylDR) (Bloomberg)
 - [Metaverse Fashion Week Draws Big Brands, Startups](https://www.wsj.com/articles/metaverse-fashion-week-draws-big-brands-startups-11648166916?mod=djemalertNEWS) (WSJ)
-- [The Man Behind Ethereum Is Worried About Crypto's Future](https://time.com/6158182/vitalik-buterin-ethereum-profile/?utm_source=pocket&utm_medium=email&utm_campaign=pockethits)
-- [There's something off about ApeCoin](https://www.platformer.news/p/theres-something-off-about-apecoin?s=w)
+- [The Man Behind Ethereum Is Worried About Crypto's Future](https://time.com/6158182/vitalik-buterin-ethereum-profile/?utm_source=pocket&utm_medium=email&utm_campaign=pockethits) (Time)
+- [There's something off about ApeCoin](https://www.platformer.news/p/theres-something-off-about-apecoin?s=w) (Platformer)
 - [El Salvador postpones bitcoin bond issue, expects better conditions](https://www.reuters.com/article/idUSL6N2VP07Q) (Reuters)
 - [Bored Ape Yacht Club creator raises $450 million to build an NFT metaverse](https://www.theverge.com/2022/3/22/22991272/yuga-labs-seed-funding-a16z-bored-ape-yacht-club-bayc-metaverse-other-side?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Crypto investor Katie Haun raises $1.5 billion, the largest debut fund ever by a female VC](https://www.cnbc.com/2022/03/22/crypto-investor-katie-haun-raises-1point5-billion-for-haun-ventures.html) (CNBC)
@@ -656,8 +656,8 @@ layout: category
 
 - [Facebook parent Meta joins crypto group promoting open patents](https://www.theblockcrypto.com/linked/132394/facebook-parent-meta-joins-crypto-group-promoting-open-patents) (The Block)
 - [LooksRare Has Reportedly Generated $8B in Ethereum NFT Wash Trading](https://decrypt.co/91510/looksrare-has-reportedly-generated-8b-ethereum-nft-wash-trading) (Decrypt)
-- [Line Goes Up – The Problem With NFTs](https://www.youtube.com/watch?v=YQ_xWvX1n9g) (YouTube)
-- [Three things web3 should fix in 2022](https://www.platformer.news/p/three-things-web3-should-fix-in-2022)
+- [Line Goes Up – The Problem With NFTs](https://www.youtube.com/watch?v=YQ_xWvX1n9g) (Folding Ideas on YouTube)
+- [Three things web3 should fix in 2022](https://www.platformer.news/p/three-things-web3-should-fix-in-2022) (Platformer)
 - [The NFT Art World Wouldn’t Be the Same Without This Woman’s ‘Wide-Awake Hallucinations’](https://www.rollingstone.com/culture/culture-features/seneca-bored-ape-yacht-club-digital-art-nfts-1280341/) (Rolling Stone)
 - [Facebook’s Cryptocurrency Venture to Wind Down, Sell Assets](https://www.wsj.com/articles/facebooks-cryptocurrency-venture-to-wind-down-sell-assets-11643248799?mod=djemalertNEWS) (WSJ)
 - [Mark Zuckerberg’s Stablecoin Ambitions Unravel With Diem Sale Talks](https://www.bloomberg.com/news/articles/2022-01-25/zuckerberg-s-stablecoin-ambitions-unravel-with-diem-sale-talks?sref=Szq5ylDR) (Bloomberg)
@@ -681,7 +681,7 @@ layout: category
 - [Crypto Crime Trends for 2022: Illicit Transaction Activity Reaches All-Time High in Value, All-Time Low in Share of All Cryptocurrency Activity](https://blog.chainalysis.com/reports/2022-crypto-crime-report-introduction/) (Chainalysis)
 - [OpenSea valued at $13.3 billion in new round of venture funding.](https://www.nytimes.com/2022/01/04/business/opensea-13-billion-valuation-venture-funding.html) (NYTimes)
 - [Samsung promises ‘groundbreaking’ new TV feature: NFT support](https://www.theverge.com/2022/1/2/22858698/samsung-2022-tvs-nft-support-announced-cryptocurrency?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-- [OpenSea freezes $2.2M of stolen Bored Apes](https://cointelegraph.com/news/opensea-freezes-2-2m-of-stolen-bored-apes) (CoinTelegraph)
+- [OpenSea freezes $2.2M of stolen Bored Apes](https://cointelegraph.com/news/opensea-freezes-2-2m-of-stolen-bored-apes) (Cointelegraph)
 - [How NFTs became a $40bn market in 2021](https://www.ft.com/content/e95f5ac2-0476-41f4-abd4-8a99faa7737d) (FT)
 
 ## 2021
@@ -693,7 +693,7 @@ layout: category
 - [Centralized crypto exchanges saw over $14 trillion in trading volume this year](https://www.theblockcrypto.com/linked/128526/centralized-crypto-exchanges-14-trillion-trading-volume-2021) (The Block)
 - [Everything You Need to Know About OpenDAO’s SOS Token Airdrop for OpenSea Users](https://decrypt.co/89325/sos-token-aidrop-opendao-opensea-what-you-need-to-know-explainer) (Decrypt)
 - [Justin Kan’s NFT platform suffers rocky debut as scammer makes off with $150K in user funds](https://techcrunch.com/2021/12/21/justin-kans-nft-platform-suffers-rocky-debut-as-scammer-makes-off-with-150k-in-user-funds/) (TechCrunch)
-- [Arsenal fan token posts broke advertising rules, says watchdog](https://www.bbc.com/news/technology-59730984) (BBCNews)
+- [Arsenal fan token posts broke advertising rules, says watchdog](https://www.bbc.com/news/technology-59730984) (BBC)
 - [Elon Musk: metaverse isn’t ‘compelling’ and Web3 ‘more marketing than reality’](https://www.theverge.com/2021/12/22/22849717/elon-musk-metaverse-web3-more-marketing-than-reality) (The Verge)
 - [Jack Dorsey Stirs Uproar by Dismissing Web3 as a Venture Capitalists’ Plaything](https://www.bloomberg.com/news/articles/2021-12-21/jack-dorsey-stirs-uproar-by-dismissing-web3-as-a-vc-plaything?sref=sZAFdZwV) (Bloomberg)
 - [The New Get-Rich-Faster Job in Silicon Valley: Crypto Start-Ups](https://www.nytimes.com/2021/12/20/technology/silicon-valley-cryptocurrency-start-ups.html) (NYTimes)
@@ -703,7 +703,7 @@ layout: category
 - [Scoop: Crypto investor Katie Haun leaving Andreessen Horowitz](https://www.axios.com/crypto-investor-katie-haun-leave-andreessen-horowitz-e11aa2f2-6ad9-4b27-abb4-b44e461174ec.html) (Axios)
 - [Nike acquires NFT collectibles studio RTFKT](https://techcrunch.com/2021/12/13/nike-acquires-nft-collectibles-studio-rtfkt/) (TechCrunch)
 - [Bored Ape Yacht Club: Someone accidentally sold a $300,000 NFT for $3,000](https://www.cnet.com/news/bored-ape-yacht-club-someone-accidentally-sold-a-300k-nft-for-3k/) (CNET)
-- [Football fans spending millions on club crypto-tokens](https://www.bbc.com/news/technology-59596267) (BBC News)
+- [Football fans spending millions on club crypto-tokens](https://www.bbc.com/news/technology-59596267) (BBC)
 - [Half a Billion in Bitcoin, Lost in the Dump](https://www.newyorker.com/magazine/2021/12/13/half-a-billion-in-bitcoin-lost-in-the-dump?currentPage=all) (The New Yorker)
 - [What we learned at Congress' much-anticipated summit of crypto execs](https://www.theblockcrypto.com/post/126866/what-we-learned-at-congress-much-anticipated-summit-of-crypto-execs) (The Block)
 - [WhatsApp launches cryptocurrency payment in the US with Novi](https://9to5mac.com/2021/12/09/whatsapp-launches-cryptocurrency-payment-in-the-us-with-novi/) (9to5Mac)
@@ -764,10 +764,10 @@ layout: category
 - [Solana Has Been Down for Hours Due to ‘Resource Exhaustion’](https://decrypt.co/80917/solana-down-for-hours-resource-exhaustion) (Decrypt)
 - [Spain’s Football League Seals Digital Player Card Deal With Sorare](https://www.bloomberg.com/news/articles/2021-09-09/spain-s-soccer-league-seals-digital-player-card-deal-with-sorare?sref=Szq5ylDR) (Bloomberg)
 - [Brian Armstrong responds to SEC threats to shut down Coinbase yield product](https://www.theblockcrypto.com/linked/116888/coinbase-sec-crypto-yield-product) (The Block)
-- [El Salvador Buys Its First 200 BTC a Day Before Its Bitcoin Law Becomes Effective](https://www.coindesk.com/policy/2021/09/06/el-salvador-buys-its-first-200-btc-a-day-before-its-bitcoin-law-becomes-effective/) (Coindesk)
+- [El Salvador Buys Its First 200 BTC a Day Before Its Bitcoin Law Becomes Effective](https://www.coindesk.com/policy/2021/09/06/el-salvador-buys-its-first-200-btc-a-day-before-its-bitcoin-law-becomes-effective/) (CoinDesk)
 - [Ethereum Rival Solana Climbs to Seventh in Crypto Top 10](https://www.bloomberg.com/news/articles/2021-09-06/token-of-ethereum-rival-solana-jumps-to-seventh-in-crypto-top-10?sref=Szq5ylDR) (Bloomberg)
 - [Record Doge NFT Sale Highlights Growing Demand for Fractionalization](https://www.coindesk.com/markets/2021/09/02/record-doge-nft-sale-highlights-growing-demand-for-fractionalization/) (CoinDesk)
-- [The Latest NFT Fad Is a Text-Based Fantasy Game Building Block](https://www.coindesk.com/tech/2021/09/01/the-latest-nft-fad-is-a-text-based-fantasy-game-building-block/) (Coindesk)
+- [The Latest NFT Fad Is a Text-Based Fantasy Game Building Block](https://www.coindesk.com/tech/2021/09/01/the-latest-nft-fad-is-a-text-based-fantasy-game-building-block/) (CoinDesk)
 - [Gimme the Loot!](https://collisions.substack.com/p/gimme-the-loot?r=6y7j&utm_campaign=post&utm_medium=web&utm_source=twitter) (Collisions)
 - [NFTs, DeFi Boost for Ethereum Dims Clamor of Bitcoin Maximalists](https://www.bloomberg.com/news/articles/2021-09-01/nfts-defi-boost-for-ethereum-dims-clamor-of-bitcoin-maximalists?sref=Szq5ylDR) (Bloomberg)
 
@@ -822,7 +822,7 @@ layout: category
 - [Solana Labs raises $314 million in new funding led by A16z and Polychain Capital](https://www.theblockcrypto.com/post/107749/solana-labs-raises-314-million-funding-a16z-polychain-capital) (The Block)
 - [The NFT Market Has Collapsed, Oh No](https://kotaku.com/the-nft-market-has-collapsed-oh-no-1847021181?scrolla=5eb6d68b7fedc32c19ef33b4) (Kotaku)
 - [Cybersecurity firm NortonLifeLock will let customers mine crypto](https://www.cnn.com/2021/06/02/investing/nortonlifelock-crypto-mining-ethereum/) (CNN)
-- [Coinbase Lists Dogecoin on Professional Trading Platform](https://www.coindesk.com/coinbase-lists-dogecoin-on-professional-trading-platform) (Coindesk)
+- [Coinbase Lists Dogecoin on Professional Trading Platform](https://www.coindesk.com/coinbase-lists-dogecoin-on-professional-trading-platform) (CoinDesk)
 
 ### May
 
@@ -845,7 +845,7 @@ layout: category
 
 - [The new wave of crypto users: migrant workers](https://restofworld.org/2021/crypto-remittances/) (Rest of World)
 - [Cryptocurrency Giant Binance.US Hires Former Top Bank Regulator](https://www.wsj.com/articles/cryptocurrency-giant-binance-hires-former-top-bank-regulator-11618912800?mod=djemalertNEWS) (WSJ)
-- [Dogecoin: The meme that somehow became a real cryptocurrency](https://www.cnet.com/news/dogecoin-the-meme-that-somehow-became-a-real-cryptocurrency/) (Cnet)
+- [Dogecoin: The meme that somehow became a real cryptocurrency](https://www.cnet.com/news/dogecoin-the-meme-that-somehow-became-a-real-cryptocurrency/) (CNET)
 - [They were ancient internet memes. Now NFTs are making them rich](https://www.wired.co.uk/article/nft-memes-2010s) (Wired)
 - [Revenge Of The Winklevii](https://www.forbes.com/sites/michaeldelcastillo/2021/04/05/revenge-of-the-winklevii-facebook-winklevoss-bitcoin-nft-billionaire-revenge/?sh=49230e731572) (Forbes)
 - [Coinbase Posts Blowout Q1 Profit of $730-$800 Million, Days Before Public Listing](https://decrypt.co/64108/coinbase-blowout-q1-profit-days-ahead-of-april-14-direct-listing) (Decrypt)
@@ -870,7 +870,7 @@ layout: category
 - [Ethereum now an option on Amazon’s managed blockchain service](https://www.theblockcrypto.com/linked/96875/amazon-managed-blockchain-ethereum) (The Block)
 - [Grimes made $5.8 million in under 20 minutes selling crypto-based artwork](https://www.businessinsider.com/grimes-nft-art-warnymph-sells-for-millions-20-minutes-2021-3?op=1&scrolla=5eb6d68b7fedc32c19ef33b4) (Insider)
 - [How a 10-second video clip sold for $6.6 million](https://www.reuters.com/article/retail-trading-nfts-idUKL8N2KV6X9) (Reuters)
-- [NFTs and a Thousand True Fans](https://a16z.com/2021/02/27/nfts-and-a-thousand-true-fans/) (Chris Dixon)
+- [NFTs and a Thousand True Fans](https://a16z.com/2021/02/27/nfts-and-a-thousand-true-fans/) (a16z)
 
 ### February
 
@@ -898,20 +898,20 @@ layout: category
 - [Coinbase to Suspend XRP Trading Following SEC Suit Against Ripple](https://www.coindesk.com/coinbase-suspends-xrp-trading) (CoinDesk)
 - [SEC Sues Ripple Over 7-Year, $1.3B ‘Ongoing’ XRP Sale](https://www.coindesk.com/sec-sues-ripple-over-7-year-1-3b-ongoing-xrp-sale) (CoinDesk)
 - [Ripple says it will be sued by the SEC, in what the company calls a parting shot at the crypto industry](https://fortune.com/2020/12/21/ripple-to-be-sued-by-sec-cryptocurrency-xrp/) (Fortune)
-- [Bitcoin Hits Record Above $20K as Analysts Remain Confident of Future](https://www.coindesk.com/bitcoin-price-breaks-20k) (Coindesk)
-- [US Lawmakers Introduce Bill That Would Require Stablecoin Issuers to Obtain Bank Charters](https://www.coindesk.com/us-lawmakers-introduce-bill-that-would-require-stablecoin-issuers-to-obtain-bank-charters) (Coindesk)
+- [Bitcoin Hits Record Above $20K as Analysts Remain Confident of Future](https://www.coindesk.com/bitcoin-price-breaks-20k) (CoinDesk)
+- [US Lawmakers Introduce Bill That Would Require Stablecoin Issuers to Obtain Bank Charters](https://www.coindesk.com/us-lawmakers-introduce-bill-that-would-require-stablecoin-issuers-to-obtain-bank-charters) (CoinDesk)
 - [Libra Rebrands to ‘Diem’ in Anticipation of 2021 Launch](https://www.coindesk.com/libra-diem-rebrand) (CoinDesk)
 
 ### November
 
 - [Bitcoin Hits New Record, This Time With Less Talk of a Bubble](https://www.nytimes.com/2020/11/30/technology/bitcoin-record-price.html) (NYTimes)
-- [Ethereum 2.0’s Genesis Day Is Officially Set for Dec. 1](https://www.coindesk.com/ethereum-2-0-launch-genesis-day-dec-1) (Coindesk)
+- [Ethereum 2.0’s Genesis Day Is Officially Set for Dec. 1](https://www.coindesk.com/ethereum-2-0-launch-genesis-day-dec-1) (CoinDesk)
 - [Ethereum 2.0 Set to Launch on December 1](https://decrypt.co/47193/ethereum-2-0-set-to-launch-on-december-1) (Decrypt)
 
 ### October
 
 - [PayPal in Talks to Buy Crypto Firms Including BitGo](https://www.bloomberg.com/news/articles/2020-10-22/paypal-said-to-be-in-talks-to-buy-crypto-firms-including-bitgo?sref=sZAFdZwV) (Bloomberg)
-- [Central Bank of Bahamas Launches Landmark ‘Sand Dollar’ Digital Currency](https://www.coindesk.com/central-bank-of-bahamas-launches-landmark-sand-dollar-digital-currency) (Coindesk)
+- [Central Bank of Bahamas Launches Landmark ‘Sand Dollar’ Digital Currency](https://www.coindesk.com/central-bank-of-bahamas-launches-landmark-sand-dollar-digital-currency) (CoinDesk)
 - [PayPal to allow cryptocurrency buying, selling and shopping on its network](https://www.reuters.com/article/idUSL1N2HB14U) (Reuters)
 - [‘DeFi’ Replaces ‘Blockchain’ as the Must-Have Crypto Moniker](https://www.bloomberg.com/news/articles/2020-10-13/-defi-replaces-blockchain-as-the-must-have-crypto-moniker?sref=sZAFdZwV) (Bloomberg)
 - [Jack Dorsey’s Square purchases $50 million worth of bitcoin](https://www.theblockcrypto.com/post/80175/jack-dorsey-square-purchases-50-million-worth-of-bitcoin) (The Block)
@@ -929,7 +929,7 @@ layout: category
 ### July
 
 - [Coinbase says it prevented over 1,000 customers from sending $280,000 worth of bitcoin to Twitter hackers](https://www.theblockcrypto.com/post/72200/coinbase-says-it-prevented-over-1000-customers-from-sending-280000-worth-of-bitcoin-to-twitter-hackers) (The Block)
-- [Sale of the Century: The Inside Story of Ethereum’s 2014 Premine](https://www.coindesk.com/sale-of-the-century-the-inside-story-of-ethereums-2014-premine) (Coindesk)
+- [Sale of the Century: The Inside Story of Ethereum’s 2014 Premine](https://www.coindesk.com/sale-of-the-century-the-inside-story-of-ethereums-2014-premine) (CoinDesk)
 - [Exclusive: Crypto exchange Coinbase readies landmark stock market listing, sources say](https://www.reuters.com/article/us-coinbase-ipo-exclusive/exclusive-cryptocurrency-exchange-coinbase-readies-stock-market-listing-sources-idUSKBN24A21W) (Reuters)
 
 ### May
@@ -976,7 +976,7 @@ layout: category
 - [PayPal Bails on Facebook-Led Libra Cryptocurrency Dream](https://www.bloomberg.com/news/articles/2019-10-04/paypal-pulls-out-of-facebook-led-libra-cryptocurrency-group) (Bloomberg)
 - [PayPal withdraws from Facebook’s libra cryptocurrency](https://www.cnbc.com/2019/10/04/paypal-withdraws-from-facebooks-libra-cryptocurrency.html) (CNBC)
 - [Visa, Mastercard, Others Reconsider Involvement in Facebook's Libra Network](https://www.wsj.com/articles/visa-mastercard-others-reconsider-involvement-in-facebook-s-libra-network-11569967023) (WSJ)
-- [EOS Maker Block.One Settles With SEC Over Unregistered Securities Sale](https://www.coindesk.com/eos-maker-block-one-settles-with-sec-over-unregistered-securities-sale) (Coindesk)
+- [EOS Maker Block.One Settles With SEC Over Unregistered Securities Sale](https://www.coindesk.com/eos-maker-block-one-settles-with-sec-over-unregistered-securities-sale) (CoinDesk)
 
 ### September
 
@@ -988,7 +988,7 @@ layout: category
 
 ### August
 
-- [Binance enters into crypto lending space, offers interest-earning opportunities for BNB, ETC and Tethe](https://www.reuters.com/article/us-amazon-com-lawsuit/top-u-s-publishers-sue-amazons-audible-for-copyright-infringement-idUSKCN1VD1ZY) (Reuters)
+- [Binance enters into crypto lending space, offers interest-earning opportunities for BNB, ETC and Tethe](https://www.reuters.com/article/us-amazon-com-lawsuit/top-u-s-publishers-sue-amazons-audible-for-copyright-infringement-idUSKCN1VD1ZY) (The Block)
 - [Facebook’s Libra backers look to distance themselves from project](https://www.ft.com/content/05be7adc-c4c1-11e9-a8e9-296ca66511c9) (FT)
 - [Top 10 Crypto Memes](https://medium.com/brd-blog/top-10-crypto-memes-f26b25343659) (BRD)
 - [Binance planning to launch ‘Venus,’ similar to Facebook’s upcoming cryptocurrency Libra](https://www.theblockcrypto.com/2019/08/19/binance-planning-to-launch-venus-similar-to-facebooks-upcoming-cryptocurrency-libra/) (The Block)
@@ -1004,12 +1004,12 @@ layout: category
 - [China, home to the world’s biggest cryptocurrency mining farms, now wants to ban them completely](https://www.scmp.com/tech/policy/article/3005334/china-home-worlds-biggest-cryptocurrency-mining-farms-now-wants-ban) (South China Morning Post)
 - [Bitcoin jumps 20 percent, mystery order seen as catalyst](https://www.reuters.com/article/us-crypto-currencies/bitcoin-soars-20-percent-mystery-buyer-seen-as-catalyst-idUSKCN1RE0JY) (Reuters)
 - [April Fools: Traders Chase Another Unexplainable Bitcoin Rally](https://www.bloomberg.com/news/articles/2019-04-02/bitcoin-s-60-minute-surge-isn-t-changing-pros-outlook-yet?utm_medium=social&utm_campaign=socialflow-organic&utm_content=crypto&utm_source=twitter) (Bloomberg)
-- [Report: ICOs Raised $118 Million in Q1 2019, Over 58 Times Less Than in Q1 2018](https://cointelegraph.com/news/report-icos-raised-118-million-in-q1-2019-over-58-times-less-than-in-q1-2018) (CoinTelegraph)
+- [Report: ICOs Raised $118 Million in Q1 2019, Over 58 Times Less Than in Q1 2018](https://cointelegraph.com/news/report-icos-raised-118-million-in-q1-2019-over-58-times-less-than-in-q1-2018) (Cointelegraph)
 
 ### March
 
 - [Hottest Crypto Coin's Massive Rally Echoes Bitcoin's Glory Days](https://www.bloomberg.com/news/articles/2019-03-15/hottest-crypto-coin-s-massive-rally-echoes-bitcoin-s-glory-days) (Bloomberg)
-- [Coinbase Pushes Out Ex-Hacking Team Employees Following Uproar](https://www.coindesk.com/coinbase-pushes-out-ex-hacking-team-employees-following-uproar) (Coindesk)
+- [Coinbase Pushes Out Ex-Hacking Team Employees Following Uproar](https://www.coindesk.com/coinbase-pushes-out-ex-hacking-team-employees-following-uproar) (CoinDesk)
 - [Coinbase Users Struggle to Delete Their Accounts in Protest](https://motherboard.vice.com/en_us/article/xwb7xj/coinbase-users-struggle-to-delete-their-accounts-in-protest) (Motherboard)
 - [Living up to our values and the Neutrino acquisition](https://blog.coinbase.com/living-up-to-our-values-and-the-neutrino-acquisition-ba98174cdcf6) (Coinbase Blog)
 
@@ -1024,7 +1024,7 @@ layout: category
 
 ### January
 
-- [BitTorrent Tokens Sold Out in Under 15 Minutes, Netting Over $7 Mln](https://cointelegraph.com/news/bittorrent-tokens-sold-out-in-under-15-minutes-netting-over-7-mln) (CoinTelegraph)
+- [BitTorrent Tokens Sold Out in Under 15 Minutes, Netting Over $7 Mln](https://cointelegraph.com/news/bittorrent-tokens-sold-out-in-under-15-minutes-netting-over-7-mln) (Cointelegraph)
 - [The U.S. Government Shutdown Has Delivered A Surprise Blow To Bitcoin](https://www.forbes.com/sites/billybambrough/2019/01/24/the-u-s-government-shutdown-has-delivered-a-surprise-blow-to-bitcoin/#a6543612ec11) (Forbes)
 
 ## 2018
@@ -1076,7 +1076,7 @@ layout: category
 - [The Hot New Subject on Campus? It's Blockchain](http://fortune.com/2018/08/28/blockchain-courses/) (Fortune)
 - [The World’s Oldest Blockchain Has Been Hiding in the New York Times Since 1995](https://motherboard.vice.com/en_us/article/j5nzx4/what-was-the-first-blockchain) (Motherboard)
 - [‘Bitcoin Jesus’ Is Having a Hard Time Winning Over True Believers](https://www.bloomberg.com/news/articles/2018-08-20/-bitcoin-jesus-having-a-hard-time-winning-over-true-believers) (Bloomberg)
-- [Crypto crash: Despite a strong quarter, Nvidia shares fall on disappointing forecast](https://siliconangle.com/2018/08/16/despite-another-strong-quarter-nvidia-shares-fall-disappointing-forecast/) (SiliconAngle)
+- [Crypto crash: Despite a strong quarter, Nvidia shares fall on disappointing forecast](https://siliconangle.com/2018/08/16/despite-another-strong-quarter-nvidia-shares-fall-disappointing-forecast/) (SiliconANGLE)
 - [A Culture War Is Brewing Between Bitcoin’s Old and New Money](https://www.bloomberg.com/news/articles/2018-08-06/a-culture-war-is-brewing-between-bitcoin-s-old-and-new-money) (Bloomberg)
 - [Wall Street isn’t boosting bitcoin](https://qz.com/1349207/wall-streets-interest-in-bitcoin-like-ices-bakkt-isnt-boosting-crypto-prices/) (Quartz)
 
@@ -1106,7 +1106,7 @@ layout: category
 - [The Wealthy Are Hoarding $10 Billion of Bitcoin in Bunkers](https://www.bloomberg.com/news/articles/2018-05-09/bunkers-for-the-wealthy-are-said-to-hoard-10-billion-of-bitcoin) (Bloomberg)
 - [Tweet thread about using crypto for social networking](https://twitter.com/pt/status/994066600323158018) (Parker Thompson @pt)
 - [Bitcoin Sees Wall Street Warm to Trading Virtual Currency](https://www.nytimes.com/2018/05/07/technology/bitcoin-new-york-stock-exchange.html) (NYTimes)
-- [CoinTalk](https://medium.com/s/cointalk) (podcast)
+- [CoinTalk](https://medium.com/s/cointalk) (Podcast)
 - [Telegram Messaging App Scraps Plans for Public Coin Offering](https://www.wsj.com/articles/telegram-messaging-app-scraps-plans-for-public-coin-offering-1525281933) (WSJ)
 
 ### April

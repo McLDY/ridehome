@@ -236,7 +236,7 @@ layout: category
 
 - [Klaviyo files to go public in latest sign of life for IPO market](https://www.cnbc.com/2023/08/25/klaviyo-files-to-go-public-in-latest-sign-of-life-for-ipo-market.html) (CNBC)
 - [Silicon Valley start-ups revive listing plans as Arm reignites IPO market](https://www.ft.com/content/4a305ad3-f91f-46ad-977f-830a2e1ee5af) (FT)
-- [Apple, Samsung to invest in Arm as it eyes September IPO](https://asia.nikkei.com/Business/Tech/Semiconductors/Apple-Samsung-to-invest-in-Arm-as-it-eyes-September-IPO) (NikkeiAsia)
+- [Apple, Samsung to invest in Arm as it eyes September IPO](https://asia.nikkei.com/Business/Tech/Semiconductors/Apple-Samsung-to-invest-in-Arm-as-it-eyes-September-IPO) (Nikkei Asia)
 - [SoftBank’s Arm Targets $60 Billion Value in September IPO](https://www.bloomberg.com/news/articles/2023-08-02/softbank-s-arm-targets-60-billion-plus-value-for-september-ipo?sref=Szq5ylDR) (Bloomberg)
 
 ### May
@@ -277,7 +277,7 @@ layout: category
 
 ### November
 
-- [India’s Paytm Tumbles Another 13% After First-Day IPO Flop](https://www.bloomberg.com/news/articles/2021-11-22/paytm-under-scrutiny-after-first-day-flop-followed-record-ipo?sref=Szq5ylDR) (Boomberg)
+- [India’s Paytm Tumbles Another 13% After First-Day IPO Flop](https://www.bloomberg.com/news/articles/2021-11-22/paytm-under-scrutiny-after-first-day-flop-followed-record-ipo?sref=Szq5ylDR) (Bloomberg)
 - [Paytm falls 27% on first trading day after India’s largest IPO](https://techcrunch.com/2021/11/17/india-paytm-makes-market-debut/) (TechCrunch)
 
 ### October
@@ -355,7 +355,7 @@ layout: category
 - [Airbnb files confidential IPO paperwork](https://www.cnbc.com/2020/08/19/airbnb-has-filed-confidential-ipo-paperwork.html) (CNBC)
 - [Airbnb Files Confidentially for IPO With SEC](https://www.wsj.com/articles/airbnb-files-confidentially-for-ipo-with-sec-11597870752?mod=djemalertNEWS) (WSJ)
 - [Online Thrift Shop ThredUp Plans IPO Early Next Year](https://www.bloomberg.com/news/articles/2020-08-20/online-thrift-shop-thredup-is-said-to-plan-ipo-early-next-year?sref=MzDxCtkS) (Bloomberg)
-- [Airbnb Plans to File Confidentially for IPO in August (WSJ)](https://www.cnbc.com/2020/08/10/spacex-starlink-satellte-production-now-120-per-month.html?__source=twitter%7Cmain) (CNBC)
+- [Airbnb Plans to File Confidentially for IPO in August (WSJ)](https://www.cnbc.com/2020/08/10/spacex-starlink-satellte-production-now-120-per-month.html?__source=twitter%7Cmain) (WSJ)
 
 ### July
 
@@ -373,7 +373,7 @@ layout: category
 
 ### March
 
-- [Classic iPod Hackers Say There’s No Better Way to Listen to Music](https://onezero.medium.com/classic-ipod-hackers-say-theres-no-better-way-to-listen-to-music-da754fa9ad35) (One Zero)
+- [Classic iPod Hackers Say There’s No Better Way to Listen to Music](https://onezero.medium.com/classic-ipod-hackers-say-theres-no-better-way-to-listen-to-music-da754fa9ad35) (OneZero)
 
 ### February
 
@@ -433,7 +433,7 @@ layout: category
 ### February
 
 - [Uber and Lyft drivers will reportedly get stock in the highly anticipated IPOs](https://www.cnbc.com/2019/02/28/uber-and-lyft-drivers-will-reportedly-get-stock-in-the-highly-anticipated-ipos.html) (CNBC)
-- [Mining Giant Bitmain Posts $500 Million Loss in IPO Financial Filing](https://www.coindesk.com/mining-giant-bitmain-posts-500-million-loss-in-ipo-financial-filing) (Coindesk)
+- [Mining Giant Bitmain Posts $500 Million Loss in IPO Financial Filing](https://www.coindesk.com/mining-giant-bitmain-posts-500-million-loss-in-ipo-financial-filing) (CoinDesk)
 
 ### January
 

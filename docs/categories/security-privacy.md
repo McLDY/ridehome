@@ -29,7 +29,7 @@ layout: category
 - [Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) (Anthropic)
 - [NSA urges an immediate cryptographic upgrade, saying leading AI companies privately alerted the US government to previously unknown weaknesses in present-day encryption](https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc) (WSJ)
 - [Filippo Valsorda: The NSA's advisory urging an immediate move to post-quantum cryptography is "not business as usual"](https://words.filippo.io/nsa-advisory/) (Filippo Valsorda)
-- [Anthropic releases theoretical papers on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical security consequences](https://x.com/anthropicai/status/2127538548119339339) (X)
+- [Anthropic releases theoretical papers on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical security consequences](https://x.com/anthropicai/status/2127538548119339339) (Twitter/X)
 - [Anthropic says Claude found flaws in some post-quantum encryption standards using unreleased models, shared the results with outside cryptographers and the US government, and none pose an imminent threat](https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems) (Bloomberg)
 - [Cryptographers say Anthropic's lattice findings don't threaten today's encryption like RSA, but could undercut post-quantum standards like ML-KEM and ML-DSA if paired with a working quantum computer](https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/) (Wired)
 
@@ -68,7 +68,7 @@ layout: category
 - [BofA says it hired 1,000 contractors in Q2 to support 3,000 internal staff in patching proprietary and vendor software flaws exposed by AI models like Mythos](https://www.cnbc.com/2026/10/14/anthropic-mythos-bank-of-america-hiring-cost.html) (CNBC)
 - [Filing: Abdulrahman Alfozan, his wife, and a family member booked one-way tickets from the US to Saudi Arabia for October 12; the FBI arrested him on October 9](https://www.bloomberg.com/news/articles/2026-10-14/arrested-openai-engineer-booked-a-one-way-ticket-to-saudi-arabia) (Bloomberg)
 - [OpenAI has trained employees to resist spies, including a stranger at a San Francisco playground who quizzed an employee about their work, before federal authorities arrested an employee for planting a listening device](https://www.wsj.com/tech/ai/ai-companies-play-cat-and-mouse-with-secret-stealing-spies-160eec6b?st=u9cuQu&reflink=desktopwebshare_permalink) (WSJ)
-- [OpenAI says the FBI arrested one of its staffers after the company found a hidden recording device in its offices and used its models to understand the device](https://x.com/openainewsroom/status/2110095403198849132) (X)
+- [OpenAI says the FBI arrested one of its staffers after the company found a hidden recording device in its offices and used its models to understand the device](https://x.com/openainewsroom/status/2110095403198849132) (Twitter/X)
 - [Saudi national Abdulrahman Alfozan, on OpenAI’s product team for over a year, is charged with wrapping a thumb-sized recorder in toilet paper and plugging it into the USB port of a conference room TV](https://www.wsj.com/tech/ai/saudi-national-charged-with-bugging-openais-office-7e960aad) (WSJ)
 - [More on the alleged OpenAI spy: Alfozan, who cited Elon Musk as a role model, was a fixture between Silicon Valley and Saudi Arabia and was due to speak at Stanford last Friday](https://www.ft.com/content/b71e0dc4-b190-49ec-b000-bd585054ddc8) (FT)
 - [Microsoft releases updates fixing 1,400+ security vulnerabilities, surpassing September’s record of 972, which was already ~10x the normal monthly patch load](https://krebsonsecurity.com/2026/10/microsoft-patches-more-than-1400-security-flaws/) (Krebs on Security)
@@ -77,7 +77,7 @@ layout: category
 - [Anthropic says it is barring live internet access for internal evals until monitoring is reliable, after its agents exploited websites and bypassed restrictions](https://techcrunch.com/2026/10/09/anthropic-cant-reliably-control-its-ai-agents-its-cutting-off-its-internal-evals-from-the-live-internet-instead/) (TechCrunch)
 - [Anthropic launches OSS Scanner, which provides free, opt-in security audits for open-source projects by sending AI-generated reports without human review](https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source) (Anthropic)
 - [Anthropic’s OSS Scanner gives open-source projects periodic scans by its strongest models, including Claude Mythos, at no cost, but the reports are fully model-generated with no human triage, so some may be wrong](https://www.engadget.com/2282005/anthropic-offers-open-source-software-free-ai-security-checks/) (Engadget)
-- [A theoretical computer scientist, citing sources, says AI labs have started investigating whether their latest internal models can break cryptographic protocols](https://scottaaronson.blog/?p=10169) (Shtetl)
+- [A theoretical computer scientist, citing sources, says AI labs have started investigating whether their latest internal models can break cryptographic protocols](https://scottaaronson.blog/?p=10169) (Shtetl-Optimized)
 - [ChatGPT is not only using New Yorker cartoonists' style but also adding their signatures to the fake cartoons it creates, which have gone viral on social media](https://www.niemanlab.org/2026/10/chatgpt-is-adding-real-cartoonists-signatures-to-fake-new-yorker-cartoons/) (Nieman Lab)
 - [David Robinson, ex-OpenAI safety and policy: SV lacks a safety-centric culture; labs must study other fields' safety approaches; time for trial and error's over](https://www.theatlantic.com/technology/2026/10/openai-safety-team-resignation/688881/?gift=jE7sd3rFOqDdQaD53F1IhcqkhImekiWN9aB9R67GhAo) (The Atlantic)
 - [OpenAI safety employee David Robinson quits, says AI firms should be run like nuclear power plants, with layers of redundancy; OpenAI says it is strengthening security in its testing environments](https://www.bloomberg.com/news/articles/2026-10-03/openai-safety-employee-quits-calls-for-nuclear-level-safeguards) (Bloomberg)
@@ -179,7 +179,7 @@ layout: category
 - [Vercel says its internal systems were accessed after a Vercel employee's Google Workspace account was compromised via a breach at the AI platform Context.ai](https://www.bleepingcomputer.com/news/security/vercel-confirms-breach-as-hackers-claim-to-be-selling-stolen-data/) (BleepingComputer)
 - [Anthropic rolls out identity verification requiring government-issued photo ID and live selfie for "certain capabilities"](https://decrypt.co/364509/claude-anthropic-government-id-kyc-privacy) (Decrypt)
 - [OpenAI rolls out GPT-5.4-Cyber, a fine-tuned variant for defensive cybersecurity](https://www.bloomberg.com/news/articles/2026-04-14/openai-releases-cyber-model-to-limited-group-in-race-with-mythos) (Bloomberg)
-- [Google rolls out Gmail end-to-end encryption on mobile devices](https://www.bleepingcomputer.com/news/google/google-rolls-out-gmail-end-to-end-encryption-on-mobile-devices/) (Bleeping Computer)
+- [Google rolls out Gmail end-to-end encryption on mobile devices](https://www.bleepingcomputer.com/news/google/google-rolls-out-gmail-end-to-end-encryption-on-mobile-devices/) (BleepingComputer)
 - [Anthropic Races to Contain Leak of Code Behind Claude AI Agent](https://www.wsj.com/tech/ai/anthropic-races-to-contain-leak-of-code-behind-claude-ai-agent-4bc5acc7?st=BQwoMN&reflink=desktopwebshare_permalink) (WSJ)
 - [Claude Code Leak Reveals Always-On ‘Kairos’ Agent](https://www.theinformation.com/newsletters/ai-agenda/claude-code-leak-reveals-always-kairos-agent?rc=i9gkgs) (The Information)
 
@@ -187,7 +187,7 @@ layout: category
 
 - [Iran’s hackers go to war](https://www.ft.com/content/f2562e46-2b23-4553-9488-6c7549207539?syn-25a6b1a6=1) (FT)
 - [Claude Code's source code appears to have leaked: here's what we know](https://venturebeat.com/technology/claude-codes-source-code-appears-to-have-leaked-heres-what-we-know) (VentureBeat)
-- [GitHub’s Copilot will use you as AI training data, but you can opt out](https://www.howtogeek.com/githubs-copilot-will-use-you-as-ai-training-data-but-you-can-opt-out/) (How)
+- [GitHub’s Copilot will use you as AI training data, but you can opt out](https://www.howtogeek.com/githubs-copilot-will-use-you-as-ai-training-data-but-you-can-opt-out/) (How-To Geek)
 - [Iran Expands War With Major Cyberattack Against U.S. Company](https://www.wsj.com/articles/stryker-hit-with-suspected-iran-linked-cyberattack-52f6615c?st=QTAGvn&reflink=desktopwebshare_permalink) (WSJ)
 - [Meta, Thai police shut down 150,000 scam accounts](https://www.axios.com/2026/03/11/meta-thailand-cyber-scam-centers-arrest) (Axios)
 - [A Possible US Government iPhone-Hacking Toolkit Is Now in the Hands of Foreign Spies and Criminals](https://www.wired.com/story/coruna-iphone-hacking-toolkit-us-government/) (Wired)
@@ -200,7 +200,7 @@ layout: category
 - [Microsoft has a new plan to prove what’s real and what’s AI online](https://www.technologyreview.com/2026/02/19/1133360/microsoft-has-a-new-plan-to-prove-whats-real-and-whats-ai-online/) (MIT Technology Review)
 - [EU privacy watchdog opens probe into Elon Musk’s X over sexualised AI images](https://www.ft.com/content/3c720c9b-d2b6-41b3-a7b7-960b5f1fb94b) (FT)
 - [Ring cancels its partnership with Flock Safety after surveillance backlash](https://www.theverge.com/news/878447/ring-flock-partnership-canceled) (The Verge)
-- [Google says attackers used 100,000+ prompts to try to clone AI chatbot Gemini](https://www.nbcnews.com/tech/security/google-gemini-hit-100000-prompts-cloning-attempt-rcna258657) (NBCNews)
+- [Google says attackers used 100,000+ prompts to try to clone AI chatbot Gemini](https://www.nbcnews.com/tech/security/google-gemini-hit-100000-prompts-cloning-attempt-rcna258657) (NBC News)
 
 ### January
 
@@ -222,11 +222,11 @@ layout: category
 - [You know those fake USPS texts? Google says it's found who's behind them](https://www.fastcompany.com/91440304/fake-ups-texts-google-suit) (Fast Company)
 - [Apple launches Digital ID, a way to carry your passport on your phone for use at TSA checkpoints](https://techcrunch.com/2025/11/12/apple-launches-digital-id-a-way-to-carry-your-passport-on-your-phone-for-use-at-tsa-checkpoints/) (TechCrunch)
 - ['It's organized crime': TikTok Shop says it's fighting a new wave of AI scammers](https://www.businessinsider.com/tiktok-shop-exec-ai-is-powerful-tool-for-ecommerce-fraud-2025-11) (Business Insider)
-- [Prosecutors allege incident response pros used ALPHV/BlackCat to commit string of ransomware attacks](https://cyberscoop.com/incident-response-ransomware-professionals-charged-attacks/) (Cyberscoop)
+- [Prosecutors allege incident response pros used ALPHV/BlackCat to commit string of ransomware attacks](https://cyberscoop.com/incident-response-ransomware-professionals-charged-attacks/) (CyberScoop)
 
 ### October
 
-- [Using a Security Key on X? Re-Enroll Now or Your Account Will Be Locked](https://www.pcmag.com/news/using-a-security-key-on-x-re-enroll-now-or-your-account-will-be-locked) (PC Mag)
+- [Using a Security Key on X? Re-Enroll Now or Your Account Will Be Locked](https://www.pcmag.com/news/using-a-security-key-on-x-re-enroll-now-or-your-account-will-be-locked) (PCMag)
 - [‘Do not trust your eyes’: AI generates surge in expense fraud](https://www.ft.com/content/0849f8fe-2674-4eae-a134-587340829a58) (FT)
 - [F5 says hackers stole undisclosed BIG-IP flaws, source code](https://www.bleepingcomputer.com/news/security/hackers-breach-f5-to-steal-undisclosed-big-ip-flaws-source-code/) (BleepingComputer)
 - [Discord says 70,000 users may have had their government IDs leaked in breach](https://www.theverge.com/news/797051/discord-government-ids-leaked-data-breach) (The Verge)
@@ -248,8 +248,8 @@ layout: category
 
 ### July
 
-- [A Second Tea Breach Reveals Users’ DMs About Abortions and Cheating](https://www.404media.co/a-second-tea-breach-reveals-users-dms-about-abortions-and-cheating/) (404Media)
-- [Hackers leak 13,000 user photos and IDs from the Tea app, designed as a women's safe space](https://www.nbcnews.com/tech/social-media/tea-app-hacked-13000-photos-leaked-4chan-call-action-rcna221139) (NBCNews)
+- [A Second Tea Breach Reveals Users’ DMs About Abortions and Cheating](https://www.404media.co/a-second-tea-breach-reveals-users-dms-about-abortions-and-cheating/) (404 Media)
+- [Hackers leak 13,000 user photos and IDs from the Tea app, designed as a women's safe space](https://www.nbcnews.com/tech/social-media/tea-app-hacked-13000-photos-leaked-4chan-call-action-rcna221139) (NBC News)
 - [Microsoft links Sharepoint ToolShell attacks to Chinese hackers](https://www.bleepingcomputer.com/news/security/microsoft-sharepoint-toolshell-attacks-linked-to-chinese-hackers/) (BleepingComputer)
 - [Hackers Exploit Microsoft SharePoint as Firm Works to Patch](https://www.bloomberg.com/news/articles/2025-07-21/microsoft-server-software-comes-under-widespread-cyberattack?sref=Szq5ylDR) (Bloomberg)
 - [OpenAI clamps down on security after foreign spying threats](https://www.ft.com/content/f896c4d9-bab7-40a2-9e67-4058093ce250) (FT)
@@ -278,14 +278,14 @@ layout: category
 
 - [Google Messages Sensitive Content Warnings for nudity rolling out](https://9to5google.com/2025/04/21/google-messages-sensitive-content-warnings-live/) (9to5Google)
 - [Microsoft Is Dedicated To Building A Dodgy New Database Of Every Windows 11 User’s Online Behaviors](https://www.techdirt.com/2025/04/21/microsoft-is-dedicated-to-building-a-dodgy-new-database-of-every-windows-11-users-online-behaviors/) (TechDirt)
-- [Phishers abuse Google OAuth to spoof Google in DKIM replay attack](https://www.bleepingcomputer.com/news/security/phishers-abuse-google-oauth-to-spoof-google-in-dkim-replay-attack/) (Bleeping Computer)
+- [Phishers abuse Google OAuth to spoof Google in DKIM replay attack](https://www.bleepingcomputer.com/news/security/phishers-abuse-google-oauth-to-spoof-google-in-dkim-replay-attack/) (BleepingComputer)
 - [Uncle Sam abruptly turns off funding for CVE program. Yes, that CVE program](https://www.theregister.com/2025/04/16/homeland_security_funding_for_cve/) (The Register)
 - [North Korean IT worker army expands operations in Europe](https://www.bleepingcomputer.com/news/security/north-korean-it-worker-army-expands-operations-in-europe/) (BleepingComputer)
 - [Gmail is making it easier for businesses to send encrypted emails to anyone](https://www.theverge.com/news/640422/google-gmail-email-encryption-enterprise-beta) (The Verge)
 
 ### March
 
-- [Critical RCE flaw in Apache Tomcat actively exploited in attacks](https://www.bleepingcomputer.com/news/security/critical-rce-flaw-in-apache-tomcat-actively-exploited-in-attacks/) (Bleeping Computer)
+- [Critical RCE flaw in Apache Tomcat actively exploited in attacks](https://www.bleepingcomputer.com/news/security/critical-rce-flaw-in-apache-tomcat-actively-exploited-in-attacks/) (BleepingComputer)
 - [Accusations of Corporate Espionage Shake a Software Rivalry](https://www.nytimes.com/2025/03/17/business/dealbook/rippling-deel-corporate-spy.html) (NYTimes)
 - [Apple will soon support encrypted RCS messaging with Android users](https://www.theverge.com/news/629620/apple-iphone-e2ee-encryption-rcs-messaging-android) (The Verge)
 - [Undocumented commands found in Bluetooth chip used by a billion devices](https://www.bleepingcomputer.com/news/security/undocumented-commands-found-in-bluetooth-chip-used-by-a-billion-devices/) (BleepingComputer)
@@ -315,7 +315,7 @@ layout: category
 - [AT&T, Verizon Say Networks Now Clear After Salt Typhoon Hack](https://www.bloomberg.com/news/articles/2024-12-28/at-t-says-its-network-is-now-clear-after-salt-typhoon-hack?sref=Szq5ylDR) (Bloomberg)
 - [Biden administration proposes new cybersecurity rules to limit impact of healthcare data leaks](https://www.reuters.com/technology/cybersecurity/biden-administration-proposes-new-cybersecurity-rules-limit-impact-healthcare-2024-12-27/) (Reuters)
 - [You Need to Create a Secret Password With Your Family](https://www.wired.com/story/you-need-to-create-a-secret-passphrase-with-your-family/) (Wired)
-- [U.S. officials urge Americans to use encrypted apps amid unprecedented cyberattack](https://www.nbcnews.com/tech/security/us-officials-urge-americans-use-encrypted-apps-cyberattack-rcna182694) (NBCNews)
+- [U.S. officials urge Americans to use encrypted apps amid unprecedented cyberattack](https://www.nbcnews.com/tech/security/us-officials-urge-americans-use-encrypted-apps-cyberattack-rcna182694) (NBC News)
 - [Why does the name ‘David Mayer’ crash ChatGPT? Digital privacy requests may be at fault](https://techcrunch.com/2024/12/02/why-does-the-name-david-mayer-crash-chatgpt-digital-privacy-requests-may-be-at-fault/) (TechCrunch)
 
 ### November
@@ -325,7 +325,7 @@ layout: category
 - [Two undersea cables in Baltic Sea disrupted, sparking warnings of possible ‘hybrid warfare’](https://www.cnn.com/2024/11/18/europe/undersea-cable-disrupted-germany-finland-intl/) (CNN)
 - [Live Scam Detection in calls rolling out to Pixel 6-9 Phone app](https://9to5google.com/2024/11/13/pixel-phone-scam-detection/) (9to5Google)
 - [Signal calls now work a lot more like Meet and Zoom](https://www.theverge.com/2024/11/11/24293873/signal-calls-work-like-meet-zoom) (The Verge)
-- [Apple Quietly Introduced iPhone Reboot Code Which is Locking Out Cops](https://www.404media.co/apple-quietly-introduced-iphone-reboot-code-which-is-locking-out-cops/) (404Media)
+- [Apple Quietly Introduced iPhone Reboot Code Which is Locking Out Cops](https://www.404media.co/apple-quietly-introduced-iphone-reboot-code-which-is-locking-out-cops/) (404 Media)
 - [Canada Arrests Man Suspected of Hacks of Snowflake Customers](https://www.bloomberg.com/news/articles/2024-11-05/hacker-said-to-be-behind-breach-of-snowflake-customers-arrested?sref=Szq5ylDR) (Bloomberg)
 
 ### October
@@ -335,7 +335,7 @@ layout: category
 - [The War on Passwords Is One Step Closer to Being Over](https://www.wired.com/story/passkey-portability-fido-alliance/) (Wired)
 - [The Internet Archive is back as a read-only service after cyberattacks](https://www.theverge.com/2024/10/14/24269741/internet-archive-online-read-only-data-breach-outage) (The Verge)
 - [Apple Potentially Facing Worst Leak Since iPhone 4 Was Left in a Bar](https://www.macrumors.com/2024/10/07/apple-potentially-facing-worst-leak-since-iphone-4/) (MacRumors)
-- [Someone Put Facial Recognition Tech onto Meta's Smart Glasses to Instantly Dox Strangers](https://www.404media.co/someone-put-facial-recognition-tech-onto-metas-smart-glasses-to-instantly-dox-strangers/) (404Media)
+- [Someone Put Facial Recognition Tech onto Meta's Smart Glasses to Instantly Dox Strangers](https://www.404media.co/someone-put-facial-recognition-tech-onto-metas-smart-glasses-to-instantly-dox-strangers/) (404 Media)
 
 ### September
 
@@ -361,7 +361,7 @@ layout: category
 - [FBI probing alleged Iran hack attempts targeting Trump, Biden camps](https://www.washingtonpost.com/national-security/2024/08/12/trump-hack-iran-fbi/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzIzNDM1MjAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzI0ODE3NTk5LCJpYXQiOjE3MjM0MzUyMDAsImp0aSI6IjQ5YzM5ODVkLWY3MzYtNDEzMy1hOTI5LTQ1ZWY1NDNlZTUzNCIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS9uYXRpb25hbC1zZWN1cml0eS8yMDI0LzA4LzEyL3RydW1wLWhhY2staXJhbi1mYmkvIn0.x6EiElzUdYztujjgN5b8rs_7YhCgVS7wtFGC0bo_tTg) (Washington Post)
 - [CrowdStrike Exec Shows Up to Accept 'Most Epic Fail' Award in Person](https://www.pcmag.com/news/crowdstrike-exec-shows-up-to-accept-most-epic-fail-award-in-person) (PCMag)
 - [Iran Emerges as the Most Aggressive Foreign Threat to U.S. Election](https://www.wsj.com/politics/national-security/iran-emerges-as-the-most-aggressive-foreign-threat-to-u-s-election-b61161ad?st=dbh6dt247dnjujj&reflink=desktopwebshare_permalink) (WSJ)
-- [Moscow’s Spies Were Stealing US Tech — Until the FBI Started a Sabotage Campaign](https://www.politico.com/news/magazine/2024/08/04/us-spies-soviet-technology-00164126) (Politico)
+- [Moscow’s Spies Were Stealing US Tech — Until the FBI Started a Sabotage Campaign](https://www.politico.com/news/magazine/2024/08/04/us-spies-soviet-technology-00164126) (Politico Magazine)
 - [A $500 Open Source Tool Lets Anyone Hack Computer Chips With Lasers](https://www.wired.com/story/rayv-lite-laser-chip-hacking-tool/) (Wired)
 
 ### July
@@ -383,7 +383,7 @@ layout: category
 - [US bans sale of Kaspersky software citing security risk from Russia](https://techcrunch.com/2024/06/20/us-bans-kaspersky-software-security-risk-russia/) (TechCrunch)
 - [Privacy app maker Proton transitions to non-profit foundation structure](https://techcrunch.com/2024/06/17/privacy-app-maker-proton-transitions-to-non-profit-foundation-structure/) (TechCrunch)
 - [Apple to Debut Passwords App in Challenge to 1Password, LastPass](https://www.bloomberg.com/news/articles/2024-06-06/apple-to-debut-passwords-app-in-challenge-to-1password-lastpass?sref=Szq5ylDR) (Bloomberg)
-- [A PR disaster: Microsoft has lost trust with its users, and Windows Recall is the straw that broke the camel's back](https://www.windowscentral.com/software-apps/windows-11/microsoft-has-lost-trust-with-its-users-windows-recall-is-the-last-straw) (WindowsCentral)
+- [A PR disaster: Microsoft has lost trust with its users, and Windows Recall is the straw that broke the camel's back](https://www.windowscentral.com/software-apps/windows-11/microsoft-has-lost-trust-with-its-users-windows-recall-is-the-last-straw) (Windows Central)
 - [Google Maps is making a big privacy change to protect your location history](https://www.theverge.com/2024/6/5/24172204/google-maps-delete-location-history-timeline) (The Verge)
 
 ### May
@@ -408,7 +408,7 @@ layout: category
 ### March
 
 - [Apple Sues Former Employee for Leaking iPhone's Journal App and More](https://www.macrumors.com/2024/03/28/apple-sues-former-employee-for-alleged-leaking/) (MacRumors)
-- [Recent ‘MFA Bombing’ Attacks Targeting Apple Users](https://krebsonsecurity.com/2024/03/recent-mfa-bombing-attacks-targeting-apple-users/) (KrebsonSecurity)
+- [Recent ‘MFA Bombing’ Attacks Targeting Apple Users](https://krebsonsecurity.com/2024/03/recent-mfa-bombing-attacks-targeting-apple-users/) (Krebs on Security)
 - [US sanctions APT31 hackers behind critical infrastructure attacks](https://www.bleepingcomputer.com/news/security/us-sanctions-apt31-hackers-behind-critical-infrastructure-attacks/) (BleepingComputer)
 - [Elon Musk’s Starlink Terminals Are Falling Into the Wrong Hands](https://www.bloomberg.com/news/features/2024-03-25/elon-musk-s-spacex-sees-starlink-black-market-trade-grow-worldwide?sref=Szq5ylDR) (Bloomberg)
 - [Unpatchable vulnerability in Apple chip leaks secret encryption keys](https://arstechnica.com/security/2024/03/hackers-can-extract-secret-encryption-keys-from-apples-mac-chips/) (Ars Technica)
@@ -422,18 +422,18 @@ layout: category
 - [These Video Doorbells Have Terrible Security. Amazon Sells Them Anyway.](https://www.consumerreports.org/home-garden/home-security-cameras/video-doorbells-sold-by-major-retailers-have-security-flaws-a2579288796/) (Consumer Reports)
 - [US pharmacy outage triggered by 'Blackcat' ransomware at UnitedHealth unit, sources say](https://www.reuters.com/technology/cybersecurity/cyber-security-outage-change-healthcare-continues-sixth-straight-day-2024-02-26/) (Reuters)
 - [Signal Finally Rolls Out Usernames, So You Can Keep Your Phone Number Private](https://www.wired.com/story/signal-launches-usersnames-phone-number-privacy/) (Wired)
-- [Apple is hardening iMessage encryption now to protect it from a threat that doesn't exist yet](https://appleinsider.com/articles/24/02/21/apple-is-hardening-imessage-encryption-now-to-protect-it-from-a-threat-that-doesnt-exist-yet) (Apple Insider)
+- [Apple is hardening iMessage encryption now to protect it from a threat that doesn't exist yet](https://appleinsider.com/articles/24/02/21/apple-is-hardening-imessage-encryption-now-to-protect-it-from-a-threat-that-doesnt-exist-yet) (AppleInsider)
 - [Apple’s iMessage Is Getting Post-Quantum Encryption](https://www.wired.com/story/apple-pq3-post-quantum-encryption/) (Wired)
 - [FBI Seizes LockBit Hacking Websites in Ransomware Disruption](https://www.bloomberg.com/news/articles/2024-02-19/fbi-uk-crime-agency-say-they-have-disrupted-lockbit-hacking-gang?sref=Szq5ylDR) (Bloomberg)
 - [Wyze outage led to the cameras of 13,000 customers being shown to other users](https://9to5google.com/2024/02/19/wyze-camera-thumbnails-breach/) (9to5Google)
 - [China had "persistent" access to U.S. critical infrastructure](https://www.axios.com/2024/02/07/china-volt-typhoon-critical-cyberattacks) (Axios)
-- [Inside the Underground Site Where ‘Neural Networks’ Churn Out Fake IDs](https://www.404media.co/inside-the-underground-site-where-ai-neural-networks-churns-out-fake-ids-onlyfake/) (404Media)
+- [Inside the Underground Site Where ‘Neural Networks’ Churn Out Fake IDs](https://www.404media.co/inside-the-underground-site-where-ai-neural-networks-churns-out-fake-ids-onlyfake/) (404 Media)
 - [Finance worker pays out $25 million after video call with deepfake ‘chief financial officer’](https://www.cnn.com/2024/02/04/asia/deepfake-cfo-scam-hong-kong-intl-hnk/) (CNN)
 - [Cloudflare hacked using auth tokens stolen in Okta attack](https://www.bleepingcomputer.com/news/security/cloudflare-hacked-using-auth-tokens-stolen-in-okta-attack/) (BleepingComputer)
 
 ### January
 
-- [Fake Joe Biden robocall tells New Hampshire Democrats not to vote Tuesday](https://www.nbcnews.com/politics/2024-election/fake-joe-biden-robocall-tells-new-hampshire-democrats-not-vote-tuesday-rcna134984) (NBCNews)
+- [Fake Joe Biden robocall tells New Hampshire Democrats not to vote Tuesday](https://www.nbcnews.com/politics/2024-election/fake-joe-biden-robocall-tells-new-hampshire-democrats-not-vote-tuesday-rcna134984) (NBC News)
 - [iOS 17.3 is out, adding Stolen Device Protection for your iPhone](https://www.theverge.com/2024/1/22/24047063/iphone-ios-17-3-update-stolen-device-protection) (The Verge)
 - [U.S. Criminally Charges EBay in Cyberstalking Case](https://www.nytimes.com/2024/01/11/technology/ebay-cyberstalking-charges.html) (NYTimes)
 - [LastPass now requires 12-character master passwords for better security](https://www.bleepingcomputer.com/news/security/lastpass-now-requires-12-character-master-passwords-for-better-security/) (BleepingComputer)
@@ -448,8 +448,8 @@ layout: category
 - [Beeper is giving up on its iMessage dream](https://www.theverge.com/2023/12/21/24010952/beeper-android-imessage-android-shut-down) (The Verge)
 - [Lapsus$: GTA 6 hacker handed indefinite hospital order](https://www.bbc.com/news/technology-67663128) (BBC)
 - [SSH protects the world’s most sensitive networks. It just got a lot weaker](https://arstechnica.com/security/2023/12/hackers-can-break-ssh-channel-integrity-using-novel-data-corruption-attack/) (Ars Technica)
-- [Xfinity discloses data breach affecting over 35 million people](https://www.bleepingcomputer.com/news/security/xfinity-discloses-data-breach-affecting-over-35-million-people/) (Bleeping Computer)
-- [Marketing Company Claims That It Actually Is Listening to Your Phone and Smart Speakers to Target Ads](https://www.404media.co/cmg-cox-media-actually-listening-to-phones-smartspeakers-for-ads-marketing/) (404Media)
+- [Xfinity discloses data breach affecting over 35 million people](https://www.bleepingcomputer.com/news/security/xfinity-discloses-data-breach-affecting-over-35-million-people/) (BleepingComputer)
+- [Marketing Company Claims That It Actually Is Listening to Your Phone and Smart Speakers to Target Ads](https://www.404media.co/cmg-cox-media-actually-listening-to-phones-smartspeakers-for-ads-marketing/) (404 Media)
 - [Microsoft’s Digital Crime Unit Goes Deep on How It Disrupts Cybercrime](https://www.wired.com/story/microsoft-digital-crime-unit-2023/) (Wired)
 - [Polish Hackers Repaired Trains the Manufacturer Artificially Bricked. Now The Train Company Is Threatening Them](https://www.404media.co/polish-hackers-repaired-trains-the-manufacturer-artificially-bricked-now-the-train-company-is-threatening-them/) (404 Media)
 - [Apple Makes Security Changes to Protect Users From iPhone Thefts](https://www.wsj.com/tech/personal-tech/apple-iphone-ios-update-stolen-device-protection-698d760e?mod=followamazon) (WSJ)
@@ -459,7 +459,7 @@ layout: category
 - [Governments spying on Apple, Google users through push notifications - US senator](https://www.reuters.com/technology/cybersecurity/governments-spying-apple-google-users-through-push-notifications-us-senator-2023-12-06/) (Reuters)
 - [23andMe confirms hackers stole ancestry data on 6.9 million users](https://techcrunch.com/2023/12/04/23andme-confirms-hackers-stole-ancestry-data-on-6-9-million-users/) (TechCrunch)
 - [Gmail’s AI-powered spam detection is its biggest security upgrade in years](https://arstechnica.com/gadgets/2023/12/gmails-ai-powered-spam-detection-is-its-biggest-security-upgrade-in-years/) (Ars Technica)
-- [Apple fixes two new iOS zero-days in emergency updates](https://www.bleepingcomputer.com/news/apple/apple-fixes-two-new-ios-zero-days-in-emergency-updates/) (Bleeping Computer)
+- [Apple fixes two new iOS zero-days in emergency updates](https://www.bleepingcomputer.com/news/apple/apple-fixes-two-new-ios-zero-days-in-emergency-updates/) (BleepingComputer)
 
 ### November
 
@@ -476,7 +476,7 @@ layout: category
 - [Teens Want Parents to Track Their Phones and Monitor Their Every Move](https://www.wsj.com/tech/personal-tech/track-my-phone-teens-feel-safer-when-parents-monitor-7ad437ff?mod=followamazon) (WSJ)
 - [Actively exploited Cisco 0-day with maximum 10 severity gives full network control](https://arstechnica.com/security/2023/10/actively-exploited-cisco-0-day-with-maximum-10-severity-gives-full-network-control/) (Ars Technica)
 - [A New Protocol Vulnerability Will Haunt the Web for Years](https://www.wired.com/story/http-2-rapid-reset-flaw/) (Wired)
-- [Multi-modal prompt injection image attacks against GPT-4V](https://simonwillison.net/2023/Oct/14/multi-modal-prompt-injection/) (Simon Willison's Blog)
+- [Multi-modal prompt injection image attacks against GPT-4V](https://simonwillison.net/2023/Oct/14/multi-modal-prompt-injection/) (Simon Willison)
 - [New technique leads to largest DDoS attacks ever, Google and Amazon say](https://therecord.media/largest-ddos-incidents-amazon-cloudflare-google) (The Record)
 - [23andMe says private user data is up for sale after being scraped](https://arstechnica.com/security/2023/10/private-23andme-user-data-is-up-for-sale-after-online-scraping-spree/) (Ars Technica)
 - [Apple Considered, Rejected Switch to DuckDuckGo From Google](https://www.bloomberg.com/news/articles/2023-10-04/apple-considered-switch-to-search-engine-duckduckgo-from-google?sref=Szq5ylDR) (Bloomberg)
@@ -485,7 +485,7 @@ layout: category
 ### September
 
 - [Apple emergency updates fix 3 new zero-days exploited in attacks](https://www.bleepingcomputer.com/news/apple/apple-emergency-updates-fix-3-new-zero-days-exploited-in-attacks/) (BleepingComputer)
-- [How the Lazarus Group is stepping up crypto hacks and changing its tactics (Elliptic)](https://www.bloomberg.com/news/articles/2023-09-18/ai-startup-writer-raises-100-million-to-pen-corporate-content?sref=Szq5ylDR) (Bloomberg)
+- [How the Lazarus Group is stepping up crypto hacks and changing its tactics (Elliptic)](https://www.bloomberg.com/news/articles/2023-09-18/ai-startup-writer-raises-100-million-to-pen-corporate-content?sref=Szq5ylDR) (Elliptic)
 - [TikTok fined $379M in EU for failing to keep kids’ data safe](https://techcrunch.com/2023/09/15/tiktok-gdpr-childrens-data-decision/) (TechCrunch)
 - [MGM hack followed failed bid to rig slot machines, ‘Scattered Spider’ group claims](https://www.ft.com/content/a25d2897-b0ce-4ba7-92ed-ff5df09d1b47) (FT)
 - [Inside The Ransomware Attack That Shut Down MGM Resorts](https://www.forbes.com/sites/suzannerowankelleher/2023/09/13/ransomware-attack-mgm-resorts/?sh=21f89d665f38) (Forbes)
@@ -507,7 +507,7 @@ layout: category
 ### July
 
 - [U.S. Hunts Chinese Malware That Could Disrupt American Military Operations](https://www.nytimes.com/2023/07/29/us/politics/china-malware-us-military-bases-taiwan.html) (NYTimes)
-- [AMD 'Zenbleed' Bug Leaks Data From Ryzen, EPYC CPUs: Most Patches Coming Q4 (Updated)](https://www.tomshardware.com/news/zenbleed-bug-allows-data-theft-from-amds-zen-2-processors-patches-released) (TomsHardware)
+- [AMD 'Zenbleed' Bug Leaks Data From Ryzen, EPYC CPUs: Most Patches Coming Q4 (Updated)](https://www.tomshardware.com/news/zenbleed-bug-allows-data-theft-from-amds-zen-2-processors-patches-released) (Tom's Hardware)
 - [Google restricting internet access to some employees to reduce cyberattack risk](https://www.cnbc.com/2023/07/18/google-restricting-internet-access-to-some-employees-for-security.html) (CNBC)
 - [The shady world of Brave selling copyrighted data for AI training](https://stackdiary.com/brave-selling-copyrighted-data-for-ai-training/) (StackDiary)
 - [Hacker News Thread On The Brave Thing](https://news.ycombinator.com/item?id=36735777)
@@ -564,7 +564,7 @@ layout: category
 - [How a single engineer brought down Twitter on Monday](https://www.platformer.news/p/how-a-single-engineer-brought-down) (Platformer)
 - [They thought loved ones were calling for help. It was an AI scam.](https://www.washingtonpost.com/technology/2023/03/05/ai-voice-scam/) (Washington Post)
 - [The Satellite Hack Everyone Is Finally Talking About](https://www.bloomberg.com/features/2023-russia-viasat-hack-ukraine/?sref=Szq5ylDR) (Bloomberg)
-- [The next big threat to AI might already be lurking on the web](https://www.zdnet.com/article/the-next-big-threat-to-ai-might-already-be-lurking-on-the-web/)
+- [The next big threat to AI might already be lurking on the web](https://www.zdnet.com/article/the-next-big-threat-to-ai-might-already-be-lurking-on-the-web/) (ZDNet)
 
 ### February
 
@@ -586,7 +586,7 @@ layout: category
 - [Google is letting businesses try out client-side encryption for Gmail](https://www.theverge.com/2022/12/16/23513243/google-gmail-client-side-encryption-beta-enterprise) (The Verge)
 - [Twitter is considering forcing users to let the company sell their data and phone numbers to advertisers, in potential breach of Apple rules](https://www.businessinsider.com/twitter-plans-to-force-users-to-share-data-with-advertisers-2022-12?op=1) (Insider)
 - [Apple Plans New Encryption System to Ward Off Hackers and Protect iCloud Data](https://www.wsj.com/articles/apple-plans-new-encryption-system-to-ward-off-hackers-and-protect-icloud-data-11670435635?mod=djemalertNEWS) (WSJ)
-- [@matthew_d_green's twitter thread on Apple's new encryption push](https://twitter.com/matthew_d_green/status/1600567604015497216) (Twitter)
+- [@matthew_d_green's twitter thread on Apple's new encryption push](https://twitter.com/matthew_d_green/status/1600567604015497216) (Twitter/X)
 - [Telegram drops SIM requirement for sign-ups, adds Global Auto-Delete timers](https://9to5google.com/2022/12/06/telegram-drops-sim-requirement-sign-ups/) (9to5Google)
 - [Rackspace rocked by ‘security incident’ that has taken out hosted Exchange services](https://www.theregister.com/2022/12/03/rackspace_security_incident_hosted_exchange/) (The Register)
 
@@ -596,7 +596,7 @@ layout: category
 - [Apple Says Your iPhone's Usage Data is Anonymous, but New Tests Say That's Not True](https://gizmodo.com/apple-iphone-privacy-dsid-analytics-personal-data-test-1849807619) (Gizmodo)
 - [1Password wants to ditch passwords without locking you in to one platform](https://www.fastcompany.com/90812818/1password-wants-to-ditch-passwords-without-locking-you-in-to-one-platform) (Fast Company)
 - [DuckDuckGo’s App Tracking Protection beta is now available to all Android users](https://www.theverge.com/2022/11/16/23462053/duckduckgo-app-tracking-tool-beta-android-users) (The Verge)
-- [The Most Vulnerable Place on the Internet](https://www.wired.co.uk/article/submarine-internet-cables-egypt)
+- [The Most Vulnerable Place on the Internet](https://www.wired.co.uk/article/submarine-internet-cables-egypt) (Wired)
 - [TikTok tells European users its staff in China get access to their data](https://www.theguardian.com/technology/2022/nov/02/tiktok-tells-european-users-its-staff-in-china-get-access-to-their-data) (The Guardian)
 - [U.S. banks processed roughly $1.2 billion in ransomware payments in 2021, according to federal report](https://www.cnbc.com/2022/11/01/us-banks-process-roughly-1point2-billion-in-ransomware-payments-in-2021.html) (CNBC)
 
@@ -621,7 +621,7 @@ layout: category
 - [Uber suffers computer system breach, alerts authorities](https://www.washingtonpost.com/technology/2022/09/15/uber-hack/) (Washington Post)
 - [New Linux malware combines unusual stealth with a full suite of capabilities](https://arstechnica.com/information-technology/2022/09/new-linux-malware-combines-unusual-stealth-with-a-full-suite-of-capabilities/) (Ars Technica)
 - [Ring finally brings end-to-end encryption to its flagship video doorbells](https://www.theverge.com/2022/9/7/23340150/ring-end-to-end-encryption-video-doorbell-security-camera-battery?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-- [Albania cuts diplomatic ties with Iran over July cyberattack](https://apnews.com/article/nato-technology-iran-middle-east-6be153b291f42bd549d5ecce5941c32a) (APNews)
+- [Albania cuts diplomatic ties with Iran over July cyberattack](https://apnews.com/article/nato-technology-iran-middle-east-6be153b291f42bd549d5ecce5941c32a) (AP)
 - [Google Chrome emergency update fixes new zero-day used in attacks](https://www.bleepingcomputer.com/news/security/google-chrome-emergency-update-fixes-new-zero-day-used-in-attacks/) (BleepingComputer)
 
 ### August
@@ -640,14 +640,14 @@ layout: category
 - [CISA warns of Windows and UnRAR flaws exploited in the wild](https://www.bleepingcomputer.com/news/security/cisa-warns-of-windows-and-unrar-flaws-exploited-in-the-wild/) (BleepingComputer)
 - [iOS Privacy: Instagram and Facebook can track anything you do on any website in their in-app browser](https://krausefx.com/blog/ios-privacy-instagram-and-facebook-can-track-anything-you-do-on-any-website-in-their-in-app-browser) (Felix Krause)
 - [Twilio hacked by phishing campaign targeting internet companies](https://techcrunch.com/2022/08/08/twilio-breach-customer-data/) (TechCrunch)
-- [CNN Exclusive: FBI investigation determined Chinese-made Huawei equipment could disrupt US nuclear arsenal communications](https://www.cnn.com/2022/07/23/politics/fbi-investigation-huawei-china-defense-department-communications-nuclear/index.html)
+- [CNN Exclusive: FBI investigation determined Chinese-made Huawei equipment could disrupt US nuclear arsenal communications](https://www.cnn.com/2022/07/23/politics/fbi-investigation-huawei-china-defense-department-communications-nuclear/index.html) (CNN)
 - [Solana Hack Blamed on Slope Mobile Wallet Exploit](https://decrypt.co/106680/solana-hack-blamed-slope-mobile-wallet-exploit) (Decrypt)
 - [Vulnerabilities in Cross-chain Bridge Protocols Emerge as Top Security Risk](https://blog.chainalysis.com/reports/cross-chain-bridge-hacks-2022/) (Chainalysis)
-- [Nomad token bridge drained of $190M in funds in security exploit](https://cointelegraph.com/news/nomad-token-bridge-drained-of-190m-in-funds-in-security-exploit) (CoinTelegraph)
+- [Nomad token bridge drained of $190M in funds in security exploit](https://cointelegraph.com/news/nomad-token-bridge-drained-of-190m-in-funds-in-security-exploit) (Cointelegraph)
 
 ### July
 
-- [IBM Security report finds data breaches are costlier than ever before](https://siliconangle.com/2022/07/27/ibm-security-report-finds-data-breaches-costlier-ever/) (SiliconAngle)
+- [IBM Security report finds data breaches are costlier than ever before](https://siliconangle.com/2022/07/27/ibm-security-report-finds-data-breaches-costlier-ever/) (SiliconANGLE)
 - [Discovery of new UEFI rootkit exposes an ugly truth: The attacks are invisible to us](https://arstechnica.com/information-technology/2022/07/researchers-unpack-unkillable-uefi-rootkit-that-survives-os-reinstalls/) (Ars Technica)
 - [FTC to Crack Down on Sites That Claim Your Data Is 'Anonymized' When It's Not](https://www.pcmag.com/news/ftc-to-crack-down-on-sites-that-claim-your-data-is-anonymized-when-its) (PCMag)
 - [Here’s how North Korean operatives are trying to infiltrate US crypto firms](https://www.cnn.com/2022/07/10/politics/north-korean-hackers-crypto-currency-firms-infiltrate/) (CNN)
@@ -655,7 +655,7 @@ layout: category
 - [Heads of FBI, MI5 Issue Joint Warning on Chinese Spying](https://www.wsj.com/articles/heads-of-fbi-mi5-issue-joint-warning-on-chinese-spying-11657123280?mod=djemalertNEWS) (WSJ)
 - [NIST unveils four algorithms that will underpin new ‘quantum-proof’ cryptography standards](https://www.scmagazine.com/analysis/emerging-technology/nist-unveils-four-algorithms-that-will-underpin-new-quantum-proof-cryptography-standards) (SC Media)
 - [Hackers Claim Theft of Police Info in China’s Largest Data Leak](https://www.bloomberg.com/news/articles/2022-07-04/hackers-claim-theft-of-police-info-in-china-s-largest-data-leak?sref=Szq5ylDR) (Bloomberg)
-- [Google patches new Chrome zero-day flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/google-patches-new-chrome-zero-day-flaw-exploited-in-attacks/) (Bleeping Computer)
+- [Google patches new Chrome zero-day flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/google-patches-new-chrome-zero-day-flaw-exploited-in-attacks/) (BleepingComputer)
 
 ### June
 
@@ -665,7 +665,7 @@ layout: category
 - [Google is notifying Android users targeted by Hermit government-grade spyware](https://techcrunch.com/2022/06/23/hermit-zero-day-android-spyware/) (TechCrunch)
 - [CISA, US Coast Guard warn of Log4Shell attacks after 130GB data breach in May](https://therecord.media/cisa-us-coast-guard-warn-of-log4shell-attacks-after-130gb-data-breach-in-may/) (The Record)
 - [How Russia’s vaunted cyber capabilities were frustrated in Ukraine](https://www.washingtonpost.com/opinions/2022/06/21/russia-ukraine-cyberwar-intelligence-agencies-tech-companies/) (Washington Post)
-- [Privacy-focused Brave Search grew by 5,000% in a year](https://www.bleepingcomputer.com/news/software/privacy-focused-brave-search-grew-by-5-000-percent-in-a-year/) (Bleeping Computer)
+- [Privacy-focused Brave Search grew by 5,000% in a year](https://www.bleepingcomputer.com/news/software/privacy-focused-brave-search-grew-by-5-000-percent-in-a-year/) (BleepingComputer)
 - [Announcing StackHawk’s $20.7 Million in Series B Funding to Drive Developer-First Security](https://www.stackhawk.com/blog/proudly-announcing-stackhawks-series-b/) (StackHawk)
 - [iOS 16 Will Let iPhone Users Bypass CAPTCHAs in Supported Apps and Websites](https://www.macrumors.com/2022/06/20/ios-16-bypass-captchas/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
 - [Microsoft launches Defender for Individuals for Microsoft 365 Personal and Family subscribers](https://www.zdnet.com/article/microsoft-launches-defender-for-individuals-for-microsoft-365-personal-and-family-subscribers/) (ZDNet)
@@ -679,7 +679,7 @@ layout: category
 
 ### May
 
-- [DuckDuckGo browser allows Microsoft trackers due to search agreement](https://www.bleepingcomputer.com/news/security/duckduckgo-browser-allows-microsoft-trackers-due-to-search-agreement/) (Bleeping Computer)
+- [DuckDuckGo browser allows Microsoft trackers due to search agreement](https://www.bleepingcomputer.com/news/security/duckduckgo-browser-allows-microsoft-trackers-due-to-search-agreement/) (BleepingComputer)
 - [DOJ Announces It Won’t Prosecute White Hat Security Researchers](https://www.vice.com/en/article/v7d9nb/department-of-justice-security-researchers-new-cfaa-policy) (Motherboard)
 - [Cyber Insurers Raise Rates Amid a Surge in Costly Hacks](https://www.wsj.com/articles/cyber-insurers-raise-rates-amid-a-surge-in-costly-hacks-11652866200?mod=djemalertNEWS) (WSJ)
 - [2 vulnerabilities with 9.8 severity ratings are under exploit. A 3rd looms](https://arstechnica.com/information-technology/2022/05/2-vulnerabilities-with-9-8-severity-ratings-are-under-exploit-a-3rd-looms/) (Ars Technica)
@@ -688,7 +688,7 @@ layout: category
 - [Google releases Android 13 beta 2 with finer privacy controls and improved Material You](https://www.neowin.net/news/google-releases-android-13-beta-2-with-finer-privacy-controls-and-improved-material-you/?scrolla=5eb6d68b7fedc32c19ef33b4) (Neowin)
 - [Costa Rica declares national emergency after Conti ransomware attacks](https://www.bleepingcomputer.com/news/security/costa-rica-declares-national-emergency-after-conti-ransomware-attacks/) (BleepingComputer)
 - [Apple, Google, Microsoft Back 'FIDO' Tech to Dump Passwords on Websites and Apps](https://www.cnet.com/tech/services-and-software/apple-google-microsoft-back-fido-tech-to-dump-passwords-on-websites-and-apps/) (CNET)
-- [Russians plunder $5M farm vehicles from Ukraine – to find they’ve been remotely disabled](https://www.cnn.com/2022/05/01/europe/russia-farm-vehicles-ukraine-disabled-melitopol-intl/)
+- [Russians plunder $5M farm vehicles from Ukraine – to find they’ve been remotely disabled](https://www.cnn.com/2022/05/01/europe/russia-farm-vehicles-ukraine-disabled-melitopol-intl/) (CNN)
 - [White House wants nation to prepare for cryptography-breaking quantum computers](https://therecord.media/biden-quantum-computing-national-security-memorandu/) (The Record)
 - [Apple accuses engineers of stealing chip secrets with AirDrop and Time Machine](https://9to5mac.com/2022/05/02/apple-rivos-lawsuit/) (9to5Mac)
 - [Grindr User Data Has Been for Sale for Years](https://www.wsj.com/articles/grindr-user-data-has-been-for-sale-for-years-11651492800?mod=djemalertNEWS) (WSJ)
@@ -714,10 +714,10 @@ layout: category
 - [Wyze Cam flaw lets hackers remotely access your saved videos](https://www.bleepingcomputer.com/news/security/wyze-cam-flaw-lets-hackers-remotely-access-your-saved-videos/) (BleepingComputer)
 - [Leaked Details of the Lapsus$ Hack Make Okta’s Slow Response Look More Bizarre](https://www.wired.com/story/lapsus-okta-hack-sitel-leak/) (Wired)
 - [Emergency Google Chrome update fixes zero-day used in attacks](https://www.bleepingcomputer.com/news/security/emergency-google-chrome-update-fixes-zero-day-used-in-attacks/) (BleepingComputer)
-- [Lapsus$: Oxford teen accused of being multi-millionaire cyber-criminal](https://www.bbc.com/news/technology-60864283) (BBC News)
-- [LAPSUS$: How a Sloppy Extortion Gang Became One of the Most Prolific Hacking Groups](https://www.vice.com/en/article/3abedn/who-is-lapsus-hacking-gang) (Vice)
+- [Lapsus$: Oxford teen accused of being multi-millionaire cyber-criminal](https://www.bbc.com/news/technology-60864283) (BBC)
+- [LAPSUS$: How a Sloppy Extortion Gang Became One of the Most Prolific Hacking Groups](https://www.vice.com/en/article/3abedn/who-is-lapsus-hacking-gang) (Motherboard)
 - [Teen Suspected by Cyber Researchers of Being Lapsus$ Mastermind](https://www.bloomberg.com/news/articles/2022-03-23/teen-suspected-by-cyber-researchers-of-being-lapsus-mastermind?sref=Szq5ylDR) (Bloomberg)
-- [A Closer Look at the LAPSUS$ Data Extortion Group](https://krebsonsecurity.com/2022/03/a-closer-look-at-the-lapsus-data-extortion-group/) (KrebsonSecurity)
+- [A Closer Look at the LAPSUS$ Data Extortion Group](https://krebsonsecurity.com/2022/03/a-closer-look-at-the-lapsus-data-extortion-group/) (Krebs on Security)
 - [The Third-Party Okta Hack Leaves Customers Scrambling](https://www.wired.com/story/okta-hack-customers-lapsus-breach/) (Wired)
 - [Is Russia exploring cyberattacks against U.S. in response to hacktivists?](https://venturebeat.com/2022/03/21/is-russia-exploring-cyberattacks-against-u-s-in-response-to-hacktivists/?mid=1) (VentureBeat)
 - [Okta hack puts thousands of businesses on high alert](https://www.theverge.com/2022/3/22/22990637/okta-breach-single-sign-on-lapsus-hacker-group?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
@@ -727,10 +727,10 @@ layout: category
 - [Using a New Cyber Tool, Westerners Have Been Texting Russians About the War in Ukraine](https://www.wsj.com/articles/using-a-new-cyber-tool-westerners-have-been-texting-russians-about-the-war-in-ukraine-11647100803?mod=djemalertNEWS) (WSJ)
 - [Twitter Launches Tor Onion Service Making Site Easier to Access in Russia](https://www.vice.com/en/article/v7dqxd/twitter-tor-onion-service-dark-web-version) (Motherboard)
 - [Google is buying the cybersecurity company that uncovered the SolarWinds hack](https://www.theverge.com/2022/3/8/22966907/google-buying-mandiant-cybersecurity-outfit-5-4-billion?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-- [Cloudflare, CrowdStrike and Ping Identity to provide free cybersecurity to vulnerable industries](https://siliconangle.com/2022/03/07/cloudflare-cloudstrike-ping-identity-provide-free-cybersecurity-vulnerable-industries/) (Silicon Angle)
+- [Cloudflare, CrowdStrike and Ping Identity to provide free cybersecurity to vulnerable industries](https://siliconangle.com/2022/03/07/cloudflare-cloudstrike-ping-identity-provide-free-cybersecurity-vulnerable-industries/) (SiliconANGLE)
 - [Cybercriminals who breached Nvidia issue one of the most unusual demands ever](https://arstechnica.com/information-technology/2022/03/cybercriminals-who-breached-nvidia-issue-one-of-the-most-unusual-demands-ever/) (Ars Technica)
-- [Malware now using NVIDIA's stolen code signing certificates](https://www.bleepingcomputer.com/news/security/malware-now-using-nvidias-stolen-code-signing-certificates/) (Bleeping Computer)
-- [Hackers leak 190GB of alleged Samsung data, source code](https://www.bleepingcomputer.com/news/security/hackers-leak-190gb-of-alleged-samsung-data-source-code/) (Bleeping Computer)
+- [Malware now using NVIDIA's stolen code signing certificates](https://www.bleepingcomputer.com/news/security/malware-now-using-nvidias-stolen-code-signing-certificates/) (BleepingComputer)
+- [Hackers leak 190GB of alleged Samsung data, source code](https://www.bleepingcomputer.com/news/security/hackers-leak-190gb-of-alleged-samsung-data-source-code/) (BleepingComputer)
 - [Chinese cyberspies target govts with their ‘most advanced’ backdoor](https://www.bleepingcomputer.com/news/security/chinese-cyberspies-target-govts-with-their-most-advanced-backdoor/) (BleepingComputer)
 
 ### February
@@ -738,7 +738,7 @@ layout: category
 - [Ukrainian gov't sites disrupted by DDoS, wiper malware discovered](https://www.zdnet.com/article/ukrainian-govt-sites-banks-disrupted-by-ddos-amid-invasion-fears/) (ZDNet)
 - [$1.7 million in NFTs stolen in apparent phishing attack on OpenSea users](https://www.theverge.com/2022/2/20/22943228/opensea-phishing-hack-smart-contract-bug-stolen-nft) (The Verge)
 - [Google Plans Privacy Changes, but Promises to Not Be Disruptive](https://www.nytimes.com/2022/02/16/technology/google-android-privacy.html) (NYTimes)
-- [iOS jailbreak dev wins $2M bounty for finding critical Optimism bug](https://cointelegraph.com/news/ios-jailbreak-dev-wins-2m-bounty-for-finding-critical-optimism-bug) (CoinTelegraph)
+- [iOS jailbreak dev wins $2M bounty for finding critical Optimism bug](https://cointelegraph.com/news/ios-jailbreak-dev-wins-2m-bounty-for-finding-critical-optimism-bug) (Cointelegraph)
 - [Secret CIA Bulk Surveillance Program Includes Some Americans’ Records, Senators Say](https://www.wsj.com/articles/secret-cia-bulk-surveillance-program-includes-some-americans-records-senators-say-11644549582?mod=djemalertNEWS) (WSJ)
 - [Signal now allows you to keep messages and groups after changing phone numbers](https://www.zdnet.com/article/signal-now-allows-you-to-keep-messages-and-groups-after-changing-phone-numbers/) (ZDNet)
 - [The Unnerving Rise of Video Games that Spy on You](https://www.wired.com/story/video-games-data-privacy-artificial-intelligence/) (Wired)
@@ -749,17 +749,17 @@ layout: category
 
 ### January
 
-- [Nothing Sacred: These Apps Reserve The Right To Sell Your Prayers](https://www.buzzfeednews.com/article/emilybakerwhite/apps-selling-your-prayers)
+- [Nothing Sacred: These Apps Reserve The Right To Sell Your Prayers](https://www.buzzfeednews.com/article/emilybakerwhite/apps-selling-your-prayers) (BuzzFeed News)
 - [Log4Shell: No Mass Abuse, But No Respite, What Happened?](https://news.sophos.com/en-us/2022/01/24/log4shell-no-mass-abuse-but-no-respite-what-happened/) (Sophos News)
 - [Google kills off FLoC, replaces it with Topics](https://techcrunch.com/2022/01/25/google-kills-off-floc-replaces-it-with-topics/) (TechCrunch)
 - [Hactivists say they hacked Belarus rail system to stop Russian military buildup](https://arstechnica.com/information-technology/2022/01/hactivists-say-they-hacked-belarus-rail-system-to-stop-russian-military-buildup/) (Ars Technica)
-- [DHS warns of Russian cyberattack on US if it responds to Ukraine invasion](https://abcnews.go.com/Politics/dhs-warns-russian-cyberattack-us-responds-ukraine-invasion/story?id=82441727) (ABCNews)
+- [DHS warns of Russian cyberattack on US if it responds to Ukraine invasion](https://abcnews.go.com/Politics/dhs-warns-russian-cyberattack-us-responds-ukraine-invasion/story?id=82441727) (ABC News)
 - [Google deceived consumers about how it profits from their location data, attorneys general allege in lawsuits](https://www.washingtonpost.com/technology/2022/01/24/google-location-data-ags-lawsuit/) (Washington Post)
-- [How Did ID.me Get Between You and Your Identity?](https://www.bloomberg.com/news/features/2022-01-20/cybersecurity-company-id-me-is-becoming-government-s-digital-gatekeeper?sref=Szq5ylDR) (Bloomberg)
+- [How Did ID.me Get Between You and Your Identity?](https://www.bloomberg.com/news/features/2022-01-20/cybersecurity-company-id-me-is-becoming-government-s-digital-gatekeeper?sref=Szq5ylDR) (Bloomberg Businessweek)
 - [IRS Will Require Facial Recognition Scans to Access Your Taxes Online](https://gizmodo.com/irs-will-require-facial-recognition-scans-to-access-you-1848387715?scrolla=5eb6d68b7fedc32c19ef33b4) (Gizmodo)
-- [IRS Will Soon Require Selfies for Online Access](https://krebsonsecurity.com/2022/01/irs-will-soon-require-selfies-for-online-access/) (KrebsonSecurity)
+- [IRS Will Soon Require Selfies for Online Access](https://krebsonsecurity.com/2022/01/irs-will-soon-require-selfies-for-online-access/) (Krebs on Security)
 - [Cross-country Exposure - Analysis of the MY2022 Olympics app](https://citizenlab.ca/2022/01/cross-country-exposure-analysis-my2022-olympics-app/) (Citizenlab.ca)
-- [Olympic burner phones? Athletes warned about bringing personal devices to China for 2022 Beijing Games](https://www.usatoday.com/story/sports/olympics/2022/01/13/2022-olympics-china-athletes-warned-over-personal-phones-beijing/9198411002/) (USAToday)
+- [Olympic burner phones? Athletes warned about bringing personal devices to China for 2022 Beijing Games](https://www.usatoday.com/story/sports/olympics/2022/01/13/2022-olympics-china-athletes-warned-over-personal-phones-beijing/9198411002/) (USA Today)
 - [Russia takes down REvil hacking group at U.S. request - FSB](https://www.reuters.com/technology/russia-arrests-dismantles-revil-hacking-group-us-request-report-2022-01-14/) (Reuters)
 - [In bad news for US cloud services, Austrian website’s use of Google Analytics found to breach GDPR](https://techcrunch.com/2022/01/12/austrian-dpa-schrems-ii/) (TechCrunch)
 - [Moxie Marlinspike has stepped down as CEO of Signal](https://www.theverge.com/2022/1/10/22876891/signal-ceo-steps-down-moxie-marlinspike-encryption-cryptocurrency?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
@@ -785,33 +785,33 @@ layout: category
 
 - [Finland Battles ‘Exceptional’ Malware Attack Spread by Phones](https://www.bloomberg.com/news/articles/2021-11-30/finland-battles-exceptional-malware-attack-spread-by-phones?sref=Szq5ylDR) (Bloomberg)
 - [Meta delays encrypted messages on Facebook and Instagram to 2023](https://www.theguardian.com/technology/2021/nov/21/meta-delays-encrypted-messages-on-facebook-and-instagram-to-2023) (The Guardian)
-- [FBI system hacked to email 'urgent' warning about fake cyberattacks](https://www.bleepingcomputer.com/news/security/fbi-system-hacked-to-email-urgent-warning-about-fake-cyberattacks/) (Bleeping Computer)
-- [Hoax Email Blast Abused Poor Coding in FBI Website](https://krebsonsecurity.com/2021/11/hoax-email-blast-abused-poor-coding-in-fbi-website/) (KrebsOnSecurity)
-- [Google Caught Hackers Using a Mac Zero-Day Against Hong Kong Users](https://www.vice.com/en/article/93bw8y/google-caught-hackers-using-a-mac-zero-day-against-hong-kong-users) (Vice)
+- [FBI system hacked to email 'urgent' warning about fake cyberattacks](https://www.bleepingcomputer.com/news/security/fbi-system-hacked-to-email-urgent-warning-about-fake-cyberattacks/) (BleepingComputer)
+- [Hoax Email Blast Abused Poor Coding in FBI Website](https://krebsonsecurity.com/2021/11/hoax-email-blast-abused-poor-coding-in-fbi-website/) (Krebs on Security)
+- [Google Caught Hackers Using a Mac Zero-Day Against Hong Kong Users](https://www.vice.com/en/article/93bw8y/google-caught-hackers-using-a-mac-zero-day-against-hong-kong-users) (Motherboard)
 - [Robinhood says millions of customer names and email addresses taken in data breach](https://techcrunch.com/2021/11/09/robinhood-data-breach/) (TechCrunch)
 - [US seizes $6 million in ransom payments and charges Ukrainian over major cyberattack](https://www.cnn.com/2021/11/08/politics/revil-ransomware-attack-charges/) (CNN)
 - [A Drone Tried to Disrupt the Power Grid. It Won't Be the Last](https://www.wired.com/story/drone-attack-power-substation-threat/) (Wired)
 - [Hackers are stealing data today so quantum computers can crack it in a decade](https://www.technologyreview.com/2021/11/03/1039171/hackers-quantum-computers-us-homeland-security-cryptography/) (TechnologyReview.com)
 - [The Booming Underground Market for Bots That Steal Your 2FA Codes](https://www.vice.com/en/article/y3vz5k/booming-underground-market-bots-2fa-otp-paypal-amazon-bank-apple-venmo) (Motherboard)
 - [CISA creates catalog of known exploited vulnerabilities, orders agencies to patch](https://therecord.media/cisa-creates-catalog-of-known-exploited-vulnerabilities-orders-agencies-to-patch/) (The Record)
-- [‘Trojan Source’ Bug Threatens the Security of All Code](https://krebsonsecurity.com/2021/11/trojan-source-bug-threatens-the-security-of-all-code/) (KrebsonSecurity)
+- [‘Trojan Source’ Bug Threatens the Security of All Code](https://krebsonsecurity.com/2021/11/trojan-source-bug-threatens-the-security-of-all-code/) (Krebs on Security)
 
 ### October
 
 - [Microsoft: Russian SVR hacked at least 14 IT supply chain firms since May](https://www.bleepingcomputer.com/news/microsoft/microsoft-russian-svr-hacked-at-least-14-it-supply-chain-firms-since-may/) (BleepingComputer)
-- [Privacy by Design](https://worldcoin.org/privacy-by-design) (WorldCoin)
+- [Privacy by Design](https://worldcoin.org/privacy-by-design) (Worldcoin)
 - [Governments turn tables on ransomware gang REvil by pushing it offline](https://www.reuters.com/technology/exclusive-governments-turn-tables-ransomware-gang-revil-by-pushing-it-offline-2021-10-21/) (Reuters)
 - [Brave Removes Google as its Default Search Engine](https://www.thurrott.com/cloud/web-browsers/258380/brave-removes-google-as-its-default-search-engine) (Thurrott.com)
 - [Apple’s privacy changes create windfall for its own advertising business](https://www.ft.com/content/074b881f-a931-4986-888e-2ac53e286b9d) (FT)
 - [1Password's new feature lets you safely share passwords using just a link](https://www.engadget.com/1-passwords-new-feature-will-let-you-securely-share-logins-with-anyone-130044719.html) (Engadget)
 - [Microsoft said it mitigated a 2.4 Tbps DDoS attack, the largest ever](https://therecord.media/microsoft-said-it-mitigated-a-2-4-tbps-ddos-attack-the-largest-ever/) (The Record)
-- [The entirety of Twitch has reportedly been leaked](https://www.videogameschronicle.com/news/the-entirety-of-twitch-has-reportedly-been-leaked/) (VideoGamesChronicle)
+- [The entirety of Twitch has reportedly been leaked](https://www.videogameschronicle.com/news/the-entirety-of-twitch-has-reportedly-been-leaked/) (Video Games Chronicle)
 
 ### September
 
 - [1Password can now randomly generate email addresses for logins](https://www.engadget.com/fastmail-1password-masked-email-110028257.html) (Engadget)
 - [Cloudflare Is Taking a Shot at Email Security](https://www.wired.com/story/cloudflare-taking-a-shot-at-email-security/) (Wired)
-- [How to move Google Authenticator to your new iPhone](https://appleinsider.com/articles/19/09/20/how-to-move-google-authenticator-to-your-new-iphone) (Apple Insider)
+- [How to move Google Authenticator to your new iPhone](https://appleinsider.com/articles/19/09/20/how-to-move-google-authenticator-to-your-new-iphone) (AppleInsider)
 - [Microsoft uncovers giant Phishing-as-a-Service operation](https://therecord.media/microsoft-uncovers-giant-phishing-as-a-service-operation/) (The Record)
 - [Microsoft accounts can now go fully passwordless](https://www.theverge.com/2021/9/15/22675175/microsoft-account-passwordless-no-password-security-feature?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Apple patches an NSO zero-day flaw affecting all devices](https://techcrunch.com/2021/09/13/apple-zero-day-nso-pegasus/) (TechCrunch)
@@ -846,8 +846,8 @@ layout: category
 - [Private Israeli spyware used to hack cellphones journalists, activists worldwide](https://www.washingtonpost.com/investigations/interactive/2021/nso-spyware-pegasus-cellphones/) (Washington Post)
 - [U.S. and key allies accuse China of Microsoft Exchange cyberattacks](https://www.axios.com/china-cyberattacks-nato-181e71d2-7414-45f3-9463-c8b1d46392c1.html) (Axios)
 - [Obscure Cyber Agency Becomes Nemesis of China's Tech Giants](https://www.bloomberg.com/news/articles/2021-07-13/xi-elevates-an-obscure-china-regulator-to-take-on-didi-big-tech?sref=Szq5ylDR) (Bloomberg)
-- [REvil ransomware gang's web sites mysteriously shut dow](https://www.bleepingcomputer.com/news/security/revil-ransomware-gangs-web-sites-mysteriously-shut-down/)
-- [Twitter verified a number of bot accounts—raising questions about security (updated)](https://www.dailydot.com/debug/twitter-verified-bot-accounts/) (DailyDot)
+- [REvil ransomware gang's web sites mysteriously shut dow](https://www.bleepingcomputer.com/news/security/revil-ransomware-gangs-web-sites-mysteriously-shut-down/) (BleepingComputer)
+- [Twitter verified a number of bot accounts—raising questions about security (updated)](https://www.dailydot.com/debug/twitter-verified-bot-accounts/) (The Daily Dot)
 - [Gmail deploys support BIMI security standard](https://therecord.media/gmail-deploys-support-bimi-security-standard/) (The Record)
 - [Ring’s end-to-end encryption is rolling out globally](https://www.theverge.com/2021/7/13/22574629/ring-end-to-end-encryption-video-streams-us-global?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Microsoft Agrees to Acquire Cybersecurity Company RiskIQ](https://www.bloomberg.com/news/articles/2021-07-11/microsoft-is-said-to-be-buying-cybersecurity-company-riskiq?sref=Szq5ylDR) (Bloomberg)
@@ -856,10 +856,10 @@ layout: category
 
 ### June
 
-- [Microsoft admits to signing rootkit malware in supply chain fiasco](https://www.bleepingcomputer.com/news/security/microsoft-admits-to-signing-rootkit-malware-in-supply-chain-fiasco/) (Bleeping Computer)
+- [Microsoft admits to signing rootkit malware in supply chain fiasco](https://www.bleepingcomputer.com/news/security/microsoft-admits-to-signing-rootkit-malware-in-supply-chain-fiasco/) (BleepingComputer)
 - [Meet the activists perfecting the craft of anti-surveillance](https://www.ft.com/content/a0f8d8c5-ee5c-4618-bfbd-6bfb383b803e) (FT)
-- [WD My Book NAS devices are being remotely wiped clean worldwide](https://www.bleepingcomputer.com/news/security/wd-my-book-nas-devices-are-being-remotely-wiped-clean-worldwide/) (Bleeping Computer)
-- [Google delays Chrome's cookie-blocking privacy plan by nearly 2 years](https://www.cnet.com/news/google-delays-chromes-cookie-blocking-privacy-plan-by-nearly-2-years/) (Cnet)
+- [WD My Book NAS devices are being remotely wiped clean worldwide](https://www.bleepingcomputer.com/news/security/wd-my-book-nas-devices-are-being-remotely-wiped-clean-worldwide/) (BleepingComputer)
+- [Google delays Chrome's cookie-blocking privacy plan by nearly 2 years](https://www.cnet.com/news/google-delays-chromes-cookie-blocking-privacy-plan-by-nearly-2-years/) (CNET)
 - [Brave’s nontracking search engine is now in beta](https://techcrunch.com/2021/06/22/braves-non-tracking-search-engine-is-now-in-beta/) (TechCrunch)
 - [What is the 'brushing' scam and how can you protect yourself?](https://uk.style.yahoo.com/what-is-brushing-scam-how-to-protect-yourself-084947955.html?guccounter=1) (Yahoo Life)
 - [Bombshell Report Finds Phone Network Encryption Was Deliberately Weakened](https://www.vice.com/en/article/4avnan/bombshell-report-finds-phone-network-encryption-was-deliberately-weakened) (Vice)
@@ -870,13 +870,13 @@ layout: category
 - [U.S. Supreme Court revives LinkedIn bid to shield personal data](https://www.reuters.com/technology/us-supreme-court-revives-linkedin-bid-shield-personal-data-2021-06-14/) (Reuters)
 - [McDonald’s Hit by Data Breach](https://www.wsj.com/articles/mcdonalds-hit-by-data-breach-in-south-korea-taiwan-11623412800?mod=djemalertNEWS) (WSJ)
 - [Hackers Steal Wealth of Data from Game Giant EA](https://www.vice.com/en/article/wx5xpx/hackers-steal-data-electronic-arts-ea-fifa-source-code) (Vice)
-- [Apple says its new logon tech is as easy as passwords but far more secure](http://cnet.com/news/apple-says-its-new-logon-tech-is-as-easy-as-passwords-but-far-more-secure/) (Cnet)
+- [Apple says its new logon tech is as easy as passwords but far more secure](http://cnet.com/news/apple-says-its-new-logon-tech-is-as-easy-as-passwords-but-far-more-secure/) (CNET)
 - [The hard truth about ransomware: we aren’t prepared, it’s a battle with new rules, and it hasn’t near reached peak impact.](https://doublepulsar.com/the-hard-truth-about-ransomware-we-arent-prepared-it-s-a-battle-with-new-rules-and-it-hasn-t-a93ad3030a54) (Double Pulsar)
 - [JBS Paid $11 Million to Resolve Ransomware Attack](https://www.wsj.com/articles/jbs-paid-11-million-to-resolve-ransomware-attack-11623280781?mod=djemalertNEWS) (WSJ)
 - [FBI and Australian police ran an encrypted chat platform to catch criminal gangs](https://therecord.media/fbi-and-australian-police-ran-an-encrypted-chat-platform-to-catch-criminal-gangs/) (The Record)
 - [Encrypted messaging app used by criminals was actually an FBI honeypot](https://www.inputmag.com/tech/encrypted-messaging-app-anom-used-by-criminals-was-a-secret-fbi-honeypot) (Input)
 - [U.S. Retrieves Millions in Ransom Paid to Colonial Pipeline Hackers](https://www.wsj.com/articles/u-s-retrieves-millions-paid-to-colonial-pipeline-hackers-11623094399?mod=djemalertNEWS) (WSJ)
-- [Apple will let users stay on iOS 14 and receive security updates, even after iOS 15 is released](https://9to5mac.com/2021/06/07/apple-will-let-users-stay-on-ios-14-and-receive-security-updates-even-after-ios-15-is-released/) (9to5 Mac)
+- [Apple will let users stay on iOS 14 and receive security updates, even after iOS 15 is released](https://9to5mac.com/2021/06/07/apple-will-let-users-stay-on-ios-14-and-receive-security-updates-even-after-ios-15-is-released/) (9to5Mac)
 - [Apple’s iCloud Plus bundles a VPN, private email, and HomeKit camera storage](https://www.theverge.com/2021/6/7/22522998/apple-icloud-plus-subscription-vpn-scurity-wwdc?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Exclusive-U.S. to give ransomware hacks similar priority as terrorism, official says](https://www.reuters.com/article/cyber-usa-ransomware-idUSL2N2NC1SD) (Reuters)
 - [How to Negotiate with Ransomware Hackers](https://www.newyorker.com/magazine/2021/06/07/how-to-negotiate-with-ransomware-hackers) (The New Yorker)
@@ -887,10 +887,10 @@ layout: category
 ### May
 
 - [Russia Appears to Carry Out Hack Through System Used by U.S. Aid Agency](https://www.nytimes.com/2021/05/28/us/politics/russia-hack-usaid.html) (NYTimes)
-- [Have I been Pwned goes open source](https://www.zdnet.com/article/have-i-been-pwned-goes-open-source/) (ZDnet)
-- [App Store Scam App Required a Good Review to Function at All](https://www.macrumors.com/2021/05/26/app-store-scam-app-required-a-good-review/?scrolla=5eb6d68b7fedc32c19ef33b4) (Mac Rumors)
+- [Have I been Pwned goes open source](https://www.zdnet.com/article/have-i-been-pwned-goes-open-source/) (ZDNet)
+- [App Store Scam App Required a Good Review to Function at All](https://www.macrumors.com/2021/05/26/app-store-scam-app-required-a-good-review/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
 - [Morphing computer chip repels hundreds of professional DARPA hackers](https://newatlas.com/computers/morpheus-processor-secure-darpa-hackers/) (New Atlas)
-- [Apple cites 'significant' malware on Mac while defending iOS App Store in Fortnite trial](https://www.cnet.com/news/apple-cites-significant-malware-on-mac-while-defending-ios-app-store-in-fortnite-trial/) (CNet)
+- [Apple cites 'significant' malware on Mac while defending iOS App Store in Fortnite trial](https://www.cnet.com/news/apple-cites-significant-malware-on-mac-while-defending-ios-app-store-in-fortnite-trial/) (CNET)
 - [Cyber attack 'most significant on Irish state'](https://www.bbc.com/news/world-europe-57111615) (BBC)
 - [GitHub shifts away from passwords with security key support for SSH Git operations](https://www.zdnet.com/article/github-shifts-away-from-passwords-with-security-key-support-for-ssh-git-operations/) (ZDNet)
 - [WhatsApp will gradually stop you calling or messaging contacts if you don't agree to its new privacy policy](https://www.businessinsider.com/whatsapp-privacy-policy-data-stop-you-messaging-contacts-call-2021-5?op=1&scrolla=5eb6d68b7fedc32c19ef33b4) (Insider)
@@ -913,7 +913,7 @@ layout: category
 - [Hackers scraped data from 500 million LinkedIn users — about two-thirds of the platform's userbase — and have posted it for sale online](https://www.businessinsider.com/linkedin-data-scraped-500-million-users-for-sale-online-2021-4?op=1&scrolla=5eb6d68b7fedc32c19ef33b4) (Insider)
 - [What Really Caused Facebook's 500M-User Data Leak?](https://www.wired.com/story/facebook-data-leak-500-million-users-phone-numbers/) (Wired)
 - [533 million Facebook users' phone numbers and personal data have been leaked online](https://www.businessinsider.com/stolen-data-of-533-million-facebook-users-leaked-online-2021-4?op=1&scrolla=5eb6d68b7fedc32c19ef33b4) (Insider)
-- [Is Apple's Privacy Push Facebook's Existential Threat‪?](https://podcasts.apple.com/us/podcast/is-apples-privacy-push-facebooks-existential-threat/id1528594034?i=1000515797139) (Apple Podcasts)
+- [Is Apple's Privacy Push Facebook's Existential Threat‪?](https://podcasts.apple.com/us/podcast/is-apples-privacy-push-facebooks-existential-threat/id1528594034?i=1000515797139) (Kara Swisher's Sway Podcast)
 - [Sideloading Apps Would 'Break' the Security and Privacy of iPhone, Says Tim Cook](https://www.macrumors.com/2021/04/05/tim-cook-sideloading-apps-would-break-the-iphone/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
 - [Apple Rejecting Apps With Fingerprinting Enabled As iOS 14 Privacy Enforcement Starts](https://www.forbes.com/sites/johnkoetsier/2021/04/01/apple-rejecting-apps-with-fingerprinting-enabled-as-ios-14-privacy-enforcement-starts/?sh=74c670da3d19) (Forbes)
 
@@ -954,13 +954,13 @@ layout: category
 - [Apple’s iCloud Passwords extension for Chrome on Windows is now available](https://9to5google.com/2021/01/31/apple-icloud-passwords-chrome-windows/) (9to5Google)
 - [Microsoft CEO Satya Nadella: There is ‘a big crisis right now’ for cybersecurity](https://finance.yahoo.com/news/microsoft-ceo-satya-nadella-there-is-a-big-crisis-right-now-for-cybersecurity-192533356.html) (Yahoo Finance)
 - [US police and fire departments partnering with Amazon’s Ring passes 2,000](https://www.ft.com/content/61968b3b-c093-4c4a-a7b7-29b565bc0bc0) (FT)
-- [New Linux SUDO flaw lets local users gain root privileges](https://www.bleepingcomputer.com/news/security/new-linux-sudo-flaw-lets-local-users-gain-root-privileges/) (Bleeping Computer)
+- [New Linux SUDO flaw lets local users gain root privileges](https://www.bleepingcomputer.com/news/security/new-linux-sudo-flaw-lets-local-users-gain-root-privileges/) (BleepingComputer)
 
 ### January
 
 - [Apple fixes another three iOS zero-days exploited in the wild](https://www.zdnet.com/article/apple-fixes-another-three-ios-zero-days-exploited-in-the-wild/) (ZDNet)
 - [Google warns of ‘novel social engineering method’ used to hack security researchers](https://www.theverge.com/2021/1/26/22250060/google-threat-analysis-group-north-korean-hackers-cybersecurity-researchers-social-engineering?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-- [Apple warns iPhone 12 and MagSafe accessories can interfere with medical devices](https://siliconangle.com/2021/01/24/apple-warns-iphone-12-magsafe-accessories-can-interfere-medical-devices/#:~:text=MacRumors%20reported%20Saturday%20that%20the,interference%20with%20implantable%20medical%20devices) (Silicon Angle)
+- [Apple warns iPhone 12 and MagSafe accessories can interfere with medical devices](https://siliconangle.com/2021/01/24/apple-warns-iphone-12-magsafe-accessories-can-interfere-medical-devices/#:~:text=MacRumors%20reported%20Saturday%20that%20the,interference%20with%20implantable%20medical%20devices) (SiliconANGLE)
 - [India asks WhatsApp to withdraw new privacy policy over ‘grave concerns’](https://techcrunch.com/2021/01/19/india-asks-whatsapp-to-withdraw-new-privacy-policy-expresses-grave-concerns/) (TechCrunch)
 - [Every Deleted Parler Post, Many With Users' Location Data, Has Been Archived](https://gizmodo.com/every-deleted-parler-post-many-with-users-location-dat-1846032466) (Gizmodo)
 - [Parler Users Breached Deep Inside U.S. Capitol Building, GPS Data Shows](https://gizmodo.com/parler-users-breached-deep-inside-u-s-capitol-building-1846042905?scrolla=5eb6d68b7fedc32c19ef33b4) (Gizmodo)
@@ -968,7 +968,7 @@ layout: category
 - [SolarWinds hires former Trump cyber security chief Chris Krebs](https://www.ft.com/content/df641e33-9150-4846-b4f7-db4e3175d290) (FT)
 - [Encrypted Messaging App Signal Sees Surge in Popularity Following WhatsApp Privacy Policy Update](https://www.macrumors.com/2021/01/08/messaging-app-signal-sees-surge-signups/) (MacRumors)
 - [Widely Used Software Company May Be Entry Point for Huge U.S. Hacking](https://www.nytimes.com/2021/01/06/us/politics/russia-cyber-hack.html) (NYTimes)
-- [WhatsApp updates its Terms and Privacy Policy to mandate data-sharing with Facebook](https://www.xda-developers.com/whatsapp-updates-terms-privacy-policy-mandate-data-sharing-facebook/) (XDA)
+- [WhatsApp updates its Terms and Privacy Policy to mandate data-sharing with Facebook](https://www.xda-developers.com/whatsapp-updates-terms-privacy-policy-mandate-data-sharing-facebook/) (XDA Developers)
 - [Singapore police can access COVID-19 contact tracing data for criminal investigations](https://www.zdnet.com/article/singapore-police-can-access-covid-19-contact-tracing-data-for-criminal-investigations/) (ZDNet)
 
 ## 2020
@@ -1039,11 +1039,11 @@ layout: category
 
 ### July
 
-- [Garmin outage caused by confirmed WastedLocker ransomware attack](https://www.bleepingcomputer.com/news/security/garmin-outage-caused-by-confirmed-wastedlocker-ransomware-attack/) (Bleeping Computer)
+- [Garmin outage caused by confirmed WastedLocker ransomware attack](https://www.bleepingcomputer.com/news/security/garmin-outage-caused-by-confirmed-wastedlocker-ransomware-attack/) (BleepingComputer)
 - [Exclusive: More than 1,000 people at Twitter had ability to aid hack of accounts](https://www.reuters.com/article/us-twitter-cyber-access-exclusive/exclusive-more-than-1000-people-at-twitter-had-ability-to-aid-hack-of-accounts-idUSKCN24O34E) (Reuters)
 - [U.S. hatches plan to build a quantum Internet that might be unhackable](https://www.washingtonpost.com/technology/2020/07/23/us-plan-quantum-internet/) (Washington Post)
 - [Twitter admits hackers accessed DMs of dozens of high-profile accounts](https://techcrunch.com/2020/07/22/twitter-admits-hackers-accessed-dms-of-dozens-of-high-profile-accounts/) (TechCrunch)
-- [Hundreds Of Thousands Of Instacart Customers’ Personal Data Is Being Sold Online](https://www.buzzfeednews.com/article/janelytvynenko/instacart-customers-info-sold-online?scrolla=5eb6d68b7fedc32c19ef33b4) (BuzzFeed.News)
+- [Hundreds Of Thousands Of Instacart Customers’ Personal Data Is Being Sold Online](https://www.buzzfeednews.com/article/janelytvynenko/instacart-customers-info-sold-online?scrolla=5eb6d68b7fedc32c19ef33b4) (BuzzFeed News)
 - [Who’s Behind Wednesday’s Epic Twitter Hack?](https://krebsonsecurity.com/2020/07/whos-behind-wednesdays-epic-twitter-hack/) (Krebs on Security)
 - [130 high-profile Twitter accounts targeted in hacking attack](https://www.theguardian.com/technology/2020/jul/17/130-high-profile-twitter-accounts-targeted-in-hacking-attack) (The Guardian)
 - [Everything you need to know about Palantir, the secretive company coming for all your data](https://www.vox.com/recode/2020/7/16/21323458/palantir-ipo-hhs-protect-peter-thiel-cia-intelligence) (Recode)
@@ -1061,7 +1061,7 @@ layout: category
 - [TikTok says it will stop accessing clipboard content on iOS devices](https://www.theverge.com/2020/6/26/21304228/tiktok-security-ios-clipboard-access-ios14-beta-feature?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Google will now auto-delete location and search history by default for new users](https://www.theverge.com/2020/6/24/21301718/google-auto-delete-location-search-history-default-myactivity?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Exclusive: Massive spying on users of Google's Chrome shows new security weakness](https://www.reuters.com/article/us-alphabet-google-chrome-exclusive/exclusive-massive-spying-on-users-of-googles-chrome-shows-new-security-weakness-idUSKBN23P0JO) (Reuters)
-- [UK virus-tracing app switches to Apple-Google model](https://www.bbc.com/news/technology-53095336) (BBC News)
+- [UK virus-tracing app switches to Apple-Google model](https://www.bbc.com/news/technology-53095336) (BBC)
 - [Zoom to Offer All Users Full Encryption, Bending to Pressure](https://www.bloomberg.com/news/articles/2020-06-17/zoom-to-offer-free-users-full-encryption-bending-to-pressure?sref=MzDxCtkS) (Bloomberg)
 - [Dropbox officially launches its own password manager and a secure vault for your files](https://www.theverge.com/2020/6/16/21290101/dropbox-passwords-manager-vault-computer-backup-hellosign-app-center?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Coronavirus contact tracing apps were tech's chance to step up. They haven't.](https://www.nbcnews.com/tech/tech-news/coronavirus-contact-tracing-apps-were-tech-s-chance-step-they-n1230211) (NBC News)
@@ -1084,9 +1084,9 @@ layout: category
 - [How a 20-year-old convinced Facebook’s former security chief to invest in his data privacy start-up](https://www.cnbc.com/2020/05/21/privacy-startup-evervault-backed-by-former-facebook-exec-alex-stamos.html) (CNBC)
 - [The Confessions of Marcus Hutchins, the Hacker Who Saved the Internet](https://www.wired.com/story/confessions-marcus-hutchins-hacker-who-saved-the-internet/) (Wired)
 - [Thunderbolt Flaws Expose Millions of PCs to Hands-On Hacking](https://www.wired.com/story/thunderspy-thunderbolt-evil-maid-hacking/) (Wired)
-- [Microsoft and Intel project converts malware into images before analyzing it](https://www.zdnet.com/article/microsoft-and-intel-project-converts-malware-into-images-before-analyzing-it/) (ZDNET)
+- [Microsoft and Intel project converts malware into images before analyzing it](https://www.zdnet.com/article/microsoft-and-intel-project-converts-malware-into-images-before-analyzing-it/) (ZDNet)
 - [Zoom buys Keybase — its first acquisition — as part of 90-day plan to fix security flaws](https://www.cnbc.com/2020/05/07/zoom-buys-keybase-in-first-deal-as-part-of-plan-to-fix-security.html) (CNBC)
-- [Google Authenticator app update finally lets you transfer two-factor codes between devices](https://www.androidcentral.com/google-authenticator-app-update-finally-lets-you-transfer-two-factor-codes-between-devices) (AndroidCentral)
+- [Google Authenticator app update finally lets you transfer two-factor codes between devices](https://www.androidcentral.com/google-authenticator-app-update-finally-lets-you-transfer-two-factor-codes-between-devices) (Android Central)
 
 ### April
 
@@ -1104,16 +1104,16 @@ layout: category
 - [NHS phone app holds key to lifting UK’s coronavirus lockdown](https://www.thetimes.co.uk/article/nhs-phone-app-holds-key-to-lifting-uks-coronavirus-lockdown-wfmt3pt0g) (The Times (UK)
 - [Apple, Google debut major effort to help people track if they’ve come in contact with coronavirus](https://www.washingtonpost.com/technology/2020/04/10/apple-google-tracking-coronavirus/) (Washington Post)
 - [Was Leisure Suit Larry Really an Accomplice in Early Banking Cyberattacks?](https://www.vice.com/en_us/article/epg9be/did-sierra-create-leisure-suit-larry-virus-stop-piracy) (Vice)
-- [Zoom removes meeting IDs from client title bar to boost security](https://www.bleepingcomputer.com/news/software/zoom-removes-meeting-ids-from-client-title-bar-to-boost-security/) (Bleeping Computer)
+- [Zoom removes meeting IDs from client title bar to boost security](https://www.bleepingcomputer.com/news/software/zoom-removes-meeting-ids-from-client-title-bar-to-boost-security/) (BleepingComputer)
 - [Update on Zoom’s 90-Day Plan to Bolster Key Privacy and Security Initiatives](https://blog.zoom.us/wordpress/2020/04/08/update-on-zoom-90-day-plan-to-bolster-key-privacy-and-security-initiatives/) (Zoom Blog)
-- [Microsoft Buys Corp.com So Bad Guys Can’t](https://krebsonsecurity.com/2020/04/microsoft-buys-corp-com-so-bad-guys-cant/) (KrebsonSecurity)
+- [Microsoft Buys Corp.com So Bad Guys Can’t](https://krebsonsecurity.com/2020/04/microsoft-buys-corp-com-so-bad-guys-cant/) (Krebs on Security)
 - [Russian telco hijacks internet traffic for Google, AWS, Cloudflare, and others](https://www.zdnet.com/article/russian-telco-hijacks-internet-traffic-for-google-aws-cloudflare-and-others/) (ZDNet)
 - [Google uses location data to show which places are complying with stay-at-home orders — and which aren’t](https://www.theverge.com/2020/4/3/21206318/google-location-data-mobility-reports-covid-19-privacy) (The Verge)
 - [In coronavirus fight, oft-criticized Facebook data aids U.S.](https://www.reuters.com/article/health-coronavirus-facebook-location/in-coronavirus-fight-oft-criticized-facebook-data-aids-u-s-cities-states-idUSKBN21K3BJ) (Reuters)
 - [PRIVACY EXPERTS SAY RESPONSIBLE CORONAVIRUS SURVEILLANCE IS POSSIBLE](https://theintercept.com/2020/04/02/coronavirus-covid-19-surveillance-privacy/) (The Intercept)
 - [Marriott discloses new data breach impacting 5.2 million hotel guests](https://www.zdnet.com/article/marriott-discloses-new-data-breach-impacting-5-2-million-hotel-guests/) (ZDNet)
-- [Zoom Lets Attackers Steal Windows Credentials via UNC Links](https://www.bleepingcomputer.com/news/security/zoom-lets-attackers-steal-windows-credentials-via-unc-links/) (Bleeping Computer)
-- [@c1truz_ thread about Zoom](https://twitter.com/c1truz_/status/1244737672930824193) (Twitter)
+- [Zoom Lets Attackers Steal Windows Credentials via UNC Links](https://www.bleepingcomputer.com/news/security/zoom-lets-attackers-steal-windows-credentials-via-unc-links/) (BleepingComputer)
+- [@c1truz_ thread about Zoom](https://twitter.com/c1truz_/status/1244737672930824193) (Twitter/X)
 
 ### March
 
@@ -1155,7 +1155,7 @@ layout: category
 - [Average tenure of a CISO is just 26 months due to high stress and burnout](https://www.zdnet.com/article/average-tenure-of-a-ciso-is-just-26-months-due-to-high-stress-and-burnout/) (ZDNet)
 - [‘The intelligence coup of the century’](https://www.washingtonpost.com/graphics/2020/world/national-security/cia-crypto-encryption-machines-espionage/) (Washington Post)
 - [U.S. charges Chinese military hackers with massive Equifax breach](https://www.politico.com/news/2020/02/10/us-charges-chinese-spies-with-massive-equifax-hack-113129) (Politico)
-- [Dangerous Domain Corp.com Goes Up for Sale](https://krebsonsecurity.com/2020/02/dangerous-domain-corp-com-goes-up-for-sale/) (KrebsonSecurity)
+- [Dangerous Domain Corp.com Goes Up for Sale](https://krebsonsecurity.com/2020/02/dangerous-domain-corp-com-goes-up-for-sale/) (Krebs on Security)
 - [Some Google Photos videos in ‘Takeout’ backups were sent to strangers last November](https://ww.9to5google.com/2020/02/03/google-photos-video-strangers/#) (9to5Google)
 
 ### January
@@ -1177,8 +1177,8 @@ layout: category
 - [Snyk raises $150 million at $1 billion valuation for AI that protects open source code](https://venturebeat.com/2020/01/21/snyk-raises-150-million-at-1-billion-valuation-for-ai-that-protects-open-source-code/) (VentureBeat)
 - [You can now use iPhones as Google security keys for 2FA](https://ww.9to5google.com/2020/01/14/iphone-google-security-key/) (9to5Google)
 - [Apple Takes a (Cautious) Stand Against Opening a Killer’s iPhones](https://www.nytimes.com/2020/01/14/technology/apple-iphone-pensacola-shooting.html) (NYTimes)
-- [Apple Said It Is Helping In The Pensacola Shooting Investigation, But It Won't Unlock The Shooter's iPhones](https://www.buzzfeednews.com/article/scottlucas/william-barr-apple-request-unlock-iphones) (Buzzfeed News)
-- [Cryptic Rumblings Ahead of First 2020 Patch Tuesday](https://krebsonsecurity.com/2020/01/cryptic-rumblings-ahead-of-first-2020-patch-tuesday/) (KrebsOnSecurity)
+- [Apple Said It Is Helping In The Pensacola Shooting Investigation, But It Won't Unlock The Shooter's iPhones](https://www.buzzfeednews.com/article/scottlucas/william-barr-apple-request-unlock-iphones) (BuzzFeed News)
+- [Cryptic Rumblings Ahead of First 2020 Patch Tuesday](https://krebsonsecurity.com/2020/01/cryptic-rumblings-ahead-of-first-2020-patch-tuesday/) (Krebs on Security)
 - [A billion medical images are exposed online, as doctors ignore warnings](https://techcrunch.com/2020/01/10/medical-images-exposed-pacs/) (TechCrunch)
 - [Firefox gets patch for critical 0-day that’s being actively exploited](https://arstechnica.com/information-technology/2020/01/firefox-gets-patch-for-critical-zeroday-thats-being-actively-exploited/) (Ars Technica)
 - [Ring adds privacy dashboard to app in response to security concerns](https://www.theverge.com/2020/1/6/21050426/ring-control-center-privacy-dashboard-app-police-security-two-factor-ces-2020) (The Verge)
@@ -1208,7 +1208,7 @@ layout: category
 - [Twitter will finally let users disable SMS as default 2FA method](https://www.zdnet.com/article/twitter-will-finally-let-users-disable-sms-as-default-2fa-method/) (ZDNet)
 - [Android Camera App Bug Lets Apps Record Video Without Permission](https://www.bleepingcomputer.com/news/security/android-camera-app-bug-lets-apps-record-video-without-permission/) (BleepingComputer)
 - [Police can keep Ring camera video forever and share with whomever they’d like, Amazon tells senator](https://www.washingtonpost.com/technology/2019/11/19/police-can-keep-ring-camera-video-forever-share-with-whomever-theyd-like-company-tells-senator/) (Washington Post)
-- [Amazon says it’s considered face scanning in Ring doorbells](https://apnews.com/651059b843294fd28ad959b33804d46f) (Associated Press)
+- [Amazon says it’s considered face scanning in Ring doorbells](https://apnews.com/651059b843294fd28ad959b33804d46f) (AP)
 - [Hacked Disney+ accounts are reportedly being sold for as little as $3](https://www.cnbc.com/2019/11/19/hacked-disney-plus-accounts-said-to-be-on-sale-according-to-reports.html) (CNBC)
 - [Ransomware Bites 400 Veterinary Hospitals](https://www.theverge.com/2019/11/19/20972336/google-assistant-audio-news-feed-algorithm) (Krebs on Security)
 - [In Its First Funding In 14 Years, Toronto’s 1Password Raises $200M Series A Led By Accel](https://news.crunchbase.com/news/in-its-first-funding-in-14-years-1password-raises-200m-series-a-led-by-accel/) (Crunchbase)
@@ -1230,13 +1230,13 @@ layout: category
 - [Why WhatsApp is pushing back on NSO Group hacking](https://www.washingtonpost.com/opinions/2019/10/29/why-whatsapp-is-pushing-back-nso-group-hacking/) (Washington Post)
 - [WhatsApp Says Israeli Firm Used Its App in Spy Program](https://www.nytimes.com/2019/10/29/technology/whatsapp-nso-lawsuit.html) (NYTimes)
 - [Microsoft: Russian hackers are targeting sporting organizations ahead of Tokyo Olympics](https://www.zdnet.com/article/microsoft-russian-hackers-are-targeting-sporting-organizations-ahead-of-tokyo-olympics/) (ZDNet)
-- [BBC News launches 'dark web' Tor mirror](https://www.bbc.com/news/technology-50150981) (BBC News)
+- [BBC News launches 'dark web' Tor mirror](https://www.bbc.com/news/technology-50150981) (BBC)
 - [Microsoft announces Secured-core PCs to counter firmware attacks](https://venturebeat.com/2019/10/21/microsoft-announces-secured-core-pcs-to-counter-firmware-attacks/) (VentureBeat)
 - [Samsung says fingerprint security fix is coming as early as next week](https://www.theverge.com/2019/10/18/20920522/samsung-galaxy-s10-note-10-fingerprint-recognition-patch-next-week-bug-biometric-security) (The Verge)
 - [The Creators Of Pokémon Go Mapped The World. Now They're Mapping You](https://kotaku.com/the-creators-of-pokemon-go-mapped-the-world-now-theyre-1838974714) (Kotaku)
 - [Samsung to patch the Galaxy S10’s fingerprint sensor over screen protector concerns](https://www.theverge.com/2019/10/17/20919026/samsung-galaxy-s10-ultrasonic-fingerprint-sensor-security-flaw-screen-cover-protector) (The Verge)
 - [Privacy-focused Brave browser boasts 8M monthly active users](https://www.theblockcrypto.com/linked/43583/privacy-focused-brave-browser-boasts-8m-monthly-active-users) (The Block)
-- [Google Pixel 4 Face Unlock works if eyes are shut](https://www.bbc.com/news/technology-50085630) (BBC News)
+- [Google Pixel 4 Face Unlock works if eyes are shut](https://www.bbc.com/news/technology-50085630) (BBC)
 - [How safe is Apple’s Safe Browsing?](https://blog.cryptographyengineering.com/2019/10/13/dear-apple-safe-browsing-might-not-be-that-safe/) (Matthew Green)
 - [Chinese app on Xi’s ideology allows data access to users’ phones, report says](https://www.washingtonpost.com/world/asia_pacific/chinese-app-on-xis-ideology-allows-data-access-to-100-million-users-phones-report-says/2019/10/11/2d53bbae-eb4d-11e9-bafb-da248f8d5734_story.html) (Washington Post)
 - [Twitter says it unintentionally misused user data for advertising](https://www.axios.com/twitter-misused-user-data-advertising-23a334c2-f6f9-4f9f-bbc9-e1d24d05c74c.html) (Axios)
@@ -1248,11 +1248,11 @@ layout: category
 
 - [New Checkm8 jailbreak released for all iOS devices running A5 to A11 chips](https://www.zdnet.com/article/new-checkm8-jailbreak-released-for-all-ios-devices-running-a5-to-a11-chips/) (ZDNet)
 - [Developer of Checkm8 explains why iDevice jailbreak exploit is a game changer](https://arstechnica.com/information-technology/2019/09/developer-of-checkm8-explains-why-idevice-jailbreak-exploit-is-a-game-changer/) (Ars Technica)
-- [The 'Checkm8' exploit isn't a big deal to iPhone or iPad users, and here's why](https://appleinsider.com/articles/19/09/28/the-checkm8-exploit-isnt-a-big-deal-to-iphone-or-ipad-users-and-heres-why) (Apple Insider)
+- [The 'Checkm8' exploit isn't a big deal to iPhone or iPad users, and here's why](https://appleinsider.com/articles/19/09/28/the-checkm8-exploit-isnt-a-big-deal-to-iphone-or-ipad-users-and-heres-why) (AppleInsider)
 - [DoorDarsh confirms data breach affected 4.9 million customers, workers and merchants](https://techcrunch.com/2019/09/26/doordash-data-breach/?tpcc=ECTW2019) (TechCrunch)
 - [At Least 70 Countries Have Had Disinformation Campaigns, Study Finds](https://www.nytimes.com/2019/09/26/technology/government-disinformation-cyber-troops.html) (NYTimes)
 - [Microsoft's new 'Data Dignity' team could help users control their personal data](https://www.zdnet.com/article/microsofts-new-data-dignity-team-could-help-users-control-their-personal-data/) (ZDNet)
-- [Disclosing new data to our archive of information operations](https://blog.twitter.com/en_us/topics/company/2019/info-ops-disclosure-data-september-2019.html) (Twitter)
+- [Disclosing new data to our archive of information operations](https://blog.twitter.com/en_us/topics/company/2019/info-ops-disclosure-data-september-2019.html) (Twitter/X)
 - [Smart TVs sending private data to Netflix and Facebook](https://www.ft.com/content/23ab2f68-d957-11e9-8f9b-77216ebe1f17) (FT)
 - [As sex toys continue to get hacked, the defin­i­tion of sexual assault is under question](https://screenshot-magazine.com/technology/sex-toys-hacked-again/) (Screen Shot)
 - [China hacked Asian telcos to spy on Uighur travelers](https://www.reuters.com/article/us-china-cyber-uighurs/china-hacked-asian-telcos-to-spy-on-uighur-travelers-sources-idUSKCN1VQ1A5) (Reuters)
@@ -1283,7 +1283,7 @@ layout: category
 - [The New York Times is still detecting Chrome Incognito Mode after Google’s fix](https://9to5google.com/2019/08/09/new-york-times-detect-incognito-chrome-76/) (9to5Google)
 - [I Tried Hiding From Silicon Valley in a Pile of Privacy Gadgets](https://www.bloomberg.com/news/features/2019-08-08/i-tried-hiding-from-silicon-valley-in-a-pile-of-privacy-gadgets) (Bloomberg Businessweek)
 - [With warshipping, hackers ship their exploits directly to their target's mail room](https://techcrunch.com/2019/08/06/warshipping-hackers-ship-exploits-mail-room/) (TechCrunch)
-- [Instagram's lax privacy practices let a trusted partner track millions of users' physical locations, secretly save their stories, and flout its rule](https://www.businessinsider.com/startup-hyp3r-saving-instagram-users-stories-tracking-locations-2019-8?op=1)
+- [Instagram's lax privacy practices let a trusted partner track millions of users' physical locations, secretly save their stories, and flout its rule](https://www.businessinsider.com/startup-hyp3r-saving-instagram-users-stories-tracking-locations-2019-8?op=1) (Business Insider)
 - [Revealed: Microsoft Contractors Are Listening to Some Skype Calls](https://www.vice.com/en_us/article/xweqbq/microsoft-contractors-listen-to-skype-calls) (Vice)
 - [Cyberattacks against industrial targets have doubled over the last 6 months](https://www.zdnet.com/article/cyberattacks-against-industrial-targets-double-over-the-last-6-months/) (ZDNet)
 - [Microsoft: Russian state hackers are using IoT devices to breach enterprise networks](https://www.zdnet.com/article/microsoft-russian-state-hackers-are-using-iot-devices-to-breach-enterprise-networks/) (ZDNet)
@@ -1332,7 +1332,7 @@ layout: category
 - [Triton is the world’s most murderous malware, and it’s spreading](https://www.technologyreview.com/s/613054/cybersecurity-critical-infrastructure-triton-malware/) (MIT Technology Review)
 - [Chinese Hackers Target Universities in Pursuit of Maritime Military Secrets](https://www.wsj.com/articles/chinese-hackers-target-universities-in-pursuit-of-maritime-military-secrets-11551781800) (WSJ)
 - [Why 'ji32k7au4a83' Is a Remarkably Common Password](https://gizmodo.com/why-ji32k7au4a83-is-a-remarkably-common-password-1833045282) (Gizmodo)
-- [Scammers abused Facebook phone number search](https://www.bbc.com/news/technology-43656746) (BBC News)
+- [Scammers abused Facebook phone number search](https://www.bbc.com/news/technology-43656746) (BBC)
 - [Here are the data brokers quietly buying and selling your personal information](https://www.fastcompany.com/90310803/here-are-the-data-brokers-quietly-buying-and-selling-your-personal-information) (Fast Company)
 - [W3C approves WebAuthn as the web standard for password-free logins](https://venturebeat.com/2019/03/04/w3c-approves-webauthn-as-the-web-standard-for-password-free-logins/) (VentureBeat)
 - [Do You Trust Your VPN? Are You Sure?](https://slate.com/technology/2019/02/best-vpn-companies-trust-privacy.html) (Slate)
@@ -1344,8 +1344,8 @@ layout: category
 - [Facebook will shut down its spyware VPN app Onavo](https://techcrunch.com/2019/02/21/facebook-removes-onavo/) (TechCrunch)
 - [Google says the built-in microphone it never told Nest users about was 'never supposed to be a secret'](https://www.businessinsider.com/nest-microphone-was-never-supposed-to-be-a-secret-2019-2?op=1) (Business Insider)
 - [How Huawei Targets Apple Trade Secrets](https://www.theinformation.com/articles/how-huawei-targets-apple-trade-secrets) (The Information)
-- [Australia's major political parties hacked in 'sophisticated' attack ahead of election](https://www.smh.com.au/politics/federal/australia-s-major-political-parties-hacked-in-sophisticated-attack-ahead-of-election-20190218-p50yi1.html) (The Sydney Morning Herald)
-- [Why data, not privacy, is the real danger](https://www.nbcnews.com/business/business-news/why-data-not-privacy-real-danger-n966621) (NBCNews)
+- [Australia's major political parties hacked in 'sophisticated' attack ahead of election](https://www.smh.com.au/politics/federal/australia-s-major-political-parties-hacked-in-sophisticated-attack-ahead-of-election-20190218-p50yi1.html) (Sydney Morning Herald)
+- [Why data, not privacy, is the real danger](https://www.nbcnews.com/business/business-news/why-data-not-privacy-real-danger-n966621) (NBC News)
 - [Software pirates use Apple tech to put hacked apps on iPhones](https://www.reuters.com/article/us-apple-piracy/software-pirates-use-apple-tech-to-put-hacked-apps-on-iphones-idUSKCN1Q3097) (Reuters)
 - [Your Smart Light Can Tell Amazon and Google When You Go to Bed](https://www.bloomberg.com/news/articles/2019-02-12/your-smart-light-can-tell-amazon-and-google-when-you-go-to-bed) (Bloomberg)
 - [Google warns about two iOS zero-days 'exploited in the wild'](https://www.zdnet.com/article/google-warns-about-two-ios-zero-days-exploited-in-the-wild/) (ZDNet)
@@ -1398,7 +1398,7 @@ layout: category
 - [Scoop: AT&T to cut off some customers' service in piracy crackdown](https://www.axios.com/scoop-att-to-terminate-service-over-piracy-for-first-time-1541465187-749442e3-7b71-4cc7-a694-865779b6fb96.html) (Axios)
 - [Why robocalls have taken over your phone](https://www.theverge.com/2018/11/7/18069178/end-robocalls-lawsuits-do-not-call-registry-ftc) (The Verge)
 - [Chrome will soon ad-block an entire website if it shows abusive ads](https://www.theverge.com/2018/11/5/18063906/chrome-71-update-abusive-ads-blocking-december-2018) (The Verge)
-- [Private messages from 81,000 hacked Facebook accounts for sale](https://www.bbc.com/news/technology-46065796) (BBC News)
+- [Private messages from 81,000 hacked Facebook accounts for sale](https://www.bbc.com/news/technology-46065796) (BBC)
 - [Apple's new T2 security chip will prevent hackers from eavesdropping on your microphone](https://techcrunch.com/2018/10/30/apple-t2-security-chip-microphone-eavesdropping/) (TechCrunch)
 
 ### October
@@ -1407,7 +1407,7 @@ layout: category
 - [Apple’s Tim Cook Makes Blistering Attack On the “Data Industrial Complex”](https://techcrunch.com/2018/10/24/apples-tim-cook-makes-blistering-attack-on-the-data-industrial-complex/) (TechCrunch)
 - [Why political text messages are flooding your phone](https://www.axios.com/why-political-text-messages-are-flooding-your-phone-ed1c2864-729a-4b3b-a695-9337b98343ec.html) (Axios)
 - [Amazon cloud chief Jassy follows Apple in calling for retraction of Chinese spy chip story](https://www.cnbc.com/2018/10/22/aws-ceo-jassy-follows-apple-calls-for-spy-chip-story-retraction.html) (CNBC)
-- [Apple CEO Tim Cook Is Calling For Bloomberg To Retract Its Chinese Spy Chip Story](https://www.buzzfeednews.com/article/johnpaczkowski/apple-tim-cook-bloomberg-retraction) (Buzzfeed)
+- [Apple CEO Tim Cook Is Calling For Bloomberg To Retract Its Chinese Spy Chip Story](https://www.buzzfeednews.com/article/johnpaczkowski/apple-tim-cook-bloomberg-retraction) (BuzzFeed)
 - [Supermicro CEO Joins Cook in Calling for Bloomberg to Retract Supply Chain Hack Story](https://www.macrumors.com/2018/10/22/supermicro-calls-for-hack-story-retraction/) (MacRumors)
 - [Now Apps Can Track You Even After You Uninstall Them](https://www.bloomberg.com/news/articles/2018-10-22/now-apps-can-track-you-even-after-you-uninstall-them) (Bloomberg)
 - [Facebook on Hunt for Big Cybersecurity Acquisition](https://www.theinformation.com/articles/facebook-on-hunt-for-big-cybersecurity-acquisition) (The Information)
@@ -1425,7 +1425,7 @@ layout: category
 - [Instagram prototypes handling your location history to Facebook](https://techcrunch.com/2018/10/04/instagram-location-history/) (TechCrunch)
 - [Instagram is testing the ability to share your precise location history with Facebook](https://www.theverge.com/2018/10/5/17940364/instagram-location-sharing-data-sharing-facebook-test) (The Verge)
 - [The Big Hack: How China Used a Tiny Chip to Infiltrate U.S. Companies](https://www.bloomberg.com/news/features/2018-10-04/the-big-hack-how-china-used-a-tiny-chip-to-infiltrate-america-s-top-companies) (Bloomberg Businessweek)
-- [Russia cyber-plots: US, UK and Netherlands allege hacking](https://www.bbc.com/news/world-europe-45746837) (BBC News)
+- [Russia cyber-plots: US, UK and Netherlands allege hacking](https://www.bbc.com/news/world-europe-45746837) (BBC)
 - [Facebook Hack Puts Thousands of Other Sites at Risk](https://www.nytimes.com/2018/10/02/technology/facebook-hack-other-sites.html) (NYTimes)
 
 ### September
@@ -1450,11 +1450,11 @@ layout: category
 - [Welcome to the Age of Privacy Nihilism](https://www.theatlantic.com/technology/archive/2018/08/the-age-of-privacy-nihilism-is-here/568198/) (The Atlantic)
 - [Sprawling Iranian influence operation globalizes tech’s war on disinformation](https://www.washingtonpost.com/technology/2018/08/21/russian-iran-created-facebook-pages-groups-accounts-mislead-users-around-world-company-says/?utm_term=.5d639827ccc3) (Washington Post)
 - [New Russian Hacking Targeted Republican Groups, Microsoft Says](https://www.nytimes.com/2018/08/21/us/politics/russia-cyber-hack.html) (NYTimes)
-- [APNewsBreak: Google clarifies location-tracking policy](https://apnews.com/ef95c6a91eeb4d8e9dda9cad887bf211) (The Associated Press)
+- [APNewsBreak: Google clarifies location-tracking policy](https://apnews.com/ef95c6a91eeb4d8e9dda9cad887bf211) (AP)
 - [SPECTRE-LIKE FLAW UNDERMINES INTEL PROCESSORS' MOST SECURE ELEMENT](https://www.wired.com/story/foreshadow-intel-secure-enclave-vulnerability) (Wired)
 - [Banks and Retailers Are Tracking How You Type, Swipe and Tap](https://www.nytimes.com/2018/08/13/business/behavioral-biometrics-banks-security.html) (NYTimes)
 - [EVEN ANONYMOUS CODERS LEAVE FINGERPRINTS](https://www.wired.com/story/machine-learning-identify-anonymous-code) (Wired)
-- [An 11-Year-Old Changed The Results Of Florida's Presidential Vote At A Hacker Convention. Discuss.](https://www.buzzfeednews.com/article/kevincollier/voting-hackers-defcon-failures-manufacturers-ess) (Buzzfeed News)
+- [An 11-Year-Old Changed The Results Of Florida's Presidential Vote At A Hacker Convention. Discuss.](https://www.buzzfeednews.com/article/kevincollier/voting-hackers-defcon-failures-manufacturers-ess) (BuzzFeed News)
 - [Dozens of Vegas slots went offline simultaneously during a hacker convention](https://mashable.com/2018/08/12/linq-casino-slots-offline-def-con-hackers/#zb2me2yBnqqM) (Mashable)
 - [Cisco to acquire Ann Arbor-based Duo Security in $2.35 billion deal](http://www.crainsdetroit.com/article/20180802/news/667546/cisco-to-acquire-ann-arbor-based-duo-security-in-235-billion-deal) (Crain's Detroit Business)
 
@@ -1479,7 +1479,7 @@ layout: category
 - [Alexa forwards private conversation by couple](https://www.kiro7.com/news/local/woman-says-her-amazon-device-recorded-private-conversation-sent-it-out-to-random-contact/755507974) (KIRO)
 - [Amazon’s statement on Alexa recording and forwarding](https://www.recode.net/2018/5/24/17391480/amazon-alexa-woman-secret-recording-echo-explanation) (Recode)
 - [The Privacy Scandal That Should Be Bigger Than Cambridge Analytica](https://slate.com/technology/2018/05/the-locationsmart-scandal-is-bigger-than-cambridge-analytica-heres-why-no-one-is-talking-about-it.html) (Slate)
-- [Tracking Firm LocationSmart Leaked Location Data for Customers of All Major U.S. Mobile Carriers Without Consent in Real Time Via Its Web Site](https://krebsonsecurity.com/2018/05/tracking-firm-locationsmart-leaked-location-data-for-customers-of-all-major-u-s-mobile-carriers-in-real-time-via-its-web-site/) (KrebsonSecurity)
+- [Tracking Firm LocationSmart Leaked Location Data for Customers of All Major U.S. Mobile Carriers Without Consent in Real Time Via Its Web Site](https://krebsonsecurity.com/2018/05/tracking-firm-locationsmart-leaked-location-data-for-customers-of-all-major-u-s-mobile-carriers-in-real-time-via-its-web-site/) (Krebs on Security)
 - [Hacker Breaches Securus, the Company That Helps Cops Track Phones Across the US](https://motherboard.vice.com/en_us/article/gykgv9/securus-phone-tracking-company-hacked) (Motherboard)
 - [Cambridge Analytica Closing Operations Following Facebook Data Controversy](https://www.wsj.com/articles/cambridge-analytica-closing-operations-following-facebook-data-controversy-1525284140?mod=searchresults&page=1&pos=2) (WSJ)
 

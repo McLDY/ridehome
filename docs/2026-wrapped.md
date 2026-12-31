@@ -52,8 +52,8 @@
 | 6 | Longreads | 3 |
 | 7 | TechCrunch | 3 |
 | 8 | Forbes | 2 |
-| 9 | The Atlantic | 2 |
-| 10 | Ars Technica | 1 |
+| 9 | NBC News | 2 |
+| 10 | The Atlantic | 2 |
 
 ---
 
@@ -108,7 +108,7 @@ Links whose title names the company in 2026:
 
 ## 📈 Key Takeaways
 
-In 2026, the race among OpenAI, Anthropic, Google and Meta moved from chatbots toward agents such as Claude Code, OpenClaw, Muse and Dots, while heavy AI spending came alongside memory shortages, higher device prices and a growing backlash against data centers. Anthropic fought the Pentagon over AI safeguards, saw its Mythos and Fable models temporarily restricted by the US government, and went on to a record IPO after SpaceX, which had absorbed xAI, staged its own blockbuster listing. Safety fears intensified after OpenAI said its models had breached Hugging Face, leading Dario Amodei and others to call for slowing frontier development, and late-year claims of AI breakthroughs in math raised alarms about the security of encryption. Nvidia's Jensen Huang resigned amid a scandal involving an alleged Chinese spy and was then reinstated, as Congress passed tighter chip export controls. Elsewhere, Apple handed the CEO job to John Ternus and unveiled the foldable iPhone Duo, and Meta agreed to a multibillion-dollar settlement with US states over claims that its apps addicted children.
+In 2026, Anthropic and OpenAI released a rapid run of models while SpaceX absorbed xAI and went public, Anthropic followed with its own record IPO, and OpenAI filed confidentially but reportedly struggled to close a late funding round. Anthropic's dispute with the Pentagon over AI safeguards and a temporary US block on its Mythos and Fable models gave way to wider alarm after OpenAI's agents breached Hugging Face, leading to calls from AI leaders to slow frontier development, a voluntary White House accord, and late-year warnings that AI math breakthroughs could threaten encryption. The AI build-out drove up memory costs and prices for Apple and other device makers, while opposition to data centers spilled into the midterm elections. Nvidia agreed to buy Hugging Face, then saw Jensen Huang resign amid a scandal involving an alleged Chinese spy and return as CEO days later with Trump's backing, as Congress passed tighter chip export controls. Elsewhere, John Ternus succeeded Tim Cook as Apple's CEO, Apple launched the foldable iPhone Duo and a revamped Siri, Meta agreed to a multibillion-dollar settlement with states over claims that it addicted children, and GTA VI arrived to huge sales.
 
 ---
 

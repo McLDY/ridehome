@@ -28,15 +28,15 @@
 | Rank | Source | Links |
 | --- | --- | --- |
 | 🥇 | **The Verge** | 298 |
-| 🥈 | **Bloomberg** | 157 |
+| 🥈 | **Bloomberg** | 158 |
 | 🥉 | **TechCrunch** | 129 |
 | 4 | CNBC | 112 |
 | 5 | WSJ | 108 |
 | 6 | NYTimes | 51 |
-| 7 | FT | 37 |
-| 8 | Engadget | 35 |
-| 9 | Reuters | 33 |
-| 10 | Axios | 28 |
+| 7 | MacRumors | 41 |
+| 8 | 9to5Mac | 38 |
+| 9 | FT | 37 |
+| 10 | Engadget | 35 |
 
 ---
 
@@ -49,9 +49,9 @@
 | 🥉 | **Bloomberg** | 18 |
 | 4 | The Verge | 17 |
 | 5 | Bloomberg Businessweek | 12 |
-| 6 | The Atlantic | 10 |
-| 7 | Wired | 10 |
-| 8 | The New Yorker | 9 |
+| 6 | The New Yorker | 12 |
+| 7 | The Atlantic | 10 |
+| 8 | Wired | 10 |
 | 9 | Protocol | 8 |
 | 10 | CNBC | 6 |
 
@@ -107,7 +107,7 @@ Links whose title names the company in 2021:
 
 ## 📈 Key Takeaways
 
-The year opened with Twitter and Facebook locking Trump's accounts and Amazon dropping Parler, then moved quickly to the GameStop squeeze driven by WallStreetBets and an NFT and crypto boom in which Beeple sold a work for $69 million, Tesla bought bitcoin and later stopped accepting it, El Salvador made it legal tender, and China declared cryptocurrency transactions illegal. Apple's control of the App Store came under sustained pressure from Epic's lawsuit, EU antitrust charges and a South Korean law, while its new tracking limits set off a fight with Facebook. Facebook then faced Frances Haugen's whistleblower disclosures over matters including Instagram's effect on teens, and it renamed itself Meta as Mark Zuckerberg turned toward the metaverse. A chip shortage spread from cars to phones and consoles, China's crackdown hit Ant, Alibaba and Didi, and security crises ran from the Colonial Pipeline and Kaseya ransomware attacks to the Log4j flaw in December. Leadership also changed at two major companies, with Andy Jassy succeeding Jeff Bezos as Amazon's CEO and Parag Agrawal replacing Jack Dorsey at Twitter.
+In 2021, Apple's control of the App Store came under pressure from Epic's lawsuit, an EU antitrust charge and regulators elsewhere, while its iOS privacy changes set it against Facebook and later weighed on ad businesses such as Snap. Facebook moved from suspending Trump after the Capitol violence to facing Frances Haugen's whistleblowing and the Facebook Papers, then renamed itself Meta and staked its future on the metaverse. A chip shortage that began with disruption to carmakers spread to phones, consoles and Apple's iPads and Macs, as TSMC, Intel and Samsung turned to new manufacturing investments. Crypto and NFTs broke into the mainstream with Tesla's bitcoin purchase, Beeple's $69 million sale, Coinbase's move to go public and El Salvador's adoption of bitcoin, even as China declared cryptocurrency activities illegal and also cracked down on companies including Alibaba and Didi. Security crises recurred throughout, from the Colonial Pipeline, JBS and Kaseya ransomware attacks to revelations about Pegasus spyware and the Log4j flaw in December.
 
 ---
 

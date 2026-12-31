@@ -44,10 +44,10 @@
 **Wednesday, December 22 2021 - Wed. 12/22 – We Still Doing CES?**
 
   * [Amazon, Meta Scrap CES Plans in Las Vegas After Covid Surge](https://www.bloomberg.com/news/articles/2021-12-21/meta-twitter-scrap-plans-for-ces-in-las-vegas-after-covid-surge?sref=sZAFdZwV) (Bloomberg)
-  * [In 2021, the Internet went for TikTok, space and beyond](https://blog.cloudflare.com/popular-domains-year-in-review-2021/) (CloudFlare Blog)
+  * [In 2021, the Internet went for TikTok, space and beyond](https://blog.cloudflare.com/popular-domains-year-in-review-2021/) (Cloudflare Blog)
   * [Americans widely distrust Facebook, TikTok and Instagram with their data, poll finds](https://www.washingtonpost.com/technology/2021/12/22/tech-trust-survey/) (Washington Post)
   * [Justin Kan’s NFT platform suffers rocky debut as scammer makes off with $150K in user funds](https://techcrunch.com/2021/12/21/justin-kans-nft-platform-suffers-rocky-debut-as-scammer-makes-off-with-150k-in-user-funds/) (TechCrunch)
-  * [Arsenal fan token posts broke advertising rules, says watchdog](https://www.bbc.com/news/technology-59730984) (BBCNews)
+  * [Arsenal fan token posts broke advertising rules, says watchdog](https://www.bbc.com/news/technology-59730984) (BBC)
   * [Elon Musk: metaverse isn’t ‘compelling’ and Web3 ‘more marketing than reality’](https://www.theverge.com/2021/12/22/22849717/elon-musk-metaverse-web3-more-marketing-than-reality) (The Verge)
 
 
@@ -138,7 +138,7 @@
   * [Google is bringing Android games to Windows in 2022](https://www.theverge.com/2021/12/9/22827037/google-android-games-windows-pc-google-play-games?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [MICROSOFT QUIETLY TOLD APPLE IT WAS WILLING TO TURN BIG XBOX-EXCLUSIVE GAMES INTO IPHONE APPS](https://www.theverge.com/2021/12/9/22826297/microsoft-xbox-xcloud-streaming-exclusives-iphone-ipad-gamepas?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Meta opens up access to its VR social platform Horizon Worlds](https://www.theverge.com/2021/12/9/22825139/meta-horizon-worlds-access-open-metaverse?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Football fans spending millions on club crypto-tokens](https://www.bbc.com/news/technology-59596267) (BBC News)
+  * [Football fans spending millions on club crypto-tokens](https://www.bbc.com/news/technology-59596267) (BBC)
 
 
 
@@ -160,8 +160,8 @@
 
   * [An Amazon server outage caused problems for Alexa, Ring, Disney Plus, and deliveries](https://www.theverge.com/2021/12/7/22822332/amazon-server-aws-down-disney-plus-ring-outage?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [AWS Outage Grinds Amazon Warehouses and Deliveries to a Halt](https://www.vice.com/en/article/qjbkbm/aws-outage-throws-amazon-into-chaos) (Motherboard)
-  * [Kuo: AirPods Pro 2 With New Design and Improved Chip to Launch in Late 2022](https://www.macrumors.com/2021/12/08/kuo-airpods-pro-late-2022-launch/?scrolla=5eb6d68b7fedc32c19ef33b4) (Macrumors)
-  * [Kuo: Second-Generation Apple AR Headset to Launch in 2024 With Lighter Design, Redesigned Battery System, and More](https://www.macrumors.com/2021/12/08/kuo-second-generation-apple-ar-headset/?scrolla=5eb6d68b7fedc32c19ef33b4) (Macrumors)
+  * [Kuo: AirPods Pro 2 With New Design and Improved Chip to Launch in Late 2022](https://www.macrumors.com/2021/12/08/kuo-airpods-pro-late-2022-launch/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
+  * [Kuo: Second-Generation Apple AR Headset to Launch in 2024 With Lighter Design, Redesigned Battery System, and More](https://www.macrumors.com/2021/12/08/kuo-second-generation-apple-ar-headset/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
   * [Ubisoft Becomes First Major Gaming Company to Launch In-Game NFTs](https://decrypt.co/87752/ubisoft-first-major-gaming-company-launch-in-game-nfts) (Decrypt)
   * [Roku, Google settle messy battle over YouTube distribution](https://www.axios.com/roku-youtube-google-deal-57c4193f-a350-4af8-bbe0-f465c9ced762.html) (Axios)
   * [Facebook's new website lets fans buy 'Stars' without paying the app stores' commissions](https://techcrunch.com/2021/12/07/facebooks-new-website-lets-fans-buy-stars-without-paying-the-app-stores-commissions/) (TechCrunch)
@@ -238,7 +238,7 @@
   * [Meta ordered to sell Giphy by UK regulator](https://www.theverge.com/2021/11/30/22740272/facebook-giphy-acquisition-competition-and-markets-authority-uk-regulator?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Finland Battles ‘Exceptional’ Malware Attack Spread by Phones](https://www.bloomberg.com/news/articles/2021-11-30/finland-battles-exceptional-malware-attack-spread-by-phones?sref=Szq5ylDR) (Bloomberg)
   * [Cyber Monday Sales Flat as Smaller Savings Curb Incentive to Spend](https://www.wsj.com/articles/cyber-monday-sales-are-expected-to-stall-11638226511?mod=djemalertNEWS) (WSJ)
-  * [The Google Pixel 6 will refuse to charge if you use a low-quality USB-C cable or charger](https://www.androidpolice.com/the-google-pixel-6-will-refuse-to-charge-if-you-use-a-low-quality-usb-c-cable-or-charger/?scrolla=5eb6d68b7fedc32c19ef33b4) (AndroidPolice)
+  * [The Google Pixel 6 will refuse to charge if you use a low-quality USB-C cable or charger](https://www.androidpolice.com/the-google-pixel-6-will-refuse-to-charge-if-you-use-a-low-quality-usb-c-cable-or-charger/?scrolla=5eb6d68b7fedc32c19ef33b4) (Android Police)
   * [Amazon launches AWS RoboRunner to support robotics apps](https://venturebeat.com/2021/11/28/amazon-launches-aws-roborunner-to-support-robotics-apps/) (VentureBeat)
   * [Who Is Parag Agrawal, Twitter’s New C.E.O.?](https://www.nytimes.com/2021/11/29/technology/parag-agrawal-twitter.html) (NYTimes)
 
@@ -279,10 +279,10 @@
 
 **Monday, November 22 2021 - Mon. 11/22 – Adele Says: Spotify, No Shuffling!**
 
-  * [Adele gets Spotify to take shuffle button off all album pages](https://www.bbc.com/news/entertainment-arts-59365019) (BBC News)
+  * [Adele gets Spotify to take shuffle button off all album pages](https://www.bbc.com/news/entertainment-arts-59365019) (BBC)
   * [Meta delays encrypted messages on Facebook and Instagram to 2023](https://www.theguardian.com/technology/2021/nov/21/meta-delays-encrypted-messages-on-facebook-and-instagram-to-2023) (The Guardian)
-  * [Wear OS Share Surges on Samsung’s Highest Quarterly Smartwatch Shipments in Q3 2021](https://www.counterpointresearch.com/wear-os-share-surges-samsungs-highest-quarterly-smartwatch-shipments-q3-2021/) (CounterpointResearch)
-  * [India’s Paytm Tumbles Another 13% After First-Day IPO Flop](https://www.bloomberg.com/news/articles/2021-11-22/paytm-under-scrutiny-after-first-day-flop-followed-record-ipo?sref=Szq5ylDR) (Boomberg)
+  * [Wear OS Share Surges on Samsung’s Highest Quarterly Smartwatch Shipments in Q3 2021](https://www.counterpointresearch.com/wear-os-share-surges-samsungs-highest-quarterly-smartwatch-shipments-q3-2021/) (Counterpoint Research)
+  * [India’s Paytm Tumbles Another 13% After First-Day IPO Flop](https://www.bloomberg.com/news/articles/2021-11-22/paytm-under-scrutiny-after-first-day-flop-followed-record-ipo?sref=Szq5ylDR) (Bloomberg)
   * [China’s exiled crypto machines fuel global mining boom](https://www.ft.com/content/0dbe4f9f-a433-4288-858e-c4b852f4c340) (FT)
   * [Texas Plans to Become the Bitcoin Capital, Vulnerable Power Grid and All](https://www.bloomberg.com/news/articles/2021-11-19/texas-plans-to-become-the-u-s-bitcoin-capital-can-its-grid-ercot-handle-it?sref=Szq5ylDR) (Bloomberg)
   * [Desperate Parents Turn to Shopping Bots to Hunt for Hottest Christmas Gifts](https://www.wsj.com/articles/desperate-parents-turn-to-shopping-bots-to-hunt-for-hottest-christmas-gifts-11637417633?mod=djemalertNEWS) (WSJ)
@@ -302,7 +302,7 @@
 **Thursday, November 18 2021 - Thu. 11/18 – So… Who Actually “Takes Delivery” Of The Constitution?**
 
   * [Paytm falls 27% on first trading day after India’s largest IPO](https://techcrunch.com/2021/11/17/india-paytm-makes-market-debut/) (TechCrunch)
-  * [Nvidia easily beats earnings expectations on strong gaming and data center sales](https://finance.yahoo.com/news/nvidia-q-3-earnings-2022-203256956.html?guccounter=1) (Yahoo!Finance)
+  * [Nvidia easily beats earnings expectations on strong gaming and data center sales](https://finance.yahoo.com/news/nvidia-q-3-earnings-2022-203256956.html?guccounter=1) (Yahoo Finance)
   * [Grammarly raises $200M at a $13B valuation to make you an even better writer using AI](https://techcrunch.com/2021/11/17/grammarly-raises-200m-at-a-13b-valuation-to-make-you-an-even-better-writer-through-ai/) (TechCrunch)
   * [AllTrails raises $150M after COVID accelerates people’s interest in exploring the outdoors](https://techcrunch.com/2021/11/17/alltrails-raises-150m-after-covid-accelerates-peoples-interest-in-exploring-the-outdoors/) (TechCrunch)
   * [Nreal’s $599 mixed reality glasses are launching in the US on Verizon](https://www.theverge.com/2021/11/18/22789172/nreal-light-mixed-reality-glasses-us-launch-verizon?utm_campaign=theverge&utm_content=chorus&utm_medium=social&utm_source=twitter) (The Verge)
@@ -338,8 +338,8 @@
   * [Apple Quietly Buying Ads Via Google For High-Value Subscription Apps To Capture App Publisher Revenue](https://www.forbes.com/sites/johnkoetsier/2021/11/12/apple-quietly-buying-ads-via-google-for-high-value-subscription-apps-to-capture-app-publisher-revenue/) (Fortune)
   * [Samsung releases Android 12-powered One UI 4 for Galaxy S21 phones](https://www.theverge.com/2021/11/15/22782772/samsung-one-ui-4-android-12-galaxy-s21-plus-ultra-release-date-features?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Huawei Recruits Smartphone Partners to Sidestep U.S. Sanctions](https://www.bloomberg.com/news/articles/2021-11-15/huawei-recruits-smartphone-partners-to-sidestep-u-s-sanctions?sref=Szq5ylDR) (Bloomberg)
-  * [FBI system hacked to email 'urgent' warning about fake cyberattacks](https://www.bleepingcomputer.com/news/security/fbi-system-hacked-to-email-urgent-warning-about-fake-cyberattacks/) (Bleeping Computer)
-  * [Hoax Email Blast Abused Poor Coding in FBI Website](https://krebsonsecurity.com/2021/11/hoax-email-blast-abused-poor-coding-in-fbi-website/) (KrebsOnSecurity)
+  * [FBI system hacked to email 'urgent' warning about fake cyberattacks](https://www.bleepingcomputer.com/news/security/fbi-system-hacked-to-email-urgent-warning-about-fake-cyberattacks/) (BleepingComputer)
+  * [Hoax Email Blast Abused Poor Coding in FBI Website](https://krebsonsecurity.com/2021/11/hoax-email-blast-abused-poor-coding-in-fbi-website/) (Krebs on Security)
   * [A major upgrade to bitcoin just activated — here’s what investors should know](https://www.cnbc.com/2021/11/12/what-investors-should-know-about-the-bitcoin-taproot-upgrade.html) (CNBC Make It)
   * [A crypto group has raised nearly $3 million in Ether to bid on a rare copy of the U.S. Constitution](https://fortune.com/2021/11/15/constitutiondao-us-constitution-ether-crypto-bid-auction-sothebys-copy/) (Fortune)
 
@@ -354,7 +354,7 @@
 
 **Friday, November 12 2021 - Fri. 11/12 – MoviePass Is Coming Back**
 
-  * [Google Caught Hackers Using a Mac Zero-Day Against Hong Kong Users](https://www.vice.com/en/article/93bw8y/google-caught-hackers-using-a-mac-zero-day-against-hong-kong-users) (Vice)
+  * [Google Caught Hackers Using a Mac Zero-Day Against Hong Kong Users](https://www.vice.com/en/article/93bw8y/google-caught-hackers-using-a-mac-zero-day-against-hong-kong-users) (Motherboard)
   * [Amazon will let you easily share clips from its Prime Video content](https://www.theverge.com/2021/11/11/22776572/amazon-prime-video-share-clip-social-media-iphone-ipad?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Spotify expands into audiobooks with acquisition of Findaway](https://techcrunch.com/2021/11/11/spotify-expands-into-audiobooks-with-acquisition-of-findaway/) (TechCrunch)
   * [MoviePass cofounder Stacy Spikes has bought the company back and is planning a relaunch](https://www.businessinsider.com/moviepass-cofounder-stacy-spikes-buys-back-company-and-plans-relaunch-2021-11) (Insider)
@@ -442,7 +442,7 @@
   * [Nintendo to make 20% fewer Switch consoles due to chip crunch](https://asia.nikkei.com/Business/Media-Entertainment/Nintendo-to-make-20-fewer-Switch-consoles-due-to-chip-crunch) (Nikkei Asia)
   * [Biden Administration to Congress: Put Stablecoins Under Federal Supervision – Or We Will](https://www.coindesk.com/policy/2021/11/01/biden-administration-to-congress-put-stablecoins-under-federal-supervision-or-we-will/) (CoinDesk)
   * [Zoom is testing showing ads to free users](https://www.theverge.com/2021/11/2/22759014/zoom-free-tier-ads-browser-advertising-pilot?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [‘Trojan Source’ Bug Threatens the Security of All Code](https://krebsonsecurity.com/2021/11/trojan-source-bug-threatens-the-security-of-all-code/) (KrebsonSecurity)
+  * [‘Trojan Source’ Bug Threatens the Security of All Code](https://krebsonsecurity.com/2021/11/trojan-source-bug-threatens-the-security-of-all-code/) (Krebs on Security)
   * [Zillow Seeks to Sell 7,000 Homes for $2.8 Billion After Flipping Halt](https://www.bloomberg.com/news/articles/2021-11-01/zillow-selling-7-000-homes-for-2-8-billion-after-flipping-halt?sref=Szq5ylDR) (Bloomberg)
   * [Yahoo Pulls Out of China, Ending Tumultuous Two-Decade Relationship](https://www.wsj.com/articles/yahoo-pulls-out-of-china-ending-tumultuous-two-decade-relationship-11635848926?mod=djemalertNEWS) (WSJ)
 
@@ -489,7 +489,7 @@
   * [Federal Trade Commission Scrutinizing Facebook Disclosures](https://www.wsj.com/articles/facebook-ftc-privacy-kids-11635289993?mod=djemalertNEWS) (WSJ)
   * [Amazon launches AWS instances powered by Habana’s AI accelerator chip](https://venturebeat.com/2021/10/26/amazon-launches-aws-instances-powered-by-habanas-ai-accelerator-chip/) (VentureBeat)
   * [Biden appoints Jessica Rosenworcel to lead the FCC](https://www.theverge.com/2021/10/26/22746223/net-neutrality-fcc-jessica-rosenworcel-chair-gigi-sohn-ajit-pai-broadband?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [The ‘Dune’ Screenplay Was Written in MS-DOS](https://www.vice.com/en/article/wxdeay/the-dune-screenplay-was-written-in-ms-dos) (Vice)
+  * [The ‘Dune’ Screenplay Was Written in MS-DOS](https://www.vice.com/en/article/wxdeay/the-dune-screenplay-was-written-in-ms-dos) (Motherboard)
 
 
 
@@ -514,7 +514,7 @@
   * [Tesla pulled its latest ‘Full Self Driving’ beta after testers complained about false crash warnings and other bugs](https://www.theverge.com/2021/10/24/22743628/elon-musk-tesla-fsd-beta-10-3-rollback-issues-phantom-fcw?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Hertz orders 100,000 Teslas in deal reportedly worth $4.2 billion](https://www.theverge.com/2021/10/25/22744504/hertz-tesla-order-100000-vehicles-electrify-fleet?utm_campaign=theverge&utm_content=chorus&utm_medium=social&utm_source=twitter) (The Verge)
   * [Microsoft: Russian SVR hacked at least 14 IT supply chain firms since May](https://www.bleepingcomputer.com/news/microsoft/microsoft-russian-svr-hacked-at-least-14-it-supply-chain-firms-since-may/) (BleepingComputer)
-  * [Privacy by Design](https://worldcoin.org/privacy-by-design) (WorldCoin)
+  * [Privacy by Design](https://worldcoin.org/privacy-by-design) (Worldcoin)
   * [How the Launch Works](https://worldcoin.org/how-it-works) (Worldcoin)
 
 
@@ -676,7 +676,7 @@
 
 **Wednesday, October 06 2021 - Wed. 10/06 – ALL Of Twitch Leaked?**
 
-  * [The entirety of Twitch has reportedly been leaked](https://www.videogameschronicle.com/news/the-entirety-of-twitch-has-reportedly-been-leaked/) (VideoGamesChronicle)
+  * [The entirety of Twitch has reportedly been leaked](https://www.videogameschronicle.com/news/the-entirety-of-twitch-has-reportedly-been-leaked/) (Video Games Chronicle)
   * [Telegram says it added 70M users during day of Facebook and WhatsApp outage](https://techcrunch.com/2021/10/05/telegram-says-it-added-70m-users-while-facebook-and-whatsapp-were-down/) (TechCrunch)
   * [Snapchat Adding New Creator Monetization Programs, Including Spotlight Challenges](https://variety.com/2021/digital/news/snapchat-spotlight-challenges-creator-monetization-1235080246/) (Variety)
   * [Apple rolling out new Find My features for AirPods Pro and AirPods Max](https://9to5mac.com/2021/10/05/apple-rolling-out-new-find-my-features-for-airpods-pro-and-airpods-max/) (9to5Mac)
@@ -711,7 +711,7 @@
 **Friday, October 01 2021 - Fri. 10/01 – TikTok And NFTs, Two Great Tastes That Taste Great Together**
 
   * [TikTok announces NFT collection led by top creators](https://www.theblockcrypto.com/linked/119181/tiktok-announces-nft-collection-led-by-top-creators) (The Block)
-  * [USB-C group hopes new logos will solve customer confusion](https://appleinsider.com/articles/21/09/30/usb-c-group-hopes-new-logos-will-solve-customer-confusion) (Apple Insider)
+  * [USB-C group hopes new logos will solve customer confusion](https://appleinsider.com/articles/21/09/30/usb-c-group-hopes-new-logos-will-solve-customer-confusion) (AppleInsider)
   * [Zoom and Five9 abandon $14.7 billion acquisition](https://www.cnbc.com/2021/09/30/zoom-and-five9-agree-to-terminate-acquisition-plan.html) (CNBC)
   * [DeFi bug accidentally gives $90 million to users, founder begs them to return it](https://www.cnbc.com/2021/10/01/defi-protocol-compound-mistakenly-gives-away-millions-to-users.html) (CNBC)
 
@@ -740,7 +740,7 @@
   * [Amazon introduces Amazon Glow, an interactive, video calling device for kids and families](https://techcrunch.com/2021/09/28/amazon-introduces-amazon-glow-an-interactive-video-calling-device-for-kids-and-families/) (TechCrunch)
   * [SAY HELLO TO ASTRO, ALEXA ON WHEELS](https://www.theverge.com/2021/9/28/22697244/amazon-astro-home-robot-hands-on-features-price?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Astro Intro YouTube Video](https://www.youtube.com/watch?v=sj1t3msy8dc) (YouTube)
-  * [Cloudflare’s Matthew Prince: ‘We’re aiming to be the fourth major public cloud](https://www.protocol.com/enterprise/cloudflare-r2-storage-aws)
+  * [Cloudflare’s Matthew Prince: ‘We’re aiming to be the fourth major public cloud](https://www.protocol.com/enterprise/cloudflare-r2-storage-aws) (Protocol)
   * [Facebook will publish some of its research on teens and Instagram](https://www.engadget.com/facebook-instagram-teen-safety-research-212546087.html) (Engadget)
   * [Coinbase dives deeper into banking by letting users deposit paychecks into their accounts](https://www.cnbc.com/2021/09/27/coinbase-adds-direct-deposit-into-crypto-accounts-.html) (CNBC)
   * [1Password can now randomly generate email addresses for logins](https://www.engadget.com/fastmail-1password-masked-email-110028257.html) (Engadget)
@@ -827,7 +827,7 @@
 
   * [Facebook Employees Flag Drug Cartels and Human Traffickers. The Company’s Response Is Weak, Documents Show.](https://www.wsj.com/articles/facebook-drug-cartels-human-traffickers-response-is-weak-documents-11631812953?mod=djemalertNEWS) (WSJ)
   * [How Facebook Hobbled Mark Zuckerberg’s Bid to Get America Vaccinated](https://www.wsj.com/articles/facebook-mark-zuckerberg-vaccinated-11631880296?mod=djemalertNEWS) (WSJ)
-  * [The Algorithm Tweaks Won't Save Us](https://warzel.substack.com/p/the-algorithm-tweaks-wont-save-us) (Galaxy Brain)
+  * [The Algorithm Tweaks Won't Save Us](https://warzel.substack.com/p/the-algorithm-tweaks-wont-save-us) (Galaxy Brain/Charlie Warzel)
   * [Google and Apple Remove App Aimed at Spurring Protest Voting in Russia](https://www.nytimes.com/2021/09/17/world/europe/russia-navalny-app-election.html) (NYTimes)
 
 
@@ -906,9 +906,9 @@
 **Wednesday, September 08 2021 - Wed. 09/08 – Coinbase Tussles With The SEC?**
 
   * [Brian Armstrong responds to SEC threats to shut down Coinbase yield product](https://www.theblockcrypto.com/linked/116888/coinbase-sec-crypto-yield-product) (The Block)
-  * [El Salvador Buys Its First 200 BTC a Day Before Its Bitcoin Law Becomes Effective](https://www.coindesk.com/policy/2021/09/06/el-salvador-buys-its-first-200-btc-a-day-before-its-bitcoin-law-becomes-effective/) (Coindesk)
+  * [El Salvador Buys Its First 200 BTC a Day Before Its Bitcoin Law Becomes Effective](https://www.coindesk.com/policy/2021/09/06/el-salvador-buys-its-first-200-btc-a-day-before-its-bitcoin-law-becomes-effective/) (CoinDesk)
   * [Ford poaches top tech executive Doug Field who helped lead Apple’s top-secret car project](https://www.cnbc.com/2021/09/07/ford-hires-ex-tesla-apple-executive-doug-field-to-lead-advanced-tech.html) (CNBC)
-  * [Apple Event Announced: 'California Streaming' on September 14 With iPhone 13, Apple Watch Series 7 Expected](https://www.macrumors.com/2021/09/07/apple-september-14-event/?scrolla=5eb6d68b7fedc32c19ef33b4) (Macrumors)
+  * [Apple Event Announced: 'California Streaming' on September 14 With iPhone 13, Apple Watch Series 7 Expected](https://www.macrumors.com/2021/09/07/apple-september-14-event/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
   * [Microsoft acquires video-editing software start-up Clipchamp](https://www.cnbc.com/2021/09/07/microsoft-acquires-video-editing-software-start-up-clipchamp.html) (CNBC)
   * [PayPal Closes $2.7B Acquisition Deal For Japan’s Paidy](https://www.pymnts.com/buy-now-pay-later/2021/paypal-closes-2-7b-acquisition-deal-for-japans-paidy/) (Pymnts.com)
   * [Amazon brings its cashierless tech to two Whole Foods stores](https://www.cnbc.com/2021/09/08/amazon-brings-its-cashierless-tech-to-two-whole-foods-stores.html) (CNBC)
@@ -1042,7 +1042,7 @@
   * [Razer bug lets you become a Windows 10 admin by plugging in a mouse](https://www.bleepingcomputer.com/news/security/razer-bug-lets-you-become-a-windows-10-admin-by-plugging-in-a-mouse/) (BleepingComputer)
   * [Facebook’s Stealth M&A Puts Focus on Deals Under Antitrust Radar](https://www.bloomberg.com/news/articles/2021-08-23/facebook-s-stealth-m-a-puts-focus-on-deals-under-antitrust-radar?sref=Szq5ylDR) (Bloomberg)
   * [Facebook says post that cast doubt on covid-19 vaccine was most popular on the platform from January through March](https://www.washingtonpost.com/technology/2021/08/21/facebook-coronavirus-vaccine/) (Washington Post)
-  * [Post-Culture Review Twitter Thread](https://twitter.com/postcultrev/status/1428584131835748359) (Twitter)
+  * [Post-Culture Review Twitter Thread](https://twitter.com/postcultrev/status/1428584131835748359) (Twitter/X)
 
 
 
@@ -1086,7 +1086,7 @@
 **Monday, August 16 2021 - Mon. 08/16 – NHTSA Investigating Tesla’s Autopilot**
 
   * [T-Mobile Investigating Claims of Massive Customer Data Breach](https://www.vice.com/en/article/akg8wg/tmobile-investigating-customer-data-breach-100-million) (Motherboard)
-  * [US probing Autopilot problems on 765,000 Tesla vehicles](https://apnews.com/article/technology-business-ap-top-news-61557d668b646e7ef48c5543d3a1c66c) (Associated Press)
+  * [US probing Autopilot problems on 765,000 Tesla vehicles](https://apnews.com/article/technology-business-ap-top-news-61557d668b646e7ef48c5543d3a1c66c) (AP)
   * [Huawei Accused in Suit of Installing Data ‘Back Door’ in Pakistan Project](https://www.wsj.com/articles/huawei-accused-in-suit-of-installing-data-back-door-in-pakistan-project-11628947988?mod=djemalertNEWS) (WSJ)
   * [Facebook, Amazon seek U.S. approval to operate undersea data cable](https://www.reuters.com/technology/facebook-amazon-seek-us-approval-operate-undersea-data-cable-2021-08-13/) (Reuters)
   * [This Solar Hydropanel Can Pull 10 Liters of Drinking Water Per Day Out of the Air](https://www.thebrighterside.news/post/this-solar-hydropanel-can-pull-10-liters-of-drinking-water-per-day-out-of-the-air) (Brighter)
@@ -1203,7 +1203,7 @@
   * [Twitter's Dorsey leads $29 bln buyout of lending pioneer Afterpay](https://www.reuters.com/technology/square-buy-australias-afterpay-29-billion-2021-08-01/) (Reuters)
   * [Intel Executive Posts Thunderbolt 5 Photo then Deletes It: 80Gbps and Pam-3](https://www.anandtech.com/show/16858/intel-executive-posts-thunderbolt-5-photo-80-gbps-and-pam3-then-deletes-it) (AnandTech)
   * [Tech Startup Financing Hits Records as Giant Funds Dwarf Venture Capitalists](https://www.wsj.com/articles/tech-startup-financing-hits-records-as-giant-funds-dwarf-venture-capitalists-11627822800?mod=djemalertNEWS) (WSJ)
-  * [Eternal Change for No Energy: A Time Crystal Finally Made Real](https://www.quantamagazine.org/first-time-crystal-built-using-googles-quantum-computer-20210730/) (QuantaMagazine)
+  * [Eternal Change for No Energy: A Time Crystal Finally Made Real](https://www.quantamagazine.org/first-time-crystal-built-using-googles-quantum-computer-20210730/) (Quanta Magazine)
   * [Robinhood Sold IPO Shares to More Than 300,000 of Its Customers](https://www.wsj.com/articles/robinhood-sold-ipo-shares-to-more-than-300-000-of-its-customers-11627767683?mod=djemalertNEWS) (WSJ)
 
 
@@ -1309,7 +1309,7 @@
   * [Hyper is a new fund that offers $300k checks and promise of a media slingshot for founders](https://techcrunch.com/2021/07/20/hyper-is-a-new-fund-that-offers-300k-checks-and-promises-of-a-media-slingshot-for-founders/) (TechCrunch)
   * [DuckDuckGo launches new Email Protection service to remove trackers](https://www.theverge.com/2021/7/20/22576352/duckduckgo-email-protection-privacy-trackers-apple-alternative?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Edward Snowden calls for spyware trade ban amid Pegasus revelations](https://www.theguardian.com/news/2021/jul/19/edward-snowden-calls-spyware-trade-ban-pegasus-revelations) (The Guardian)
-  * ['Best day ever': Jeff Bezos, Blue Origin rocket touch down after historic spaceflight](https://www.usatoday.com/story/news/nation/2021/07/20/jeff-bezos-space-flight-blue-origin-launch/8013544002/) (USAToday)
+  * ['Best day ever': Jeff Bezos, Blue Origin rocket touch down after historic spaceflight](https://www.usatoday.com/story/news/nation/2021/07/20/jeff-bezos-space-flight-blue-origin-launch/8013544002/) (USA Today)
 
 
 
@@ -1350,19 +1350,19 @@
   * [Discord buys Sentropy, which makes AI software that fights online harassment](https://techcrunch.com/2021/07/13/discord-buys-sentropy/) (TechCrunch)
   * [Amazon Acquires Facebook’s Satellite Internet Group](https://www.theinformation.com/articles/amazon-acquires-facebooks-satellite-internet-group) (The Information)
   * [Facebook's groups to highlight experts](https://www.cnet.com/tech/mobile/facebooks-groups-to-highlight-experts/) (CNET)
-  * [REvil ransomware gang's web sites mysteriously shut dow](https://www.bleepingcomputer.com/news/security/revil-ransomware-gangs-web-sites-mysteriously-shut-down/)
+  * [REvil ransomware gang's web sites mysteriously shut dow](https://www.bleepingcomputer.com/news/security/revil-ransomware-gangs-web-sites-mysteriously-shut-down/) (BleepingComputer)
   * [Apple’s weather app won’t say it’s 69 degrees](https://www.theverge.com/tldr/2021/7/13/22575368/apple-ios-14-weather-app-69-rounding-error-15?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 
 
 
 **Tuesday, July 13 2021 - Tue. 07/13 – Bribe Or Bot Your Way To Twitter Verification?**
 
-  * [Twitter verified a number of bot accounts—raising questions about security (updated)](https://www.dailydot.com/debug/twitter-verified-bot-accounts/) (DailyDot)
+  * [Twitter verified a number of bot accounts—raising questions about security (updated)](https://www.dailydot.com/debug/twitter-verified-bot-accounts/) (The Daily Dot)
   * [Gmail deploys support BIMI security standard](https://therecord.media/gmail-deploys-support-bimi-security-standard/) (The Record)
   * [Android 12 adds ‘Game dashboard’ and ‘Play as You Download’ in Google Play Store](https://9to5google.com/2021/07/12/android-12-game-dashboard/) (9to5Google)
   * [Ring’s end-to-end encryption is rolling out globally](https://www.theverge.com/2021/7/13/22574629/ring-end-to-end-encryption-video-streams-us-global?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Disney Plans to Raise ESPN Plus’ Monthly and Annual Subscription Costs](https://variety.com/2021/tv/news/espn-plus-cost-increases-1235017870/) (Variety)
-  * [Biden's non-compete clause executive order is a big deal for Big Tech](https://www.inputmag.com/tech/bidens-non-compete-clause-executive-order-is-a-big-deal-for-big-tech) (Input Magazine)
+  * [Biden's non-compete clause executive order is a big deal for Big Tech](https://www.inputmag.com/tech/bidens-non-compete-clause-executive-order-is-a-big-deal-for-big-tech) (Input)
   * [Biden Executive Order on Non-Competes Could Roil Tech](https://www.bloomberg.com/news/newsletters/2021-07-12/biden-executive-order-on-non-competes-could-roil-tech?sref=Szq5ylDR) (Bloomberg)
   * [Apple AirPod batteries are almost impossible to replace, showing the need for right-to-repair reform](https://www.cnbc.com/2021/07/10/apple-airpod-battery-life-problem-shows-need-for-right-to-repair-laws.html) (CNBC)
   * [Tesla’s $16,000 Quote for a $700 Fix Is Why Right to Repair Matters](https://www.thedrive.com/news/41493/teslas-16000-quote-for-a-700-fix-is-why-right-to-repair-matters) (The Drive)
@@ -1418,8 +1418,8 @@
 
 **Saturday, July 03 2021 - (SPC CST)  The Facebook Antitrust Blowup With @Kantrowitz**
 
-  * [**@chrismessina**](https://twitter.com/chrismessina) (Twitter)
-  * [**@brianmcc**](https://twitter.com/brianmcc) (Twitter)
+  * [**@chrismessina**](https://twitter.com/chrismessina) (Twitter/X)
+  * [**@brianmcc**](https://twitter.com/brianmcc) (Twitter/X)
 
 
 
@@ -1474,10 +1474,10 @@
 
   * [Financial watchdog bans crypto exchange Binance from UK](https://www.ft.com/content/8bc0e5e0-2705-496d-a265-acccaffaee87) (FT)
   * [The world’s biggest crypto exchange is running into trouble everywhere](https://qz.com/2025673/binance-is-banned-in-the-uk-and-ontario/) (Quartz)
-  * [Qualcomm's Snapdragon 888 Plus will speed up gaming, AI in high-end 5G phones](https://www.cnet.com/news/qualcomms-snapdragon-888-plus-will-speed-up-gaming-ai-in-high-end-5g-phones/) (Cnet)
+  * [Qualcomm's Snapdragon 888 Plus will speed up gaming, AI in high-end 5G phones](https://www.cnet.com/news/qualcomms-snapdragon-888-plus-will-speed-up-gaming-ai-in-high-end-5g-phones/) (CNET)
   * [Lenovo announces $679 13-inch Android tablet that works as a portable monitor](https://www.theverge.com/2021/6/28/22550590/lenovo-yoga-tab-13-stainless-steel-kickstand-android-tablet?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Apple Explores Bigger iPads and Reshuffles Its Car Team](https://www.bloomberg.com/news/newsletters/2021-06-27/big-ipads-apple-car-changes-amazon-ar-glasses-inside-big-tech-labs) (Bloomberg)
-  * [Microsoft admits to signing rootkit malware in supply chain fiasco](https://www.bleepingcomputer.com/news/security/microsoft-admits-to-signing-rootkit-malware-in-supply-chain-fiasco/) (Bleeping Computer)
+  * [Microsoft admits to signing rootkit malware in supply chain fiasco](https://www.bleepingcomputer.com/news/security/microsoft-admits-to-signing-rootkit-malware-in-supply-chain-fiasco/) (BleepingComputer)
   * [Microsoft keeps hinting at an October release for Windows 11](https://www.theverge.com/2021/6/28/22553666/microsoft-windows-11-october-20th-release-date-hint-rumor?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Meet the activists perfecting the craft of anti-surveillance](https://www.ft.com/content/a0f8d8c5-ee5c-4618-bfbd-6bfb383b803e) (FT)
 
@@ -1485,7 +1485,7 @@
 
 **Friday, June 25 2021 - Fri. 06/25 – Some Western Digital NAS Devices Are Getting Ill (matic?)**
 
-  * [WD My Book NAS devices are being remotely wiped clean worldwide](https://www.bleepingcomputer.com/news/security/wd-my-book-nas-devices-are-being-remotely-wiped-clean-worldwide/) (Bleeping Computer)
+  * [WD My Book NAS devices are being remotely wiped clean worldwide](https://www.bleepingcomputer.com/news/security/wd-my-book-nas-devices-are-being-remotely-wiped-clean-worldwide/) (BleepingComputer)
   * [Big Tech edges closer to break up after deeply unhinged markup](https://www.theverge.com/2021/6/24/22549025/big-tech-antitrust-amazon-apple-facebook-google-house-judiciary-jim-jordan?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Satya Nadella’s closing Windows 11 remarks were a direct shot across Apple’s bow](https://www.theverge.com/2021/6/24/22549007/microsoft-windows-11-satya-nadella-remarks-apple?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Windows 11 is free, but your CPU might not be officially supported](https://www.theverge.com/2021/6/25/22549725/microsoft-windows-11-cpu-support-tpm-hardware-requirements) (The Verge)
@@ -1495,7 +1495,7 @@
 **Thursday, June 24 2021 - Thu. 06/24 – New Windows!**
 
   * [Microsoft announces Windows 11, with a new design, Start menu, and more](https://www.theverge.com/2021/6/24/22546791/microsoft-windows-11-announcement-features-updates?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Google delays Chrome's cookie-blocking privacy plan by nearly 2 years](https://www.cnet.com/news/google-delays-chromes-cookie-blocking-privacy-plan-by-nearly-2-years/) (Cnet)
+  * [Google delays Chrome's cookie-blocking privacy plan by nearly 2 years](https://www.cnet.com/news/google-delays-chromes-cookie-blocking-privacy-plan-by-nearly-2-years/) (CNET)
   * [BuzzFeed announces plans to go public via SPAC, targets $1.5 billion valuation](https://www.cnbc.com/2021/06/24/buzzfeed-announces-plans-to-go-public-via-spac.html) (CNBC)
   * [Inside Comcast’s Plan to Become a Streaming Giant](https://www.wsj.com/articles/comcasts-ceo-built-a-cable-giant-can-he-build-a-streaming-giant-11624473722?mod=djemalertNEWS) (WSJ)
   * [Google and India’s Jio Platforms announce budget Android smartphone JioPhone Next](https://techcrunch.com/2021/06/24/google-and-jio-platforms-announce-worlds-cheapest-smartphone-jiophone-next/) (TechCrunch)
@@ -1577,7 +1577,7 @@
   * [U.S. Supreme Court revives LinkedIn bid to shield personal data](https://www.reuters.com/technology/us-supreme-court-revives-linkedin-bid-shield-personal-data-2021-06-14/) (Reuters)
   * [Investors Clamor for a Bigger Piece of Payments Company Stripe](https://www.wsj.com/articles/investors-clamor-for-a-bigger-piece-of-payments-company-stripe-11623668400?mod=djemalertNEWS) (WSJ)
   * [Stripe goes beyond payments with Stripe Identity to provide AI-based ID verification for transactions and much more](https://techcrunch.com/2021/06/14/stripe-goes-beyond-payments-with-stripe-identity-to-provide-ai-based-id-verification-for-transactions-and-much-more/) (TechCrunch)
-  * [Amazon brings cashierless tech to full-size grocery store for first time at new Seattle-area location](https://www.geekwire.com/2021/amazon-brings-cashierless-tech-full-size-grocery-store-first-time-new-seattle-area-location/) (Geek Wire)
+  * [Amazon brings cashierless tech to full-size grocery store for first time at new Seattle-area location](https://www.geekwire.com/2021/amazon-brings-cashierless-tech-full-size-grocery-store-first-time-new-seattle-area-location/) (GeekWire)
   * [Netflix Has a Plan to Sell You Toys, T-Shirts and Concert Tickets](https://www.bloomberg.com/news/newsletters/2021-06-13/netflix-has-a-plan-to-sell-you-toys-t-shirts-and-concert-tickets) (Bloomberg)
   * [Web inventor Berners-Lee to auction original code as NFT](https://www.ft.com/content/a77ad1bf-fae0-478b-aa05-a07790314ebc) (FT)
 
@@ -1598,7 +1598,7 @@
 
   * [McDonald’s Hit by Data Breach](https://www.wsj.com/articles/mcdonalds-hit-by-data-breach-in-south-korea-taiwan-11623412800?mod=djemalertNEWS) (WSJ)
   * [Hackers Steal Wealth of Data from Game Giant EA](https://www.vice.com/en/article/wx5xpx/hackers-steal-data-electronic-arts-ea-fifa-source-code) (Vice)
-  * [Apple says its new logon tech is as easy as passwords but far more secure](http://cnet.com/news/apple-says-its-new-logon-tech-is-as-easy-as-passwords-but-far-more-secure/) (Cnet)
+  * [Apple says its new logon tech is as easy as passwords but far more secure](http://cnet.com/news/apple-says-its-new-logon-tech-is-as-easy-as-passwords-but-far-more-secure/) (CNET)
   * [Tesla begins deliveries of its new Model S Plaid](https://www.cnbc.com/2021/06/11/tesla-model-s-plaid-delivery-event.html) (CNBC)
   * [Apple Hires Former BMW Executive for Its Rebooted Car Project](https://www.bloomberg.com/news/articles/2021-06-10/apple-hires-former-bmw-executive-for-its-rebooted-car-project?sref=Szq5ylDR) (Bloomberg)
 
@@ -1634,9 +1634,9 @@
   * [Facebook will show creators how much money Apple and Google take from them](https://www.theverge.com/2021/6/7/22522706/facebook-creators-apple-google-fees-payment-interface-events?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [EXCLUSIVE Apple in talks with CATL, BYD over battery supplies for its electric car](https://www.reuters.com/world/china/exclusive-apple-talks-with-catl-byd-over-battery-supplies-its-electric-car-2021-06-08/) (Reuters)
   * [Adobe launches M1 Mac-native versions of Lightroom Classic and more](https://www.theverge.com/2021/6/8/22523944/lightroom-classic-indesign-illustrator-m1-mac-native-version?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [iOS 15: Find My network can still find your iPhone when it is powered off, or factory reset](https://9to5mac.com/2021/06/07/ios-15-find-my-network-can-find-your-iphone-when-it-is-powered-off/) (9to5 Mac)
-  * [Apple adds digital legacy service so users can prepare for the inevitable](https://www.cnet.com/news/apple-adds-digital-legacy-service-so-users-can-prepare-for-the-inevitable/) (Cnet)
-  * [Apple will let users stay on iOS 14 and receive security updates, even after iOS 15 is released](https://9to5mac.com/2021/06/07/apple-will-let-users-stay-on-ios-14-and-receive-security-updates-even-after-ios-15-is-released/) (9to5 Mac)
+  * [iOS 15: Find My network can still find your iPhone when it is powered off, or factory reset](https://9to5mac.com/2021/06/07/ios-15-find-my-network-can-find-your-iphone-when-it-is-powered-off/) (9to5Mac)
+  * [Apple adds digital legacy service so users can prepare for the inevitable](https://www.cnet.com/news/apple-adds-digital-legacy-service-so-users-can-prepare-for-the-inevitable/) (CNET)
+  * [Apple will let users stay on iOS 14 and receive security updates, even after iOS 15 is released](https://9to5mac.com/2021/06/07/apple-will-let-users-stay-on-ios-14-and-receive-security-updates-even-after-ios-15-is-released/) (9to5Mac)
   * [Apple’s iCloud Plus bundles a VPN, private email, and HomeKit camera storage](https://www.theverge.com/2021/6/7/22522998/apple-icloud-plus-subscription-vpn-scurity-wwdc?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 
 
@@ -1662,7 +1662,7 @@
 
   * [Twitter launches its first subscription service](https://www.cnbc.com/2021/06/03/twitter-blue-paid-subscription-service-launches-with-special-features.html) (CNBC)
   * [Apple asks staff to return to office three days a week starting in early September](https://www.theverge.com/2021/6/2/22465846/apple-employees-return-office-three-days-week-september?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [WhatsApp to Roll Out Multi-Device Support, Hints at Future iPad App](https://www.macrumors.com/2021/06/03/whatsapp-multi-device-support-hints-ipad-app/?scrolla=5eb6d68b7fedc32c19ef33b4) (Mac Rumors)
+  * [WhatsApp to Roll Out Multi-Device Support, Hints at Future iPad App](https://www.macrumors.com/2021/06/03/whatsapp-multi-device-support-hints-ipad-app/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
   * [Cybersecurity firm NortonLifeLock will let customers mine crypto](https://www.cnn.com/2021/06/02/investing/nortonlifelock-crypto-mining-ethereum/) (CNN)
   * [Stack Overflow Sold to Tech Giant Prosus for $1.8 Billion](https://www.wsj.com/articles/software-developer-community-stack-overflow-sold-to-tech-giant-prosus-for-1-8-billion-11622648400?mod=djemalertNEWS) (WSJ)
   * [Google says it’s committed to ethical AI research. Its ethical AI team isn’t so sure.](https://www.vox.com/recode/22465301/google-ethical-ai-timnit-gebru-research-alex-hanna-jeff-dean-marian-croak?scrolla=5eb6d68b7fedc32c19ef33b4) (Recode)
@@ -1677,7 +1677,7 @@
   * [Etsy is buying the fashion resale app Depop for $1.6 billion.](https://www.nytimes.com/2021/06/02/business/etsy-depop.html) (NYTimes)
   * [U.S. says ransomware attack on meatpacker JBS likely from Russia; cattle slaughter resuming](https://www.cnbc.com/2021/06/01/big-north-american-meat-plants-halt-operations-after-jbs-cyberattack.html) (CNBC)
   * [Meat Buyers Scramble After Cyberattack Hobbles JBS](https://www.wsj.com/articles/meatpacker-jbs-hit-by-cyberattack-affecting-north-american-australian-operations-11622548864?mod=djemalertNEWS) (WSJ)
-  * [Coinbase Lists Dogecoin on Professional Trading Platform](https://www.coindesk.com/coinbase-lists-dogecoin-on-professional-trading-platform) (Coindesk)
+  * [Coinbase Lists Dogecoin on Professional Trading Platform](https://www.coindesk.com/coinbase-lists-dogecoin-on-professional-trading-platform) (CoinDesk)
   * [Judge dismisses charges against Apple security chief in gun-permit probe](https://www.reuters.com/technology/judge-dismisses-charges-against-apple-security-chief-gun-permit-probe-2021-06-01/) (Reuters)
 
 
@@ -1705,7 +1705,7 @@
 
   * [Russia Appears to Carry Out Hack Through System Used by U.S. Aid Agency](https://www.nytimes.com/2021/05/28/us/politics/russia-hack-usaid.html) (NYTimes)
   * [Apple Plans Redesigned AirPods for 2021, New AirPods Pro in 2022](https://www.bloomberg.com/news/articles/2021-05-28/apple-plans-redesigned-airpods-for-2021-new-airpods-pro-in-2022) (Bloomberg)
-  * [Have I been Pwned goes open source](https://www.zdnet.com/article/have-i-been-pwned-goes-open-source/) (ZDnet)
+  * [Have I been Pwned goes open source](https://www.zdnet.com/article/have-i-been-pwned-goes-open-source/) (ZDNet)
 
 
 
@@ -1716,7 +1716,7 @@
   * [James Bond, Meet Jeff Bezos: Amazon Makes $8.45 Billion Deal for MGM](https://www.nytimes.com/2021/05/26/business/amazon-MGM.html) (NYTimes)
   * [Facebook to Limit Reach of Personal Accounts That Spread Misinformation](https://www.bloomberg.com/news/articles/2021-05-26/facebook-to-limit-reach-of-personal-accounts-that-spread-misinformation?sref=Szq5ylDR) (Bloomberg)
   * [PayPal to Let Users Send Bitcoin Off PayPal](https://decrypt.co/71982/paypal-users-send-bitcoin-off) (Decrypt)
-  * [App Store Scam App Required a Good Review to Function at All](https://www.macrumors.com/2021/05/26/app-store-scam-app-required-a-good-review/?scrolla=5eb6d68b7fedc32c19ef33b4) (Mac Rumors)
+  * [App Store Scam App Required a Good Review to Function at All](https://www.macrumors.com/2021/05/26/app-store-scam-app-required-a-good-review/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
   * [Snowflake relocates executive office from California to Bozeman, Montana, as company goes distributed](https://www.cnbc.com/2021/05/26/snowflake-moves-executive-office-from-california-to-bozeman-montana.html) (CNBC)
   * [Stadia’s loss is Clubhouse’s gain: the social audio company has poached a longtime Google engineer](https://www.theverge.com/2021/5/26/22455357/clubhouse-google-engineer-webrtc-justin-uberti-stadia?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Andy Jassy will become Amazon’s CEO on July 5th](https://www.theverge.com/2021/5/26/22455126/amazon-ceo-andy-jassy-jeff-bezos-july-5-birthday?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
@@ -1738,10 +1738,10 @@
 
 **Tuesday, May 25 2021 - Tue. 05/25 – Fuchsia OS Finally Arrives**
 
-  * [Google is officially releasing its Fuchsia OS, starting w/ first-gen Nest Hub](https://9to5google.com/2021/05/25/google-releases-fuchsia-os-nest-hub/) (9to5 Google)
+  * [Google is officially releasing its Fuchsia OS, starting w/ first-gen Nest Hub](https://9to5google.com/2021/05/25/google-releases-fuchsia-os-nest-hub/) (9to5Google)
   * [ARM's first v9 CPUs are built for computers, not just phones](https://www.engadget.com/armv9-cortex-x2-cpu-mali-g710-gpu-130055653.html) (Engadget)
   * [Florida, in a First, Will Fine Social Media Companies That Bar Candidates](https://www.nytimes.com/2021/05/24/technology/florida-twitter-facebook-ban-politicians.html) (NYTimes)
-  * [Apple Says iPad Pro's XDR Display Designed to Minimize Blooming, but Some Users Still Notice the Effect](https://www.macrumors.com/2021/05/24/users-notice-blooming-on-ipad-pro-xdr-display/?scrolla=5eb6d68b7fedc32c19ef33b4) (Mac Rumors)
+  * [Apple Says iPad Pro's XDR Display Designed to Minimize Blooming, but Some Users Still Notice the Effect](https://www.macrumors.com/2021/05/24/users-notice-blooming-on-ipad-pro-xdr-display/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
   * [Airbnb doubles down on flexible search, improves the host flow in preparation for summer 2021](https://techcrunch.com/2021/05/24/airbnb-doubles-down-on-flexible-search-improves-the-host-flow-in-preparation-for-summer-2021/) (TechCrunch)
   * [Poparazzi debuts at #1 on the App Store charts](https://www.protocol.com/bulletins/what-is-poparazzi-app) (Protocol)
   * [Weight-Loss App Noom Gets $540 Million in Silver Lake-Led Round](https://www.bloomberg.com/news/articles/2021-05-25/weight-loss-app-noom-gets-540-million-in-silver-lake-led-round?sref=Szq5ylDR) (Bloomberg)
@@ -1752,9 +1752,9 @@
 
   * [Tim Cook plays innocent in Epic v Apple’s culminating testimony](https://techcrunch.com/2021/05/21/tim-cook-plays-innocent-in-epic-v-apples-culminating-testimony/) (TechCrunch)
   * [Judge in Fortnite case holds Tim Cook's feet to the fire over App Store competition](https://www.protocol.com/apple-epic-trial/tim-cook-apple-epic-grilled) (Protocol)
-  * [HomePod and HomePod mini to support Apple Music Lossless in a future software update](https://9to5mac.com/2021/05/22/homepod-apple-music-lossless-support/) (9to5 Mac)
+  * [HomePod and HomePod mini to support Apple Music Lossless in a future software update](https://9to5mac.com/2021/05/22/homepod-apple-music-lossless-support/) (9to5Mac)
   * [Leaked Emails Show Crime App Citizen Is Testing On-Demand Security Force](https://www.vice.com/en/article/v7evbx/citizen-app-private-security-leaked-emails) (Vice)
-  * [The race to understand the exhilarating, dangerous world of language AI](https://www.technologyreview.com/2021/05/20/1025135/ai-large-language-models-bigscience-project/) (Technology Review)
+  * [The race to understand the exhilarating, dangerous world of language AI](https://www.technologyreview.com/2021/05/20/1025135/ai-large-language-models-bigscience-project/) (MIT Technology Review)
   * [Morphing computer chip repels hundreds of professional DARPA hackers](https://newatlas.com/computers/morpheus-processor-secure-darpa-hackers/) (New Atlas)
 
 
@@ -1783,9 +1783,9 @@
   * [Ford unveils the F-150 Lightning, its all-electric pickup truck that will start under $40,000](https://techcrunch.com/2021/05/19/ford-unveils-the-f-150-lightning-its-all-electric-pickup-truck-that-will-start-under-40000/?tpcc=ECTW2020) (TechCrunch)
   * ['I'm not very social': ByteDance founder to hand CEO reins to college roommate](https://www.reuters.com/article/us-bytedance-ceo-exclusive-idUSKCN2D104I) (Reuters)
   * [Google is opening its first physical retail store this summer in NYC](https://www.theverge.com/2021/5/20/22445472/google-first-physical-retail-store-chelsea-nyc-summer-2021?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Apple cites 'significant' malware on Mac while defending iOS App Store in Fortnite trial](https://www.cnet.com/news/apple-cites-significant-malware-on-mac-while-defending-ios-app-store-in-fortnite-trial/) (CNet)
+  * [Apple cites 'significant' malware on Mac while defending iOS App Store in Fortnite trial](https://www.cnet.com/news/apple-cites-significant-malware-on-mac-while-defending-ios-app-store-in-fortnite-trial/) (CNET)
   * [Microsoft is finally retiring Internet Explorer in 2022](https://www.theverge.com/2021/5/19/22443997/microsoft-internet-explorer-end-of-support-date?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Chrome testing RSS-powered ‘Follow’ button & feed that keeps the Google Reader dream alive](https://9to5google.com/2021/05/19/chrome-follow-rss-feed/) (9to5 Google)
+  * [Chrome testing RSS-powered ‘Follow’ button & feed that keeps the Google Reader dream alive](https://9to5google.com/2021/05/19/chrome-follow-rss-feed/) (9to5Google)
 
 
 
@@ -1819,7 +1819,7 @@
   * [AT&T to spin off and combine WarnerMedia with Discovery in deal that would create streaming giant](https://www.cnn.com/2021/05/17/media/warnermedia-discovery-deal/) (CNN Business)
   * [Microsoft Teams launches for friends and family with free all-day video calling](https://www.theverge.com/2021/5/17/22439924/microsoft-teams-personal-version-launch-available-download?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [GitHub now lets all developers upload videos to demo bugs and features](https://venturebeat.com/2021/05/14/github-now-lets-all-developers-upload-videos-to-demo-bugs-and-features/) (VentureBeat)
-  * [‘Twitter Blue’ subscription service to include undo tweets feature and ‘Collections,’ priced at $2.99](https://9to5mac.com/2021/05/15/twitter-blue-subscription-service-to-include-undo-tweets-feature-and-collections-priced-at-2-99/) (9to5 Mac)
+  * [‘Twitter Blue’ subscription service to include undo tweets feature and ‘Collections,’ priced at $2.99](https://9to5mac.com/2021/05/15/twitter-blue-subscription-service-to-include-undo-tweets-feature-and-collections-priced-at-2-99/) (9to5Mac)
   * [Bill Gates Left Microsoft Board Amid Probe Into Prior Relationship With Staffer](https://www.wsj.com/articles/microsoft-directors-decided-bill-gates-needed-to-leave-board-due-to-prior-relationship-with-staffer-11621205803?mod=djemalertNEWS) (WSJ)
   * [Google's Android 12 redesign leaks with theme support, new animations, more](https://www.phonearena.com/news/android-12-redesign-theme-support-leak_id132133) (Phone Arena)
 
@@ -1882,7 +1882,7 @@
   * [Here’s the hacking group responsible for the Colonial Pipeline shutdown](https://www.cnbc.com/2021/05/10/hacking-group-darkside-reportedly-responsible-for-colonial-pipeline-shutdown.html) (CNBC)
   * [Clubhouse comes to Android after more than a year of iOS exclusivity](https://www.theverge.com/2021/5/9/22424399/clubhouse-android-app-release-date-news-features?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Apple's 2023 iPhone could ditch Qualcomm and launch with its own 5G chip](https://www.laptopmag.com/news/apples-2023-iphone-could-ditch-qualcomm-and-launch-with-its-own-5g-chip) (Laptop Mag)
-  * [Apple Awards iPhone Glass Supplier Corning Additional $45M From Advanced Manufacturing Fund](https://www.macrumors.com/2021/05/10/apple-awards-corning-45m-manufacturing-fund/?scrolla=5eb6d68b7fedc32c19ef33b4) (Mac Rumors)
+  * [Apple Awards iPhone Glass Supplier Corning Additional $45M From Advanced Manufacturing Fund](https://www.macrumors.com/2021/05/10/apple-awards-corning-45m-manufacturing-fund/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
   * [Tesla privately admits Elon Musk has been exaggerating about ‘full self-driving’](https://www.theverge.com/2021/5/7/22424592/tesla-elon-musk-autopilot-dmv-fsd-exaggeration?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [SNL was a good night for Elon Musk — and a bad one for Dogecoin](https://www.protocol.com/bulletins/elon-musk-snl-dogecoin) (Protocol)
 
@@ -1910,7 +1910,7 @@
   * [Google is going to start automatically enrolling users in two-step verification](https://www.zdnet.com/article/google-is-going-to-start-automatically-enrolling-users-in-two-step-verification/) (ZDNet)
   * [Google relaxes work from home rules to let more staff be remote](https://www.bloomberg.com/news/articles/2021-05-05/google-relaxes-work-from-home-rules-to-let-more-staff-be-remote?sref=Szq5ylDR) (Bloomberg)
   * [Twitter rolls out improved ‘reply prompts’ to cut down on harmful tweets](https://techcrunch.com/2021/05/05/twitter-rolls-out-improved-reply-prompts-to-cut-down-on-harmful-tweets/) (TechCrunch)
-  * [Emails reveal Apple’s attempts to stop Netflix from dropping App Store In-App Purchase support](https://9to5mac.com/2021/05/05/netflix-apple-in-app-purchase/) (9to5 Mac)
+  * [Emails reveal Apple’s attempts to stop Netflix from dropping App Store In-App Purchase support](https://9to5mac.com/2021/05/05/netflix-apple-in-app-purchase/) (9to5Mac)
   * [EXCLUSIVE China's Tencent in talks with U.S. to keep gaming investments -sources](https://www.reuters.com/technology/exclusive-chinas-tencent-talks-with-us-keep-gaming-investments-sources-2021-05-05/) (Reuters)
   * [SpaceX successfully lands its massive Starship for the first time](https://newatlas.com/space/spacex-lands-starship-first-time/) (New Atlas)
 
@@ -1921,10 +1921,10 @@
   * [Facebook’s Trump ban can stay in place, says Oversight Board](https://www.theverge.com/2021/5/5/22320329/facebook-oversight-board-trump-ban-decision?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Signal Tries to Run the Most Honest Facebook Ad Campaign Ever, Immediately Gets Banned](https://gizmodo.com/signal-tried-to-run-the-most-honest-facebook-ad-campaig-1846823457?scrolla=5eb6d68b7fedc32c19ef33b4) (Gizmodo)
   * [Facebook Workplace reaches 7 million paid subscribers](https://www.cnbc.com/2021/05/04/facebook-workplace-reaches-7-million-paid-subscribers.html) (CNBC)
-  * [Facebook takes on Nextdoor with Neighborhoods tool](https://www.cnet.com/news/facebook-takes-on-nextdoor-with-neighborhoods-tool/) (Cnet)
+  * [Facebook takes on Nextdoor with Neighborhoods tool](https://www.cnet.com/news/facebook-takes-on-nextdoor-with-neighborhoods-tool/) (CNET)
   * [Dell patches 12-year-old driver vulnerability impacting millions of PCs](https://therecord.media/dell-patches-12-year-old-driver-vulnerability-impacting-millions-of-pcs/) (The Record)
   * [Snapchat Can Be Sued Over Role In Fatal Car Crash, Court Rules](https://www.npr.org/2021/05/04/993579600/snapchat-can-be-sued-for-role-in-fatal-car-crash-court-rules) (NPR)
-  * [Epic CEO says he would have taken a special App Store deal if Apple had offered](https://9to5mac.com/2021/05/04/epic-ceo-apple-offer-testimony/) (9to5 Mac)
+  * [Epic CEO says he would have taken a special App Store deal if Apple had offered](https://9to5mac.com/2021/05/04/epic-ceo-apple-offer-testimony/) (9to5Mac)
   * [Epic CEO argues Fortnite trial is an existential fight for the future](https://www.protocol.com/apple-epic-trial/epic-apple-tim-sweeney-testimony) (Protocol)
   * [Berkshire Hathaway’s Stock Price Is Too Much for Computers](https://www.wsj.com/articles/berkshire-hathaways-stock-price-is-too-much-for-computers-11620168548?mod=djemalertNEWS) (WSJ)
 
@@ -1937,14 +1937,14 @@
   * [Twitter makes all of its money from ads. It’s trying to change that.](https://www.vox.com/recode/22417844/twitter-scroll-subscription-ads) (Recode)
   * [Apple hires ex-Google AI scientist who resigned after colleagues' firings](https://www.reuters.com/technology/apple-hires-ex-google-ai-scientist-who-resigned-after-colleagues-firing-2021-05-03/) (Reuters)
   * [Ford backed Argo sees new sensor as key for self driving cars](https://www.bloomberg.com/news/articles/2021-05-04/ford-backed-argo-sees-new-sensor-as-key-for-self-driving-cars?sref=Szq5ylDR) (Bloomberg)
-  * [Apple and Epic go head-to-head in fiery opening remarks of highly-anticipated trial](https://9to5mac.com/2021/05/03/apple-epic-openings-remarks-trial/) (9to5 Mac)
+  * [Apple and Epic go head-to-head in fiery opening remarks of highly-anticipated trial](https://9to5mac.com/2021/05/03/apple-epic-openings-remarks-trial/) (9to5Mac)
   * [About 1.5 million people still pay for AOL — but now they get tech support and identity theft services instead of dial-up internet](https://www.cnbc.com/2021/05/03/aol-1point5-million-people-still-pay-for-service-but-not-for-dial-up-internet.html) (CNBC)
 
 
 
 **Monday, May 03 2021 - Mon. 05/03 – Kuo: Foldable iPhone In 2023!**
 
-  * [Kuo: Apple to Launch 8-Inch Foldable iPhone in 2023](https://www.macrumors.com/2021/05/02/kuo-8-inch-foldable-iphone-2023/?scrolla=5eb6d68b7fedc32c19ef33b4) (Mac Rumors)
+  * [Kuo: Apple to Launch 8-Inch Foldable iPhone in 2023](https://www.macrumors.com/2021/05/02/kuo-8-inch-foldable-iphone-2023/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
   * [Verizon sells media businesses including Yahoo and AOL to Apollo for $5 billion](https://www.cnbc.com/2021/05/03/verizon-sells-yahoo-and-aol-businesses-to-apollo-for-5-billion.html) (CNBC)
   * [Facebook and Instagram notices in iOS apps tell users tracking helps keep them ‘free of charge’](https://www.theverge.com/2021/5/2/22415824/facebook-instagram-notice-ios-apps-free-privacy-tracking?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [A new green cryptocurrency called Chia uses a less energy-intensive method of minting new coins. Here are 6 things to know about the digital asset before it starts trading on Monday.](https://markets.businessinsider.com/currencies/news/green-cryptocurrency-chia-less-energy-intensive-bitcoin-crypto-ethereum-altcoins-2021-4-1030373374) (Markets Insider)
@@ -1958,7 +1958,7 @@
 
   * [EU Charges Apple With App Store Antitrust Violations in Spotify Case](https://www.wsj.com/articles/apple-faces-eu-antitrust-charges-over-app-store-payments-in-spotify-case-11619777595?mod=djemalertNEWS) (WSJ)
   * [YouTube TV removed from Roku channel store amid Google contract dispute](https://www.axios.com/roku-youtube-tv-removed-google-5580ffdf-b865-428c-91ca-8ad83802fedf.html) (Axios)
-  * [Apple says the new 12.9-inch iPad Pro will work with the old Magic Keyboard, but ‘may not precisely fit when closed’](https://9to5mac.com/2021/04/29/12-9-inch-ipad-pro-magic-keyboard-fit/) (9to5 Mac)
+  * [Apple says the new 12.9-inch iPad Pro will work with the old Magic Keyboard, but ‘may not precisely fit when closed’](https://9to5mac.com/2021/04/29/12-9-inch-ipad-pro-magic-keyboard-fit/) (9to5Mac)
   * ['A Perfect Positive Storm’: Bonkers Dollars for Big Tech](https://www.nytimes.com/2021/04/29/technology/big-tech-pandemic-economy.html) (NYTimes)
 
 
@@ -1966,11 +1966,11 @@
 **Thursday, April 29 2021 - Thu. 04/29 – What If This Is A Tech Inflection Point?**
 
   * [Facebook Revenue Grows 48% as Ad Prices Increase](https://www.theinformation.com/briefings/c85ea6) (The Information)
-  * [Apple warns of supply shortages likely to impact iPad and Mac in Q3](https://9to5mac.com/2021/04/28/apple-supply-shortages-ipad-mac/) (9to5 Mac)
+  * [Apple warns of supply shortages likely to impact iPad and Mac in Q3](https://9to5mac.com/2021/04/28/apple-supply-shortages-ipad-mac/) (9to5Mac)
   * [WarnerMedia plans to charge $9.99 per month for ad-supported HBO Max](https://www.cnbc.com/2021/04/28/warnermedia-plans-to-charge-9point99-per-month-for-ad-supported-hbo-max.html) (CNBC)
   * [Verizon Explores Sale of Media Assets, Including Parts of Yahoo and AOL](https://www.wsj.com/articles/verizon-explores-sale-of-media-assets-11619642003?mod=djemalertNEWS) (WSJ)
-  * [Amazon to spend $1B to boost pay for 500k operations workers by as much as $3 an hour](https://www.geekwire.com/2021/amazon-boost-pay-500k-operations-workers-much-3-hour-1b-investment/) (Geek Wire)
-  * [Mighty wants to ‘make Chrome faster’ by streaming a browser from the cloud, starting on macOS](https://9to5google.com/2021/04/27/mighty-browser/) (9to5 Google)
+  * [Amazon to spend $1B to boost pay for 500k operations workers by as much as $3 an hour](https://www.geekwire.com/2021/amazon-boost-pay-500k-operations-workers-much-3-hour-1b-investment/) (GeekWire)
+  * [Mighty wants to ‘make Chrome faster’ by streaming a browser from the cloud, starting on macOS](https://9to5google.com/2021/04/27/mighty-browser/) (9to5Google)
   * [Verizon “leads” all US carriers in mmWave 5G availability at 0.8%](https://arstechnica.com/information-technology/2021/04/verizon-leads-all-us-carriers-in-mmwave-5g-availability-at-0-8/) (Ars Technica)
 
 
@@ -1979,7 +1979,7 @@
 
   * [CES will return to Las Vegas as an in-person event in 2022](https://www.theverge.com/2021/4/28/22407494/ces-2022-in-person-conference-event-tech-show-las-vegas-january?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Samsung’s new Galaxy Book Pro and Galaxy Book Pro 360 are lightweight laptops with OLED screens](https://www.theverge.com/22405540/samsung-galaxy-book-pro-360-features-price-photos-video-release-date?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [AirPods demand reportedly falling as Apple cuts production by 25-30%](https://9to5mac.com/2021/04/28/airpods-demand-reportedly-falling/) (9 to 5 Mac)
+  * [AirPods demand reportedly falling as Apple cuts production by 25-30%](https://9to5mac.com/2021/04/28/airpods-demand-reportedly-falling/) (9to5Mac)
   * [Inside Netflix’s Quest to End Scrolling: How the company is working to solve one of its biggest threats: decision fatigue.](https://www.vulture.com/article/netflix-play-something-decision-fatigue.html) (Vulture)
   * [Huawei reports 16.5% drop in revenues in first quarter, warns of ‘another challenging year’ ahead](https://www.cnbc.com/2021/04/28/huawei-reports-16point5percent-drop-in-revenues-in-first-quarter.html) (CNBC)
   * [Microsoft is changing the default Office font and wants your help to pick a new one](https://www.theverge.com/2021/4/28/22407297/microsoft-office-new-default-font-2022) (The Verge)
@@ -2022,7 +2022,7 @@
 
   * [US satellite company Dish taps Amazon for 5G launch](https://www.ft.com/content/e9e61099-a216-4b12-b054-24ac76745a73) (FT)
   * [Apple Plans Notifications, iPad Home Screen Upgrades for iOS 15](https://www.bloomberg.com/news/articles/2021-04-22/apple-plans-notifications-ipad-home-screen-upgrades-for-ios-15?sref=Szq5ylDR) (Bloomberg)
-  * [Stolen MacBook Pro Schematics Confirm Apple's Plans to Add More Ports and Remove Touch Bar](https://www.macrumors.com/2021/04/21/macbook-pro-stolen-schematics-ports/?scrolla=5eb6d68b7fedc32c19ef33b4) (Mac Rumors)
+  * [Stolen MacBook Pro Schematics Confirm Apple's Plans to Add More Ports and Remove Touch Bar](https://www.macrumors.com/2021/04/21/macbook-pro-stolen-schematics-ports/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
   * [Software product planning platform Productboard raises $72M](https://venturebeat.com/2021/04/22/software-product-planning-platform-productboard-raises-72m/) (VentureBeat)
   * [AIRTAG LOCATION TRACKERS ARE SMART, CAPABLE, AND VERY APPLE](https://www.theverge.com/2021/4/22/22396693/apple-airtag-location-tracker-hands-on-find-my-privacy-safety?scrolla=5eb6d68b7fedc32c19ef33b4https://www.fastcompany.com/90628073/apple-airtag-privacy-security) (The Verge)
 
@@ -2032,7 +2032,7 @@
 
   * [Artificial Intelligence, Facial Recognition Face Curbs in New EU Proposal](https://www.wsj.com/articles/artificial-intelligence-facial-recognition-face-curbs-in-new-eu-proposal-11619000520?mod=djemalertNEWS) (WSJ)
   * [Instagram launches tools to filter out abusive DMs based on keywords and emojis, and to block people, even on new accounts](https://techcrunch.com/2021/04/21/instagram-launches-tools-to-filter-out-abusive-dms-based-on-keywords-and-emojis-and-to-block-people-even-on-new-accounts/) (TechCrunch)
-  * [Apple announces AirTag accessories that cost more than the device](https://9to5mac.com/2021/04/20/apple-announces-airtag-accessories-that-cost-more-than-the-device/) (9 to 5 Mac)
+  * [Apple announces AirTag accessories that cost more than the device](https://9to5mac.com/2021/04/20/apple-announces-airtag-accessories-that-cost-more-than-the-device/) (9to5Mac)
   * [Ransomware gang tries to extort Apple hours ahead of Spring Loaded event](https://therecord.media/ransomware-gang-tries-to-extort-apple-hours-ahead-of-spring-loaded-event/) (The Record)
   * [Netflix falls after pandemic boom reverses to rare weakness](https://www.bloomberg.com/news/articles/2021-04-20/netflix-plunges-after-subscriber-miss-bleak-customer-outlook?sref=Szq5ylDR) (Bloomberg)
   * [Amazon is bringing palm-scanning payment system to Whole Foods stores](https://www.cnbc.com/2021/04/21/amazon-whole-foods-getting-palm-scanning-payment-system.html?&qsearchterm=palm%20scanning%20payment) (CNBC)
@@ -2044,7 +2044,7 @@
   * [Apple updates 11" and 12.9" iPad Pros with M1, 8-core GPU, Thunderbolt, up to 2TB storage, 5G, 1080p FaceTime HD camera, and a miniLED screen on the 12.9" model](https://www.techmeme.com/210420/p46#a210420p46) (Techmeme)
   * [Apple introduces Podcasts Subscriptions to pay creators for content in redesigned app](https://9to5mac.com/2021/04/20/apple-introduces-podcasts-subscriptions-to-pay-creators-for-content/) (9to5Mac)
   * [Facebook unveils suite of new audio products](https://www.axios.com/facebook-unveils-suite-new-audio-products-fae45cc4-397f-4f30-9120-2e59a5e55b90.html) (Axios)
-  * [Clubhouse’s Monthly Downloads Plunged 72% Last Month](https://www.thewrap.com/clubhouse-monthly-downloads-plunge-72-percent/) (The Wrap)
+  * [Clubhouse’s Monthly Downloads Plunged 72% Last Month](https://www.thewrap.com/clubhouse-monthly-downloads-plunge-72-percent/) (TheWrap)
   * [Cryptocurrency Giant Binance.US Hires Former Top Bank Regulator](https://www.wsj.com/articles/cryptocurrency-giant-binance-hires-former-top-bank-regulator-11618912800?mod=djemalertNEWS) (WSJ)
   * [Fitbit’s Luxe is a fashion-focused fitness band that costs $149.95](https://www.theverge.com/2021/4/19/22386394/fitbit-luxe-fitness-wellness-tracker-price-release-date-features?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 
@@ -2057,7 +2057,7 @@
   * [UK invokes national security to investigate Nvidia's ARM deal](https://www.reuters.com/world/uk/uk-intervenes-nvidias-takeover-arm-national-security-grounds-2021-04-19/) (Reuters)
   * [Tencent's Ma dangles billions in aid as antitrust scrutiny grows](https://www.bloomberg.com/news/articles/2021-04-19/tencent-s-ma-dangles-billions-in-aid-as-antitrust-scrutiny-grows) (Bloomberg)
   * [Microsoft’s xCloud beta arrives on iOS and PC this week](https://www.theverge.com/2021/4/19/22391561/microsoft-xcloud-ios-pc-xbox-game-streaming-beta-features?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [What to Expect From Apple's April 20 Event: New iPads, AirTags and More](https://www.macrumors.com/guide/what-to-expect-apple-event-april-20/?scrolla=5eb6d68b7fedc32c19ef33b4) (Mac Rumors)
+  * [What to Expect From Apple's April 20 Event: New iPads, AirTags and More](https://www.macrumors.com/guide/what-to-expect-apple-event-april-20/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
 
 
 
@@ -2072,9 +2072,9 @@
 **Wednesday, April 14 2021 - Wed. 04/14 – Now It’s the FBI Doing The (Legal?) Hacking**
 
   * [FBI Accesses Computers Around Country to Delete Microsoft Exchange Hacks](https://www.vice.com/en/article/y3dmjg/fbi-removes-web-shells-microsoft-exchange) (Vice)
-  * [Kuo: 2022 iPhones to Feature 48-Megapixel Camera, 8K Video, and 6.1 and 6.7" Sizes With No 5.4" Mini Option](https://www.macrumors.com/2021/04/14/kuo-2022-iphones-no-mini-upgraded-camera/?scrolla=5eb6d68b7fedc32c19ef33b4) (Mac Rumors)
-  * [Kuo: 2023 iPhones to Feature 'Periscopic' Telephoto Lens](https://www.macrumors.com/2021/03/09/periscope-telephoto-lens-2023-iphones/) (Mac Rumors)
-  * [Samsung's third Unpacked event of 2021 set for April 28](https://www.cnet.com/news/samsungs-third-unpacked-event-of-2021-set-for-april-28/) (Cnet)
+  * [Kuo: 2022 iPhones to Feature 48-Megapixel Camera, 8K Video, and 6.1 and 6.7" Sizes With No 5.4" Mini Option](https://www.macrumors.com/2021/04/14/kuo-2022-iphones-no-mini-upgraded-camera/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
+  * [Kuo: 2023 iPhones to Feature 'Periscopic' Telephoto Lens](https://www.macrumors.com/2021/03/09/periscope-telephoto-lens-2023-iphones/) (MacRumors)
+  * [Samsung's third Unpacked event of 2021 set for April 28](https://www.cnet.com/news/samsungs-third-unpacked-event-of-2021-set-for-april-28/) (CNET)
   * [Sony announces the Xperia 1 III and Xperia 5 III with variable telephoto lenses](https://www.theverge.com/2021/4/14/22382887/sony-announces-xperia-1-iii-xperia-5-iii?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Oculus Quest 2 owners can start testing wireless PC VR gaming with Air Link](https://www.engadget.com/oculus-air-link-wifi-vr-021425057.html) (Engadget)
   * [NYPD Deploys "Creepy" New Robot Dog In Manhattan Public Housing Complex](https://gothamist.com/news/nypd-deploys-alarming-robot-dog-manhattan-public-housing-complex) (Gothamist)
@@ -2084,7 +2084,7 @@
 **Tuesday, April 13 2021 - New Surface Laptop 4**
 
   * [Microsoft announces Surface Laptop 4 with choice of Intel or AMD processors](https://www.theverge.com/22381390/microsoft-surface-laptop-4-features-price-specs-release-date?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Siri Reveals Apple Event Planned for Tuesday, April 20](https://www.macrumors.com/2021/04/13/siri-apple-event-tuesday-april-20/?scrolla=5eb6d68b7fedc32c19ef33b4) (Mac Rumors)
+  * [Siri Reveals Apple Event Planned for Tuesday, April 20](https://www.macrumors.com/2021/04/13/siri-apple-event-tuesday-april-20/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
   * [Facebook Announces Oculus Gaming Showcase For April 21](https://uploadvr.com/facebook-oculus-gaming-showcase/) (Upload)
   * [Nvidia unveils rental model for DGX Station A100 mini supercomputers](https://venturebeat.com/2021/04/12/nvidia-unveils-rental-model-for-dgx-superpod-mini-supercomputers/) (VentureBeat)
   * [Roku’s latest streaming device gives 4K, HDR, and a voice remote for $40](https://arstechnica.com/gadgets/2021/04/new-roku-express-4k-plus-voice-remote-pro-announced/) (Ars Technica)
@@ -2123,7 +2123,7 @@
 
 **Thursday, April 08 2021 - Thu. 04/08 – Now The Chip Shortage Has Come For Apple?**
 
-  * [MacBook and iPad production delayed as supply crunch hits Apple](https://asia.nikkei.com/Business/Tech/Semiconductors/MacBook-and-iPad-production-delayed-as-supply-crunch-hits-Apple) (NikkeiAsia)
+  * [MacBook and iPad production delayed as supply crunch hits Apple](https://asia.nikkei.com/Business/Tech/Semiconductors/MacBook-and-iPad-production-delayed-as-supply-crunch-hits-Apple) (Nikkei Asia)
   * [Apple MacBook and iPad production may be delayed over global chip shortage](https://appleinsider.com/articles/21/04/08/apple-macbook-and-ipad-production-may-be-delayed-over-global-chip-shortage) (AppleInsider)
   * [Twitter Held Discussions for $4 Billion Takeover of Clubhouse](https://www.bloomberg.com/news/articles/2021-04-07/twitter-is-said-to-have-discussed-4-billion-clubhouse-takeover?sref=sZAFdZwV) (Bloomberg)
   * [Facebook tests Hotline, a Q&A product that’s a mashup of Clubhouse and Instagram Live](https://techcrunch.com/2021/04/07/facebook-tests-hotline-a-qa-product-thats-a-mashup-of-clubhouse-and-instagram-live/) (TechCrunch)
@@ -2163,10 +2163,10 @@
 
   * [Supreme Court rules in Google’s favor in copyright dispute with Oracle over Android software](https://www.cnbc.com/2021/04/05/supreme-court-rules-in-googles-favor-in-copyright-dispute-with-oracle-over-android-software.html) (CNBC)
   * [Supreme Court vacates lower court decision on Trump blocking Twitter followers](https://www.axios.com/trump-twitter-supreme-court-followers-block-d6704a4d-ab93-4d5c-b798-e5bfc9ea6ea5.html) (Axios)
-  * [LG Electronics to end loss-making smartphone business](https://asia.nikkei.com/Business/Technology/LG-Electronics-to-end-loss-making-smartphone-business) (NikkeiAsia)
+  * [LG Electronics to end loss-making smartphone business](https://asia.nikkei.com/Business/Technology/LG-Electronics-to-end-loss-making-smartphone-business) (Nikkei Asia)
   * [Amazon Illegally Fired Activist Workers, Labor Board Finds](https://www.nytimes.com/2021/04/05/technology/amazon-nlrb-activist-workers.html) (NYTimes)
   * [533 million Facebook users' phone numbers and personal data have been leaked online](https://www.businessinsider.com/stolen-data-of-533-million-facebook-users-leaked-online-2021-4?op=1&scrolla=5eb6d68b7fedc32c19ef33b4) (Insider)
-  * [Is Apple's Privacy Push Facebook's Existential Threat‪?](https://podcasts.apple.com/us/podcast/is-apples-privacy-push-facebooks-existential-threat/id1528594034?i=1000515797139) (Apple Podcasts)
+  * [Is Apple's Privacy Push Facebook's Existential Threat‪?](https://podcasts.apple.com/us/podcast/is-apples-privacy-push-facebooks-existential-threat/id1528594034?i=1000515797139) (Kara Swisher's Sway Podcast)
   * [Sideloading Apps Would 'Break' the Security and Privacy of iPhone, Says Tim Cook](https://www.macrumors.com/2021/04/05/tim-cook-sideloading-apps-would-break-the-iphone/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
   * [Tim Cook says Apple is committed to AR, TV+ and privacy but not to Apple Car](https://www.cultofmac.com/738944/tim-cook-apple-committed-ar-tv-privacy-car/) (Cult of Mac)
 
@@ -2222,7 +2222,7 @@
 
 **Monday, March 29 2021 - Mon. 03/29 – Ok, Will Digital Vaccine Passports Work?**
 
-  * [New York launches nation's first 'vaccine passports.' Others are working on similar ideas, but many details must be worked out.](https://www.usatoday.com/story/news/health/2021/03/26/covid-vaccine-passports-new-york-first-vaccination-proof-system/6976009002/?scrolla=5eb6d68b7fedc32c19ef33b4) (USAToday)
+  * [New York launches nation's first 'vaccine passports.' Others are working on similar ideas, but many details must be worked out.](https://www.usatoday.com/story/news/health/2021/03/26/covid-vaccine-passports-new-york-first-vaccination-proof-system/6976009002/?scrolla=5eb6d68b7fedc32c19ef33b4) (USA Today)
   * [Exclusive: Visa moves to allow payment settlements using cryptocurrency](https://www.reuters.com/article/us-crypto-currency-visa-exclusive-idUSKBN2BL0X9) (Reuters)
   * [PHP's Git server hacked to add backdoors to PHP source code](https://www.bleepingcomputer.com/news/security/phps-git-server-hacked-to-add-backdoors-to-php-source-code/) (BleepingComputer)
   * [Boston Dynamics unveils Stretch: a new robot designed to move boxes in warehouses (The Verge)](https://www.theverge.com/2021/3/29/22356180/openai-gpt-3-text-generation-words-day?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
@@ -2377,7 +2377,7 @@
 **Wednesday, March 10 2021 - Wed. 03/10 – Now The Hackers Are In The Security Cams**
 
   * [Hackers Breach Thousands of Security Cameras, Exposing Tesla, Jails, Hospitals](https://www.bloomberg.com/news/articles/2021-03-09/hackers-expose-tesla-jails-in-breach-of-150-000-security-cams?sref=sZAFdZwV) (Bloomberg)
-  * [Apple slashes planned iPhone 12 mini production for 1H](https://asia.nikkei.com/Business/Technology/Apple-slashes-planned-iPhone-12-mini-production-for-1H) (NikkeiAsia)
+  * [Apple slashes planned iPhone 12 mini production for 1H](https://asia.nikkei.com/Business/Technology/Apple-slashes-planned-iPhone-12-mini-production-for-1H) (Nikkei Asia)
   * [Google links Android phones to Chromebooks with new Phone Hub feature](https://www.theverge.com/2021/3/9/22321624/google-chrome-os-new-features-phone-hub-nearby-share-chromebooks?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [TikTok adds new comment controls to discourage bullying](https://www.engadget.com/tiktok-adds-anti-bullying-comment-controls-130007601.html) (Engadget)
   * ['Follow our podcast': Apple Podcasts to stop using 'subscribe'](https://podnews.net/update/follow-not-subscribe) (Podnews)
@@ -2396,7 +2396,7 @@
   * [Attacks on SolarWinds Servers Also Linked To Chinese Threat Actor](https://therecord.media/attacks-on-solarwinds-servers-also-linked-to-chinese-threat-actor/) (The Record)
   * [Microsoft Surface Laptop 4 will reportedly include both AMD and Intel configurations](https://www.theverge.com/2021/3/8/22319854/microsoft-surface-laptop-4-specs-features-release-price-leak?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Apple releases iOS 14.4.1 and macOS 11.2.3 to address a WebKit vulnerability](https://www.engadget.com/apple-ios-14-4-1-macos-11-2-3-185929236.html) (Engadget)
-  * [Why popular YouTubers are building their own sites](https://www.bbc.com/news/technology-55349255) (BBC News)
+  * [Why popular YouTubers are building their own sites](https://www.bbc.com/news/technology-55349255) (BBC)
   * [LOGITECH’S CIRCLE VIEW DOORBELL IS THE CLOSEST THING WE HAVE TO AN APPLE-MADE DOORBELL](https://www.theverge.com/22318478/logitech-circle-view-doorbell-homekit-review-test-price?utm_campaign=theverge&utm_content=chorus&utm_medium=social&utm_source=twitter) (The Verge)
 
 
@@ -2466,7 +2466,7 @@
   * [Skydio valuation raises American hopes in drone war with China](https://www.ft.com/content/113c6e36-c91d-49d4-8a70-c4ab8da9bf09?list=intlhomepage) (FT)
   * [Klarna Valued at $31 Billion After U.S. Growth Stoked Investors](https://www.bloomberg.com/news/articles/2021-03-01/klarna-valued-at-31-billion-after-u-s-growth-stoked-investors?sref=sZAFdZwV) (Bloomberg)
   * [As BNPL startups raise, a look at Klarna, Affirm and Afterpay earnings](https://techcrunch.com/2021/02/26/as-bnpl-startups-raise-a-look-at-klarna-affirm-and-afterpay-earnings/) (TechCrunch Extra)
-  * [NFTs and a Thousand True Fans](https://a16z.com/2021/02/27/nfts-and-a-thousand-true-fans/) (Chris Dixon)
+  * [NFTs and a Thousand True Fans](https://a16z.com/2021/02/27/nfts-and-a-thousand-true-fans/) (a16z)
 
 
 
@@ -2567,7 +2567,7 @@
   * [Microsoft’s new Office app now available on iPad](https://www.theverge.com/2021/2/16/22285229/microsoft-office-app-ipad-ipad-os-support-available?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [New Samsung laptops rumored to include OLED screens and S Pen support](https://www.theverge.com/2021/2/16/22285268/samsung-galaxy-book-pro-360-oled-screen-s-pen-support-windows-intel?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Big Tech’s Next Big Problem Could Come From People Like ‘Mr. Sweepy’](https://www.nytimes.com/2021/02/16/technology/google-facebook-private-antitrust.html) (NYTimes)
-  * [Retro photo app is winning buz](https://news.yahoo.com/retro-photo-app-winning-buzz-131528492.html)
+  * [Retro photo app is winning buz](https://news.yahoo.com/retro-photo-app-winning-buzz-131528492.html) (Axios)
   * [The bull case for Dispo](https://justinpotts.medium.com/the-bull-case-for-dispo-d1856c644bb0) (Justin Potts)
 
 
@@ -2627,10 +2627,10 @@
 **Tuesday, February 09 2021 - Tue. 02/09 – Amazon To Release An Alexa ‘Command Center?’**
 
   * [Amazon Plans Wall-Mounted Echo as Smart Home Command Center](https://www.bloomberg.com/news/articles/2021-02-09/amazon-plans-wall-mounted-echo-as-smart-home-command-center?sref=sZAFdZwV) (Bloomberg)
-  * [This may be our first look at Android 12, Google’s next Android OS](https://www.xda-developers.com/android-12-first-look-screenshots/) (XDA)
+  * [This may be our first look at Android 12, Google’s next Android OS](https://www.xda-developers.com/android-12-first-look-screenshots/) (XDA Developers)
   * [Reddit’s Valuation Doubles to $6 Billion After Funding Round](https://www.wsj.com/articles/reddits-valuation-doubles-to-6-billion-after-funding-round-11612833205?mod=djemalertNEWS) (WSJ)
   * [Mark Cuban is co-founding a podcast app where hosts can talk to fans live and monetize their conversations](https://www.theverge.com/2021/2/8/22272148/mark-cuban-fireside-podcast-app-launch-creator-conversations?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Qualcomm's new X65 5G modem downloads data at lightning-fast 10Gbps speeds](https://www.cnet.com/news/qualcomms-new-x65-5g-modem-downloads-data-at-lightning-fast-10gbps-speeds/) (CNet)
+  * [Qualcomm's new X65 5G modem downloads data at lightning-fast 10Gbps speeds](https://www.cnet.com/news/qualcomms-new-x65-5g-modem-downloads-data-at-lightning-fast-10gbps-speeds/) (CNET)
   * [The Rust programming language just took a huge step forwards](https://www.zdnet.com/article/the-rust-programming-language-just-took-a-huge-step-forwards/) (ZDNet)
   * [Hacker Tried to Poison Florida City's Water Supply, Police Say](https://www.vice.com/en/article/88ab33/hacker-poison-florida-water-pinellas-county) (Motherboard)
 
@@ -2690,7 +2690,7 @@
   * [Google now gives you more information about the sites in your search results](https://techcrunch.com/2021/02/01/google-now-gives-you-more-information-about-the-sites-in-your-search-results/) (TechCrunch)
   * [iOS 14.5 will let Apple Watch owners unlock iPhones while wearing a mask](https://www.engadget.com/apple-ios-14-5-face-id-mask-fitness-plus-developer-beta-182712559.html) (Engadget)
   * [Uber buying booze delivery company Drizly for $1.1 billion](https://www.axios.com/uber-buying-booze-delivery-company-drizly-dbd001d7-e23e-4bf0-9213-1889385536de.html) (Axios)
-  * [Kuo: 'Apple Car' to use Hyundai's E-GMP platform, GM and PSA partnerships possible](https://appleinsider.com/articles/21/02/02/kuo-apple-car-to-use-hyundais-e-gmp-platform-gm-and-psa-eye-partnerships) (Apple Insider)
+  * [Kuo: 'Apple Car' to use Hyundai's E-GMP platform, GM and PSA partnerships possible](https://appleinsider.com/articles/21/02/02/kuo-apple-car-to-use-hyundais-e-gmp-platform-gm-and-psa-eye-partnerships) (AppleInsider)
   * [Robinhood Raises Another $2.4 Billion From Shareholders](https://www.wsj.com/articles/robinhood-raises-another-2-4-billion-from-shareholders-11612197680?mod=djemalertNEWS) (WSJ)
   * [Amazon Unveils Outdoorsy New HQ2, Renewing Its Commitment to Offices](https://www.wsj.com/articles/amazon-unveils-outdoorsy-new-hq2-renewing-its-commitment-to-offices-11612267200?reflink=desktopwebshare_twitter) (WSJ)
 
@@ -2702,7 +2702,7 @@
   * [Microsoft CEO Satya Nadella: There is ‘a big crisis right now’ for cybersecurity](https://finance.yahoo.com/news/microsoft-ceo-satya-nadella-there-is-a-big-crisis-right-now-for-cybersecurity-192533356.html) (Yahoo Finance)
   * [Facebook Knew Calls for Violence Plagued ‘Groups,’ Now Plans Overhaul](https://www.wsj.com/articles/facebook-knew-calls-for-violence-plagued-groups-now-plans-overhaul-11612131374?mod=djemalertNEWS) (WSJ)
   * [US police and fire departments partnering with Amazon’s Ring passes 2,000](https://www.ft.com/content/61968b3b-c093-4c4a-a7b7-29b565bc0bc0) (FT)
-  * [New Linux SUDO flaw lets local users gain root privileges](https://www.bleepingcomputer.com/news/security/new-linux-sudo-flaw-lets-local-users-gain-root-privileges/) (Bleeping Computer)
+  * [New Linux SUDO flaw lets local users gain root privileges](https://www.bleepingcomputer.com/news/security/new-linux-sudo-flaw-lets-local-users-gain-root-privileges/) (BleepingComputer)
   * [Augmented Reality Gets Pandemic Boost](https://www.wsj.com/articles/augmented-reality-gets-pandemic-boost-11611866795?mod=djemalertNEWS) (WSJ)
   * [Elon Musk busts Clubhouse limit](https://techcrunch.com/2021/01/31/elon-musk-goes-live-on-clubhouse-but-with-the-room-full-fans-stream-audio-on-youtube/) (TechCrunch)
   * [Recording of Musk on Clubhouse](https://www.youtube.com/watch?v=w2MQfb40LLM&feature=youtu.be) (YouTube)
@@ -2727,7 +2727,7 @@
   * [This is Sony’s Airpeak drone](https://www.theverge.com/2021/1/11/22225758/sony-airpeak-drone-alpha-photography-cameras-ces-2021-announcement) (The Verge)
   * [(Sign up to give Airpeak feedback here)](https://www.sony.net/SonyInfo/airpeak/?j-short=airpeak)
   * [Linksys unveils a next-gen router that senses motion in your home](https://www.cnet.com/news/linksys-velop-unveils-a-next-gen-wi-fi-6e-router-that-senses-motion-in-your-home/) (CNET)
-  * [Western Digital SSDs](https://www.anandtech.com/show/16365/western-digitals-portable-ssds-get-capacity-upgrades-4tb-of-3d-tlc-for-680-750) (AnAndTech)
+  * [Western Digital SSDs](https://www.anandtech.com/show/16365/western-digitals-portable-ssds-get-capacity-upgrades-4tb-of-3d-tlc-for-680-750) (AnandTech)
   * [YSL’s lipstick pod gadget will create whatever shade you want](https://www.theverge.com/2021/1/11/22218777/ysl-beaute-rouge-sur-mesure-perso-ces-gadget-2021?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Samsung's new robot vacuum uses lidar and empties its own bin like a fancy Roomba](https://www.cnet.com/news/samsung-jetbot-90-ai-new-robot-vacuum-uses-lidar-and-empties-its-own-bin-like-a-fancy-roomba/) (CNET)
   * [How Samsung’s JetBot 90 AI+ Reimagines Cleaning](https://news.samsung.com/us/samsungs-jetbot-90-ai-reimagines-cleaning-ces-2021/) (Samsung Newsroom)
@@ -2751,7 +2751,7 @@
   * [Mark Zuckerberg says Apple is now one of Facebook’s biggest competitors](https://www.cnbc.com/2021/01/27/facebook-ceo-zuckerberg-says-it.html) (CNBC)
   * [Facebook Preps Antitrust Lawsuit Against Apple](https://www.theinformation.com/articles/facebook-looks-to-take-its-fight-with-apple-to-court) (The Information)
   * [Apple's App Tracking Transparency Feature will be enabled by default and arrive in 'early spring' on iOS](https://techcrunch.com/2021/01/27/apple-app-tracking-transparency/) (TechCrunch)
-  * [Tesla disappoints Wall Street despite strong profits (CNN Business)](https://www.nbcnews.com/tech/tech-news/facebook-s-first-oversight-board-rulings-overturn-four-five-cases-n1255960?cid=sm_npd_nn_tw_ma)
+  * [Tesla disappoints Wall Street despite strong profits (CNN Business)](https://www.nbcnews.com/tech/tech-news/facebook-s-first-oversight-board-rulings-overturn-four-five-cases-n1255960?cid=sm_npd_nn_tw_ma) (CNN Business)
 
 
 
@@ -2784,10 +2784,10 @@
   * [Clubhouse announces plans for creator payments and raises new funding led by Andreessen Horowitz](https://techcrunch.com/2021/01/24/clubhouse-announces-plans-for-creator-payments-and-raises-new-funding-led-by-andreessen-horowitz/) (TechCrunch)
   * [Big Revolution - Inside the Clubhouse](https://www.getrevue.co/profile/bigrevolution/issues/big-revolution-inside-the-clubhouse-310373) (Big Revolution)
   * [Google will turn some of its offices into COVID-19 vaccination sites](https://www.engadget.com/google-facilities-vaccination-sites-093117990.html) (Engadget)
-  * [Google Maps and Search to show COVID-19 vaccination locations](https://www.laptopmag.com/news/google-maps-and-search-to-show-covid-19-vaccination-locations) (LaptopMag)
+  * [Google Maps and Search to show COVID-19 vaccination locations](https://www.laptopmag.com/news/google-maps-and-search-to-show-covid-19-vaccination-locations) (Laptop Mag)
   * [Exclusive: Google workers across the globe announce international union alliance to hold Alphabet accountable](https://www.theverge.com/2021/1/25/22243138/google-union-alphabet-workers-europe-announce-global-alliance?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Apple officially launches new ‘Time to Walk’ feature for Apple Watch and Fitness+](https://9to5mac.com/2021/01/25/time-to-walk-apple-fitness-plus-apple-watch/) (9to5Mac)
-  * [Apple warns iPhone 12 and MagSafe accessories can interfere with medical devices](https://siliconangle.com/2021/01/24/apple-warns-iphone-12-magsafe-accessories-can-interfere-medical-devices/#:~:text=MacRumors%20reported%20Saturday%20that%20the,interference%20with%20implantable%20medical%20devices) (Silicon Angle)
+  * [Apple warns iPhone 12 and MagSafe accessories can interfere with medical devices](https://siliconangle.com/2021/01/24/apple-warns-iphone-12-magsafe-accessories-can-interfere-medical-devices/#:~:text=MacRumors%20reported%20Saturday%20that%20the,interference%20with%20implantable%20medical%20devices) (SiliconANGLE)
   * [SPAC boom could finally provide an exit ramp for digital publishers like Buzzfeed and Vice Media](https://www.cnbc.com/2021/01/25/spac-boom-could-rescue-buzzfeed-group-nine-bustle-vox-vice.html) (CNBC)
   * [When SPACs Attack! A New Force Is Invading Wall Street.](https://www.wsj.com/articles/when-spacs-attack-a-new-force-is-invading-wall-street-11611378007?mod=djemalertNEWS) (WSJ)
 
@@ -2831,7 +2831,7 @@
   * [Netflix shares rise on strong subscriber growth, considers share buybacks](https://www.cnbc.com/2021/01/19/netflix-nflx-q4-2020-earnings.html) (CNBC)
   * [Netflix’s ‘Shuffle Play’ feature will roll out to all users worldwide this year](https://techcrunch.com/2021/01/19/netflixs-shuffle-play-feature-will-roll-out-to-all-users-worldwide-this-year/) (TechCrunch)
   * [Intel Problems](https://stratechery.com/2021/intel-problems/) (Stratechery)
-  * [Twitter Thread on the Intel stuff](https://twitter.com/cynicalsecurity/status/1351561130917945344) (Twitter)
+  * [Twitter Thread on the Intel stuff](https://twitter.com/cynicalsecurity/status/1351561130917945344) (Twitter/X)
 
 
 
@@ -2853,9 +2853,9 @@
   * [Local news app News Break raises $115M](https://techcrunch.com/2021/01/07/news-break-funding/) (TechCrunch)
   * [Perfect Corp., developer of virtual beauty app YouCam Makeup, closes $50 million Series C led by Goldman Sachs](https://techcrunch.com/2021/01/06/perfect-corp-developer-of-virtual-beauty-app-youcam-makeup-closes-50-million-series-c-led-by-goldman-sachs/) (TechCrunch)
   * [Veo raises $25M for AI-based cameras that record and analyze football and other team sports](https://techcrunch.com/2021/01/06/veo-raises-25m-for-ai-based-cameras-that-record-and-analyze-football-and-other-team-sports/) (TechCrunch)
-  * [Graphcore raises $222M for its ultrafast AI chips](https://siliconangle.com/2020/12/29/graphcore-raises-222m-ultra-fast-ai-chips/) (SiliconAngle)
+  * [Graphcore raises $222M for its ultrafast AI chips](https://siliconangle.com/2020/12/29/graphcore-raises-222m-ultra-fast-ai-chips/) (SiliconANGLE)
   * [AI chipmaker Graphcore raises $22M at a $2.77B valuation and puts an IPO in its sights](https://techcrunch.com/2020/12/28/ai-chipmaker-graphcore-raises-222m-at-a-2-77b-valuation-and-puts-an-ipo-in-its-sights/) (TechCrunch)
-  * [Fintech startup Oxygen raises $17M in Series A round](https://siliconangle.com/2021/01/04/fintech-startup-oxygen-raises-17m-series-round-digital-banking-app/) (SiliconAngle)
+  * [Fintech startup Oxygen raises $17M in Series A round](https://siliconangle.com/2021/01/04/fintech-startup-oxygen-raises-17m-series-round-digital-banking-app/) (SiliconANGLE)
   * [AMP Robotics raises $55 million for AI that picks and sorts recyclables](https://venturebeat.com/2021/01/04/amp-robotics-raises-55-million-for-ai-that-picks-and-sorts-recyclables/) (VentureBeat)
   * [WeLink raises $185M to deliver high-bandwidth wireless internet to the home using 5G](https://techcrunch.com/2021/01/07/welink-raises-185m-to-deliver-high-bandwidth-wireless-internet-to-the-home-using-5g/) (TechCrunch)
 
@@ -2912,7 +2912,7 @@
 
 **Monday, January 11 2021 - Mon. 01/11 – All Of Tech Kills Parler**
 
-  * [Amazon Is Booting Parler Off Of Its Web Hosting Service](https://www.buzzfeednews.com/article/johnpaczkowski/amazon-parler-aws?scrolla=5eb6d68b7fedc32c19ef33b4) (Buzzfeed)
+  * [Amazon Is Booting Parler Off Of Its Web Hosting Service](https://www.buzzfeednews.com/article/johnpaczkowski/amazon-parler-aws?scrolla=5eb6d68b7fedc32c19ef33b4) (BuzzFeed)
   * [Parler CEO Says Service Dropped By “Every Vendor” And Could End His Business](https://deadline.com/2021/01/parler-ceo-says-service-dropped-by-every-vendor-and-could-end-the-company-1234670607/) (Deadline)
   * [San Francisco police are prepping for a pro-Trump rally at Twitter headquarters](https://techcrunch.com/2021/01/10/san-francisco-police-are-prepping-for-a-pro-trump-rally-at-twitter-headquarters/) (TechCrunch)
   * [HP launches new Envy 14 laptop, Elite Folio 2-in1 tablet, and new… earbuds?](https://www.androidauthority.com/hp-envy-14-ces-2021-1191070/) (Android Authority)
@@ -2949,7 +2949,7 @@
   * [This avocado armchair could be the future of AI](https://www.technologyreview.com/2021/01/05/1015754/avocado-armchair-future-ai-openai-deep-learning-nlp-gpt3-computer-vision-common-sense/) (MIT Technology Review)
   * [DALL·E: Creating Images from Text](https://openai.com/blog/dall-e/) (OpenAI Blog)
   * [Trump bars U.S. transactions with eight Chinese apps including Alipay](https://www.reuters.com/article/us-usa-china-tech-exclusive-idUSKBN29A2PA) (Reuters)
-  * [WhatsApp updates its Terms and Privacy Policy to mandate data-sharing with Facebook](https://www.xda-developers.com/whatsapp-updates-terms-privacy-policy-mandate-data-sharing-facebook/) (XDA)
+  * [WhatsApp updates its Terms and Privacy Policy to mandate data-sharing with Facebook](https://www.xda-developers.com/whatsapp-updates-terms-privacy-policy-mandate-data-sharing-facebook/) (XDA Developers)
   * [CIRP: iPhone 12 sales strong at launch, but iPhone 12 mini ‘likely disappointed Apple’](https://9to5mac.com/2021/01/05/iphone-12-mini-sales-disappointed/) (9to5Mac)
   * [Players in Eve Online broke a world record — and then the game itself](https://www.polygon.com/2021/1/5/22214982/eve-online-world-record-massacre-m2-xfe-ghost-titans?utm_campaign=polygon&utm_content=chorus&utm_medium=social&utm_source=twitter) (Polygon)
   * [Cameo launches hiring spree following banner year](https://www.axios.com/cameo-executives-hired-26a6673d-4513-4788-aa59-5b1ecdfa11ca.html) (Axios)

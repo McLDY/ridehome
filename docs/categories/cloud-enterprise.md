@@ -84,7 +84,7 @@ layout: category
 - [Amazon to Acquire Globalstar in Satellite Cellular-Connection Push](https://www.wsj.com/tech/amazon-to-acquire-globalstar-in-satellite-cellular-connection-push-448d5a16) (WSJ)
 - [OpenAI touts Amazon alliance in memo, says Microsoft has 'limited our ability' to reach clients](https://www.cnbc.com/2026/04/13/openai-touts-amazon-alliance-in-memo-microsoft-limited-our-ability.html) (CNBC)
 - [Amazon’s Starlink competitor Leo gets a new date](https://www.theverge.com/tech/909122/amazons-starlink-competitor-leo-gets-a-new-date) (The Verge)
-- [Cloudflare launches EmDash — the 'spiritual successor' that wants to take on WordPress](https://www.techradar.com/pro/cloudflare-launches-emdash-the-spiritual-successor-that-wants-to-take-on-wordpress) (Tech Radar)
+- [Cloudflare launches EmDash — the 'spiritual successor' that wants to take on WordPress](https://www.techradar.com/pro/cloudflare-launches-emdash-the-spiritual-successor-that-wants-to-take-on-wordpress) (TechRadar)
 
 ### March
 
@@ -280,7 +280,7 @@ layout: category
 - [Google dropping continuous scroll in search results](https://searchengineland.com/google-dropping-continuous-scroll-in-search-results-443529) (Search Engine Land)
 - [iOS 18 could ‘sherlock’ $400M in app revenue](https://techcrunch.com/2024/06/18/ios-18-could-sherlock-400m-in-app-revenue/) (TechCrunch)
 - [How an upstart is using its Nvidia ties to challenge cloud computing giants](https://www.ft.com/content/f4085e30-da81-40f0-8217-507268743f71) (FT)
-- [Microsoft is laying off hundreds in its Azure cloud business, sources say](https://www.businessinsider.com/microsoft-cuts-azure-jobs-cloud-2024-6) (BusinessInsider)
+- [Microsoft is laying off hundreds in its Azure cloud business, sources say](https://www.businessinsider.com/microsoft-cuts-azure-jobs-cloud-2024-6) (Business Insider)
 - [Microsoft cuts jobs in Azure, HoloLens, and other units in latest move to control costs](https://www.geekwire.com/2024/microsoft-cuts-jobs-in-azure-hololens-and-other-units-in-latest-move-to-control-costs/) (GeekWire)
 
 ### May
@@ -330,9 +330,9 @@ layout: category
 ### November
 
 - [Your Unused Gmail Account May Be Permanently Deleted Friday](https://www.wsj.com/tech/personal-tech/google-gmail-deleting-inactive-accounts-a9c70a7b?mod=followamazon) (WSJ)
-- [AWS enhances AI services with foundation model capabilities for improved performance](https://siliconangle.com/2023/11/27/aws-enhances-ai-services-foundation-model-capabilities-improved-performance/) (SiliconAngle)
+- [AWS enhances AI services with foundation model capabilities for improved performance](https://siliconangle.com/2023/11/27/aws-enhances-ai-services-foundation-model-capabilities-improved-performance/) (SiliconANGLE)
 - [Google investigating missing files on Drive, caused by desktop app](https://9to5google.com/2023/11/27/google-drive-missing-file-desktop-app-sync/) (9to5Google)
-- [AWS debuts Amazon WorkSpaces Thin Client device for virtual desktop access](https://siliconangle.com/2023/11/26/aws-debuts-amazon-workspaces-thin-client-device-virtual-desktop-access/) (SiliconAngle)
+- [AWS debuts Amazon WorkSpaces Thin Client device for virtual desktop access](https://siliconangle.com/2023/11/26/aws-debuts-amazon-workspaces-thin-client-device-virtual-desktop-access/) (SiliconANGLE)
 - [Salesforce Inks Deal to Sell on Amazon Web Services’ Marketplace](https://www.bloomberg.com/news/articles/2023-11-27/salesforce-to-sell-software-on-aws-marketplace-in-self-service-purchase-push?sref=Szq5ylDR) (Bloomberg)
 - [Microsoft officially launches Loop, its Notion competitor](https://www.theverge.com/2023/11/15/23959801/microsoft-loop-launch-notion-competitor) (The Verge)
 - [For Google Play, Dominating Android World Was ‘Existential’](https://www.bloomberg.com/news/articles/2023-11-14/for-google-play-dominating-the-android-world-was-existential?sref=Szq5ylDR) (Bloomberg)
@@ -421,10 +421,10 @@ layout: category
 
 - [Windows Subsystem for Linux generally available via Microsoft Store](https://www.bleepingcomputer.com/news/microsoft/windows-subsystem-for-linux-generally-available-via-microsoft-store/) (BleepingComputer)
 - [Cloud computing: Microsoft and Nvidia are building a 'massive' AI supercomputer. Here's why](https://www.zdnet.com/article/microsoft-nvidia-partner-to-build-a-massive-ai-supercomputer-in-the-cloud/) (ZDNet)
-- [Microsoft and Nvidia team up to build massive cloud AI supercomputer](https://www.siliconrepublic.com/machines/microsoft-and-nvidia-team-up-to-build-massive-ai-cloud-supercomputer) (SiliconRepublic)
+- [Microsoft and Nvidia team up to build massive cloud AI supercomputer](https://www.siliconrepublic.com/machines/microsoft-and-nvidia-team-up-to-build-massive-ai-cloud-supercomputer) (Silicon Republic)
 - [‘Hey, GitHub!’ will let programmers code with just their voice](https://www.theverge.com/2022/11/9/23449175/hey-github-voice-copilot-code-programming-system) (The Verge)
 - [The ‘Viral’ Secure Programming Language That’s Taking Over Tech](https://www.wired.com/story/rust-secure-programming-language-memory-safe/) (Wired)
-- [The Race to Be Figma for Devs: CodeSandbox vs. StackBlitz](https://thenewstack.io/the-race-to-be-figma-for-devs-codesandbox-vs-stackblitz/)
+- [The Race to Be Figma for Devs: CodeSandbox vs. StackBlitz](https://thenewstack.io/the-race-to-be-figma-for-devs-codesandbox-vs-stackblitz/) (The New Stack)
 
 ### October
 
@@ -458,7 +458,7 @@ layout: category
 - [Apple Sets Return-to-Office Deadline of Sept. 5 After Covid Delays](https://www.bloomberg.com/news/articles/2022-08-15/apple-sets-return-to-office-deadline-of-sept-5-after-delays?sref=Szq5ylDR) (Bloomberg)
 - [Cable Finally Loses Broadband Market Share in Q2 with First Negative Growth Quarter Ever](https://www.nexttv.com/news/cable-finally-loses-broadband-marketshare-in-q2-with-first-negative-growth-quarter-ever) (NextTV)
 - [Man who built ISP instead of paying Comcast $50K expands to hundreds of homes](https://arstechnica.com/tech-policy/2022/08/man-who-built-isp-instead-of-paying-comcast-50k-expands-to-hundreds-of-homes/) (Ars Technica)
-- [New – AWS Private 5G – Build Your Own Private Mobile Network](https://aws.amazon.com/blogs/aws/new-aws-private-5g-build-your-own-private-mobile-network/)
+- [New – AWS Private 5G – Build Your Own Private Mobile Network](https://aws.amazon.com/blogs/aws/new-aws-private-5g-build-your-own-private-mobile-network/) (AWS Blog)
 - [SoftBank plans Vision Fund job cuts after record net loss](https://www.reuters.com/markets/funds/softbank-posts-23-bln-loss-first-quarter-2022-08-08/) (Reuters)
 - [Google Meet meets Duo Meet, with Meet in Duo but Duo isn’t going into Meet](https://www.theverge.com/2022/8/3/23290225/google-meet-duo-video-calling-messaging) (The Verge)
 - [Y Combinator narrows current cohort size by 40%, citing downturn and funding environment](https://techcrunch.com/2022/08/02/y-combinator-narrows-current-cohort-size-by-40-citing-downturn-and-funding-environment/) (TechCrunch)
@@ -483,7 +483,7 @@ layout: category
 - [Zendesk to be acquired by investor group for $10.2 billion](https://www.cnbc.com/2022/06/24/zendesk-to-be-acquired-by-investor-group-for-10point2-billion.html) (CNBC)
 - [Google News gets desktop redesign with focus on customization](https://9to5google.com/2022/06/22/google-news-desktop-redesign/) (9to5Google)
 - [Google Says It’s Time for Longtime Small-Business Users to Pay Up](https://www.nytimes.com/2022/06/20/technology/google-gsuite-small-business-fee.html) (NYTimes)
-- [Internet Explorer shutdown to cause Japan headaches 'for months'](https://asia.nikkei.com/Business/Technology/Internet-Explorer-shutdown-to-cause-Japan-headaches-for-months) (NikkeiAsia)
+- [Internet Explorer shutdown to cause Japan headaches 'for months'](https://asia.nikkei.com/Business/Technology/Internet-Explorer-shutdown-to-cause-Japan-headaches-for-months) (Nikkei Asia)
 - [Microsoft to retire Internet Explorer browser and redirect users to Edge](https://www.theguardian.com/technology/2022/jun/15/microsoft-to-retire-internet-explorer-browser-and-redirect-users-to-edge) (The Guardian)
 - [Adobe plans to make Photoshop on the web free to everyone](https://www.theverge.com/2022/6/14/23162580/photoshop-web-free-freemium-version-adobe?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Google is combining Meet and Duo into a single app for voice and video calls](https://www.theverge.com/2022/6/1/23149832/google-meet-duo-combination-voice-video?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
@@ -501,10 +501,10 @@ layout: category
 
 ### April
 
-- [NSA Re-awards Secret $10 Billion Contract to Amazon](https://www.nextgov.com/emerging-tech/2022/04/nsa-re-awards-secret-10-billion-contract-amazon/366184/) (NextGov)
+- [NSA Re-awards Secret $10 Billion Contract to Amazon](https://www.nextgov.com/emerging-tech/2022/04/nsa-re-awards-secret-10-billion-contract-amazon/366184/) (Nextgov)
 - [Google launches Media CDN to compete on content delivery](https://techcrunch.com/2022/04/26/google-launches-media-cdn-to-compete-on-content-delivery/) (TechCrunch)
 - [Zoom’s thumbs-up and raise-hand gesture recognition now works in its desktop apps](https://www.theverge.com/2022/4/20/23033545/zoom-gestures-raise-hand-thumbs-up?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-- [Gartner forecasts global tech spending to hit $4.4 trillion this year, up 4%](https://siliconangle.com/2022/04/06/gartner-forecasts-global-tech-spending-hit-4-4-trillion-year-4/) (Silicon Angle)
+- [Gartner forecasts global tech spending to hit $4.4 trillion this year, up 4%](https://siliconangle.com/2022/04/06/gartner-forecasts-global-tech-spending-hit-4-4-trillion-year-4/) (SiliconANGLE)
 - [Amazon’s Project Kuiper books up to 83 rockets to launch its internet-beaming satellites](https://www.theverge.com/2022/4/5/23010245/amazon-project-kuiper-megaconstellation-arianespace-ula-blue-origin?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Microsoft brings Arm support to Azure virtual machines](https://www.zdnet.com/article/microsoft-brings-arm-support-to-azure-virtual-machines/) (ZDNet)
 
@@ -528,7 +528,7 @@ layout: category
 - [Viam closes $30 Million Series A funding round](https://www.therobotreport.com/viam-closes-30-million-series-a-funding-round/) (The Robot Report)
 - [Jio Platforms invests $200 million in Google-backed Glance](https://techcrunch.com/2022/02/14/jio-platforms-ambani-glance/) (TechCrunch)
 - [Flexport Is Silicon Valley’s Solution To The Supply Chain Mess—Why Do Insiders Hope It Sinks?](https://www.forbes.com/sites/alexkonrad/2022/02/07/flexport-is-silicon-valleys-solution-to-the-supply-chain-mess-why-do-insiders-hope-it-sinks/?sh=7d2dcf392753) (Forbes)
-- [Don’t forget Microsoft](https://luttig.substack.com/p/dont-forget-microsoft)
+- [Don’t forget Microsoft](https://luttig.substack.com/p/dont-forget-microsoft) (Luttig's Learnings)
 - [Inside Microsoft's mixed reality mess, where confusion, rivalries, and canceled projects have roiled the company's metaverse strategy](https://www.businessinsider.com/microsoft-hololens-3-metaverse-mixed-reality-strategy-confusion-rivalries-2022-2) (Insider)
 
 ### January
@@ -572,7 +572,7 @@ layout: category
 ### September
 
 - [Microsoft opens its Windows store up to third-party app stores](https://www.theverge.com/2021/9/28/22698196/microsoft-store-third-party-app-stores-epic-games-amazon?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-- [Cloudflare’s Matthew Prince: ‘We’re aiming to be the fourth major public cloud](https://www.protocol.com/enterprise/cloudflare-r2-storage-aws)
+- [Cloudflare’s Matthew Prince: ‘We’re aiming to be the fourth major public cloud](https://www.protocol.com/enterprise/cloudflare-r2-storage-aws) (Protocol)
 - [Google is slashing the amount it keeps from sales on its cloud marketplace as pressure mounts on app stores](https://www.cnbc.com/2021/09/26/google-lowers-its-cloud-marketplace-revenue-share-to-3percent-from-20percent.html) (CNBC)
 - [Google to Buy New York City Office Building for $2.1 Billion](https://www.wsj.com/articles/google-to-buy-new-york-city-office-building-for-2-1-billion-11632225600?mod=tech_lead_pos1) (WSJ)
 - [How Amazon’s cloud business generates billions in profit](https://www.cnbc.com/2021/09/05/how-amazon-web-services-makes-money-estimated-margins-by-service.html) (CNBC)
@@ -619,7 +619,7 @@ layout: category
 
 ### April
 
-- [Mighty wants to ‘make Chrome faster’ by streaming a browser from the cloud, starting on macOS](https://9to5google.com/2021/04/27/mighty-browser/) (9to5 Google)
+- [Mighty wants to ‘make Chrome faster’ by streaming a browser from the cloud, starting on macOS](https://9to5google.com/2021/04/27/mighty-browser/) (9to5Google)
 - [Microsoft is changing the default Office font and wants your help to pick a new one](https://www.theverge.com/2021/4/28/22407297/microsoft-office-new-default-font-2022) (The Verge)
 - [Zoom launches Immersive View to unify participants in the same virtual room](https://venturebeat.com/2021/04/26/zoom-launches-immersive-view-to-unify-participants-in-the-same-virtual-room/) (VentureBeat)
 - [US satellite company Dish taps Amazon for 5G launch](https://www.ft.com/content/e9e61099-a216-4b12-b054-24ac76745a73) (FT)
@@ -738,7 +738,7 @@ layout: category
 - [Swift language tools now available for Windows 10](https://www.imore.com/swift-language-tools-now-available-windows) (iMore)
 - [Microsoft pulls underwater data center back to the surface to assess benefits of deep-sea cloud](https://www.geekwire.com/2020/microsoft-pulls-underwater-data-center-back-surface-assess-benefits-deep-sea-cloud/) (GeekWire)
 - [Airtable raises $185M and launches new low-code and automation features](https://techcrunch.com/2020/09/14/airtable-raises-185m-and-launches-new-low-code-and-automation-features/) (TechCrunch)
-- [Google binds no-code tools, API management and serverless computing into new development platform](https://siliconangle.com/2020/09/08/google-binds-no-code-tools-api-management-serverless-computing-new-development-platform/) (Silicon Angle)
+- [Google binds no-code tools, API management and serverless computing into new development platform](https://siliconangle.com/2020/09/08/google-binds-no-code-tools-api-management-serverless-computing-new-development-platform/) (SiliconANGLE)
 - [Zoom shares soar after revenue more than quadruples from last year](https://www.cnbc.com/2020/08/31/zoom-zm-earnings-q2-2021.html) (CNBC)
 
 ### August
@@ -801,15 +801,15 @@ layout: category
 - [Microsoft’s new Fluid Office document is Google Docs on steroids](https://www.theverge.com/2020/5/19/21260005/microsoft-office-fluid-web-document-features-build) (The Verge)
 - [Google Meet surpasses 50 million downloads on the Google Play Store](https://9to5google.com/2020/05/18/google-meet-surpasses-50-million-downloads-on-the-google-play-store/) (9to5Google)
 - [Microsoft's VS Code 1.45 is out: GitHub integration plus JavaScript debugger update](https://www.zdnet.com/article/microsofts-vs-code-1-45-is-out-github-integration-plus-javascript-debugger-update/#ftag=RSSbaffb68) (ZDNet)
-- [Microsoft adds protection against Reply-All email storms in Office 365](https://www.zdnet.com/article/microsoft-adds-protection-against-reply-all-email-storms-in-office-365/) (ZDNET)
+- [Microsoft adds protection against Reply-All email storms in Office 365](https://www.zdnet.com/article/microsoft-adds-protection-against-reply-all-email-storms-in-office-365/) (ZDNet)
 - [Google unifies all of its messaging and communication apps into a single team](https://www.theverge.com/2020/5/7/21250790/google-android-messaging-duo-phone-g-suite-javier-soltero-hangouts-chat) (The Verge)
-- [Developers say Google's Go is 'most sought after' programming language of 2020](https://www.zdnet.com/article/developers-say-googles-go-is-most-sought-after-programming-language-of-2020/) (ZDNET)
+- [Developers say Google's Go is 'most sought after' programming language of 2020](https://www.zdnet.com/article/developers-say-googles-go-is-most-sought-after-programming-language-of-2020/) (ZDNet)
 - [Microsoft confirms Windows 10X is coming to laptops amid big jump in Windows usage](https://www.theverge.com/2020/5/4/21246561/microsoft-windows-10x-single-screens-windows-usage-demand-coronavirus-pandemic) (The Verge)
 - [Google Meet starts rolling out in Gmail, continuing Google’s quest to unseat Zoom](https://www.theverge.com/2020/5/4/21246277/google-meet-gmail-zoom-hangouts) (The Verge)
 
 ### April
 
-- [Alphabet earnings hit by ‘significant slowdown’ in ad sales, but revenue boosts stock](https://www.marketwatch.com/story/alphabet-earnings-hit-by-significant-slowdown-in-ad-sales-but-revenue-boosts-stock-2020-04-28) (Marketwatch)
+- [Alphabet earnings hit by ‘significant slowdown’ in ad sales, but revenue boosts stock](https://www.marketwatch.com/story/alphabet-earnings-hit-by-significant-slowdown-in-ad-sales-but-revenue-boosts-stock-2020-04-28) (MarketWatch)
 - [Google Meet video conferencing is now free for anybody](https://www.theverge.com/2020/4/29/21240509/google-meet-video-conferencing-free-gmail) (The Verge)
 - [Google to cut marketing budgets by as much as half, directors warned of hiring freezes](https://www.cnbc.com/2020/04/23/google-to-cut-marketing-budgets-hiring-freeze-expected.html) (CNBC)
 - [Tech companies pull back on hiring, flashing another grim warning sign for the U.S. economy](https://www.cnbc.com/2020/04/23/tech-companies-pull-back-on-hiring.html) (CNBC)
@@ -847,7 +847,7 @@ layout: category
 - [EU warns of broadband strain as millions work from home](https://www.ft.com/content/b4ab03db-de1f-4f98-bcc2-b09007427e1b) (FT)
 - [Google Translate launches Transcribe for Android in 8 languages](https://venturebeat.com/2020/03/17/google-translate-launches-transcribe-for-android-in-8-languages/) (VentureBeat)
 - [Slack unveils its biggest redesign yet](https://www.theverge.com/2020/3/18/21184865/slack-redesign-update-sidebar-changes-available-now-download) (The Verge)
-- [Microsoft's GitHub acquires npm to help JavaScript developers](https://www.windowscentral.com/microsofts-github-acquires-npm-help-javascript-developers) (WindowsCentral)
+- [Microsoft's GitHub acquires npm to help JavaScript developers](https://www.windowscentral.com/microsofts-github-acquires-npm-help-javascript-developers) (Windows Central)
 - [Microsoft hits its goal of 1 billion devices running Windows 10](https://www.theverge.com/2020/3/16/21116762/microsoft-windows-10-active-devices-billion-7-support) (The Verge)
 - [AT&T Suspends Broadband Data Caps During Coronavirus Crisis](https://www.vice.com/en_us/article/v74qzb/atandt-suspends-broadband-usage-caps-during-coronavirus-crisis) (Vice)
 - [Atlassian brings new automation tools to Jira Cloud](https://techcrunch.com/2020/03/12/atlassian-brings-new-automation-tools-to-jira-cloud/) (TechCrunch)
@@ -856,14 +856,14 @@ layout: category
 - [Microsoft tells Bay Area and Puget Sound employees to work from home if possible as coronavirus spreads](https://www.cnbc.com/2020/03/04/microsoft-tells-bay-area-puget-sound-employees-to-work-from-home.html) (CNBC)
 - [Microsoft, Cisco Integrate Their Cloud and IoT Services](https://rcpmag.com/articles/2020/03/03/microsoft-cisco-integrate-iot.aspx?m=1) (Redmond Channel Partner)
 - [Google to switch completely over to mobile-first indexing by September 2020](https://searchengineland.com/google-to-switch-completely-over-to-mobile-first-indexing-by-september-2020-330174) (Search Engine Land)
-- [After attracting 800K web developers, Netlify wins $53M in funding](https://siliconangle.com/2020/03/04/attracting-800k-web-developers-netlify-wins-53m-funding/) (SiliconAngle)
+- [After attracting 800K web developers, Netlify wins $53M in funding](https://siliconangle.com/2020/03/04/attracting-800k-web-developers-netlify-wins-53m-funding/) (SiliconANGLE)
 
 ### February
 
 - [Plume raises $85 million to bring smarter Wi-Fi networks to more homes](https://venturebeat.com/2020/02/26/plume-raises-85-million-to-bring-smarter-wi-fi-networks-to-more-homes/) (VentureBeat)
 - [Microsoft’s new Office app arrives on iOS and Android with mobile-friendly features](https://www.theverge.com/2020/2/19/21143517/microsoft-office-app-android-ios-release-download-word-excel-powerpoint) (The Verge)
 - [Microsoft's new all-in-one Office app is now available for all, but tablets aren't supported](https://www.androidpolice.com/2020/02/17/microsofts-new-all-in-one-office-app-is-now-available-for-all-but-tablets-arent-supported/) (Android Police)
-- [UK to spend $1.6 billion on the world's fastest weather supercompute](https://www.engadget.com/2020/02/17/uk-weather-supercomputer-most-powerful-yet/)
+- [UK to spend $1.6 billion on the world's fastest weather supercompute](https://www.engadget.com/2020/02/17/uk-weather-supercomputer-most-powerful-yet/) (Engadget)
 - [Astranis raises $90 million for its next-gen satellite broadband internet service](https://techcrunch.com/2020/02/13/astranis-raises-90-million-for-its-next-gen-satellite-broadband-internet-service/) (TechCrunch)
 - [Microsoft Teams goes down after Microsoft forgot to renew a certificate](https://www.theverge.com/2020/2/3/21120248/microsoft-teams-down-outage-certificate-issue-status?utm_campaign=The%20Verge&utm_content=chorus&utm_medium=social&utm_source=twitter) (The Verge)
 
@@ -890,7 +890,7 @@ layout: category
 - [How Zoom Became the Best Web-Conferencing Product in the World in Less Than 10 Years](https://usefyi.com/zoom-history/) (FYI)
 - [Google is bringing spam detection and verified business messaging to Messages](https://www.theverge.com/2019/12/12/21012601/google-messages-spam-detection-verified-sms-features) (The Verge)
 - [Microsoft Teams is the first Office app for Linux](https://venturebeat.com/2019/12/10/microsoft-teams-is-the-first-office-app-for-linux/) (VentureBeat)
-- [Commentary: Andy Jassy aims to reinvent Amazon Web Services for the cloud’s next generation](https://siliconangle.com/2019/12/01/commentary-andy-jassy-aims-reinvent-amazon-web-services-clouds-next-generation/) (Silicon Angle)
+- [Commentary: Andy Jassy aims to reinvent Amazon Web Services for the cloud’s next generation](https://siliconangle.com/2019/12/01/commentary-andy-jassy-aims-reinvent-amazon-web-services-clouds-next-generation/) (SiliconANGLE)
 - [Slack Raises Outlook After Winning New Corporate Customers](http://wsj.com/articles/slack-posts-stronger-revenue-in-latest-quarter-11575497098) (WSJ)
 - [With Outposts, Local Zones, and Verizon, AWS looks beyond the cloud](https://mostlycloudy.substack.com/p/with-outposts-local-zones-and-verizon) (Mostly Cloudy)
 - [AWS Graviton2: What it means for Arm in the data center, cloud, enterprise, AWS](https://www.zdnet.com/article/aws-graviton2-what-it-means-for-arm-in-the-data-center-cloud-enterprise-aws/) (ZDNet)
@@ -919,13 +919,13 @@ layout: category
 
 ### September
 
-- [Slack Is a Hell of Our Own Making](http://nymag.com/intelligencer/2019/09/the-anxiety-inducing-peril-of-old-slack-posts.html) (NY Magazine)
+- [Slack Is a Hell of Our Own Making](http://nymag.com/intelligencer/2019/09/the-anxiety-inducing-peril-of-old-slack-posts.html) (New York Magazine)
 - [Amazon Sidewalk is a new long-range wireless network for your stuff](https://techcrunch.com/2019/09/25/amazon-sidewalk-is-a-new-long-range-wireless-network-for-your-stuff/) (TechCrunch)
 - [AMAZON CREATES A HUGE ALLIANCE TO DEMAND VOICE ASSISTANT COMPATIBILITY](https://www.theverge.com/2019/9/24/20881321/amazon-voice-interoperability-initiative-alexa-microsoft-baidu-intel-qualcomm-spotify-assistants) (The Verge)
 - [GitHub acquires code analysis tool Semmle](https://techcrunch.com/2019/09/18/github-acquires-code-analysis-tool-semmle/) (TechCrunch)
 - [Google Fi launches a more traditional unlimited plan](https://www.theverge.com/2019/9/17/20869599/google-fi-launches-a-more-traditional-unlimited-plan) (The Verge)
 - [Slack's desktop apps get dark mode options](https://www.engadget.com/2019/09/12/slack-desktop-dark-mode/) (Engadget)
-- [Amazon’s Quantum Ledger Database is now generally available](https://siliconangle.com/2019/09/11/amazons-quantum-ledger-database-now-generally-available/) (Silicon Angle)
+- [Amazon’s Quantum Ledger Database is now generally available](https://siliconangle.com/2019/09/11/amazons-quantum-ledger-database-now-generally-available/) (SiliconANGLE)
 
 ### August
 
@@ -947,7 +947,7 @@ layout: category
 ### May
 
 - [The Most Valuable Company (for Now) Is Having a Nadellaissance](https://www.bloomberg.com/news/features/2019-05-02/satya-nadella-remade-microsoft-as-world-s-most-valuable-company?cmpid%3D=socialflow-twitter-tech) (Bloomberg Businessweek)
-- [The productivity pit: how Slack is ruining work](https://www.vox.com/recode/2019/5/1/18511575/productivity-slack-google-microsoft-facebook) (ReCode)
+- [The productivity pit: how Slack is ruining work](https://www.vox.com/recode/2019/5/1/18511575/productivity-slack-google-microsoft-facebook) (Recode)
 
 ### April
 
@@ -1000,12 +1000,12 @@ layout: category
 - [Google Details Major New York Expansion](https://www.wsj.com/articles/google-details-major-new-york-expansion-11545040801) (WSJ)
 - [They scaled YouTube—now they’ll shared everyone with PlanetScale](https://techcrunch.com/2018/12/13/planetscale/) (TechCrunch)
 - [Dell’s long game is in hybrid and private clouds](https://techcrunch.com/2018/12/11/dells-long-game-is-in-hybrid-and-private-clouds/) (TechCrunch)
-- [U.S. internet speeds rose nearly 40 percent this year](https://www.recode.net/2018/12/12/18134899/internet-broafband-faster-ookla) (ReCode)
+- [U.S. internet speeds rose nearly 40 percent this year](https://www.recode.net/2018/12/12/18134899/internet-broafband-faster-ookla) (Recode)
 - [Microsoft PowerPoint is getting real-time captions and subtitles for presentations](https://www.theverge.com/2018/12/3/18123475/microsoft-powerpoint-captions-subtitles-real-time-feature) (The Verge)
 
 ### November
 
-- [How Amazon Web Services Reinvented the Internet and Became a Cash Cow](http://nymag.com/intelligencer/2018/11/how-aws-reinvented-the-internet-and-became-amazons-cash-cow.html) (NYMag)
+- [How Amazon Web Services Reinvented the Internet and Became a Cash Cow](http://nymag.com/intelligencer/2018/11/how-aws-reinvented-the-internet-and-became-amazons-cash-cow.html) (New York Magazine)
 - [Project Fi is now Google Fi, and it will work with iPhones and most Android devices](https://www.theverge.com/2018/11/28/18115264/google-fi-iphone-android-project-official) (The Verge)
 - [Google Maps will let you chat with businesses](https://www.theverge.com/2018/11/14/18095863/google-maps-business-chat-rcs-messaging-feelings) (The Verge)
 - [SAP to buy Qualtrics for $8 billion](https://www.axios.com/sap-to-buy-qualtrics-for-8-billion-1541977708-2936da4b-aeae-4ad2-9888-3dc384e08823.html) (Axios)
@@ -1056,7 +1056,7 @@ layout: category
 
 - [Google is retiring the AdWords & DoubleClick brands in a major rebranding aimed at simplification](https://searchengineland.com/google-is-retiring-the-adwords-doubleclick-brands-in-a-major-rebranding-aimed-at-simplification-301073) (Search Engine Land)
 - [Microsoft Just Put a Data Center on the Bottom of the Ocean](https://motherboard.vice.com/en_us/article/pavq99/microsoft-project-natick-submarine-data-center) (Motherboard)
-- [Microsoft’s GitHub takeover sends shockwaves through the open-source developer ecosystem](https://siliconangle.com/blog/2018/06/04/microsofts-github-takeover-sends-shockwaves-open-source-developer-ecosystem/) (SiliconAngle)
+- [Microsoft’s GitHub takeover sends shockwaves through the open-source developer ecosystem](https://siliconangle.com/blog/2018/06/04/microsofts-github-takeover-sends-shockwaves-open-source-developer-ecosystem/) (SiliconANGLE)
 - [Microsoft confirms it’s acquiring GitHub for $7.5 billion](https://www.theverge.com/2018/6/4/17422788/microsoft-github-acquisition-official-deal) (The Verge)
 
 ### May

@@ -31,7 +31,7 @@
 
   * [Nvidia Reaches Technology Licensing Deal With Startup Groq](https://www.bloomberg.com/news/articles/2025-12-24/nvidia-reaches-licensing-deal-with-chip-startup-groq) (Bloomberg)
   * [Why Nvidia Struck a $20 Billion Megadeal with Groq](https://www.theinformation.com/articles/nvidia-struck-20-billion-megadeal-groq?rc=i9gkgs) (The Information)
-  * [Samsung brings Google Photos to the biggest screen in your home](https://www.androidpolice.com/samsung-brings-google-photos-biggest-screen-home/) (AndroidPolice)
+  * [Samsung brings Google Photos to the biggest screen in your home](https://www.androidpolice.com/samsung-brings-google-photos-biggest-screen-home/) (Android Police)
   * [Accounting body scraps remote exams to combat cheating](https://www.ft.com/content/52e70f3e-d0e8-462c-8ac1-f08a684dfca2) (FT)
   * [Even the Companies Making Humanoid Robots Think They’re Overhyped](https://www.wsj.com/tech/ai/humanoid-robot-hype-use-timeline-1aa89c66?st=6fsdG7&reflink=desktopwebshare_permalink) (WSJ)
 
@@ -139,7 +139,7 @@
 **Thursday, December 11 2025 - Disney Invests In OpenAI**
 
   * [Disney Inks Blockbuster OpenAI Deal to Bring More Than 200 Characters to Sora Video Platform, Will Invest $1 Billion in AI Company](https://variety.com/2025/digital/news/disney-openai-deal-200-characters-to-sora-video-invests-1-billion-1236606401/) (Variety)
-  * [Disney to Invest $1 Billion in OpenAI, License Suite of Characters for Sora in Landmark Deal](https://www.thewrap.com/disney-sora-openai-licensing-deal/) (The Wrap)
+  * [Disney to Invest $1 Billion in OpenAI, License Suite of Characters for Sora in Landmark Deal](https://www.thewrap.com/disney-sora-openai-licensing-deal/) (TheWrap)
   * [Oracle Can’t Escape OpenAI’s Shadow](https://www.wsj.com/tech/ai/oracle-cant-escape-openais-shadow-ed90ae19) (WSJ)
   * [Spotify tests more personalized, AI-powered ‘Prompted Playlists’](https://techcrunch.com/2025/12/10/spotify-tests-more-personalized-ai-powered-prompted-playlists/) (TechCrunch)
   * [Bezos and Musk Race to Bring Data Centers to Space](https://www.wsj.com/tech/bezos-and-musk-race-to-bring-data-centers-to-space-faa486ee?st=fZ9i5V&reflink=desktopwebshare_permalink) (WSJ)
@@ -209,7 +209,7 @@
   * [AWS puts Kiro and other AI agents to work on truly autonomous software development](https://siliconangle.com/2025/12/02/aws-puts-ai-agents-work-truly-autonomous-software-development/) (SiliconANGLE)
   * [The Data on Self-Driving Cars Is Clear. We Have to Change Course.](https://www.nytimes.com/2025/12/02/opinion/self-driving-cars.html?unlocked_article_code=1.5k8.NEjs.2phU85ErdJgH&smid=nytcore-ios-share) (NYTimes)
   * [Microsoft Lowers AI Software Growth Targets as Customers Resist Newer Products](https://www.theinformation.com/articles/microsoft-lowers-ai-software-sales-quotas-customers-resist-newer-products?rc=i9gkgs) (The Information)
-  * [The ‘Mad Men’ 4K Stream on HBO Max Had So Many Problems (Not All of Which Involved a Barf Machine)](https://www.hollywoodreporter.com/tv/tv-news/mad-men-hbo-max-4k-stream-roger-sterling-barf-tube-errors-1236439517/) (THR)
+  * [The ‘Mad Men’ 4K Stream on HBO Max Had So Many Problems (Not All of Which Involved a Barf Machine)](https://www.hollywoodreporter.com/tv/tv-news/mad-men-hbo-max-4k-stream-roger-sterling-barf-tube-errors-1236439517/) (The Hollywood Reporter)
 
 
 
@@ -280,7 +280,7 @@
 
   * [Here’s the Trump executive order that would ban state AI laws](https://www.theverge.com/ai-artificial-intelligence/824608/trump-executive-order-ai-state-laws) (The Verge)
   * [Google rolling out Gemini 3-powered ‘Nano Banana Pro’ image gen, editing](https://9to5google.com/2025/11/20/gemini-3-nano-banana-pro/) (9to5Google)
-  * [Ad Spend in the Creator Economy Expected to Hit $37 Billion in 2025](https://www.thewrap.com/creator-economy-ad-spend-37-billion-for-2025/) (The Wrap)
+  * [Ad Spend in the Creator Economy Expected to Hit $37 Billion in 2025](https://www.thewrap.com/creator-economy-ad-spend-37-billion-for-2025/) (TheWrap)
   * [Nintendo and ‘Battlefield 6’ Pushed US Game Sales Up in October](https://www.bloomberg.com/news/articles/2025-11-20/nintendo-and-battlefield-6-pushed-us-game-sales-up-in-october) (Bloomberg)
   * [This Home Robot Clears Tables and Loads the Dishwasher All by Itself](https://www.wired.com/story/memo-sunday-robotics-home-robot/) (Wired)
 
@@ -346,7 +346,7 @@
   * [Fei-Fei Li’s World Labs speeds up the world model race with Marble, its first commercial product](https://techcrunch.com/2025/11/12/fei-fei-lis-world-labs-speeds-up-the-world-model-race-with-marble-its-first-commercial-product/) (TechCrunch)
   * [Airbnb Will Test Adding Instacart Grocery Delivery to Its App in Services Push](https://www.bloomberg.com/news/articles/2025-11-12/airbnb-will-test-adding-instacart-grocery-delivery-to-its-app-as-a-guest-service) (Bloomberg)
   * [Are you listening to bots? Survey shows AI music is virtually undetectable](https://www.reuters.com/legal/litigation/are-you-listening-bots-survey-shows-ai-music-is-virtually-undetectable-2025-11-12/) (Reuters)
-  * [50,000 AI tracks flood Deezer daily – as study shows 97% of listeners can’t tell the difference between human-made vs. fully AI-generated music](https://www.musicbusinessworldwide.com/50000-ai-tracks-flood-deezer-daily-as-study-shows-97-of-listeners-cant-tell-the-difference-between-human-made-vs-fully-ai-generated-music/) (MusicBusinessWorldwide)
+  * [50,000 AI tracks flood Deezer daily – as study shows 97% of listeners can’t tell the difference between human-made vs. fully AI-generated music](https://www.musicbusinessworldwide.com/50000-ai-tracks-flood-deezer-daily-as-study-shows-97-of-listeners-cant-tell-the-difference-between-human-made-vs-fully-ai-generated-music/) (Music Business Worldwide)
   * [The AI Bubble Is Ignoring Michael Burry’s Fears](https://www.bloomberg.com/opinion/articles/2025-11-11/ai-bubble-is-ignoring-big-short-michael-burry-chip-depreciation-fears) (Bloomberg)
 
 
@@ -408,7 +408,7 @@
 **Tuesday, November 04 2025 - Nobody Cares About AI Ads?**
 
   * [Apple brings its App Store to the web](https://www.theverge.com/news/812731/apple-app-store-web-iphone-mac-ipad) (The Verge)
-  * [Prosecutors allege incident response pros used ALPHV/BlackCat to commit string of ransomware attacks](https://cyberscoop.com/incident-response-ransomware-professionals-charged-attacks/) (Cyberscoop)
+  * [Prosecutors allege incident response pros used ALPHV/BlackCat to commit string of ransomware attacks](https://cyberscoop.com/incident-response-ransomware-professionals-charged-attacks/) (CyberScoop)
   * [Waymo’s robotaxis are coming to three new cities](https://www.theverge.com/transportation/812440/waymo-san-diego-las-vegas-detroit-robotaxi-launch) (The Verge)
   * [Trump Officials Torpedoed Nvidia’s Push to Export AI Chips to China](https://www.wsj.com/world/china/trump-nvidia-china-chip-exports-51e00415?st=6KVX5i&reflink=desktopwebshare_permalink) (WSJ)
   * [Coca-Cola Injects ‘Holidays Are Coming’ Ads With an Upgraded Dose of AI](https://www.wsj.com/articles/coca-cola-injects-holidays-are-coming-ads-with-an-upgraded-dose-of-ai-bc8921e2?st=fPBRAG&reflink=desktopwebshare_permalink) (WSJ)
@@ -471,7 +471,7 @@
 **Monday, October 27 2025 - Forget AI, The Counter-Strike Bubble Just Burst**
 
   * [Australia sues Microsoft over AI-linked subscription price hikes](https://www.reuters.com/world/asia-pacific/australia-takes-microsoft-court-says-it-misled-27-million-customers-2025-10-26/) (Reuters)
-  * [Using a Security Key on X? Re-Enroll Now or Your Account Will Be Locked](https://www.pcmag.com/news/using-a-security-key-on-x-re-enroll-now-or-your-account-will-be-locked) (PC Mag)
+  * [Using a Security Key on X? Re-Enroll Now or Your Account Will Be Locked](https://www.pcmag.com/news/using-a-security-key-on-x-re-enroll-now-or-your-account-will-be-locked) (PCMag)
   * [$10,000 Card Shufflers Hit the Spotlight After NBA Poker Scandal](https://www.bloomberg.com/news/articles/2025-10-24/poker-indictment-puts-spotlight-on-10-000-card-shufflers) (Bloomberg)
   * [Market for ‘Counter-Strike’ Items Falls $3 Billion](https://www.bloomberg.com/news/articles/2025-10-23/market-for-counter-strike-items-falls-1-75-billion-overnight) (Bloomberg)
   * [Xbox’s Prized Sci-Fi Franchise Is Heading to PlayStation](https://www.nytimes.com/2025/10/24/arts/halo-playstation-microsoft-xbox.html) (NYTimes)
@@ -517,7 +517,7 @@
   * [Claude Skills are awesome, maybe a bigger deal than MCP](https://simonwillison.net/2025/Oct/16/claude-skills/) (Simon Willison)
   * [Steam just broke its concurrent user record with 41.6 million gamers](https://www.tweaktown.com/news/108287/steam-just-broke-its-concurrent-user-record-with-41-6-million-gamers/index.html) (TweakTown)
   * [Nintendo Aims to Make 25 Million Switch 2s to Set Gaming History](https://www.bloomberg.com/news/articles/2025-10-17/nintendo-switch-2-production-plan-25-million-units-by-march-2026) (Bloomberg)
-  * [Wikipedia Says AI Is Causing a Dangerous Decline in Human Visitors](https://www.404media.co/wikipedia-says-ai-is-causing-a-dangerous-decline-in-human-visitors/) (404media)
+  * [Wikipedia Says AI Is Causing a Dangerous Decline in Human Visitors](https://www.404media.co/wikipedia-says-ai-is-causing-a-dangerous-decline-in-human-visitors/) (404 Media)
   * [Uber Launches Data Tasks as Option for Some US Drivers to Earn Money](https://www.bloomberg.com/news/articles/2025-10-16/uber-giving-some-us-drivers-option-to-earn-money-from-tasks-like-uploading-menus) (Bloomberg)
   * [Apple and F1 reach 5-year media deal, bringing all races to Apple TV streaming in the U.S.](https://www.cnbc.com/2025/10/17/apple-f1-media-deal-streaming.html) (CNBC)
 
@@ -624,7 +624,7 @@
 
 **Thursday, October 02 2025 - Apple To Bench The Vision Pro?**
 
-  * [OpenAI’s Sora 2 Copyright Infringement Machine Features Nazi SpongeBobs and Criminal Pikachus](https://www.404media.co/openais-sora-2-copyright-infringement-machine-features-nazi-spongebobs-and-criminal-pikachus/) (404Media)
+  * [OpenAI’s Sora 2 Copyright Infringement Machine Features Nazi SpongeBobs and Criminal Pikachus](https://www.404media.co/openais-sora-2-copyright-infringement-machine-features-nazi-spongebobs-and-criminal-pikachus/) (404 Media)
   * [OpenAI Valuation Reaches $500 Billion, Topping Musk’s SpaceX](https://www.bloomberg.com/news/articles/2025-10-02/openai-completes-share-sale-at-record-500-billion-valuation) (Bloomberg)
   * [Apple Shelves Vision Headset Revamp to Prioritize Meta-Like AI Glasses](https://www.bloomberg.com/news/articles/2025-10-01/apple-shelves-vision-headset-revamp-to-prioritize-meta-like-ai-smart-glasses) (Bloomberg)
   * [Mira Murati’s Stealth AI Lab Launches Its First Product](https://www.wired.com/story/thinking-machines-lab-first-product-fine-tune/) (Wired)
@@ -698,7 +698,7 @@
   * [Nvidia’s $100bn bet on ‘gigantic AI factories’ to power ChatGPT](https://www.ft.com/content/7cee5e77-2618-4ed4-b600-aee22238d07a?accessToken=zwAGP4WToJGwkc987l53JhhO1NO2AK7iIjjQeg.MEQCIAsF_CiJs_NjMeiC6b8ghi_bEB0hX9kR6iUsLb_7wt0fAiBrzf1rkPLVAa8Ck33_sp7dDk3Gv104N-DOOJxqC28Qxg&sharetype=gift&token=33fdde2c-4290-4681-bf20-74157302589e) (FT)
   * [Alibaba Shares Soar After Hiking AI Budget Past $50 Billion](https://www.bloomberg.com/news/articles/2025-09-24/alibaba-to-raise-spending-on-ai-above-50-billion-plan) (Bloomberg)
   * [VCs to AI Startups: Please Take Our Money](https://www.bloomberg.com/news/articles/2025-09-23/vcs-are-scrambling-for-a-piece-of-ai-darlings-like-anthropic-cursor-cognition) (Bloomberg)
-  * [Disney+, Hulu, ESPN to Hike Prices Again in October](https://www.thewrap.com/disney-plus-hulu-espn-price-increases-october-2025/) (The Wrap)
+  * [Disney+, Hulu, ESPN to Hike Prices Again in October](https://www.thewrap.com/disney-plus-hulu-espn-price-increases-october-2025/) (TheWrap)
   * [WhatsApp adds built-in text translations on iPhone and Android](https://www.theverge.com/news/783653/whatsapp-message-translation-feature-iphone-android) (The Verge)
 
 
@@ -760,7 +760,7 @@
   * [OpenAI upgrades Codex with a new version of GPT-5](https://techcrunch.com/2025/09/15/openai-upgrades-codex-with-a-new-version-of-gpt-5/) (TechCrunch)
   * [Beijing says TikTok’s US app will use Chinese algorithm](https://www.ft.com/content/550e4680-89e7-4b59-bb5d-2064cd6799c7) (FT)
   * [Spotify will now let free users pick and play tracks](https://techcrunch.com/2025/09/15/spotify-will-now-let-free-users-pick-and-play-tracks/) (TechCrunch)
-  * [iOS 26 Review: A New Look I'll Be Happy With for the Next 12 Years](https://www.cnet.com/tech/services-and-software/ios-26-review-a-new-look-ill-be-happy-with-for-the-next-12-years/) (CNet)
+  * [iOS 26 Review: A New Look I'll Be Happy With for the Next 12 Years](https://www.cnet.com/tech/services-and-software/ios-26-review-a-new-look-ill-be-happy-with-for-the-next-12-years/) (CNET)
 
 
 
@@ -828,7 +828,7 @@
   * [Mistral Set for $14 Billion Valuation With New Funding Round](https://www.bloomberg.com/news/articles/2025-09-03/mistral-set-for-14-billion-valuation-with-new-funding-round) (Bloomberg)
   * [Databricks Crosses $4 Billion in Annual Revenue Rate](https://www.wsj.com/tech/ai/databricks-increases-revenue-forecast-to-4-billion-a-year-642897c8?st=KAKbY1&reflink=desktopwebshare_permalink) (WSJ)
   * [ElevenLabs to Let Staff Sell Shares at $6.6 Billion Valuation](https://www.bloomberg.com/news/articles/2025-09-08/elevenlabs-to-let-staff-sell-shares-at-6-6-billion-valuation) (Bloomberg)
-  * [AI Generated 'Boring History' Videos Are Flooding YouTube and Drowning Out Real History](https://www.404media.co/ai-generated-boring-history-videos-are-flooding-youtube-and-drowning-out-real-history/) (404Media)
+  * [AI Generated 'Boring History' Videos Are Flooding YouTube and Drowning Out Real History](https://www.404media.co/ai-generated-boring-history-videos-are-flooding-youtube-and-drowning-out-real-history/) (404 Media)
 
 
 
@@ -858,7 +858,7 @@
   * [Google, Apple, and Mozilla Win in the Antitrust Case Google Lost](https://spyglass.org/google-apple-and-mozilla-win-in-the-antitrust-case-google-lost/) (Spyglass)
   * [Google’s Big Win Is Even Bigger for Apple](https://www.wsj.com/tech/googles-big-win-is-even-bigger-for-apple-6a4ffc40) (WSJ)
   * [OpenAI starts building out its app team](https://www.theverge.com/openai/769325/openai-statsig-acquisition-executive-moves) (The Verge)
-  * [Anthropic’s $13bn Series F raise sees it triple in value to $183bn](https://www.siliconrepublic.com/business/anthropics-13bn-series-f-raise-sees-it-triple-in-value-to-183bn) (SiliconRepublic)
+  * [Anthropic’s $13bn Series F raise sees it triple in value to $183bn](https://www.siliconrepublic.com/business/anthropics-13bn-series-f-raise-sees-it-triple-in-value-to-183bn) (Silicon Republic)
   * [Acer Veriton GN100 is a mini AI workstation](https://videocardz.com/newz/acer-unveils-veriton-gn100-ai-mini-workstation-with-nvidia-gb10-blackwell-soc-costs-3999) (VideoCardz)
   * [The problem of AI chatbots discussing suicide with teenagers](https://www.ft.com/content/36beb3fd-f678-4c28-b962-56ea9f222dc5) (FT)
 
@@ -867,7 +867,7 @@
 **Tuesday, September 02 2025 - Trump’s Big Crypto Debut**
 
   * [Trump family’s World Liberty Financial token falls in trading debut](https://www.ft.com/content/1299fb31-b224-49df-9266-306bbb37b047) (FT)
-  * [Parental controls are coming to ChatGPT ‘within the next month,’ OpenAI says](https://www.cnn.com/2025/09/02/tech/openai-chatgpt-parental-controls-safety) (CNNBusiness)
+  * [Parental controls are coming to ChatGPT ‘within the next month,’ OpenAI says](https://www.cnn.com/2025/09/02/tech/openai-chatgpt-parental-controls-safety) (CNN Business)
   * [Dolby Vision 2 goes beyond HDR with more AI and ‘authentic motion’ smoothing](https://www.theverge.com/news/768842/dolby-vision-2-launch-content-intelligence-tone-mapping) (The Verge)
   * [UK fintechs explore buying US banks to speed up push for licences](https://www.ft.com/content/775d8465-5200-41db-9c56-edfeb59308bf) (FT)
   * [Cutting-Edge AI Was Supposed to Get Cheaper. It’s More Expensive Than Ever.](https://www.wsj.com/tech/ai/ai-costs-expensive-startups-4c214f59?st=9ESueM&reflink=desktopwebshare_permalink) (WSJ)
@@ -913,7 +913,7 @@
   * [Elon Musk's xAI sues Apple and OpenAI over AI competition, App Store rankings](https://www.reuters.com/legal/litigation/elon-musks-xai-sues-apple-openai-over-ai-competition-app-store-rankings-2025-08-25/) (Reuters)
   * [Exclusive: Trump administration weighs sanctions on officials implementing EU tech law, sources say](https://www.reuters.com/world/us/trump-administration-weighs-sanctions-officials-implementing-eu-tech-law-sources-2025-08-26/) (Reuters)
   * [Spotify is adding DMs](https://www.theverge.com/news/765771/spotify-messages-dms-audio-sharing-feature) (The Verge)
-  * [Attorneys General To AI Chatbot Companies: You Will ‘Answer For It’ If You Harm Children](https://www.404media.co/44-attorneys-general-to-ai-chatbot-companies-open-letter/) (404Media)
+  * [Attorneys General To AI Chatbot Companies: You Will ‘Answer For It’ If You Harm Children](https://www.404media.co/44-attorneys-general-to-ai-chatbot-companies-open-letter/) (404 Media)
   * [Intel says Trump deal has risks for shareholders, international sales](https://www.cnbc.com/2025/08/25/intel-trump-deal-risks-stock.html) (CNBC)
   * [U.S. Intel](https://stratechery.com/2025/u-s-intel/) (Stratechery)
 
@@ -943,7 +943,7 @@
 **Thursday, August 21 2025 - Now Meta Has Frozen AI Hiring**
 
   * [Meta Freezes AI Hiring After Blockbuster Spending Spree](https://www.wsj.com/tech/ai/meta-ai-hiring-freeze-fda6b3c4?st=GwQLzL&reflink=desktopwebshare_permalink) (WSJ)
-  * [Suddenly, Silicon Valley Is Lowering AI Expectations](https://nymag.com/intelligencer/article/suddenly-silicon-valley-is-lowering-ai-expectations.html) (NYMag)
+  * [Suddenly, Silicon Valley Is Lowering AI Expectations](https://nymag.com/intelligencer/article/suddenly-silicon-valley-is-lowering-ai-expectations.html) (New York Magazine)
   * [Google did more than just switch to TSMC for Tensor G5 — This is what’s new](https://9to5google.com/2025/08/20/pixel-10-tensor-g5/) (9to5Google)
   * [DeepSeek Touts Model That Outdoes Flagship in Agentic AI Step](https://www.bloomberg.com/news/articles/2025-08-21/deepseek-touts-model-that-outdoes-flagship-in-agentic-ai-step) (Bloomberg)
   * [Sony is raising PS5 prices, starting tomorrow](https://www.theverge.com/news/762410/sony-ps5-price-hike-raise-digital-pro) (The Verge)
@@ -1028,7 +1028,7 @@
   * [OpenAI Faces Backlash for Retiring Older Models With GPT-5 Launch](https://uk.pcmag.com/ai/159488/openai-faces-backlash-for-retiring-older-models-with-gpt-5-launch) (PCMag)
   * [GPT-5: Overdue, overhyped and underwhelming. And that’s not the worst of it.](https://garymarcus.substack.com/p/gpt-5-overdue-overhyped-and-underwhelming) (Gary Marcus)
   * [A BEST CASE SCENARIO FOR AI?](https://x.com/davidsacks/status/1954244614304739360) (David Sacks)
-  * [AOL discontinues its dial-up internet, and we're just surprised they even offered it in 2025](https://www.pcgamer.com/gaming-industry/aol-discontinues-its-dial-up-internet-and-were-just-surprised-they-even-offered-it-in-2025/) (PCGamer)
+  * [AOL discontinues its dial-up internet, and we're just surprised they even offered it in 2025](https://www.pcgamer.com/gaming-industry/aol-discontinues-its-dial-up-internet-and-were-just-surprised-they-even-offered-it-in-2025/) (PC Gamer)
 
 
 
@@ -1073,7 +1073,7 @@
   * [Figma’s Pursuit of Long-Term Backers Kept IPO Price in Check](https://www.bloomberg.com/news/articles/2025-08-04/figma-s-pursuit-of-long-term-backers-kept-ipo-price-in-check) (Bloomberg)
   * [Voice Startup ElevenLabs Launches AI Music Service](https://www.wsj.com/articles/voice-startup-elevenlabs-launches-ai-music-service-8a546cef?st=LGDyUY&reflink=desktopwebshare_permalink) (WSJ)
   * [Google’s new AI model creates video game worlds in real time](https://www.theverge.com/news/718723/google-ai-genie-3-model-video-game-worlds-real-time) (The Verge)
-  * [Google’s Kaggle to host AI chess tournament to evaluate leading AI models’ reasoning skills](https://siliconangle.com/2025/08/04/google-deepmind-host-ai-chess-tournament-evaluate-leading-ai-models-reasoning-skills/) (Silicon Angle)
+  * [Google’s Kaggle to host AI chess tournament to evaluate leading AI models’ reasoning skills](https://siliconangle.com/2025/08/04/google-deepmind-host-ai-chess-tournament-evaluate-leading-ai-models-reasoning-skills/) (SiliconANGLE)
   * [Exclusive: Patreon crosses $10 billion creator payment milestone](https://www.axios.com/2025/08/05/patreon-10-billion-creator-economy-ai) (Axios)
 
 
@@ -1128,7 +1128,7 @@
   * [Sony sues Tencent for allegedly ripping off 'Horizon' video games](https://www.reuters.com/legal/litigation/sony-sues-tencent-allegedly-ripping-off-horizon-video-games-2025-07-28/) (Reuters)
   * [Microsoft revolutionizes Edge as an AI-powered web browser with new experimental 'Copilot Mode' — here's how to enable it right now](https://www.windowscentral.com/microsoft/microsoft-edge-copilot-mode-announcement-agentic-ai-web-browser) (Windows Central)
   * [Anthropic unveils new rate limits to curb Claude Code power users](https://techcrunch.com/2025/07/28/anthropic-unveils-new-rate-limits-to-curb-claude-code-power-users/) (TechCrunch)
-  * [A Second Tea Breach Reveals Users’ DMs About Abortions and Cheating](https://www.404media.co/a-second-tea-breach-reveals-users-dms-about-abortions-and-cheating/) (404Media)
+  * [A Second Tea Breach Reveals Users’ DMs About Abortions and Cheating](https://www.404media.co/a-second-tea-breach-reveals-users-dms-about-abortions-and-cheating/) (404 Media)
   * [Waymo, Avis Plan Dallas Robotaxi Launch in Multiyear Deal](https://www.bloomberg.com/news/articles/2025-07-28/waymo-avis-plan-dallas-robotaxi-launch-in-multiyear-deal) (Bloomberg)
   * [Ray-Ban Meta smart glasses revenue tripled over the year, EssilorLuxottica says](https://www.cnbc.com/2025/07/28/ray-ban-meta-revenue-tripled-essilorluxottica.html) (CNBC)
   * [Oakley Meta glasses review: A familiar formula with some upgrades](https://www.engadget.com/wearables/oakley-meta-glasses-review-a-familiar-formula-with-some-upgrades-120026844.html) (Engadget)
@@ -1142,8 +1142,8 @@
   * [Meta names Shengjia Zhao as chief scientist of AI superintelligence unit](https://techcrunch.com/2025/07/25/meta-names-shengjia-zhao-as-chief-scientist-of-ai-superintelligence-unit/) (TechCrunch)
   * [PayPal to Roll Out ‘Pay With Crypto’ Feature for Merchants](https://www.bloomberg.com/news/articles/2025-07-28/paypal-to-roll-out-pay-with-crypto-feature-for-merchants) (Bloomberg)
   * [AI start-up Anthropic open to Mideast funds in talks to double valuation to over $150bn](https://www.ft.com/content/3c8cf028-e49f-4ac3-8d95-6f6178cf2aac) (FT)
-  * [Women are anonymously spilling tea about men in their cities on viral app](https://www.nbcnews.com/tech/tech-news/women-are-anonymously-spilling-tea-men-cities-viral-app-rcna220681) (NBCNews)
-  * [Hackers leak 13,000 user photos and IDs from the Tea app, designed as a women's safe space](https://www.nbcnews.com/tech/social-media/tea-app-hacked-13000-photos-leaked-4chan-call-action-rcna221139) (NBCNews)
+  * [Women are anonymously spilling tea about men in their cities on viral app](https://www.nbcnews.com/tech/tech-news/women-are-anonymously-spilling-tea-men-cities-viral-app-rcna220681) (NBC News)
+  * [Hackers leak 13,000 user photos and IDs from the Tea app, designed as a women's safe space](https://www.nbcnews.com/tech/social-media/tea-app-hacked-13000-photos-leaked-4chan-call-action-rcna221139) (NBC News)
 
 
 
@@ -1200,7 +1200,7 @@
   * [TSMC’s Taiwan Stock Value Surpasses $1 Trillion Amid AI Frenzy](https://www.bloomberg.com/news/articles/2025-07-21/tsmc-joins-trillion-dollar-club-on-optimism-over-ai-demand?sref=Szq5ylDR) (Bloomberg)
   * [AI groups spend to replace low-cost ‘data labellers’ with high-paid experts](https://www.ft.com/content/e17647f0-4c3b-49b4-a031-b56158bbb3b8) (FT)
   * [OpenAI's experimental model achieved gold at the International Math Olympiad](https://www.engadget.com/ai/openais-experimental-model-achieved-gold-at-the-international-math-olympiad-182719801.html) (Engadget)
-  * [OpenAI's gold medal performance on the International Math Olympiad.](https://simonwillison.net/2025/Jul/19/openai-gold-medal-math-olympiad/) (Simon Willison's Weblog)
+  * [OpenAI's gold medal performance on the International Math Olympiad.](https://simonwillison.net/2025/Jul/19/openai-gold-medal-math-olympiad/) (Simon Willison)
 
 
 
@@ -1211,7 +1211,7 @@
   * [Netflix says it’s streamed 95 billion hours in 2025, and a lot of ads too](https://www.theverge.com/news/709288/netflix-q2-2025-earningsdouble-ad-revenue) (The Verge)
   * [Donald Trump set to open US retirement market to crypto investments](https://www.ft.com/content/07906211-5ab8-4917-bcad-5397c0bc3170) (FT)
   * [AI start-up Perplexity’s valuation tops $18bn months after latest funding round](https://www.ft.com/content/4e05a5c5-84ad-4f8a-991a-d7f3842de76d) (FT)
-  * [Apple Sues Jon Prosser Over iOS 26 Leaks](https://www.macrumors.com/2025/07/17/apple-sues-jon-prosser-ios-26-leaks/) (Macrumors)
+  * [Apple Sues Jon Prosser Over iOS 26 Leaks](https://www.macrumors.com/2025/07/17/apple-sues-jon-prosser-ios-26-leaks/) (MacRumors)
 
 
 
@@ -1230,8 +1230,8 @@
   * [Nvidia Boss Expects US to Move Fast on First H20 China Licenses](https://www.bloomberg.com/news/articles/2025-07-16/nvidia-boss-expects-to-get-first-h20-china-export-licenses-soon) (Bloomberg)
   * [OpenAI Preps ChatGPT Agents in Challenge to Microsoft Excel and PowerPoint](https://www.theinformation.com/articles/openai-preps-chatgpt-agents-challenge-microsoft-excel-powerpoint?rc=64g9cw) (The Information)
   * [OpenAI to take cut of ChatGPT shopping sales in hunt for revenues](https://www.ft.com/content/449102a2-d270-4d68-8616-70bfbaf212de) (FT)
-  * [Fed up with ChatGPT, Latin America is building its own](https://restofworld.org/2025/chatgpt-latin-america-alternative-latamgpt/) (Rest Of World)
-  * [Reflections on OpenAI](https://calv.info/openai-reflections) (Calvin French)
+  * [Fed up with ChatGPT, Latin America is building its own](https://restofworld.org/2025/chatgpt-latin-america-alternative-latamgpt/) (Rest of World)
+  * [Reflections on OpenAI](https://calv.info/openai-reflections) (Calvin French-Owen)
 
 
 
@@ -1242,7 +1242,7 @@
   * [Zuckerberg Says Meta Will Build Gigawatt-Size Data Centers](https://www.bloomberg.com/news/articles/2025-07-14/zuckerberg-says-meta-to-build-several-gigawatt-size-data-centers) (Bloomberg)
   * [Meta’s New Superintelligence Lab Is Discussing Major A.I. Strategy Changes](https://www.nytimes.com/2025/07/14/technology/meta-superintelligence-lab-ai.html?unlocked_article_code=1.WU8.wyyu.h-kdqfvozufH&smid=nytcore-ios-share&referringSource=articleShare) (NYTimes)
   * [Cognition AI Buys Windsurf as A.I. Frenzy Escalates](https://www.nytimes.com/2025/07/14/technology/cognition-ai-windsurf.html) (NYTimes)
-  * [China’s AI glasses market takes shape as Xiaomi’s entry inspires early adopters](https://www.scmp.com/tech/tech-trends/article/3317888/chinas-ai-glasses-market-takes-shape-xiaomis-entry-inspires-early-adopters) (SCMP)
+  * [China’s AI glasses market takes shape as Xiaomi’s entry inspires early adopters](https://www.scmp.com/tech/tech-trends/article/3317888/chinas-ai-glasses-market-takes-shape-xiaomis-entry-inspires-early-adopters) (South China Morning Post)
 
 
 
@@ -1263,7 +1263,7 @@
 
 **Friday, July 11 2025 - Fri. 07/11 – Grok: Let Me See What Elon Thinks**
 
-  * [Grok: searching X for “from:elonmusk (Israel OR Palestine OR Hamas OR Gaza)”](https://simonwillison.net/2025/Jul/11/grok-musk/) (Simon Willison's Blog)
+  * [Grok: searching X for “from:elonmusk (Israel OR Palestine OR Hamas OR Gaza)”](https://simonwillison.net/2025/Jul/11/grok-musk/) (Simon Willison)
   * [Grok 4 seems to consult Elon Musk to answer controversial questions](https://techcrunch.com/2025/07/10/grok-4-seems-to-consult-elon-musk-to-answer-controversial-questions/) (TechCrunch)
   * [A Republican state attorney general is formally investigating why AI chatbots don’t like Donald Trump](https://www.theverge.com/news/704851/missouri-ag-andrew-bailey-investigation-ai-chatbots-trump-ranking) (The Verge)
   * [Study: Apple’s newest AI model flags health conditions with up to 92% accuracy](https://9to5mac.com/2025/07/10/study-apple-ai-model-flags-health-conditions-with-up-to-92-accuracy/) (9to5Mac)
@@ -1289,7 +1289,7 @@
   * [Samsung launches the more affordable Galaxy Z Flip 7 FE for $899](https://9to5google.com/2025/07/09/samsung-launches-the-more-affordable-galaxy-z-flip-7-fe/) (9to5Google)
   * [Galaxy Z Fold 7 hands-on: Samsung finally made the foldables we’ve been asking for](https://www.theverge.com/phones/701076/samsung-galaxy-z-fold-flip-7-fe-hands-on) (The Verge)
   * [Apple COO Jeff Williams to Retire in Major Changing of Guard](https://www.bloomberg.com/news/articles/2025-07-08/apple-operating-chief-jeff-williams-to-pass-role-to-lieutenant) (Bloomberg)
-  * [Elon Musk's AI chatbot churns out antisemitic posts days after update](https://www.nbcnews.com/tech/internet/elon-musk-grok-antisemitic-posts-x-rcna217634) (NBCNews)
+  * [Elon Musk's AI chatbot churns out antisemitic posts days after update](https://www.nbcnews.com/tech/internet/elon-musk-grok-antisemitic-posts-x-rcna217634) (NBC News)
   * [Polymarket Rules 'No' on $237M Controversial Bet Over Zelenskyy's Suit](https://decrypt.co/329210/polymarket-rules-no-237m-bet-zelenskyys) (Decrypt)
   * [Gmail’s new tab is made for unsubscribing from emails](https://www.theverge.com/news/701282/gmail-manage-email-subscriptions-unsubscribe) (The Verge)
 
@@ -1365,7 +1365,7 @@
 **Thursday, June 26 2025 - Thu. 06/26 – Conflicting AI Legal Rulings**
 
   * [Microsoft sued by authors over use of books in AI training](https://www.reuters.com/sustainability/boards-policy-regulation/microsoft-sued-by-authors-over-use-books-ai-training-2025-06-25/) (Reuters)
-  * [Trump Mobile reiterates claims that new phones are 'made in America'](https://www.usatoday.com/story/tech/2025/06/25/trump-cell-phone/84360157007/) (USAToday)
+  * [Trump Mobile reiterates claims that new phones are 'made in America'](https://www.usatoday.com/story/tech/2025/06/25/trump-cell-phone/84360157007/) (USA Today)
   * [Creative Commons debuts CC signals, a framework for an open AI ecosystem](https://techcrunch.com/2025/06/25/creative-commons-debuts-cc-signals-a-framework-for-an-open-ai-ecosystem/) (TechCrunch)
   * [OpenAI, Microsoft Rift Hinges on How Smart AI Can Get](https://www.wsj.com/tech/ai/openai-microsoft-rift-hinges-on-how-smart-ai-can-get-82566509?st=vwCsHW&reflink=desktopwebshare_permalink) (WSJ)
   * [DeepSeek’s Progress Stalled by U.S. Export Controls](https://www.theinformation.com/articles/deepseeks-progress-stalled-u-s-export-controls?rc=64g9cw) (The Information)
@@ -1435,11 +1435,11 @@
 
 **Wednesday, June 18 2025 - Wed. 06/18 – Oh Yeah. What About TikTok?**
 
-  * [Trump will grant TikTok another 90-day extension in enforcement of sale-or-ban law](https://www.cnn.com/2025/06/17/tech/tiktok-trump-ban-delay) (CNNBusiness)
+  * [Trump will grant TikTok another 90-day extension in enforcement of sale-or-ban law](https://www.cnn.com/2025/06/17/tech/tiktok-trump-ban-delay) (CNN Business)
   * [Sam Altman says Meta tried and failed to poach OpenAI’s talent with $100M offers](https://techcrunch.com/2025/06/17/sam-altman-says-meta-tried-and-failed-to-poach-openais-talent-with-100m-offers/) (TechCrunch)
   * [Musk’s xAI Burns Through $1 Billion a Month as Costs Pile Up](https://www.bloomberg.com/news/articles/2025-06-17/musk-s-xai-burning-through-1-billion-a-month-as-costs-pile-up?sref=Szq5ylDR) (Bloomberg)
   * [YouTube to Add Google’s Veo 3 to Shorts in Move That Could Turbocharge AI on the Video Platform](https://www.hollywoodreporter.com/business/digital/youtube-add-google-veo-3-shorts-ai-1236293135/) (The Hollywood Reporter)
-  * [Amazon expects to cut corporate jobs as it relies more on AI](https://www.nbcnews.com/business/business-news/amazon-expects-cut-corporate-jobs-due-to-ai-artificial-intelligence-rcna213552) (NBCNews)
+  * [Amazon expects to cut corporate jobs as it relies more on AI](https://www.nbcnews.com/business/business-news/amazon-expects-cut-corporate-jobs-due-to-ai-artificial-intelligence-rcna213552) (NBC News)
   * [Xreal’s One Pro Are a Stopgap Ahead of True AR Smart Glasses](https://www.bloomberg.com/news/features/2025-06-18/xreal-one-pro-review-hardware-entertainment-gaming-price-hike?sref=Szq5ylDR) (Bloomberg)
 
 
@@ -1452,7 +1452,7 @@
   * [Intel will lay off 15% to 20% of its factory workers, memo says](https://www.oregonlive.com/silicon-forest/2025/06/intel-will-lay-off-15-to-20-of-its-factory-workers-memo-says.html) (The Oregonian)
   * [Amazon Prime Day stretches to four days of deals this year](https://www.theverge.com/news/685299/amazon-prime-day-2025-dates-when) (The Verge)
   * [Generation Alpha’s FarmVille Is Growing Like Crazy in Roblox](https://www.nytimes.com/2025/06/17/arts/grow-garden-roblox-record.html) (NYTimes)
-  * [For the first time, social media overtakes TV as Americans’ top news source](https://www.niemanlab.org/2025/06/for-the-first-time-social-media-overtakes-tv-as-americans-top-news-source/) (NiemanLab)
+  * [For the first time, social media overtakes TV as Americans’ top news source](https://www.niemanlab.org/2025/06/for-the-first-time-social-media-overtakes-tv-as-americans-top-news-source/) (Nieman Lab)
   * [It’s Official: Streaming Is Now the King of TV](https://www.nytimes.com/2025/06/17/business/media/streaming-beats-cable-broadcast.html?unlocked_article_code=1.Pk8.iLxL.MXfJEMlel9VJ&smid=url-share) (NYTimes)
 
 
@@ -1482,9 +1482,9 @@
 
   * [Meta to Pay Nearly $15 Billion for Scale AI Stake and Startup’s 28-Year-Old CEO](https://www.theinformation.com/articles/meta-pay-nearly-15-billion-scale-ai-stake-startups-28-year-old-ceo?rc=64g9cw) (The Information)
   * [Disney, NBCU sue Midjourney over copyright infringement](https://www.axios.com/2025/06/11/disney-nbcu-midjourney-copyright) (Axios)
-  * [Wikipedia Pauses AI-Generated Summaries After Editor Backlash](https://www.404media.co/wikipedia-pauses-ai-generated-summaries-after-editor-backlash/) (404Media)
+  * [Wikipedia Pauses AI-Generated Summaries After Editor Backlash](https://www.404media.co/wikipedia-pauses-ai-generated-summaries-after-editor-backlash/) (404 Media)
   * [How stablecoins are entering the financial mainstream](https://www.ft.com/content/b69f304c-798e-4dc3-9f17-6f7a7c8d3ac0) (FT)
-  * [EXCLUSIVE: Amazon Doubles Prime Video Ads to 6 Minutes Per Hour](https://www.adweek.com/media/amazon-doubles-prime-video-ad-load/) (AdWeek)
+  * [EXCLUSIVE: Amazon Doubles Prime Video Ads to 6 Minutes Per Hour](https://www.adweek.com/media/amazon-doubles-prime-video-ad-load/) (Adweek)
 
 
 
@@ -1547,7 +1547,7 @@
   * [Google’s NotebookLM now lets you share your notebook — and AI podcasts — publicly](https://www.theverge.com/news/678915/google-notebooklm-share-public-link) (The Verge)
   * [Pump.fun plans $1B token sale at $4B valuation: Sources](https://blockworks.co/news/pumpdotfun-token-sale) (Blockworks)
   * [How Morgan Stanley Tackled One of Coding’s Toughest Problems](https://www.wsj.com/articles/how-morgan-stanley-tackled-one-of-codings-toughest-problems-4f465959?st=bbCdK7&reflink=desktopwebshare_permalink) (WSJ)
-  * [It’s official: There are no Nintendo Switch 2 reviews. Here’s what that means for us, and you](https://www.videogameschronicle.com/features/opinion/its-official-there-are-no-nintendo-switch-2-reviews-heres-what-that-means-for-us-and-you/) (VGC)
+  * [It’s official: There are no Nintendo Switch 2 reviews. Here’s what that means for us, and you](https://www.videogameschronicle.com/features/opinion/its-official-there-are-no-nintendo-switch-2-reviews-heres-what-that-means-for-us-and-you/) (Video Games Chronicle)
 
 
 
@@ -1641,7 +1641,7 @@
 
   * [Google is rolling out AI Mode to everyone in the US](https://www.engadget.com/ai/google-is-rolling-out-ai-mode-to-everyone-in-the-us-174917628.html) (Engadget)
   * [Android XR is getting stylish partners in Warby Parker and Gentle Monster](https://www.theverge.com/google-io/670013/android-xr-warby-parker-gentle-monster-smart-glassesi-io-2025) (The Verge)
-  * [My demo with Google's AR glasses went better than the one on stage](https://www.androidcentral.com/gaming/virtual-reality/my-demo-with-googles-ar-glasses-went-better-than-the-one-on-stage) (AndroidCentral)
+  * [My demo with Google's AR glasses went better than the one on stage](https://www.androidcentral.com/gaming/virtual-reality/my-demo-with-googles-ar-glasses-went-better-than-the-one-on-stage) (Android Central)
   * [Google launches Veo 3, an AI video generator that incorporates audio](https://www.cnbc.com/2025/05/20/google-ai-video-generator-audio-veo-3.html) (CNBC)
   * [Watch Me Try Google’s Live Language Translator. It’s Wild.](https://www.wsj.com/tech/personal-tech/google-meet-ai-translation-6a30c43a?st=erXQkW&reflink=desktopwebshare_permalink) (WSJ)
   * [Google moves to reassure EU cloud users amid concern over Trump threat](https://www.ft.com/content/c9ee9f3b-8d9e-446d-a0f9-66d546b55fa3) (FT)
@@ -1883,7 +1883,7 @@
 
   * [EU Delayed Punishing Apple, Meta Just Before Trade Talks Started](https://www.wsj.com/tech/eu-meta-apple-punishment-delay-0453d7a0?st=CKoKgW&reflink=desktopwebshare_permalink) (WSJ)
   * [Crypto Knocks on the Door of a Banking World That Shut It Out](https://www.wsj.com/finance/currencies/crypto-knocks-on-the-door-of-a-banking-world-that-shut-it-out-082b3968) (WSJ)
-  * [Phishers abuse Google OAuth to spoof Google in DKIM replay attack](https://www.bleepingcomputer.com/news/security/phishers-abuse-google-oauth-to-spoof-google-in-dkim-replay-attack/) (Bleeping Computer)
+  * [Phishers abuse Google OAuth to spoof Google in DKIM replay attack](https://www.bleepingcomputer.com/news/security/phishers-abuse-google-oauth-to-spoof-google-in-dkim-replay-attack/) (BleepingComputer)
   * [Coinbase in hot water over $12 million ‘content coin’—but exec tells haters to lean in](https://fortune.com/crypto/2025/04/19/coinbase-zora-base-content-coin-jesse-polla/) (Fortune Crypto)
   * [OpenAI’s new reasoning AI models hallucinate more](https://techcrunch.com/2025/04/18/openais-new-reasoning-ai-models-hallucinate-more/) (TechCrunch)
   * [On Jagged AGI: o3, Gemini 2.5, and everything after](https://www.oneusefulthing.org/p/on-jagged-agi-o3-gemini-25-and-everything) (Ethan Mollick)
@@ -1941,7 +1941,7 @@
   * [Sony raises PlayStation 5 prices in Europe citing ‘challenging’ economic environment](https://www.cnbc.com/2025/04/14/sony-raises-playstation-5-prices-in-europe-uk.html) (CNBC)
   * [ChatGPT Hits 1 Billion Users? ‘Doubled In Just Weeks’ Says OpenAI CEO](https://www.forbes.com/sites/martineparis/2025/04/12/chatgpt-hits-1-billion-users-openai-ceo-says-doubled-in-weeks/) (Forbes)
   * [LLMs can't stop making up software dependencies and sabotaging everything](https://www.theregister.com/2025/04/12/ai_code_suggestions_sabotage_supply_chain/) (The Register)
-  * [AI-hallucinated code dependencies become new supply chain risk](https://www.bleepingcomputer.com/news/security/ai-hallucinated-code-dependencies-become-new-supply-chain-risk/) (Bleeping Computer)
+  * [AI-hallucinated code dependencies become new supply chain risk](https://www.bleepingcomputer.com/news/security/ai-hallucinated-code-dependencies-become-new-supply-chain-risk/) (BleepingComputer)
   * [Apple Readies Pair of Headsets While Still Looking Ahead to Glasses](https://www.bloomberg.com/news/newsletters/2025-04-13/apple-vision-pro-2-details-low-latency-headset-ar-glasses-ipados-19-details-m9flf1fd?sref=Szq5ylDR) (Bloomberg)
 
 
@@ -1963,7 +1963,7 @@
   * [How Many New iPhones Can Fit on a Freight Plane?](https://daringfireball.net/2025/04/how_many_iphones_can_fit_on_a_freight_plane) (Daring Fireball)
   * [Wall Street Consultant Paul Atkins Confirmed to Lead SEC](https://www.bloomberg.com/news/articles/2025-04-09/wall-street-consultant-paul-atkins-confirmed-to-lead-trump-s-sec?sref=Szq5ylDR) (Bloomberg)
   * [OpenAI countersues Elon Musk, claims harassment](https://www.reuters.com/legal/openai-countersues-elon-musk-claims-harassment-2025-04-09/) (Reuters)
-  * [Google launches Agent2Agent protocol to connect AI agents across platforms](https://www.testingcatalog.com/google-launches-agent2agent-protocol-to-connect-ai-agents-across-platforms/) (Testing Catalog)
+  * [Google launches Agent2Agent protocol to connect AI agents across platforms](https://www.testingcatalog.com/google-launches-agent2agent-protocol-to-connect-ai-agents-across-platforms/) (TestingCatalog)
   * [OpenAI launches program to design new ‘domain-specific’ AI benchmarks](https://techcrunch.com/2025/04/09/openai-launches-program-to-design-new-domain-specific-ai-benchmarks/?guccounter=1) (TechCrunch)
   * [AI is set to drive surging electricity demand from data centres while offering the potential to transform how the energy sector works](https://www.iea.org/news/ai-is-set-to-drive-surging-electricity-demand-from-data-centres-while-offering-the-potential-to-transform-how-the-energy-sector-works) (IEA)
   * [AI to double data centre energy demand by 2030](https://www.siliconrepublic.com/innovation/internatinal-energy-agency-ai-data-centre) (Silicon Republic)
@@ -2065,7 +2065,7 @@
 
   * [OpenAI’s viral Studio Ghibli moment highlights AI copyright concerns](https://techcrunch.com/2025/03/26/openais-viral-studio-ghibli-moment-highlights-ai-copyright-concerns/) (TechCrunch)
   * [OpenAI CEO Responds to ChatGPT Users Creating Studio Ghibli-Style AI Images](https://variety.com/2025/digital/news/openai-ceo-chatgpt-studio-ghibli-ai-images-1236349141/) (Variety)
-  * [Exclusive: Google will develop the Android OS fully in private, and here's why](https://www.androidauthority.com/google-android-development-aosp-3538503/) (AndroidAuthority)
+  * [Exclusive: Google will develop the Android OS fully in private, and here's why](https://www.androidauthority.com/google-android-development-aosp-3538503/) (Android Authority)
   * [Microsoft Abandons Data Center Projects, TD Cowen Says](https://www.bloomberg.com/news/articles/2025-03-26/microsoft-abandons-more-data-center-projects-td-cowen-says?sref=Szq5ylDR) (Bloomberg)
   * [China built hundreds of AI data centers to catch the AI boom. Now many stand unused.](https://www.technologyreview.com/2025/03/26/1113802/china-ai-data-centers-unused/) (MIT Technology Review)
   * [Apple chips will be made in US at faster pace, says TSMC](https://9to5mac.com/2025/03/27/apple-chips-will-be-made-in-us-at-faster-pace-says-tsmc/) (9to5Mac)
@@ -2090,7 +2090,7 @@
   * [EToro Files for IPO Showing Commissions Jumped 46% Last Year](https://www.bloomberg.com/news/articles/2025-03-24/etoro-group-files-for-ipo-showing-revenue-tripled-last-year?sref=Szq5ylDR) (Bloomberg)
   * [Waymo plans robotaxi launch in Washington, DC in 2026](https://www.theverge.com/news/634955/waymo-washington-dc-robotaxi-launch-2026) (The Verge)
   * [Napster pioneered music sharing over 25 years ago. It just got bought for $207 million](https://www.cnbc.com/2025/03/25/napster-pioneered-music-sharing-25-years-ago-bought-for-207-million-.html) (CNBC)
-  * [Producing wafers at TSMC Arizona is only 10% more expensive than in Taiwan: TechInsights](https://www.tomshardware.com/tech-industry/producing-wafers-at-tsmc-arizona-is-only-10-percent-more-expensive-than-in-taiwan-techinsights) (Toms Hardware)
+  * [Producing wafers at TSMC Arizona is only 10% more expensive than in Taiwan: TechInsights](https://www.tomshardware.com/tech-industry/producing-wafers-at-tsmc-arizona-is-only-10-percent-more-expensive-than-in-taiwan-techinsights) (Tom's Hardware)
   * [Trump’s Aggression Sours Europe on US Cloud Giants](https://www.wired.com/story/trump-us-cloud-services-europe/) (Wired)
 
 
@@ -2134,7 +2134,7 @@
   * [EU sends Apple first DMA interoperability instructions for apps and connected devices](https://techcrunch.com/2025/03/19/eu-sends-apple-first-dma-interoperability-instructions-for-apps-and-connected-devices/) (TechCrunch)
   * [Google Search charged with breaking EU antitrust rules](https://www.theverge.com/news/618168/google-search-eu-dma-charge-violation) (The Verge)
   * [Nvidia announces Blackwell Ultra and Rubin AI chips](https://www.cnbc.com/2025/03/18/nvidia-announces-blackwell-ultra-and-vera-rubin-ai-chips-.html) (CNBC)
-  * [The key takeaways from Nvidia CEO Jensen Huang’s GTC keynote](https://siliconangle.com/2025/03/18/key-takeaways-nvidia-ceo-jensen-huangs-gtc-keynote/) (SiliconAngle)
+  * [The key takeaways from Nvidia CEO Jensen Huang’s GTC keynote](https://siliconangle.com/2025/03/18/key-takeaways-nvidia-ceo-jensen-huangs-gtc-keynote/) (SiliconANGLE)
   * [NVIDIA GTC 2025 – Built For Reasoning, Vera Rubin, Kyber, CPO, Dynamo Inference, Jensen Math, Feynman](https://semianalysis.com/2025/03/19/nvidia-gtc-2025-built-for-reasoning-vera-rubin-kyber-cpo-dynamo-inference-jensen-math-feynman/) (SemiAnalysis)
   * [Google's $32 billion deal for Wiz accelerated under Trump, sources say](https://www.reuters.com/technology/cybersecurity/googles-32-billion-deal-wiz-accelerated-under-trump-sources-say-2025-03-19/) (Reuters)
   * [The first new Pebble smartwatches are coming later this year](https://www.theverge.com/news/631657/pebble-watch-core-devices-duo-2-time-2) (The Verge)
@@ -2146,7 +2146,7 @@
 
   * [Google Strikes $32 Billion Deal for Cybersecurity Startup Wiz](https://www.wsj.com/business/deals/alphabet-back-in-deal-talks-for-cybersecurity-startup-wiz-41cd3090?st=fakXcb&reflink=desktopwebshare_permalink) (WSJ)
   * [“Awful”: Roku tests autoplaying ads loading before the home screen](https://arstechnica.com/gadgets/2025/03/roku-says-unpopular-autoplay-ads-are-just-a-test/) (Ars Technica)
-  * [Critical RCE flaw in Apache Tomcat actively exploited in attacks](https://www.bleepingcomputer.com/news/security/critical-rce-flaw-in-apache-tomcat-actively-exploited-in-attacks/) (Bleeping Computer)
+  * [Critical RCE flaw in Apache Tomcat actively exploited in attacks](https://www.bleepingcomputer.com/news/security/critical-rce-flaw-in-apache-tomcat-actively-exploited-in-attacks/) (BleepingComputer)
   * [Cognition AI Hits $4 Billion Valuation in Deal Led by Lonsdale’s Firm](https://www.bloomberg.com/news/articles/2025-03-18/cognition-ai-hits-4-billion-valuation-in-deal-led-by-lonsdale-s-firm?sref=Szq5ylDR) (Bloomberg)
   * [BYD Shares Jump to Record on Five-Minute EV Battery Charging](https://www.bloomberg.com/news/articles/2025-03-17/byd-unveils-battery-system-that-charges-an-ev-in-five-minutes?utm_source=website&utm_medium=share&utm_campaign=twitter&sref=Szq5ylDR) (Bloomberg)
   * [They Named Their Companies Lumon. Then ‘Severance’ Aired.](https://www.wsj.com/articles/they-named-their-companies-lumon-then-severance-aired-ca805442) (WSJ)
@@ -2192,7 +2192,7 @@
   * [Saudi-owned Scopely buys Pokémon Go in $3.5bn gaming deal](https://www.ft.com/content/761bf407-2ef1-4aad-97e4-76d0916de057) (FT)
   * [One-Time Amazon Takeover Target iRobot Warns Doubt on Future](https://www.bloomberg.com/news/articles/2025-03-12/once-amazon-takeover-target-irobot-signals-doubt-over-its-future?sref=Szq5ylDR) (Bloomberg)
   * [Google calls Gemma 3 the most powerful AI model you can run on one GPU](https://www.theverge.com/ai-artificial-intelligence/627968/google-gemma-3-open-ai-model) (The Verge)
-  * [Sam Altman says OpenAI has trained a fiction writing AI model that’s actually decent](https://siliconangle.com/2025/03/11/sam-altman-says-openai-trained-fiction-writing-ai-model-thats-actually-decent/) (SiliconAngle)
+  * [Sam Altman says OpenAI has trained a fiction writing AI model that’s actually decent](https://siliconangle.com/2025/03/11/sam-altman-says-openai-trained-fiction-writing-ai-model-thats-actually-decent/) (SiliconANGLE)
   * [Google changes Chrome extension policies following the Honey link scandal](https://www.theverge.com/news/627940/google-chrome-extensions-paypal-honey-affiliate) (The Verge)
   * [Exclusive: TSMC pitched Intel foundry JV to Nvidia, AMD and Broadcom, sources say](https://www.reuters.com/technology/tsmc-pitched-intel-foundry-jv-nvidia-amd-broadcom-sources-say-2025-03-12/) (Reuters)
   * [Hugging Face’s chief science officer worries AI is becoming ‘yes-men on servers’](https://techcrunch.com/2025/03/06/hugging-faces-chief-science-officer-worries-ai-is-becoming-yes-men-on-servers/) (The Verge)
@@ -2226,7 +2226,7 @@
 **Friday, March 07 2025 - Fri. 03/07 – “AI Wrappers” No Longer A Pejorative**
 
   * [Brazilian court gives Apple 90 days to allow sideloading on iOS](https://9to5mac.com/2025/03/06/brazilian-court-apple-sideloading-ios/) (9to5Mac)
-  * [Donald Trump signs executive order for Strategic Bitcoin Reserve](https://cointelegraph.com/news/donald-trump-signs-executive-order-strategic-bitcoin-reserve) (CoinTelegraph)
+  * [Donald Trump signs executive order for Strategic Bitcoin Reserve](https://cointelegraph.com/news/donald-trump-signs-executive-order-strategic-bitcoin-reserve) (Cointelegraph)
   * [Drone Defense Startup Shield AI Lands $5.3 Billion Valuation](https://www.bloomberg.com/news/articles/2025-03-06/drone-defense-startup-shield-ai-lands-5-3-billion-valuation?sref=Szq5ylDR) (Bloomberg)
   * [Larry Page Has a New AI Startup](https://www.theinformation.com/articles/larry-page-has-a-new-ai-startup?rc=64g9cw) (The Information)
   * [The Hottest AI Companies Right Now Are ‘Apps’](https://www.bloomberg.com/news/articles/2025-03-06/the-hottest-ai-companies-right-now-are-apps?sref=Szq5ylDR) (Bloomberg)
@@ -2241,7 +2241,7 @@
   * [OpenAI Plots Charging $20,000 a Month For PhD-Level Agents](https://www.theinformation.com/articles/openai-plots-charging-20-000-a-month-for-phd-level-agents?rc=64g9cw) (The Information)
   * [Google Search’s new ‘AI Mode’ lets users ask complex, multi-part questions](https://techcrunch.com/2025/03/05/google-searchs-new-ai-mode-lets-users-ask-complex-multi-part-questions/?guccounter=1) (TechCrunch)
   * [Kuo: Apple's First Foldable iPhone to Feature Book-Style Design, Sell for Over $2,000](https://www.macrumors.com/2025/03/06/kuo-apple-foldable-iphone-book-style-2000/) (MacRumors)
-  * [New M4 MacBook Air fixes the line's biggest problem](https://appleinsider.com/articles/25/03/05/new-m4-macbook-air-fixes-the-lines-biggest-problem) (Apple Insider)
+  * [New M4 MacBook Air fixes the line's biggest problem](https://appleinsider.com/articles/25/03/05/new-m4-macbook-air-fixes-the-lines-biggest-problem) (AppleInsider)
   * [YouTube launches a $7.99 per month, ad-free Premium Lite subscription](https://techcrunch.com/2025/03/05/youtube-launches-a-7-99-per-month-ad-free-premium-lite-subscription/) (TechCrunch)
   * [YouTube Music hits 125 million subscribers, adding 2m subs per month on average over the past year](https://www.musicbusinessworldwide.com/youtube-music-hits-125m-paid-subscribers-adding-2m-subs-per-month-on-average-over-the-past-year/) (Music Business Worldwide)
 
@@ -2322,7 +2322,7 @@
   * [AI Startup Anthropic Finalizing $3.5 Billion Funding Round](https://www.wsj.com/tech/ai/ai-startup-anthropic-finalizing-3-5-billion-funding-round-020e320d?st=hV1KDd&reflink=desktopwebshare_permalink) (WSJ)
   * [Microsoft Quietly Launched a Free Ad-Supported Office App, and No One Noticed](https://beebom.com/microsoft-free-ad-supported-office-quietly-launched/) (Beebom)
   * [Apple’s $500 Billion U.S. Investment Is Mostly Already in the Books](https://www.wsj.com/tech/apples-500-billion-is-mostly-already-in-the-books-7cc7123e?st=v3m3Pe&reflink=desktopwebshare_permalink) (WSJ)
-  * [Meet the journalists training AI models for Meta and OpenAI](https://www.niemanlab.org/2025/02/meet-the-journalists-training-ai-models-for-meta-and-openai/) (NeimanLab)
+  * [Meet the journalists training AI models for Meta and OpenAI](https://www.niemanlab.org/2025/02/meet-the-journalists-training-ai-models-for-meta-and-openai/) (Nieman Lab)
   * [A.I. Is Changing How Silicon Valley Builds Start-Ups](https://www.nytimes.com/2025/02/20/technology/ai-silicon-valley-start-ups.html) (NYTimes)
 
 
@@ -2390,7 +2390,7 @@
   * [Apple, Google Restore TikTok App After Assurances From Trump](https://www.bloomberg.com/news/articles/2025-02-14/apple-to-restore-tiktok-to-us-app-store-following-justice-department-letter?sref=Szq5ylDR) (Bloomberg)
   * [Arm to launch its own chip in move that could upend semiconductor industry](https://www.ft.com/content/95367b2b-2aa7-4a06-bdd3-0463c9bad008) (FT)
   * [Shein IPO plans hit by Trump’s low-cost parcels crackdown](https://www.ft.com/content/a83455b4-2f97-41b5-9b88-74526bd80f63) (FT)
-  * [AI Licensing Deals With Google and OpenAI Make Up 10% of Reddit's Revenue](https://www.adweek.com/social-marketing/ai-licensing-deals-with-google-and-openai-make-up-10-of-reddits-revenue/) (AdWeek)
+  * [AI Licensing Deals With Google and OpenAI Make Up 10% of Reddit's Revenue](https://www.adweek.com/social-marketing/ai-licensing-deals-with-google-and-openai-make-up-10-of-reddits-revenue/) (Adweek)
 
 
 
@@ -2422,7 +2422,7 @@
   * [Elon Musk-Led Group Makes $97.4 Billion Bid for Control of OpenAI](https://www.wsj.com/tech/elon-musk-openai-bid-4af12827?st=Szo9Lz&reflink=desktopwebshare_permalink) (WSJ)
   * [Exclusive: OpenAI is not for sale, CEO Sam Altman says](https://www.axios.com/2025/02/11/openai-altman-musk-offer) (Axios)
   * [Musk’s $97.4 Billion OpenAI Bid Piles Pressure on Sam Altman](https://www.wsj.com/tech/ai/musks-97-4-billion-openai-bid-piles-pressure-on-altman-f6749e6c?st=1pWnxR&reflink=desktopwebshare_permalink) (WSJ)
-  * [YouTube Surprise: CEO Says TV Overtakes Mobile as “Primary Device” for Viewing](https://www.hollywoodreporter.com/business/business-news/youtube-tv-viewing-overtakes-mobile-ceo-neal-mohan-1236132074/) (THR)
+  * [YouTube Surprise: CEO Says TV Overtakes Mobile as “Primary Device” for Viewing](https://www.hollywoodreporter.com/business/business-news/youtube-tv-viewing-overtakes-mobile-ceo-neal-mohan-1236132074/) (The Hollywood Reporter)
   * [Google Calendar removed events like Pride and BHM because its holiday list wasn’t ‘sustainable’](https://www.theverge.com/news/608858/google-calendar-missing-events-holidays) (The Verge)
   * [Powerbeats Pro 2 Debut With Heart Rate Monitoring, H2 Chip, Active Noise Cancellation, and More](https://www.macrumors.com/2025/02/11/powerbeats-pro-2-announced/) (MacRumors)
   * [Chinese EV leader BYD to offer ‘God’s Eye’ self-driving system on all models](https://www.ft.com/content/ef36aff7-6be4-4cb5-9928-33beabf6c443) (FT)
@@ -2457,7 +2457,7 @@
   * [Google Kills Diversity Hiring Targets](https://www.wsj.com/tech/google-kills-diversity-hiring-targets-04433d7c?st=DT9TKN&reflink=desktopwebshare_permalink) (WSJ)
   * [Google Unwinds Employee Diversity Goals, Citing Trump’s D.E.I. Orders](https://www.nytimes.com/2025/02/05/technology/google-diversity-goals-dei-trump.html) (NYTimes)
   * [OpenAI Set to Make Super Bowl Ad Debut](https://www.wsj.com/tech/ai/openai-set-to-make-super-bowl-ad-debut-8fa1aff5?st=FkaqmV&reflink=article_copyURL_share) (WSJ)
-  * [OpenAI to Air Its First Super Bowl Ad](https://www.adweek.com/brand-marketing/openai-to-air-its-first-super-bowl-ad/) (AdWeek)
+  * [OpenAI to Air Its First Super Bowl Ad](https://www.adweek.com/brand-marketing/openai-to-air-its-first-super-bowl-ad/) (Adweek)
   * [Amazon's AI revamp of Alexa assistant nears unveiling](https://www.reuters.com/technology/amazon-set-release-long-delayed-alexa-generative-ai-revamp-2025-02-05/) (Reuters)
   * [Bill banning social media for youngsters advances](https://www.politico.com/newsletters/future-pulse/2025/02/05/senate-commerce-approves-bill-banning-social-media-for-kids-under-13-00202469) (Politico)
   * [Trump's de minimis cancellation is bad news for Temu, but worse for Shein](https://www.reuters.com/business/retail-consumer/trumps-de-minimis-cancellation-is-bad-news-temu-worse-shein-2025-02-06/) (Reuters)
@@ -2532,7 +2532,7 @@
   * [Comcast is rolling out ‘ultra-low lag’ tech that could fix the internet](https://www.theverge.com/news/601100/comcast-l4s-low-latency-internet) (The Verge)
   * [Streaming prices climb in 2025 after already surpassing inflation rates](https://arstechnica.com/gadgets/2025/01/streaming-prices-climb-in-2025-after-already-surpassing-inflation-rates/) (Ars Technica)
   * [Netflix won the streaming wars, and we’re all about to pay for it](https://www.theverge.com/2025/1/26/24351302/netflix-price-increase-streaming-wars) (The Verge)
-  * [Civilian jet breaks sound barrier during historic test flight over Mojave Desert](https://www.cbsnews.com/news/xb-1-baby-boom-jet-supersonic-breaks-sound-barrier/) (CBSNews)
+  * [Civilian jet breaks sound barrier during historic test flight over Mojave Desert](https://www.cbsnews.com/news/xb-1-baby-boom-jet-supersonic-breaks-sound-barrier/) (CBS News)
 
 
 
@@ -2542,7 +2542,7 @@
   * [Smartwatch pioneer and Kickstarter darling Pebble is returning in a new form](https://techcrunch.com/2025/01/27/smartwatch-pioneer-and-kickstarter-darling-pebble-is-returning-in-a-new-form/) (TechCrunch)
   * [OpenAI launches ChatGPT Gov for U.S. government agencies](https://www.cnbc.com/2025/01/28/openai-launches-chatgpt-gov-for-us-government-agencies.html) (CNBC)
   * [Spotify Paid Out $10 Billion to the Music Industry in 2024 — $1 Billion More Than Last Year — and $60 Billion Total](https://variety.com/2025/digital/news/spotify-paid-out-10-billion-to-music-industry-2024-1236287781/) (Variety)
-  * [Inside a network of AI-generated newsletters targeting “small town America”](https://www.niemanlab.org/2025/01/inside-a-network-of-ai-generated-newsletters-targeting-small-town-america/) (NiemanLab)
+  * [Inside a network of AI-generated newsletters targeting “small town America”](https://www.niemanlab.org/2025/01/inside-a-network-of-ai-generated-newsletters-targeting-small-town-america/) (Nieman Lab)
 
 
 
@@ -2619,7 +2619,7 @@
 
   * [Here’s the Nintendo Switch 2](https://www.theverge.com/2025/1/16/23872810/nintendo-switch-2-next-generation-console-features-trailer) (The Verge)
   * [Trump considers executive order hoping to ‘save TikTok’ from ban or sale in U.S. law](https://www.washingtonpost.com/technology/2025/01/15/trump-tiktok-ban-executive-order/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzM2OTE3MjAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzM4Mjk5NTk5LCJpYXQiOjE3MzY5MTcyMDAsImp0aSI6ImJkNTk1YTExLTkzYmYtNGVlZC04NjlmLTZhZTFlNjZjM2QwOCIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS90ZWNobm9sb2d5LzIwMjUvMDEvMTUvdHJ1bXAtdGlrdG9rLWJhbi1leGVjdXRpdmUtb3JkZXIvIn0.EocdDoRLKMsnJf40z2qKZrM9iD0C4P7tG16xyH3VxF0) (Washington Post)
-  * [Biden administration looks for ways to keep TikTok available in the U.S.](https://www.nbcnews.com/politics/joe-biden/biden-administration-keep-tiktok-available-us-rcna187902) (NBCNews)
+  * [Biden administration looks for ways to keep TikTok available in the U.S.](https://www.nbcnews.com/politics/joe-biden/biden-administration-keep-tiktok-available-us-rcna187902) (NBC News)
   * [AI researcher François Chollet founds a new AI lab focused on AGI](https://techcrunch.com/2025/01/15/ai-researcher-francois-chollet-founds-a-new-ai-lab-focused-on-agi/) (TechCrunch)
   * [Phone Startup Nothing Raises Funding, Crosses $1 Billion in Lifetime Sales](https://www.bloomberg.com/news/articles/2025-01-16/phone-startup-nothing-raises-funding-crosses-1-billion-in-lifetime-sales?sref=Szq5ylDR) (Bloomberg)
   * [Walgreens Replaced Fridge Doors With Smart Screens. It’s Now a $200 Million Fiasco](https://www.bloomberg.com/news/features/2025-01-16/walgreens-fridge-fight-bodes-poorly-for-future-of-retail?sref=Szq5ylDR) (Bloomberg)
@@ -2644,7 +2644,7 @@
   * [EU reassesses tech probes into Apple, Google and Meta](https://www.ft.com/content/2c1b6bfd-ce73-451d-8123-0df964266ae8) (FT)
   * [Meta to Cut Roughly 5% of Staff, Targeting Lowest Performers](https://www.bloomberg.com/news/articles/2025-01-14/meta-is-planning-to-cut-5-of-lowest-performers-memo-shows?sref=Szq5ylDR) (Bloomberg)
   * [Databricks Inks $5 Billion of Private Credit, Bank Funding](https://www.bloomberg.com/news/articles/2025-01-13/databricks-inks-5-billion-financing-from-private-credit-banks?sref=Szq5ylDR) (Bloomberg)
-  * [Disney, Warner Bros. Discovery and Fox Pull the Plug on Venu Sports Streaming Venture](https://www.hollywoodreporter.com/business/business-news/venu-sports-dead-streaming-service-pulled-before-launch-1236106145/) (THR)
+  * [Disney, Warner Bros. Discovery and Fox Pull the Plug on Venu Sports Streaming Venture](https://www.hollywoodreporter.com/business/business-news/venu-sports-dead-streaming-service-pulled-before-launch-1236106145/) (The Hollywood Reporter)
   * [Disney, Fox and Warner Bros. Discovery call off plans to launch Venu sports streaming service](https://www.cnbc.com/2025/01/10/disney-fox-and-warner-bros-discovery-call-off-plans-to-launch-venu-sports-streaming-service.html) (CNBC)
   * [How Barcelona became an unlikely hub for spyware startups](https://techcrunch.com/2025/01/13/how-barcelona-became-an-unlikely-hub-for-spyware-startups/) (TechCrunch)
 
@@ -2705,7 +2705,7 @@
 
   * [US opens probe into 2.6 million Tesla vehicles over remote driving feature](https://www.reuters.com/business/autos-transportation/us-traffic-safety-regulator-opens-probe-into-about-26-mln-tesla-vehicles-2025-01-07/) (Reuters)
   * [Getty Images and Shutterstock agree to merge](https://www.axios.com/2025/01/07/getty-images-shutterstock-merger) (Axios)
-  * [Getty Images and Shutterstock to Merge in $3.7 Billion Deal](https://www.thewrap.com/getty-images-shutterstock-merger/) (The Wrap)
+  * [Getty Images and Shutterstock to Merge in $3.7 Billion Deal](https://www.thewrap.com/getty-images-shutterstock-merger/) (TheWrap)
   * [Dell kills the XPS brand](https://www.theverge.com/2025/1/6/24325799/dell-pro-max-premium-plus-ces-laptop-pc-rebrand-announcement) (The Verge)
   * [Nvidia announces next-gen RTX 5090 and RTX 5080 GPUs](https://www.theverge.com/2025/1/6/24337396/nvidia-rtx-5080-5090-5070-ti-5070-price-release-date) (The Verge)
   * [Nvidia’s Project Digits is a ‘personal AI supercomputer’](https://techcrunch.com/2025/01/06/nvidias-project-digits-is-a-personal-ai-computer/) (TechCrunch)

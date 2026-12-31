@@ -34,7 +34,7 @@ title: Weekend Longreads 2025
 
   * [Want This Hearing Aid? Well, Who Do You Know?](https://www.wired.com/story/hearing-aid-startup-ai-fortell/) (Wired)
   * [Tech bros head to etiquette camp as Silicon Valley levels up its style](https://www.washingtonpost.com/technology/2025/12/07/tech-startup-founders-etiquette/) (Washington Post)
-  * [Why AGI Will Not Happen](https://timdettmers.com/2025/12/10/why-agi-will-not-happen/)
+  * [Why AGI Will Not Happen](https://timdettmers.com/2025/12/10/why-agi-will-not-happen/) (Tim Dettmer)
 
 
 
@@ -48,7 +48,7 @@ title: Weekend Longreads 2025
 
 **Wednesday, November 26 2025**
 
-  * [Kicking Robots](https://harpers.org/archive/2025/12/kicking-robots-james-vincent-humanoids/)
+  * [Kicking Robots](https://harpers.org/archive/2025/12/kicking-robots-james-vincent-humanoids/) (Harper's Magazine)
   * [The Pentagon Can’t Trust GPS Anymore. Is Quantum Physics the Answer?](https://www.wsj.com/tech/the-pentagon-cant-trust-gps-anymore-is-quantum-physics-the-answer-d7b2d4e6?st=jZBTyB&reflink=desktopwebshare_permalink) (WSJ)
   * [I’m officially done with YouTube Kids](https://www.theverge.com/tech/824556/youtube-kids-videos-slop) (The Verge)
 
@@ -66,8 +66,8 @@ title: Weekend Longreads 2025
 **Friday, November 14 2025**
 
   * [Sundar Pichai Is Google’s AI ‘Wartime CEO’ After All](https://www.bloomberg.com/opinion/articles/2025-11-13/google-sundar-pichai-is-ai-wartime-ceo-after-all) (Bloomberg)
-  * [CRYPTO: Realm of the Coin](https://vanityfair.azurewebsites.net/article/2025/11/crypto-realm-of-the-coin)
-  * [I'm Going to Be a Dad. Here's Why I'm Not Posting About My Kid Online](https://www.cnet.com/tech/services-and-software/im-going-to-be-a-dad-and-im-not-posting-about-my-kid-online-heres-why/#ftag=CAD-01-10aai3d)
+  * [CRYPTO: Realm of the Coin](https://vanityfair.azurewebsites.net/article/2025/11/crypto-realm-of-the-coin) (Vanity Fair)
+  * [I'm Going to Be a Dad. Here's Why I'm Not Posting About My Kid Online](https://www.cnet.com/tech/services-and-software/im-going-to-be-a-dad-and-im-not-posting-about-my-kid-online-heres-why/#ftag=CAD-01-10aai3d) (CNET)
 
 
 
@@ -87,8 +87,8 @@ title: Weekend Longreads 2025
 **Friday, October 17 2025**
 
   * [AI Data Centers, Desperate for Electricity, Are Building Their Own Power Plants](https://www.wsj.com/business/energy-oil/ai-data-centers-desperate-for-electricity-are-building-their-own-power-plants-291f5c81) (WSJ)
-  * [Joshua Kushner, Thrive Capital, and the American dream](https://joincolossus.com/article/joshua-kushner-thrive-new-world/)
-  * [How Sam Altman Played Hollywood](https://www.yahoo.com/entertainment/movies/articles/sam-altman-played-hollywood-135209535.html)
+  * [Joshua Kushner, Thrive Capital, and the American dream](https://joincolossus.com/article/joshua-kushner-thrive-new-world/) (Colossus)
+  * [How Sam Altman Played Hollywood](https://www.yahoo.com/entertainment/movies/articles/sam-altman-played-hollywood-135209535.html) (The Hollywood Reporter)
   * [TiVo Has Sold Its Last DVR. These People Refuse to Let Go.](https://www.wsj.com/lifestyle/tivo-dvr-cord-cutting-5a428638) (WSJ)
 
 
@@ -103,13 +103,13 @@ title: Weekend Longreads 2025
 
   * [Egon Durban’s $55bn buyout bet raises stakes for Silver Lake](https://www.ft.com/content/df28c965-adb6-4ac8-82ce-e52bc682e4fc?accessToken=zwAGQCYz0kSokdPfKMllrbZKyNOCzuUrxoLk_A.MEUCIQC2KeXx-iVvdEqRjtkVh9N1VxmWOw3cxqwABPuC1cAz2gIgGSWlky3hlr9r-HStjLTxq1k5-L50SOCVUydDcGRE82s&sharetype=gift&token=03933e25-0746-4933-82fd-8dd37863f59e) (FT)
   * [Silver Lake Cements Power Broker Status With $55 Billion EA Deal](https://www.bloomberg.com/news/articles/2025-09-30/silver-lake-cements-power-broker-status-with-55-billion-ea-deal) (Bloomberg)
-  * [ChatGPT Is Blowing Up Marriages as Spouses Use AI to Attack Their Partners](https://futurism.com/chatgpt-marriages-divorces?src=longreads)
+  * [ChatGPT Is Blowing Up Marriages as Spouses Use AI to Attack Their Partners](https://futurism.com/chatgpt-marriages-divorces?src=longreads) (Futurism)
 
 
 
 **Friday, September 26 2025**
 
-  * [AI isn't replacing radiologists](https://www.worksinprogress.news/p/why-ai-isnt-replacing-radiologists)
+  * [AI isn't replacing radiologists](https://www.worksinprogress.news/p/why-ai-isnt-replacing-radiologists) (Works In Progress)
   * [HSBC claims quantum trading breakthrough](https://www.ft.com/content/d9d40c18-0fb6-4b7f-aa92-00aed1900859) (FT)
 
 
@@ -130,14 +130,14 @@ title: Weekend Longreads 2025
 
 **Friday, September 05 2025**
 
-  * [State of the software engineering job market in 2025](https://newsletter.pragmaticengineer.com/p/state-of-the-tech-market-in-2025)
+  * [State of the software engineering job market in 2025](https://newsletter.pragmaticengineer.com/p/state-of-the-tech-market-in-2025) (The Pragmatic Engineer)
 
 
 
 **Friday, August 29 2025**
 
   * [AI Is Eliminating Jobs for Younger Workers](https://www.wired.com/story/stanford-research-ai-replace-jobs-young-workers/) (Wired)
-  * [This Visiting Interstellar Comet Just Keeps Getting Weirder](https://gizmodo.com/this-visiting-interstellar-comet-just-keeps-getting-weirder-2000648450)
+  * [This Visiting Interstellar Comet Just Keeps Getting Weirder](https://gizmodo.com/this-visiting-interstellar-comet-just-keeps-getting-weirder-2000648450) (Gizmodo)
 
 
 
@@ -165,16 +165,16 @@ title: Weekend Longreads 2025
 
 **Friday, August 01 2025**
 
-  * [The first commercial space station is nearly here. And it could change space forever](https://www.sciencefocus.com/space/vast-haven-1-space-station)
-  * [A Deadly Fungus Killed 10 Scientists Working in a Tomb. It Could Be a Breakthrough in Curing Cancer.](https://www.popularmechanics.com/science/health/a65401699/king-tut-fungus-cancer-cure/)
+  * [The first commercial space station is nearly here. And it could change space forever](https://www.sciencefocus.com/space/vast-haven-1-space-station) (BBC Science Focus)
+  * [A Deadly Fungus Killed 10 Scientists Working in a Tomb. It Could Be a Breakthrough in Curing Cancer.](https://www.popularmechanics.com/science/health/a65401699/king-tut-fungus-cancer-cure/) (Popular Mechanics)
   * [What happens once we spot the asteroid that will hit Earth?](https://www.ft.com/content/7a629f0c-6a62-47d6-831a-48a492a49acb) (FT)
 
 
 
 **Friday, July 25 2025**
 
-  * [First Look: macOS Tahoe Public Beta](https://sixcolors.com/post/2025/07/first-look-macos-tahoe-public-beta/)
-  * [If GLP-1 Drugs Are Good For Everything, Should We All Be on Them?](https://www.derekthompson.org/p/why-does-it-seem-like-glp-1-drugs?utm_campaign=post&utm_medium=web)
+  * [First Look: macOS Tahoe Public Beta](https://sixcolors.com/post/2025/07/first-look-macos-tahoe-public-beta/) (Six Colors)
+  * [If GLP-1 Drugs Are Good For Everything, Should We All Be on Them?](https://www.derekthompson.org/p/why-does-it-seem-like-glp-1-drugs?utm_campaign=post&utm_medium=web) (Derek Thompson)
 
 
 
@@ -187,7 +187,7 @@ title: Weekend Longreads 2025
 **Friday, July 11 2025**
 
   * [The Grand Unified Theory of Rogue Waves](https://www.quantamagazine.org/the-grand-unified-theory-of-rogue-waves-20200205/) (Quanta Magazine)
-  * [This Breakthrough Sponge Could Change How the World Gets Clean Water](https://scitechdaily.com/this-breakthrough-sponge-could-change-how-the-world-gets-clean-water/)
+  * [This Breakthrough Sponge Could Change How the World Gets Clean Water](https://scitechdaily.com/this-breakthrough-sponge-could-change-how-the-world-gets-clean-water/) (SciTechDaily)
 
 
 
@@ -208,7 +208,7 @@ title: Weekend Longreads 2025
 **Friday, June 13 2025**
 
   * [Why we should worry about the rise of stablecoins](https://www.ft.com/content/e5701ff2-d976-451f-9ca2-68cd5f833c1a) (FT)
-  * [Nintendo Switch 2 review: bigger, faster, and the best handheld since Game Boy](https://www.theshortcut.com/p/nintendo-switch-2-review)
+  * [Nintendo Switch 2 review: bigger, faster, and the best handheld since Game Boy](https://www.theshortcut.com/p/nintendo-switch-2-review) (The Shortcut)
 
 
 
@@ -222,7 +222,7 @@ title: Weekend Longreads 2025
 **Friday, May 30 2025**
 
   * [For Some Recent Graduates, the A.I. Job Apocalypse May Already Be Here](https://www.nytimes.com/2025/05/30/technology/ai-jobs-college-graduates.html) (NYTimes)
-  * [How Led Zeppelin, Pink Floyd & Jethro Tull Financed the Making Monty Python and the Holy Grail](https://www.openculture.com/2025/05/how-led-zeppelin-pink-floyd-jethro-tull-financed-the-making-monty-python-and-the-holy-grail.html)
+  * [How Led Zeppelin, Pink Floyd & Jethro Tull Financed the Making Monty Python and the Holy Grail](https://www.openculture.com/2025/05/how-led-zeppelin-pink-floyd-jethro-tull-financed-the-making-monty-python-and-the-holy-grail.html) (OpenCulture)
 
 
 
@@ -236,7 +236,7 @@ title: Weekend Longreads 2025
 **Friday, May 16 2025**
 
   * [I let lasers power my smart home — and I don’t want to go back](https://www.theverge.com/tech/663899/wi-charge-alfred-smart-lock-wireless-power-review) (The Verge)
-  * [The Popular Alternative - The State of A24](https://dirt.fyi/article/2025/05/the-popular-alternative?src=longreads)
+  * [The Popular Alternative - The State of A24](https://dirt.fyi/article/2025/05/the-popular-alternative?src=longreads) (Dirt)
 
 
 
@@ -263,7 +263,7 @@ title: Weekend Longreads 2025
 
 **Friday, April 18 2025**
 
-  * [As ‘Bot’ Students Continue to Flood In, Community Colleges Struggle to Respond](https://voiceofsandiego.org/2025/04/14/as-bot-students-continue-to-flood-in-community-colleges-struggle-to-respond/)
+  * [As ‘Bot’ Students Continue to Flood In, Community Colleges Struggle to Respond](https://voiceofsandiego.org/2025/04/14/as-bot-students-continue-to-flood-in-community-colleges-struggle-to-respond/) (Voice Of San Diego)
   * [Astronomers Detect a Possible Signature of Life on a Distant Planet](https://www.nytimes.com/2025/04/16/science/astronomy-exoplanets-habitable-k218b.html?partner=slack&smid=sl-share) (NYTimes)
 
 
@@ -292,7 +292,7 @@ title: Weekend Longreads 2025
 
 **Friday, March 14 2025**
 
-  * [‘Ne Zha 2’s $2B+ Box Office Run: How It Happened And What Does Blockbuster Behemoth Mean For China & Hollywood Ahead](https://deadline.com/2025/03/ne-zha-2-box-office-china-hollywood-analysis-1236324438/)
+  * [‘Ne Zha 2’s $2B+ Box Office Run: How It Happened And What Does Blockbuster Behemoth Mean For China & Hollywood Ahead](https://deadline.com/2025/03/ne-zha-2-box-office-china-hollywood-analysis-1236324438/) (Deadline)
   * [The End Of Children](https://www.newyorker.com/magazine/2025/03/03/the-population-implosion) (The New Yorker)
 
 
@@ -320,7 +320,7 @@ title: Weekend Longreads 2025
 
 **Friday, February 07 2025**
 
-  * [How is Fortnite's Attempt to Become the YouTube of Gaming Going?](https://postingnexus.substack.com/p/how-is-fortnites-attempt-to-become)
+  * [How is Fortnite's Attempt to Become the YouTube of Gaming Going?](https://postingnexus.substack.com/p/how-is-fortnites-attempt-to-become) (Posting Nexus)
   * [The Sims Turned Players Into Gods. And Farmers. And Vampires. And Landlords.](https://www.nytimes.com/2025/02/04/arts/the-sims-25th-anniversary-will-wright.html?partner=slack&smid=sl-share) (NYTimes)
 
 
@@ -329,13 +329,13 @@ title: Weekend Longreads 2025
 
   * [DeepSeek Chief’s Journey From Math Geek to Global Disruptor](https://www.wsj.com/tech/ai/liang-wenfeng-deepseek-ai-8bba3bb3) (WSJ)
   * [Chinese Quant Whiz Built DeepSeek In The Shadow Of a Hedge Fund Rout](https://www.bloomberg.com/news/articles/2025-01-28/chinese-quant-whiz-built-deepseek-in-the-shadow-of-a-hedge-fund-rout?sref=Szq5ylDR) (Bloomberg)
-  * [DeepSeek Debates: Chinese Leadership On Cost, True Training Cost, Closed Model Margin Impacts](https://semianalysis.com/2025/01/31/deepseek-debates/)
+  * [DeepSeek Debates: Chinese Leadership On Cost, True Training Cost, Closed Model Margin Impacts](https://semianalysis.com/2025/01/31/deepseek-debates/) (SemiAnalysis)
 
 
 
 **Friday, January 24 2025**
 
-  * [As Netflix stock surges, an ‘anti-ESPN’ sports strategy emerges](https://www.nytimes.com/athletic/6080706/2025/01/22/netflix-espn-nfl-jake-paul-beyonce-wwe-ufc-earnings-nflx/) (NYTimes)
+  * [As Netflix stock surges, an ‘anti-ESPN’ sports strategy emerges](https://www.nytimes.com/athletic/6080706/2025/01/22/netflix-espn-nfl-jake-paul-beyonce-wwe-ufc-earnings-nflx/) (The Athletic)
 
 
 
@@ -343,7 +343,7 @@ title: Weekend Longreads 2025
 
   * [Charlwin Mao, the Chinese tech founder welcoming ‘TikTok refugees’](https://www.ft.com/content/1adcaa42-b613-4909-b390-c767a064d420) (FT)
   * [Kids Turn to a Mental-Health Chatbot to Share Their Anxieties](https://www.wsj.com/health/wellness/kids-mental-health-chatbot-troodi-d5c646bb?st=r16DHa&reflink=desktopwebshare_permalink) (WSJ)
-  * [To release Animal Crossing in the West, Nintendo ‘had to change everything’](https://www.polygon.com/animal-crossing/484661/animal-crossing-localization-book-excerpt)
+  * [To release Animal Crossing in the West, Nintendo ‘had to change everything’](https://www.polygon.com/animal-crossing/484661/animal-crossing-localization-book-excerpt) (Polygon)
 
 
 

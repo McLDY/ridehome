@@ -44,8 +44,8 @@ title: Weekend Longreads 2024
 **Friday, November 22 2024**
 
   * [Here’s some cool stuff you can do with Bluesky](https://www.theverge.com/24295933/bluesky-social-network-custom-how-to) (The Verge)
-  * [How Mark Zuckerberg has fully rebuilt Meta around Llama](https://fortune.com/2024/11/19/zuckerberg-meta-ai-openai-llama/?sge246)
-  * [Are the robots finally coming?](https://ig.ft.com/ai-robots/)
+  * [How Mark Zuckerberg has fully rebuilt Meta around Llama](https://fortune.com/2024/11/19/zuckerberg-meta-ai-openai-llama/?sge246) (Fortune)
+  * [Are the robots finally coming?](https://ig.ft.com/ai-robots/) (FT)
 
 
 
@@ -60,7 +60,7 @@ title: Weekend Longreads 2024
 **Friday, November 08 2024**
 
   * [Your TV set has become a digital billboard. And it’s only getting worse.](https://arstechnica.com/gadgets/2024/08/tv-industrys-ads-tracking-obsession-is-turning-your-living-room-into-a-store/?utm_source=flipboard&utm_content=tech%2Fmagazine%2FTech+Longreads) (Ars Technica)
-  * [What I Learned From Destroying Myself at the NYC Marathon](https://nymag.com/intelligencer/article/nyc-marathon-what-i-learned.html?src=longreads) (New York Magazine)
+  * [What I Learned From Destroying Myself at the NYC Marathon](https://nymag.com/intelligencer/article/nyc-marathon-what-i-learned.html?src=longreads) (Intelligencer)
 
 
 
@@ -87,14 +87,14 @@ title: Weekend Longreads 2024
 
 **Friday, October 04 2024**
 
-  * [Saving Cyberpunk 2077: How CD Projekt Red recovered from one of video games' most disastrous launches](https://www.eurogamer.net/saving-cyberpunk-2077-how-cd-projekt-red-recovered-from-one-of-video-games-most-disastrous-launches)
-  * [The Flying Car Is Finally Here. It’s Slightly Illegal.](https://nymag.com/intelligencer/article/flying-car-lift-hexa-pivotal-blackfly-evtol.html) (New York Magazine)
+  * [Saving Cyberpunk 2077: How CD Projekt Red recovered from one of video games' most disastrous launches](https://www.eurogamer.net/saving-cyberpunk-2077-how-cd-projekt-red-recovered-from-one-of-video-games-most-disastrous-launches) (Eurogamer)
+  * [The Flying Car Is Finally Here. It’s Slightly Illegal.](https://nymag.com/intelligencer/article/flying-car-lift-hexa-pivotal-blackfly-evtol.html) (Intelligencer)
 
 
 
 **Friday, September 27 2024**
 
-  * [McDonald’s touchscreen kiosks were feared as job killers. Instead, something surprising happened](https://www.cnn.com/2024/09/20/business/self-service-kiosks-mcdonalds-shake-shack/index.html)
+  * [McDonald’s touchscreen kiosks were feared as job killers. Instead, something surprising happened](https://www.cnn.com/2024/09/20/business/self-service-kiosks-mcdonalds-shake-shack/index.html) (CNN)
   * [Apple Rolls Back Its Big Plans to Release Movies in Theaters](https://www.bloomberg.com/news/articles/2024-09-27/apple-movies-won-t-be-coming-to-theaters-anytime-soon?sref=Szq5ylDR) (Bloomberg)
   * [The 27-Year-Old Economic Adviser for Gen Z](https://www.wsj.com/personal-finance/kyla-scanlon-economy-vibecession-interest-rates-30444e05) (WSJ)
 
@@ -102,7 +102,7 @@ title: Weekend Longreads 2024
 
 **Friday, September 20 2024**
 
-  * [American Vulcan - Palmer Luckey](https://www.tabletmag.com/feature/american-vulcan-palmer-luckey-anduril?utm_source=flipboard&utm_content=tech%2Fmagazine%2FTech+Longreads)
+  * [American Vulcan - Palmer Luckey](https://www.tabletmag.com/feature/american-vulcan-palmer-luckey-anduril?utm_source=flipboard&utm_content=tech%2Fmagazine%2FTech+Longreads) (TabletMag)
   * [The Death of the Minivan](https://www.theatlantic.com/technology/archive/2024/09/minivan-suv-family-car/679919/?utm_campaign=the-atlantic&utm_content=true-anthem&utm_medium=social&utm_source=twitter) (The Atlantic)
 
 
@@ -117,16 +117,16 @@ title: Weekend Longreads 2024
 
   * [Waymo’s Robot Taxis Are Almost Mainstream. Can They Now Turn a Profit?](https://www.nytimes.com/2024/09/04/technology/waymo-expansion-alphabet.html?unlocked_article_code=1.IU4.Bdvx.MzHRSkd4JTk6&smid=url-share) (NYTimes)
   * [When the Bitcoin Scammers Came for Me](https://www.theatlantic.com/ideas/archive/2024/09/bitcoin-scams-lonely-americans/679700/) (The Atlantic)
-  * [Among the Idlers](https://www.curbed.com/article/nyc-idling-law-citizen-air-complaint-program.html)
+  * [Among the Idlers](https://www.curbed.com/article/nyc-idling-law-citizen-air-complaint-program.html) (Curbed)
 
 
 
 **Friday, August 30 2024**
 
   * [Sunk cost (the Open Sea story)](https://www.theverge.com/24161573/opensea-crypto-nfts-workplace-rise-fall) (The Verge)
-  * [The secret inside One Million Checkboxes](https://eieio.games/essays/the-secret-in-one-million-checkboxes/)
-  * [I Watched Footage of Jerry Lewis’s Unreleased 1972 Holocaust Film](https://newrepublic.com/article/185434/watched-footage-jerry-lewis-unreleased-1972-holocaust-film)
-  * [End of the Road: An AnandTech Farewell](https://www.anandtech.com/show/21542/end-of-the-road-an-anandtech-farewell)
+  * [The secret inside One Million Checkboxes](https://eieio.games/essays/the-secret-in-one-million-checkboxes/) (eieio.games)
+  * [I Watched Footage of Jerry Lewis’s Unreleased 1972 Holocaust Film](https://newrepublic.com/article/185434/watched-footage-jerry-lewis-unreleased-1972-holocaust-film) (The New Republic)
+  * [End of the Road: An AnandTech Farewell](https://www.anandtech.com/show/21542/end-of-the-road-an-anandtech-farewell) (AnandTech)
 
 
 
@@ -148,7 +148,7 @@ title: Weekend Longreads 2024
 **Friday, August 09 2024**
 
   * [Why are so many car YouTubers quitting?](https://www.theverge.com/2024/8/7/24214600/car-youtube-quit-donut-car-throttle-hoonigan) (The Verge)
-  * [Moscow’s Spies Were Stealing US Tech — Until the FBI Started a Sabotage Campaign](https://www.politico.com/news/magazine/2024/08/04/us-spies-soviet-technology-00164126) (Politico)
+  * [Moscow’s Spies Were Stealing US Tech — Until the FBI Started a Sabotage Campaign](https://www.politico.com/news/magazine/2024/08/04/us-spies-soviet-technology-00164126) (Politico Magazine)
 
 
 
@@ -162,8 +162,8 @@ title: Weekend Longreads 2024
 **Friday, July 26 2024**
 
   * [Airbnb Hosts Want Guests to Come to Them Directly](https://www.bloomberg.com/news/articles/2024-07-22/airbnb-hosts-look-to-cut-the-platform-out-in-mid-term-rentals?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTcyMTY0NzY4OSwiZXhwIjoxNzIyMjUyNDg5LCJhcnRpY2xlSWQiOiJTSDBVS0tUMEcxS1cwMCIsImJjb25uZWN0SWQiOiI0NkZGMDA0M0U3Mjg0MTdEOERGOUZEMTkyMzYxMjcxOCJ9.RiLrIINswxMTYS_HdDgu47gmX9HmQlIR_MnBQJM7yWQ&sref=Szq5ylDR) (Bloomberg)
-  * [Physicists may now have a way to make element 120 – the heaviest ever](https://www.newscientist.com/article/2440445-physicists-may-now-have-a-way-to-make-element-120-the-heaviest-ever/)
-  * [He says he invented Flamin’ Hot Cheetos. He didn’t, said Frito-Lay. Now he’s suing](https://www.latimes.com/california/story/2024-07-23/flamin-hot-cheetos-lawsuit-filed-over-origin-claims)
+  * [Physicists may now have a way to make element 120 – the heaviest ever](https://www.newscientist.com/article/2440445-physicists-may-now-have-a-way-to-make-element-120-the-heaviest-ever/) (New Scientist)
+  * [He says he invented Flamin’ Hot Cheetos. He didn’t, said Frito-Lay. Now he’s suing](https://www.latimes.com/california/story/2024-07-23/flamin-hot-cheetos-lawsuit-filed-over-origin-claims) (LA Times)
 
 
 
@@ -195,15 +195,15 @@ title: Weekend Longreads 2024
 
 **Friday, June 21 2024**
 
-  * [Why are mobile game ads so weird and bad?](https://sherwood.news/business/mobile-game-ads-industry-fake-misleading/)
+  * [Why are mobile game ads so weird and bad?](https://sherwood.news/business/mobile-game-ads-industry-fake-misleading/) (Sherwood)
   * [From Infocom to 80 Days: An oral history of text games and interactive fiction](https://arstechnica.com/gaming/2024/06/from-infocom-to-80-days-an-oral-history-of-text-games-and-interactive-fiction/) (Ars Technica)
-  * [The song Stevie Nicks wrote to “haunt” Lindsey Buckingham](https://faroutmagazine.co.uk/song-stevie-nicks-wrote-haunt-lindsey-buckingham/)
+  * [The song Stevie Nicks wrote to “haunt” Lindsey Buckingham](https://faroutmagazine.co.uk/song-stevie-nicks-wrote-haunt-lindsey-buckingham/) (Far Out)
 
 
 
 **Friday, June 14 2024**
 
-  * [I Know What the Apple Vision Pro Is For](https://nymag.com/intelligencer/article/apple-vision-pro-disabled-users.html) (New York Magazine)
+  * [I Know What the Apple Vision Pro Is For](https://nymag.com/intelligencer/article/apple-vision-pro-disabled-users.html) (Intelligencer)
 
 
 
@@ -216,9 +216,9 @@ title: Weekend Longreads 2024
 
 **Friday, May 31 2024**
 
-  * [Disney Is Banking On Sequels to Help Get Pixar Back on Track](https://www.bloomberg.com/news/features/2024-05-30/disney-s-inside-out-2-could-hold-key-to-pixar-restoring-movie-magic?sref=Szq5ylDR) (Bloomberg)
+  * [Disney Is Banking On Sequels to Help Get Pixar Back on Track](https://www.bloomberg.com/news/features/2024-05-30/disney-s-inside-out-2-could-hold-key-to-pixar-restoring-movie-magic?sref=Szq5ylDR) (Bloomberg Businessweek)
   * [They Built a $100 Million Watch Empire. Then the Market Tanked.](https://www.wsj.com/style/fashion/hodinkee-luxury-watches-ben-clymer-b4078322?st=olcgu8j8rwldbgq) (WSJ)
-  * [The Creator Of ‘Magic: The Gathering’ Knows Exactly Where It All Went Wrong](https://defector.com/the-creator-of-magic-the-gathering-knows-exactly-where-it-all-went-wrong?src=longreads)
+  * [The Creator Of ‘Magic: The Gathering’ Knows Exactly Where It All Went Wrong](https://defector.com/the-creator-of-magic-the-gathering-knows-exactly-where-it-all-went-wrong?src=longreads) (Defector)
 
 
 
@@ -231,9 +231,9 @@ title: Weekend Longreads 2024
 
 **Friday, May 17 2024**
 
-  * [In a single night, self-driving startup Cruise went from sizzling startup to cautionary tale. Here’s what really happened—and how GM is scrambling to save its $10B bet](https://fortune.com/2024/05/16/inside-gm-cruise-self-driving-car-accident-san-francisco-what-really-happened/)
+  * [In a single night, self-driving startup Cruise went from sizzling startup to cautionary tale. Here’s what really happened—and how GM is scrambling to save its $10B bet](https://fortune.com/2024/05/16/inside-gm-cruise-self-driving-car-accident-san-francisco-what-really-happened/) (Fortune)
   * [How cuddly robots could change dementia care](https://www.technologyreview.com/2024/05/17/1092604/how-cuddly-robots-could-change-dementia-care/) (MIT Technology Review)
-  * [Where Did All The Stocks Go?](https://sherwood.news/markets/the-number-of-public-companies-has-fallen-fast/)
+  * [Where Did All The Stocks Go?](https://sherwood.news/markets/the-number-of-public-companies-has-fallen-fast/) (Sherwood)
 
 
 
@@ -261,7 +261,7 @@ title: Weekend Longreads 2024
 **Friday, April 19 2024**
 
   * [How Perfectly Can Reality Be Simulated?](https://www.newyorker.com/magazine/2024/04/22/can-the-world-be-simulated) (The New Yorker)
-  * [The Life and Death of Hollywood](https://harpers.org/archive/2024/05/the-life-and-death-of-hollywood-daniel-bessner/)
+  * [The Life and Death of Hollywood](https://harpers.org/archive/2024/05/the-life-and-death-of-hollywood-daniel-bessner/) (Harper's Magazine)
   * [How Neopets’ nostalgic revival tripled users in six months](https://www.theguardian.com/technology/2024/apr/14/neopets-revival-millennial-gaming-nostalgia) (The Guardian)
 
 
@@ -276,7 +276,7 @@ title: Weekend Longreads 2024
 **Friday, April 05 2024**
 
   * [How One Tech Skeptic Decided A.I. Might Benefit the Middle Class](https://www.nytimes.com/2024/04/01/business/ai-tech-economy.html?ugrp=m&unlocked_article_code=1.hU0.psTo.3HJSiNTViRa2&smid=url-share) (NYTimes)
-  * [How WhatsApp became the world’s default communication app](https://www.engadget.com/how-whatsapp-became-the-worlds-default-communication-app-144520113.html?guccounter=1)
+  * [How WhatsApp became the world’s default communication app](https://www.engadget.com/how-whatsapp-became-the-worlds-default-communication-app-144520113.html?guccounter=1) (Engadget)
   * [The 18 most interesting startups from YC’s Demo Day show we’re in an AI bubble](https://techcrunch.com/2024/04/03/ycs-winter-2024-demo-day-confirms-that-we-are-indeed-in-an-ai-bubble/) (TechCrunch)
   * [YC’s latest Demo Day shows fascinating wagers on healthcare, chip design, AI and more](https://techcrunch.com/2024/04/04/ycs-latest-demo-day-shows-fascinating-wagers-on-healthcare-chip-design-ai-and-more/) (TechCrunch)
 
@@ -285,14 +285,14 @@ title: Weekend Longreads 2024
 **Friday, March 29 2024**
 
   * [How We’ll Reach a 1 Trillion Transistor GPU](https://spectrum.ieee.org/trillion-transistor-gpu) (IEEE Spectrum)
-  * [How Jesse Plemons Came to Star in, Well, Pretty Much Everything](https://www.texasmonthly.com/arts-entertainment/jesse-plemons-star-everything/)
+  * [How Jesse Plemons Came to Star in, Well, Pretty Much Everything](https://www.texasmonthly.com/arts-entertainment/jesse-plemons-star-everything/) (Texas Monthly)
 
 
 
 **Friday, March 22 2024**
 
   * [8 Google Employees Invented Modern AI. Here’s the Inside Story](https://www.wired.com/story/eight-google-employees-invented-modern-ai-transformers-paper/) (Wired)
-  * [China’s Super-Cheap EVs Offer Hope for Average American Buyers](https://www.bloomberg.com/news/articles/2024-03-18/chinese-ev-affordability-frightens-ford-gm-us-automakers?sref=Szq5ylDR) (Bloomberg)
+  * [China’s Super-Cheap EVs Offer Hope for Average American Buyers](https://www.bloomberg.com/news/articles/2024-03-18/chinese-ev-affordability-frightens-ford-gm-us-automakers?sref=Szq5ylDR) (Bloomberg Businessweek)
   * [Indie, rocked](https://www.theverge.com/24070565/pitchfork-gq-conde-nast-music-industry-change) (The Verge)
 
 
@@ -315,7 +315,7 @@ title: Weekend Longreads 2024
 
 **Friday, March 01 2024**
 
-  * [Wait. Why is Reddit losing so much money?](https://www.businessinsider.com/why-reddit-loses-money-ipo-research-development-revenue-2024-2024-2)
+  * [Wait. Why is Reddit losing so much money?](https://www.businessinsider.com/why-reddit-loses-money-ipo-research-development-revenue-2024-2024-2) (Business Insider)
   * [The 9-Month-Old AI Startup Challenging Silicon Valley’s Giants](https://www.wsj.com/tech/ai/the-9-month-old-ai-startup-challenging-silicon-valleys-giants-ee2e4c48?st=da0iq9hm34b0awk&reflink=desktopwebshare_permalink) (WSJ)
   * [What a Major Solar Storm Could Do to Our Planet](https://www.newyorker.com/magazine/2024/03/04/what-a-major-solar-storm-could-do-to-our-planet) (The New Yorker)
 
@@ -337,8 +337,8 @@ title: Weekend Longreads 2024
 
 **Friday, February 09 2024**
 
-  * [Can AI Unlock the Secrets of the Ancient World?](https://www.bloomberg.com/features/2024-ai-unlock-ancient-world-secrets/?sref=Szq5ylDR) (Bloomberg)
-  * [AI Just Discovered 'Unreadable' Ancient Scrolls](https://www.nationalgeographic.com/premium/article/herculaneum-scrolls-vesuvius-challenge-seales)
+  * [Can AI Unlock the Secrets of the Ancient World?](https://www.bloomberg.com/features/2024-ai-unlock-ancient-world-secrets/?sref=Szq5ylDR) (Bloomberg Businessweek)
+  * [AI Just Discovered 'Unreadable' Ancient Scrolls](https://www.nationalgeographic.com/premium/article/herculaneum-scrolls-vesuvius-challenge-seales) (National Geographic)
 
 
 
@@ -347,7 +347,7 @@ title: Weekend Longreads 2024
   * [AI Can Speed Drug Discovery. But Is It Really Better Than a Human?](https://www.bloomberg.com/news/articles/2024-01-31/ai-speeds-up-drug-development-but-effectiveness-is-untested?sref=Szq5ylDR) (Bloomberg)
   * [The scariest sound on TikTok](https://www.theverge.com/24041562/tiktok-north-sea-hoist-the-colours?utm_source=flipboard&utm_content=tech%2Fmagazine%2FTech+Longreads) (The Verge)
   * [The 150 Greatest Science Fiction Movies of All Time](https://www.rollingstone.com/tv-movies/tv-movie-lists/best-sci-fi-movies-1234893930/the-martian-2013-1234931143/) (Rolling Stone)
-  * [LATE BLOOMER](https://archive.vanityfair.com/article/2024/2/1/late-bloomer)
+  * [LATE BLOOMER](https://archive.vanityfair.com/article/2024/2/1/late-bloomer) (Vanity Fair)
 
 
 
@@ -360,7 +360,7 @@ title: Weekend Longreads 2024
 
 **Friday, January 12 2024**
 
-  * [How AI Replaced the Metaverse as Zuckerberg’s Top Priority](https://www.bloomberg.com/news/features/2024-01-11/mark-zuckerberg-pivots-to-ai-from-metaverse-to-further-his-legacy?sref=Szq5ylDR) (Bloomberg)
+  * [How AI Replaced the Metaverse as Zuckerberg’s Top Priority](https://www.bloomberg.com/news/features/2024-01-11/mark-zuckerberg-pivots-to-ai-from-metaverse-to-further-his-legacy?sref=Szq5ylDR) (Bloomberg Businessweek)
   * [Avi Schiffmann’s Tab AI necklace has raised $1.9 million to replace God](https://www.fastcompany.com/91007630/avi-schiffmanns-tab-ai-necklace-has-raised-1-9-million-to-replace-god#:~:text=Schiffmann%20also%20reveals%20that%20he's,and%20CEO%20of%20Perplexity%20AI) (Fast Company)
   * [How much detail is too much? Midjourney v6 attempts to find out](https://arstechnica.com/information-technology/2024/01/a-crazy-update-midjourney-v6-upgrade-heaps-on-ai-generated-detail/) (Ars Technica)
 

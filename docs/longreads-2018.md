@@ -18,7 +18,7 @@ title: Weekend Longreads 2018
   * [The biggest technology failures of 2018](https://www.technologyreview.com/s/612646/the-biggest-technology-failures-of-2018/) (MIT Technology Review)
   * [Why Your Next Home Might Not Need Any Energy at All](https://www.wsj.com/articles/why-your-next-home-might-not-use-any-energy-at-all-11545454801) (WSJ)
   * [THE 'FUTURE BOOK' IS HERE, BUT IT'S NOT WHAT WE EXPECTED](https://www.wired.com/story/future-book-is-here-but-not-what-we-expected/) (Wired)
-  * [Bird Box Is the First Great Monster Movie About This Poisonous Invention](https://paleofuture.gizmodo.com/bird-box-is-the-first-great-monster-movie-about-this-po-1831318490) (PaleoFuture)
+  * [Bird Box Is the First Great Monster Movie About This Poisonous Invention](https://paleofuture.gizmodo.com/bird-box-is-the-first-great-monster-movie-about-this-po-1831318490) (Paleofuture)
 
 
 
@@ -63,7 +63,7 @@ title: Weekend Longreads 2018
   * [Microsoft Is Worth as Much as Apple. How Did That Happen?](https://www.nytimes.com/2018/11/29/technology/microsoft-apple-worth-how.html) (NYTimes)
   * [How China’s Bytedance became the world’s most valuable startup](https://www.theverge.com/2018/11/30/18107732/bytedance-valuation-tiktok-china-startup) (The Verge)
   * [China’s Video Craze Drives Growth for ByteDance](https://www.theinformation.com/articles/chinas-video-craze-drives-growth-for-bytedance) (The Information)
-  * [How Amazon Web Services Reinvented the Internet and Became a Cash Cow](http://nymag.com/intelligencer/2018/11/how-aws-reinvented-the-internet-and-became-amazons-cash-cow.html) (NYMag)
+  * [How Amazon Web Services Reinvented the Internet and Became a Cash Cow](http://nymag.com/intelligencer/2018/11/how-aws-reinvented-the-internet-and-became-amazons-cash-cow.html) (New York Magazine)
   * [The legacy of PlayStation creator Ken Kutaragi, in 24 stories](https://www.polygon.com/2018/11/26/18080492/playstation-history-ken-kutaragi-sony) (Polygon)
   * [This Is the Way the Paper Crumples](https://www.nytimes.com/2018/11/26/science/crumple-paper-math.html) (NYTimes)
 
@@ -71,7 +71,7 @@ title: Weekend Longreads 2018
 
 **Tuesday, November 20 2018**
 
-  * [How The Wall Street Journal is preparing its journalists to detect deepfakes](http://www.niemanlab.org/2018/11/how-the-wall-street-journal-is-preparing-its-journalists-to-detect-deepfakes/) (NiemanLab)
+  * [How The Wall Street Journal is preparing its journalists to detect deepfakes](http://www.niemanlab.org/2018/11/how-the-wall-street-journal-is-preparing-its-journalists-to-detect-deepfakes/) (Nieman Lab)
   * [Self-driving trucks in US offer window into where machines may replace humans](https://www.csmonitor.com/USA/Society/2018/1114/Self-driving-trucks-in-US-offer-window-into-where-machines-may-replace-humans) (Christian Science Monitor)
   * [When Elon Musk Tunnels Under Your Home](https://www.theatlantic.com/technology/archive/2018/11/los-angeles-elon-musk-tunnels-under-neighborhood/575725/) (The Atlantic)
   * [The Case Against Quantum Computing](https://spectrum.ieee.org/computing/hardware/the-case-against-quantum-computing) (IEEE Spectrum)
@@ -96,7 +96,7 @@ title: Weekend Longreads 2018
 
   * [Why Technology Favors Tyranny](https://www.theatlantic.com/magazine/archive/2018/10/yuval-noah-harari-technology-tyranny/568330/) (The Atlantic)
   * [Tech C.E.O.s Are in Love With Their Principal Doomsayer](https://www.nytimes.com/2018/11/09/business/yuval-noah-harari-silicon-valley.html) (NYTimes)
-  * [HQ Trivia was a blockbuster hit — but internal turmoil and a shrinking audience have pushed its company to the brink](https://www.recode.net/2018/11/4/17965380/hq-trivia-colin-kroll-rus-yusupov-ceo-change-employee-complaint-new-game) (ReCode)
+  * [HQ Trivia was a blockbuster hit — but internal turmoil and a shrinking audience have pushed its company to the brink](https://www.recode.net/2018/11/4/17965380/hq-trivia-colin-kroll-rus-yusupov-ceo-change-employee-complaint-new-game) (Recode)
   * [‘It’s Giant and Has Like Five Million Buttons.’ The Office Desk Phone Won’t Die](https://www.wsj.com/articles/its-giant-and-has-like-five-million-buttons-the-office-desk-phone-wont-die-1541432514) (WSJ)
   * [Why Doctors Hate Their Computers](https://www.newyorker.com/magazine/2018/11/12/why-doctors-hate-their-computers) (The New Yorker)
   * [Here Comes ‘Smart Dust,’ the Tiny Computers That Pull Power from the Air](https://www.wsj.com/articles/here-comes-smart-dust-the-tiny-computers-that-pull-power-from-the-air-1541689224) (WSJ)
@@ -147,7 +147,7 @@ title: Weekend Longreads 2018
 
 **Friday, October 05 2018**
 
-  * [The iPhone XS & XS Max Review: Unveiling the Silicon Secrets](https://www.anandtech.com/show/13392/the-iphone-xs-xs-max-review-unveiling-the-silicon-secrets) (AnAndTech)
+  * [The iPhone XS & XS Max Review: Unveiling the Silicon Secrets](https://www.anandtech.com/show/13392/the-iphone-xs-xs-max-review-unveiling-the-silicon-secrets) (AnandTech)
   * [Sex Workers Pioneered the Early Internet—and It Screwed Them Over](https://motherboard.vice.com/en_us/article/qvazy7/sex-workers-pioneered-the-early-internet) (Motherboard)
   * [Raised by YouTube](https://www.theatlantic.com/magazine/archive/2018/11/raised-by-youtube/570838/) (The Atlantic)
   * [Old Unicorn, New Tricks: Airbnb Has A Sky-High Valuation. Here's Its Audacious Plan To Earn It](https://www.forbes.com/sites/bizcarson/2018/10/03/old-unicorn-new-tricks-airbnb-has-a-sky-high-valuation-heres-its-audacious-plan-to-earn-it/) (Forbes)
@@ -172,7 +172,7 @@ title: Weekend Longreads 2018
   * [Bitcoin Miners Flock to New York’s Remote Corners, but Get Chilly Reception](https://www.nytimes.com/2018/09/19/nyregion/bitcoin-mining-new-york-electricity.html) (NYTimes)
   * [Living The Stream](http://www.espn.com/espn/feature/story/_/id/24710688/fortnite-legend-ninja-living-stream) (ESPN The Magazine)
   * [A brief history of the numeric keypad](https://uxdesign.cc/a-brief-history-of-the-numeric-keypad-59112cbf4c49) (UX Collective)
-  * [Inside the Dramatic, Painful--and Hugely Successful--Return of Reddit's Founders](https://www.inc.com/magazine/201810/christine-lagorio-chafkin/reddit-we-are-the-nerds-steve-huffman-alexis-ohanian.html) (Inc)
+  * [Inside the Dramatic, Painful--and Hugely Successful--Return of Reddit's Founders](https://www.inc.com/magazine/201810/christine-lagorio-chafkin/reddit-we-are-the-nerds-steve-huffman-alexis-ohanian.html) (Inc.)
 
 
 
@@ -240,9 +240,9 @@ title: Weekend Longreads 2018
 **Friday, August 03 2018**
 
   * [How Robot Hands Are Evolving to Do What Ours Can](https://www.nytimes.com/interactive/2018/07/30/technology/robot-hands.html?mtrref=undefined) (NYTimes)
-  * [Why the Next Silicon Valley Will Probably Be Outside the U.S.](https://www.citylab.com/life/2018/07/why-the-next-silicon-valley-will-probably-be-outside-the-us/566351/) (Citylab)
+  * [Why the Next Silicon Valley Will Probably Be Outside the U.S.](https://www.citylab.com/life/2018/07/why-the-next-silicon-valley-will-probably-be-outside-the-us/566351/) (CityLab)
   * [Masayoshi Son’s secret to running his $100 billion fund: Telling start-ups to treat each other like family](https://www.cnbc.com/2018/08/01/masayoshi-son-vision-fund-family-synergy.html) (CNBC)
-  * [What Happened to General Magic?](http://nymag.com/selectall/amp/2018/08/general-magic-oral-history-of-the-influential-tech-company.html) (NYMag)
+  * [What Happened to General Magic?](http://nymag.com/selectall/amp/2018/08/general-magic-oral-history-of-the-influential-tech-company.html) (New York Magazine)
   * [Growing Up Jobs](https://www.vanityfair.com/news/2018/08/lisa-brennan-jobs-small-fry-steve-jobs-daughter) (Vanity Fair)
 
 
@@ -264,7 +264,7 @@ title: Weekend Longreads 2018
   * [Why Some of Instagram's Biggest Memers Are Locking Their Accounts](https://www.theatlantic.com/technology/archive/2018/07/why-some-of-instagrams-biggest-memers-are-locking-their-accounts/564995/) (The Atlantic)
   * [GEORGE HOTZ IS ON A HACKER CRUSADE AGAINST THE ‘SCAM’ OF SELF-DRIVING CARS](https://www.theverge.com/2018/7/13/17561484/george-hotz-comma-ai-self-driving-car-scam-diy-kit) (The Verge)
   * [THE ONLY GOOD ONLINE FANDOM LEFT IS DUNE](https://theoutline.com/post/5333/dune-revival-2018-david-lynch?zd=2&zi=odt3zeom) (The Outline)
-  * [Netflix Isn’t Being Reckless, It’s Just Playing a Game No One Else Dares (Netflix Misunderstandings, Pt. 3)](https://redef.com/original/netflix-isnt-being-reckless-its-just-playing-a-game-no-one-else-dares-netflix-misunderstandings-pt-3) (Matthew Ball)
+  * [Netflix Isn’t Being Reckless, It’s Just Playing a Game No One Else Dares (Netflix Misunderstandings, Pt. 3)](https://redef.com/original/netflix-isnt-being-reckless-its-just-playing-a-game-no-one-else-dares-netflix-misunderstandings-pt-3) (Matthew Ball/Redef)
 
 
 
@@ -345,9 +345,9 @@ title: Weekend Longreads 2018
 **Friday, May 04 2018**
 
   * [‘Hi, It’s Amazon Calling. Here’s What We Don’t Like in Your City.’](https://www.wsj.com/articles/hi-its-amazon-calling-heres-what-we-dont-like-in-your-city-1525253400) (WSJ)
-  * [Over 400 Startups Are Trying to Become the Next Warby Parker. Inside the Wild Race to Overthrow Every Consumer Category](https://www.inc.com/magazine/201805/tom-foster/direct-consumer-brands-middleman-warby-parker.html) (Inc)
+  * [Over 400 Startups Are Trying to Become the Next Warby Parker. Inside the Wild Race to Overthrow Every Consumer Category](https://www.inc.com/magazine/201805/tom-foster/direct-consumer-brands-middleman-warby-parker.html) (Inc.)
   * [All We Want to Do Is Watch Each Other Play Video Games](https://www.nytimes.com/2018/05/02/style/fortnite.html) (NYTimes)
-  * [CoinTalk](https://medium.com/s/cointalk) (podcast)
+  * [CoinTalk](https://medium.com/s/cointalk) (Podcast)
 
 
 

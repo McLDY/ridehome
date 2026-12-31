@@ -24,18 +24,18 @@ title: Weekend Longreads 2019
 **Friday, December 20 2019**
 
   * [SoftBank Vision Fund Employees Depict a Culture of Recklessness](https://www.bloomberg.com/news/features/2019-12-18/softbank-vision-fund-employees-depict-a-culture-of-recklessness) (Bloomberg Businessweek)
-  * [Shopify: A StarCraft Inspired Business Strategy](https://nongaap.substack.com/p/shopify-a-starcraft-inspired-business) (Non)
+  * [Shopify: A StarCraft Inspired Business Strategy](https://nongaap.substack.com/p/shopify-a-starcraft-inspired-business) (Non-GAAP Thoughts)
   * [IKEA 2.0](https://www.theverge.com/2019/12/18/21024497/ikea-smart-home-tech-sweden-furniture-sonos-meatballs-bjorn-block) (The Verge)
   * [State of the Stream 2019: Platform Wars, the New King of Streaming, Most Watched Game and More!](https://blog.streamelements.com/state-of-the-stream-2019-platform-wars-the-new-king-of-streaming-most-watched-game-and-more-ab0596d5c13d) (Stream Elements)
   * [Meet the Mad Scientist Who Wrote the Book on How to Hunt Hackers](https://www.wired.com/story/meet-the-mad-scientist-who-wrote-the-book-on-how-to-hunt-hackers/) (Wired)
   * [I created my own deepfake—it took two weeks and cost $552](https://arstechnica.com/science/2019/12/how-i-created-a-deepfake-of-mark-zuckerberg-and-star-treks-data/) (Ars Technica)
-  * [The 100 Memes That Defined The 2010s](https://www.buzzfeednews.com/article/katienotopoulos/memes-that-defined-the-2010s) (Buzzfeed News)
+  * [The 100 Memes That Defined The 2010s](https://www.buzzfeednews.com/article/katienotopoulos/memes-that-defined-the-2010s) (BuzzFeed News)
 
 
 
 **Friday, December 13 2019**
 
-  * [THE AGE OF INSTAGRAM FACE](https://www.newyorker.com/culture/decade-in-review/the-age-of-instagram-face) (New Yorker)
+  * [THE AGE OF INSTAGRAM FACE](https://www.newyorker.com/culture/decade-in-review/the-age-of-instagram-face) (The New Yorker)
   * [The Influencer and the Hit Man](https://onezero.medium.com/the-influencer-and-the-hit-man-6c3905efd3c3) (OneZero)
   * [Silicon Valley’s psychedelic wonder drug is almost here](https://www.fastcompany.com/90436824/silicon-valleys-psychedelic-wonder-drug-is-almost-here) (Fast Company)
   * [How Zoom Became the Best Web-Conferencing Product in the World in Less Than 10 Years](https://usefyi.com/zoom-history/) (FYI)
@@ -48,7 +48,7 @@ title: Weekend Longreads 2019
 
   * [How Ring Went From ‘Shark Tank’ Reject to America’s Scariest Surveillance Company](https://www.vice.com/en_us/article/zmjp53/how-ring-went-from-shark-tank-reject-to-americas-scariest-surveillance-company) (Motherboard)
   * [Inside VSCO, a Gen Z-approved photo-sharing app, with CEO Joel Flory](https://techcrunch.com/2019/12/05/inside-vsco-a-gen-z-approved-photo-sharing-app-with-ceo-joel-flory/) (TechCrunch)
-  * [Commentary: Andy Jassy aims to reinvent Amazon Web Services for the cloud’s next generation](https://siliconangle.com/2019/12/01/commentary-andy-jassy-aims-reinvent-amazon-web-services-clouds-next-generation/) (Silicon Angle)
+  * [Commentary: Andy Jassy aims to reinvent Amazon Web Services for the cloud’s next generation](https://siliconangle.com/2019/12/01/commentary-andy-jassy-aims-reinvent-amazon-web-services-clouds-next-generation/) (SiliconANGLE)
   * [Why Silicon Valley Investors Are Bonkers For European Startups](https://www.forbes.com/sites/alexkonrad/2019/12/02/inside-silicon-valleys-european-startup-rush/#15c2950e46f8) (Forbes)
   * [A decade of hacking: The most notable cyber-security events of the 2010s](https://www.zdnet.com/article/a-decade-of-hacking-the-most-notable-cyber-security-events-of-the-2010s/) (ZDNet)
   * [HOW SONY BOUGHT, AND SQUANDERED, THE FUTURE OF GAMING](https://www.theverge.com/2019/12/5/20993828/sony-playstation-now-cloud-gaming-gaikai-onlive-google-stadia-25th-anniversary) (The Verge)
@@ -74,7 +74,7 @@ title: Weekend Longreads 2019
   * [WeFail: How the doomed Masa Son-Adam Neumann relationship set WeWork on the road to disaster](https://www.fastcompany.com/90426446/wefail-how-the-doomed-masa-son-adam-neumann-relationship-set-wework-on-the-road-to-disaster) (Fast Company)
   * [How VCs Make Money](https://vcstarterkit.substack.com/p/how-vcs-make-money) (VCStarterKit)
   * [Superhero or Supervillain? Technology’s Role Changes Comic Books](https://www.nytimes.com/2019/11/13/arts/comic-books-computers-dc-marvel.html) (NYTimes)
-  * [AN ORAL HISTORY OF LIMEWIRE: THE LITTLE APP THAT CHANGED THE MUSIC INDUSTRY FOREVER](https://melmagazine.com/en-us/story/an-oral-history-of-limewire-the-little-app-that-changed-the-music-industry-forever) (MelMagazine)
+  * [AN ORAL HISTORY OF LIMEWIRE: THE LITTLE APP THAT CHANGED THE MUSIC INDUSTRY FOREVER](https://melmagazine.com/en-us/story/an-oral-history-of-limewire-the-little-app-that-changed-the-music-industry-forever) (Mel Magazine)
   * [As L.A. ports automate, some workers are cheering on the robots](https://www.latimes.com/business/story/2019-11-07/port-automation-dockworkers-vs-truckers) (LA Times)
   * [Managing Your Friendships, With Software](https://www.theatlantic.com/technology/archive/2019/11/personal-crm-software-uphabit-dex-google-spreadsheets/601531/) (The Atlantic)
   * [From Instagram to Candy Crush: These are the most important apps of the decade](https://www.cnet.com/news/instagram-to-candy-crush-these-are-the-most-important-apps-of-the-decade/#ftag=CAD-01-10aai3d) (CNET)
@@ -105,7 +105,7 @@ title: Weekend Longreads 2019
 
 **Friday, October 25 2019**
 
-  * [The 2010s Broke Our Sense Of Time](https://www.buzzfeednews.com/article/katherinemiller/the-2010s-have-broken-our-sense-of-time) (Buzzfeed)
+  * [The 2010s Broke Our Sense Of Time](https://www.buzzfeednews.com/article/katherinemiller/the-2010s-have-broken-our-sense-of-time) (BuzzFeed)
   * [Inside R/Relationships, the Unbearably Human Corner of Reddit](https://www.theatlantic.com/technology/archive/2019/10/reddit-moderation-relationships-subreddit-memes/600322/) (The Atlantic)
   * [He revolutionized how millions of people spend money in India. His next target: America](https://edition.cnn.com/2019/10/23/business/paytm-vijay-shekhar-sharma-risk-takers/) (CNN Business)
   * [Now the Machines Are Learning How to Smell](https://www.wired.com/story/now-machines-learning-smell/) (Wired)
@@ -117,7 +117,7 @@ title: Weekend Longreads 2019
 
 **Friday, October 18 2019**
 
-  * [The Apple, iPhone 11, 11 Pro & 11 Pro Max Review](https://www.anandtech.com/show/14892/the-apple-iphone-11-pro-and-max-review) (AnAndTech)
+  * [The Apple, iPhone 11, 11 Pro & 11 Pro Max Review](https://www.anandtech.com/show/14892/the-apple-iphone-11-pro-and-max-review) (AnandTech)
   * [The Creators Of Pokémon Go Mapped The World. Now They're Mapping You](https://kotaku.com/the-creators-of-pokemon-go-mapped-the-world-now-theyre-1838974714) (Kotaku)
   * [The Young Firms Rethinking Social Media](https://www.theinformation.com/articles/the-young-firms-rethinking-social-media?shared=ac55883c9703eb06) (The Information)
   * [Inside Apple's Long, Bumpy Road to Hollywood](https://www.hollywoodreporter.com/news/apples-bumpy-tv-launch-inside-tech-giants-impending-arrival-hollywood-1247577) (The Hollywood Reporter)
@@ -151,7 +151,7 @@ title: Weekend Longreads 2019
 
 **Friday, September 27 2019**
 
-  * [Slack Is a Hell of Our Own Making](http://nymag.com/intelligencer/2019/09/the-anxiety-inducing-peril-of-old-slack-posts.html) (NY Magazine)
+  * [Slack Is a Hell of Our Own Making](http://nymag.com/intelligencer/2019/09/the-anxiety-inducing-peril-of-old-slack-posts.html) (New York Magazine)
   * [Every Company is Becoming a Software Company](https://www.confluent.io/blog/every-company-is-becoming-software) (Confluent Blog)
   * [Artificial Intelligence Confronts a 'Reproducibility' Crisis](https://www.wired.com/story/artificial-intelligence-confronts-reproducibility-crisis/) (Wired)
   * [INSIDE UBER’S PLAN TO TAKE OVER CITY LIFE WITH CEO DARA KHOSROWSHAHI](https://www.theverge.com/2019/9/26/20885185/uber-ceo-dara-khosrowshahi-interview-exclusive) (The Verge)
@@ -254,8 +254,8 @@ title: Weekend Longreads 2019
   * [50 Days to the Moon](https://www.fastcompany.com/section/50-days-to-the-moon) (Fast Company)
   * [Is It Okay to Laugh at Florida Man?](https://www.washingtonpost.com/news/magazine/wp/2019/07/15/feature/is-it-okay-to-laugh-at-florida-man-2/?utm_term=.07986335a237) (Washington Post)
   * [TikTok Stars Are Preparing to Take Over the Internet](https://www.theatlantic.com/technology/archive/2019/07/tiktok-stars-are-preparing-take-over-internet/593878/) (The Atlantic)
-  * [Grindr Wanted To Make The World Better For Queer People. Then A Chinese Gaming Company Bought It.](https://www.buzzfeednews.com/article/ryanmac/grindr-chinese-owner-company-chaos) (Buzzfeed)
-  * [Andy Ngo Has The Newest New Media Career. It’s Made Him A Victim And A Star](https://www.buzzfeednews.com/article/josephbernstein/andy-ngo-portland-antifa) (Buzzfeed)
+  * [Grindr Wanted To Make The World Better For Queer People. Then A Chinese Gaming Company Bought It.](https://www.buzzfeednews.com/article/ryanmac/grindr-chinese-owner-company-chaos) (BuzzFeed)
+  * [Andy Ngo Has The Newest New Media Career. It’s Made Him A Victim And A Star](https://www.buzzfeednews.com/article/josephbernstein/andy-ngo-portland-antifa) (BuzzFeed)
 
 
 
@@ -275,7 +275,7 @@ title: Weekend Longreads 2019
   * [Catalyst deep dive: The future of Mac software according to Apple and devs](https://arstechnica.com/gadgets/2019/07/catalyst-deep-dive-the-future-of-mac-software-according-to-apple-and-devs/) (Ars Technica)
   * [Android Q(&A): Android Engineers take us on a deep dive of Android Q](https://arstechnica.com/gadgets/2019/07/android-qa-android-engineers-take-us-on-a-deep-dive-of-android-q/) (Ars Technica)
   * [How To Game Google To Make Negative Results Disappear](https://www.polygon.com/features/2019/7/2/18651880/the-time-i-tried-to-ruin-halo-2-user-research) (BuzzFeed News)
-  * [Hayflick limit](https://qz.com/emails/quartz-obsession/1654208/) (QZ)
+  * [Hayflick limit](https://qz.com/emails/quartz-obsession/1654208/) (Quartz)
 
 
 
@@ -296,8 +296,8 @@ title: Weekend Longreads 2019
   * [Apple, Google, and Facebook Are Raiding Animal Research Labs](https://www.bloomberg.com/news/features/2019-06-18/apple-google-and-facebook-are-raiding-animal-research-labs) (Bloomberg Businessweek)
   * [How Much of Google’s Search Traffic is Left for Anyone But Themselves?](https://sparktoro.com/blog/how-much-of-googles-search-traffic-is-left-for-anyone-but-themselves/) (SparkToro)
   * [Don’t Know Which Toaster to Buy? There’s a Website for That.](https://www.theringer.com/tech/2019/6/13/18663462/wirecutter-strategist-recommendation-sites-amazon-reviews) (The Ringer)
-  * [Using CRISPR to resurrect the dead](https://www.cnet.com/features/using-crispr-to-resurrect-the-dead/?curator=TechREDEF) (CNet)
-  * [The fake French minister in a silicone mask who stole millions](https://www.bbc.com/news/world-europe-48510027) (BBC News)
+  * [Using CRISPR to resurrect the dead](https://www.cnet.com/features/using-crispr-to-resurrect-the-dead/?curator=TechREDEF) (CNET)
+  * [The fake French minister in a silicone mask who stole millions](https://www.bbc.com/news/world-europe-48510027) (BBC)
 
 
 
@@ -319,7 +319,7 @@ title: Weekend Longreads 2019
   * [When Grown-Ups Get Caught in Teens’ AirDrop Crossfire](https://www.theatlantic.com/technology/archive/2019/06/why-teens-try-airdrop-you-memes-concerts/591064/) (The Atlantic)
   * [Buildings Can Be Designed to Withstand Earthquakes. Why Doesn’t the U.S. Build More of Them?](https://www.nytimes.com/interactive/2019/06/03/us/earthquake-preparedness-usa-japan.html) (NYTimes)
   * [The Big Challenge for Policy Makers: Policing American Tech Giants](https://www.wsj.com/articles/the-big-challenge-for-policy-makers-policing-american-tech-giants-11559559967) (WSJ)
-  * [Not Your Daddy’s Regulation: Tech Giants Face A Complicated Reckoning In Washington](https://www.buzzfeednews.com/article/alexkantrowitz/not-your-daddys-regulation-tech-giants-face-a-complicated) (BuzzFeed.news)
+  * [Not Your Daddy’s Regulation: Tech Giants Face A Complicated Reckoning In Washington](https://www.buzzfeednews.com/article/alexkantrowitz/not-your-daddys-regulation-tech-giants-face-a-complicated) (BuzzFeed News)
   * [The Day When Computers Can Break All Encryption Is Coming](https://www.wsj.com/articles/the-race-to-save-encryption-11559646737) (WSJ)
 
 
@@ -367,17 +367,17 @@ title: Weekend Longreads 2019
   * [The VC Who Engineered the 2017 Uber CEO Coup Just Got Very Rich](https://www.bloomberg.com/news/articles/2019-05-10/the-vc-who-engineered-the-2017-uber-ceo-coup-just-got-very-rich) (Bloomberg)
   * [The dangers of in-game data collection](https://www.polygon.com/platform/amp/features/2019/5/9/18522937/video-game-privacy-player-data-collection) (Polygon)
   * [How Unions Are Pushing Back Against the Rise of Workplace Technology](http://fortune.com/longform/unions-workplace-technology/) (Fortune)
-  * [Three years in, Google’s hardware honcho is just getting started](https://www.fastcompany.com/90343434/three-years-in-googles-hardware-honcho-is-just-getting-started) (FastCompany)
+  * [Three years in, Google’s hardware honcho is just getting started](https://www.fastcompany.com/90343434/three-years-in-googles-hardware-honcho-is-just-getting-started) (Fast Company)
 
 
 
 **Friday, May 03 2019**
 
-  * [The making of Amazon Prime, the internet’s most successful and devastating membership program](https://www.vox.com/recode/2019/5/3/18511544/amazon-prime-oral-history-jeff-bezos-one-day-shipping) (ReCode)
+  * [The making of Amazon Prime, the internet’s most successful and devastating membership program](https://www.vox.com/recode/2019/5/3/18511544/amazon-prime-oral-history-jeff-bezos-one-day-shipping) (Recode)
   * [The search for the kryptonite that can stop CRISPR](https://www.technologyreview.com/s/613309/the-search-for-the-kryptonite-that-can-stop-crispr/) (MIT Technology Review)
   * [The Most Valuable Company (for Now) Is Having a Nadellaissance](https://www.bloomberg.com/news/features/2019-05-02/satya-nadella-remade-microsoft-as-world-s-most-valuable-company?cmpid%3D=socialflow-twitter-tech) (Bloomberg Businessweek)
   * [Software, the Tough Tomato Principle, and the Great Weirdening of the World](http://florentcrivello.com/index.php/2019/04/29/software-the-tough-tomato-principle-and-the-great-weirdening-of-the-world/) (Florent Crivello)
-  * [The productivity pit: how Slack is ruining work](https://www.vox.com/recode/2019/5/1/18511575/productivity-slack-google-microsoft-facebook) (ReCode)
+  * [The productivity pit: how Slack is ruining work](https://www.vox.com/recode/2019/5/1/18511575/productivity-slack-google-microsoft-facebook) (Recode)
   * [Exclusive: The Saga Of 'Star Citizen,' A Video Game That Raised $300 Million—But May Never Be Ready To Play](https://www.forbes.com/sites/mattperez/2019/05/01/exclusive-the-saga-of-star-citizen-a-video-game-that-raised-300-millionbut-may-never-be-ready-to-play/#61e008885ac9) (Forbes)
 
 
@@ -423,7 +423,7 @@ title: Weekend Longreads 2019
   * [25 Years Later: Interview with Linus Torvalds](https://www.linuxjournal.com/content/25-years-later-interview-linus-torvalds) (Linux Journal)
   * [‘They Thought It Was Black Magic’: An Oral History of TiVo](https://onezero.medium.com/they-thought-it-was-black-magic-an-oral-history-of-tivo-7503d0ada8e0) (OneZero)
   * [The World’s Greatest Delivery Empire](https://www.bloomberg.com/features/2019-meituan-china-delivery-empire/) (Bloomberg Businessweek)
-  * [Old, Online, And Fed On Lies: How An Aging Population Will Reshape The Internet](https://www.buzzfeednews.com/article/craigsilverman/old-and-online-fake-news-aging-population) (Buzzfeed News)
+  * [Old, Online, And Fed On Lies: How An Aging Population Will Reshape The Internet](https://www.buzzfeednews.com/article/craigsilverman/old-and-online-fake-news-aging-population) (BuzzFeed News)
   * [Astronomers set to make 'groundbreaking' black hole announcement](https://www.cnet.com/news/astronomers-set-to-make-groundbreaking-black-hole-announcement/) (CNET)
 
 
@@ -441,7 +441,7 @@ title: Weekend Longreads 2019
 
 **Friday, March 22 2019**
 
-  * [Meet Silicon Valley's 'China whisperer](https://www.cnn.com/2019/03/19/success/connie-chan-china-whisperer-silicon-valley-vc/) (CNNBusiness)
+  * [Meet Silicon Valley's 'China whisperer](https://www.cnn.com/2019/03/19/success/connie-chan-china-whisperer-silicon-valley-vc/) (CNN Business)
   * [Inside Garageband, the Little App Ruling the Sound of Modern Music](https://www.rollingstone.com/music/music-features/apple-garageband-modern-music-784257/) (Rolling Stone)
   * [Grab vs. Go-Jek: Inside Asia’s Battle of the 'Super Apps'](http://fortune.com/longform/grab-gojek-super-apps/) (Fortune)
   * [BETTER LIVING THROUGH CRISPR: GROWING HUMAN ORGANS IN PIGS](https://www.wired.com/story/belmonte-crispr-human-animal-hybrid-organs/) (Wired)
@@ -464,7 +464,7 @@ title: Weekend Longreads 2019
   * [THE HYPOCRISY OF THE TECHNO-MORALISTS IN THE COMING AGE OF AUTONOMY](https://warontherocks.com/2019/03/the-hypocrisy-of-the-techno-moralists-in-the-coming-age-of-autonomy/) (WarOnTheRocks)
   * [HOW ARTIFICIAL INTELLIGENCE WILL REVOLUTIONIZE THE WAY VIDEO GAMES ARE DEVELOPED AND PLAYED](https://www.theverge.com/2019/3/6/18222203/video-game-ai-future-procedural-generation-deep-learning) (The Verge)
   * [Delete Never: The Digital Hoarders Who Collect Tumblrs, Medieval Manuscripts, and Terabytes of Text Files](https://gizmodo.com/delete-never-the-digital-hoarders-who-collect-tumblrs-1832900423) (Gizmodo)
-  * [How Munchery’s high hopes led to its decline and fall](https://www.fastcompany.com/90315825/how-muncherys-high-hopes-led-to-its-decline-and-fall?partner=rss&utm_source=feedly&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss) (FastCompany)
+  * [How Munchery’s high hopes led to its decline and fall](https://www.fastcompany.com/90315825/how-muncherys-high-hopes-led-to-its-decline-and-fall?partner=rss&utm_source=feedly&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss) (Fast Company)
   * [Triton is the world’s most murderous malware, and it’s spreading](https://www.technologyreview.com/s/613054/cybersecurity-critical-infrastructure-triton-malware/) (MIT Technology Review)
 
 
@@ -476,7 +476,7 @@ title: Weekend Longreads 2019
   * [The Car That Killed Glamour](https://www.theatlantic.com/technology/archive/2015/09/the-car-that-killed-glamour/407248/) (The Atlantic)
   * [How Disney Built Star Wars, in real life](https://techcrunch.com/2019/02/27/how-disney-built-star-wars-in-real-life/) (TechCrunch)
   * [THE TRAUMA FLOOR](https://www.theverge.com/2019/2/25/18229714/cognizant-facebook-content-moderator-interviews-trauma-working-conditions-arizona) (The Verge)
-  * [Outgrowing Advertising: Multimodal Business Models as a Product Strategy](https://a16z.com/2018/12/07/when-advertising-isnt-enough-multimodal-business-models-product-strategy/) (A16Z)
+  * [Outgrowing Advertising: Multimodal Business Models as a Product Strategy](https://a16z.com/2018/12/07/when-advertising-isnt-enough-multimodal-business-models-product-strategy/) (a16z)
 
 
 
@@ -494,7 +494,7 @@ title: Weekend Longreads 2019
 **Friday, February 15 2019**
 
   * [The Strong Web](https://itunes.apple.com/us/podcast/the-strong-web/id1375737954?mt=2) (podcast suggestion)
-  * [Why data, not privacy, is the real danger](https://www.nbcnews.com/business/business-news/why-data-not-privacy-real-danger-n966621) (NBCNews)
+  * [Why data, not privacy, is the real danger](https://www.nbcnews.com/business/business-news/why-data-not-privacy-real-danger-n966621) (NBC News)
   * [Uber’s Secret Gold Mine: How Uber Eats Is Turning Into A Billion-Dollar Business To Rival Grubhub](https://www.forbes.com/sites/bizcarson/2019/02/06/ubers-secret-gold-mine-how-uber-eats-is-turning-into-a-billion-dollar-business-to-rival-grubhub/#4b0a82c61fa9) (Forbes)
   * [Zillow Wants to Flip Your House](https://www.bloomberg.com/news/features/2019-02-14/zillow-wants-to-flip-your-house) (Bloomberg Businessweek)
   * [The Strange Experience of Being Australia’s First Tech Billionaires](https://www.nytimes.com/2019/02/13/technology/atlassian-cannon-brookes-farquhar.html) (NYTimes)
@@ -506,7 +506,7 @@ title: Weekend Longreads 2019
 
   * [How To Be Awesome At Your Job](https://itunes.apple.com/us/podcast/how-to-be-awesome-at-your-job/id1106548091?mt=2) (Podcast)
   * [“Do We Want to Be in Business?” The Strange, Never-Ending Saga of MoviePass](https://www.theringer.com/movies/2019/2/6/18212482/moviepass-mitch-lowe-khalid-itum-interview-2019) (The Ringer)
-  * [The CRISPR machines that can wipe out entire species](https://www.cnet.com/news/the-crispr-machines-that-can-wipe-out-entire-species/) (Cnet)
+  * [The CRISPR machines that can wipe out entire species](https://www.cnet.com/news/the-crispr-machines-that-can-wipe-out-entire-species/) (CNET)
   * [Inside Wisconsin’s Disastrous $4.5 Billion Deal With Foxconn](https://www.bloomberg.com/news/features/2019-02-06/inside-wisconsin-s-disastrous-4-5-billion-deal-with-foxconn) (Bloomberg Businessweek)
   * [Fortnite Is the Future, but Probably Not for the Reasons You Think](https://redef.com/original/5c599eb966c7bb710656c824) (Redef)
   * [FINDING LENA, THE PATRON SAINT OF JPEGS](https://www.wired.com/story/finding-lena-the-patron-saint-of-jpegs/) (Wired)
@@ -524,7 +524,7 @@ title: Weekend Longreads 2019
 
 **Friday, January 25 2019**
 
-  * [From Founder to CEO](https://itunes.apple.com/us/podcast/from-founder-to-ceo/id969226465?mt=2) (podcast)
+  * [From Founder to CEO](https://itunes.apple.com/us/podcast/from-founder-to-ceo/id969226465?mt=2) (Podcast)
   * [EVERYBODY DOES IT: THE MESSY TRUTH ABOUT INFILTRATING COMPUTER SUPPLY CHAINS](https://theintercept.com/2019/01/24/computer-supply-chain-attacks/) (The Intercept)
   * [Katzenberg and Whitman: Hollywood’s New Odd Couple](http://fortune.com/longform/katzenberg-whitman-hollywood-mobile-streaming-quibi/) (Fortune)
   * [Twitter CEO Jack Dorsey: The Rolling Stone Interview](https://www.rollingstone.com/culture/culture-features/twitter-ceo-jack-dorsey-rolling-stone-interview-782298/) (Rolling Stone)
@@ -552,8 +552,8 @@ title: Weekend Longreads 2019
   * [The Rise and Demise of RSS](https://motherboard.vice.com/en_us/article/a3mm4z/the-rise-and-demise-of-rss) (Motherboard)
   * [Pitchfork’s Ryan Schreiber shaped Internet music journalism and now leaves it behind](https://www.latimes.com/entertainment/music/la-et-ms-pitchfork-ryan-schreiber-20190109-story.html) (LA Times)
   * [Inside look at modern web browser (part 1)](https://developers.google.com/web/updates/2018/09/inside-browser-part1) (Developers.Google)
-  * [The Race to Diagnose Cancer With a Simple Blood Test](https://medium.com/s/2069/the-race-to-diagnose-cancer-with-a-simple-blood-test-6ec5d38eb1c9) (2069)
-  * [Lasers vs. Microwaves: The Billion-Dollar Bet on the Future of Magnetic Storage](https://spectrum.ieee.org/computing/hardware/lasers-vs-microwaves-the-billiondollar-bet-on-the-future-of-magnetic-storage) (ieee Spectrum)
+  * [The Race to Diagnose Cancer With a Simple Blood Test](https://medium.com/s/2069/the-race-to-diagnose-cancer-with-a-simple-blood-test-6ec5d38eb1c9) (Medium)
+  * [Lasers vs. Microwaves: The Billion-Dollar Bet on the Future of Magnetic Storage](https://spectrum.ieee.org/computing/hardware/lasers-vs-microwaves-the-billiondollar-bet-on-the-future-of-magnetic-storage) (IEEE Spectrum)
   * [PREPARING FOR Y2038 (ALREADY?!)](https://blogs.akamai.com/2019/01/preparing-for-y2038-already.html) (blogs.akamai)
 
 
@@ -565,7 +565,7 @@ title: Weekend Longreads 2019
   * [Curbs on A.I. Exports? Silicon Valley Fears Losing Its Edge](https://www.nytimes.com/2019/01/01/technology/artificial-intelligence-export-restrictions.html) (NYTimes)
   * [The Bird Box Effect: How Memes Drive Users to Netflix](https://www.theringer.com/movies/2019/1/3/18167278/bird-box-memes-netflix-bots-marketing) (The Ringer)
   * [Birding Like It’s 1899: Inside a Blockbuster American West Video Game](https://www.audubon.org/news/birding-its-1899-inside-blockbuster-american-west-video-game) (Audubon)
-  * [How Space and Time Could Be a Quantum Error-Correcting Code](https://www.quantamagazine.org/how-space-and-time-could-be-a-quantum-error-correcting-code-20190103/) (Quanta)
+  * [How Space and Time Could Be a Quantum Error-Correcting Code](https://www.quantamagazine.org/how-space-and-time-could-be-a-quantum-error-correcting-code-20190103/) (Quanta Magazine)
   * [The Hacker News discussion of the Quanta piece](https://news.ycombinator.com/item?id=18817410)
 
 

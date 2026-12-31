@@ -27,16 +27,16 @@
 
 | Rank | Source | Links |
 | --- | --- | --- |
-| 🥇 | **The Verge** | 295 |
+| 🥇 | **The Verge** | 294 |
 | 🥈 | **TechCrunch** | 182 |
-| 🥉 | **Bloomberg** | 152 |
-| 4 | CNBC | 113 |
-| 5 | WSJ | 102 |
+| 🥉 | **Bloomberg** | 155 |
+| 4 | CNBC | 112 |
+| 5 | WSJ | 103 |
 | 6 | NYTimes | 81 |
 | 7 | Reuters | 59 |
 | 8 | VentureBeat | 52 |
-| 9 | 9to5Mac | 42 |
-| 10 | Engadget | 42 |
+| 9 | Engadget | 43 |
+| 10 | 9to5Mac | 42 |
 
 ---
 
@@ -50,10 +50,10 @@
 | 4 | Fast Company | 13 |
 | 5 | Protocol | 12 |
 | 6 | The Verge | 12 |
-| 7 | Ars Technica | 9 |
-| 8 | Bloomberg | 9 |
-| 9 | Forbes | 8 |
-| 10 | OneZero | 8 |
+| 7 | OneZero | 11 |
+| 8 | Ars Technica | 9 |
+| 9 | Bloomberg | 9 |
+| 10 | Bloomberg Businessweek | 8 |
 
 ---
 
@@ -96,7 +96,7 @@ Links whose title names the company in 2020:
 ## 💡 Fun Facts
 
 - 🏆 **Most Mentioned Company:** Apple, named in 254 titles
-- 📰 **Top Daily News Source:** The Verge with 295 links
+- 📰 **Top Daily News Source:** The Verge with 294 links
 - 📖 **Top Longreads Source:** NYTimes (29 articles)
 - 📊 **Links Per Episode:** An average of 7.3 daily links kept listeners informed
 - 📅 **Consistency:** 257 daily episodes means coverage on most weekdays throughout the year
@@ -106,7 +106,7 @@ Links whose title names the company in 2020:
 
 ## 📈 Key Takeaways
 
-The coronavirus pandemic ran through 2020, as events such as Mobile World Congress, E3 and Google I/O were canceled, Zoom's surge brought scrutiny of its security, Apple and Google built exposure notification tools, and Airbnb went from layoffs in the spring to a soaring market debut in December. TikTok was banned in India and targeted by the Trump administration, which set off a sale saga involving Microsoft and Oracle before the U.S. backed down in November. Pressure on big tech mounted as Epic fought Apple and Google over Fortnite, the Justice Department sued Google, the FTC sued Facebook, and China halted Ant Group's IPO and then opened an antitrust investigation into Alibaba. Apple moved its first Macs to its own M1 chip and Nvidia struck a $40 billion deal for Arm, while a July hijacking of prominent Twitter accounts and a December espionage campaign against U.S. agencies, linked to Russia, exposed serious security weaknesses.
+The coronavirus pandemic ran through 2020, as events such as Mobile World Congress and E3 were canceled, tech companies sent employees home, Zoom drew both a surge of use and scrutiny over its security, and Apple and Google teamed up on exposure notification technology. TikTok became a political fight when the Trump administration moved to ban it, drawing interest from Microsoft and a winning bid from Oracle, before reports late in the year said the U.S. had backed down. Big Tech's antitrust troubles grew from a House hearing with the chief executives of Apple, Amazon, Google and Facebook to lawsuits against Google and Facebook, while Epic fought Apple and Google after Fortnite was pulled from their app stores. Apple moved the Mac to its own M1 chip and launched the iPhone 12 with 5G, Sony and Microsoft released new consoles, and Quibi shut down about six months after its debut as HBO Max and Peacock joined the streaming contest. The year closed with Airbnb and DoorDash going public, China reining in Jack Ma's Ant Group and Alibaba, and U.S. agencies reeling from a suspected Russian hack tied to SolarWinds.
 
 ---
 

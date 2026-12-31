@@ -47,13 +47,13 @@ title: Weekend Longreads 2021
   * [World’s first living robots can now reproduce, scientists say](https://www.cnn.com/2021/11/29/americas/xenobots-self-replicating-robots-scn/index.html) (CNN)
   * [Planetary scientists are starting to get stirred up by Starship’s potential](https://arstechnica.com/science/2021/12/planetary-scientists-are-starting-to-get-stirred-up-by-starships-potential/) (Ars Technica)
   * [‘Oregon Trail’ at 50: How Three Teachers Created the Computer Game That Inspired — and Diverted — Generations of Students](https://www.the74million.org/article/oregon-trail-at-50-how-three-teachers-created-the-computer-game-that-inspired-and-diverted-generations-of-students/) (the74million.org)
-  * [Why the Beatles’ ‘Get Back’ May Stand as the Best Rock Doc Ever](https://variety.com/2021/music/opinion/get-back-beatles-essential-rock-documentary-peter-jackson-1235120784/) (Column)
+  * [Why the Beatles’ ‘Get Back’ May Stand as the Best Rock Doc Ever](https://variety.com/2021/music/opinion/get-back-beatles-essential-rock-documentary-peter-jackson-1235120784/) (Variety)
 
 
 
 **Friday, November 19 2021**
 
-  * [The most influential man on the internet](https://maxread.substack.com/p/the-most-influential-man-on-the-internet) (ReadMax)
+  * [The most influential man on the internet](https://maxread.substack.com/p/the-most-influential-man-on-the-internet) (Read Max)
   * [Visions of a U.S. Computer Chip Boom Have Cities Hustling](https://www.nytimes.com/2021/11/17/technology/samsung-semiconductor-chip-production.html?partner=slack&smid=sl-share) (NYTimes)
   * [The Video Game History Book I Mentioned](https://amzn.to/3DCBNrk)
   * [GAMECUBE AT 20: NINTENDO INSIDERS ON THE FAILED CONSOLE THAT CHANGED THE INDUSTRY](https://www.videogameschronicle.com/features/gamecube-at-20/) (Video Games Chronicle)
@@ -135,10 +135,10 @@ title: Weekend Longreads 2021
   * [Would-Be NFT Millionaires Throw Darts And Hit Duds](https://www.bloomberg.com/news/articles/2021-09-18/would-be-nft-millionaires-throw-a-dart-and-usually-hit-a-dud?sref=Szq5ylDR) (Bloomberg)
   * [FILE NOT FOUND](https://www.theverge.com/22684730/students-file-folder-directory-structure-education-gen-z?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [How Apple built the iPhone 13’s Cinematic Mode](https://techcrunch.com/2021/09/23/how-apple-built-the-iphone-13-pros-cinematic-mode/) (TechCrunch)
-  * [How to move Google Authenticator to your new iPhone](https://appleinsider.com/articles/19/09/20/how-to-move-google-authenticator-to-your-new-iphone) (Apple Insider)
+  * [How to move Google Authenticator to your new iPhone](https://appleinsider.com/articles/19/09/20/how-to-move-google-authenticator-to-your-new-iphone) (AppleInsider)
   * [Nirvana in Bloom](https://www.theringer.com/music/2021/9/24/22690755/nirvana-night-before-nevermind-boston-concert) (The Ringer)
-  * [Nirvana’s “Nevermind”](https://www.newyorker.com/culture/touchstones/an-appreciation-of-nirvanas-1991-album-nevermind) (New Yorker)
-  * [My Time with Kurt Cobain](https://www.newyorker.com/culture/personal-history/my-time-with-kurt-cobain) (New Yorker)
+  * [Nirvana’s “Nevermind”](https://www.newyorker.com/culture/touchstones/an-appreciation-of-nirvanas-1991-album-nevermind) (The New Yorker)
+  * [My Time with Kurt Cobain](https://www.newyorker.com/culture/personal-history/my-time-with-kurt-cobain) (The New Yorker)
 
 
 
@@ -164,7 +164,7 @@ title: Weekend Longreads 2021
 
 **Friday, September 03 2021**
 
-  * [The Latest NFT Fad Is a Text-Based Fantasy Game Building Block](https://www.coindesk.com/tech/2021/09/01/the-latest-nft-fad-is-a-text-based-fantasy-game-building-block/) (Coindesk)
+  * [The Latest NFT Fad Is a Text-Based Fantasy Game Building Block](https://www.coindesk.com/tech/2021/09/01/the-latest-nft-fad-is-a-text-based-fantasy-game-building-block/) (CoinDesk)
   * [Gimme the Loot!](https://collisions.substack.com/p/gimme-the-loot?r=6y7j&utm_campaign=post&utm_medium=web&utm_source=twitter) (Collisions)
   * [NFTs, DeFi Boost for Ethereum Dims Clamor of Bitcoin Maximalists](https://www.bloomberg.com/news/articles/2021-09-01/nfts-defi-boost-for-ethereum-dims-clamor-of-bitcoin-maximalists?sref=Szq5ylDR) (Bloomberg)
   * [Wall Street Is Looking to Reddit for Investment Advice](https://www.wsj.com/articles/wall-street-is-looking-to-reddit-for-investment-advice-11630056648?mod=djemalertNEWS) (WSJ)
@@ -253,7 +253,7 @@ title: Weekend Longreads 2021
 
 **Friday, July 02 2021**
 
-  * [Three Weeks with iOS and iPadOS 15: Foundational Updates](https://www.macstories.net/stories/three-weeks-with-ios-and-ipados-15-foundational-updates/) (Mac Stories)
+  * [Three Weeks with iOS and iPadOS 15: Foundational Updates](https://www.macstories.net/stories/three-weeks-with-ios-and-ipados-15-foundational-updates/) (MacStories)
   * [Amazon Primed Andy Jassy to Be CEO. Can He Keep What Jeff Bezos Built?](https://www.wsj.com/articles/amazon-primed-andy-jassy-to-be-ceo-can-he-keep-what-jeff-bezos-built-11625218225?mod=djemalertNEWS) (WSJ)
   * [ROBBING THE XBOX VAULT: INSIDE A $10 MILLION GIFT CARD CHEAT](https://www.bloomberg.com/features/2021-microsoft-xbox-gift-card-fraud/) (Bloomberg)
   * [‘Time and space don’t exist in the spirit world’: How psychics are embracing remote work](https://www.latimes.com/business/technology/story/2021-07-01/psychics-tarot-tiktok-cameo-clubhouse-creators) (LA Times)
@@ -370,7 +370,7 @@ title: Weekend Longreads 2021
 
 **Friday, April 16 2021**
 
-  * [Dogecoin: The meme that somehow became a real cryptocurrency](https://www.cnet.com/news/dogecoin-the-meme-that-somehow-became-a-real-cryptocurrency/) (Cnet)
+  * [Dogecoin: The meme that somehow became a real cryptocurrency](https://www.cnet.com/news/dogecoin-the-meme-that-somehow-became-a-real-cryptocurrency/) (CNET)
   * [They were ancient internet memes. Now NFTs are making them rich](https://www.wired.co.uk/article/nft-memes-2010s) (Wired)
   * [Why did Microsoft spend $19.7 billion to purchase Nuance? The answer may lie beyond health care.](https://www.protocol.com/enterprise/microsoft-nuance-aws-google-ai) (Protocol)
   * [A Little-Known Upstart Might Just Beat Google to Autonomous Driving](https://www.bloomberg.com/news/articles/2021-04-15/aurora-s-autonomous-car-plan-to-catch-up-to-waymo-trucks-and-ubers?sref=sZAFdZwV) (Bloomberg Businessweek)
@@ -395,7 +395,7 @@ title: Weekend Longreads 2021
   * [People's Expensive NFTs Keep Vanishing. This Is Why](https://www.vice.com/en/article/pkdj79/peoples-expensive-nfts-keep-vanishing-this-is-why) (Motherboard)
   * [5 Years After the Oculus Rift, Where Do VR and AR Go Next?](https://www.wired.com/story/oculus-rift-five-year-anniversary/) (Wired)
   * [How a Chip Shortage Snarled Everything From Phones to Cars](https://www.bloomberg.com/graphics/2021-semiconductors-chips-shortage/?sref=sZAFdZwV) (Bloomberg)
-  * [Why Computers Won’t Make Themselves Smarter](https://www.newyorker.com/culture/annals-of-inquiry/why-computers-wont-make-themselves-smarter) (New Yorker)
+  * [Why Computers Won’t Make Themselves Smarter](https://www.newyorker.com/culture/annals-of-inquiry/why-computers-wont-make-themselves-smarter) (The New Yorker)
   * [Graphene and Beyond: The Wonder Materials That Could Replace Silicon in Future Tech](https://www.wsj.com/articles/graphene-and-beyond-the-wonder-materials-that-could-replace-silicon-in-future-tech-11616817603?mod=djemalertNEWS) (WSJ)
   * [Turing Award Goes to Creators of Computer Programming Building Blocks](https://www.nytimes.com/2021/03/31/technology/turing-award-aho-ullman.html?partner=slack&smid=sl-share) (NYTimes)
 
@@ -404,7 +404,7 @@ title: Weekend Longreads 2021
 **Friday, March 26 2021**
 
   * [Intel Unleashed, Gelsinger on Intel, IDM 2.0](https://stratechery.com/2021/intel-unleashed-gelsinger-on-intel-idm-2-0/) (Stratechery)
-  * [The long, complicated, and extremely frustrating history of Medium, 2012–present](https://www.niemanlab.org/2019/03/the-long-complicated-and-extremely-frustrating-history-of-medium-2012-present/) (NeimanLab)
+  * [The long, complicated, and extremely frustrating history of Medium, 2012–present](https://www.niemanlab.org/2019/03/the-long-complicated-and-extremely-frustrating-history-of-medium-2012-present/) (Nieman Lab)
   * [Microsoft CEO Hunts Anew for Creator Hub After TikTok Bid Fails](https://www.bloomberg.com/news/articles/2021-03-24/microsoft-ceo-hunts-anew-for-creator-hub-in-discord-after-tiktok-bid-fails?sref=sZAFdZwV) (Bloomberg)
   * [The fuss about BitClout](https://www.axios.com/bitclout-bitcoin-blockchain-twitter-c83672b9-921f-429c-9922-f1129db0b0ca.html?utm_campaign=organic&utm_medium=socialshare&utm_source=twitter) (Axios)
   * [Crypto social network BitClout arrives with a bevy of high-profile investors — and skeptics](https://techcrunch.com/2021/03/22/crypto-social-network-bitclout-arrives-with-a-bevy-of-high-profile-investors-and-skeptics/) (TechCrunch)

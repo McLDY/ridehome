@@ -28,7 +28,7 @@
 | Rank | Source | Links |
 | --- | --- | --- |
 | 🥇 | **The Verge** | 253 |
-| 🥈 | **Bloomberg** | 213 |
+| 🥈 | **Bloomberg** | 212 |
 | 🥉 | **TechCrunch** | 146 |
 | 4 | WSJ | 105 |
 | 5 | CNBC | 63 |
@@ -44,16 +44,16 @@
 
 | Rank | Source | Articles |
 | --- | --- | --- |
-| 🥇 | **Bloomberg** | 18 |
-| 🥈 | **NYTimes** | 17 |
+| 🥇 | **Bloomberg** | 15 |
+| 🥈 | **NYTimes** | 14 |
 | 🥉 | **The Verge** | 13 |
-| 4 | Wired | 9 |
+| 4 | Wired | 10 |
 | 5 | WSJ | 7 |
 | 6 | The Atlantic | 6 |
 | 7 | Vulture | 6 |
 | 8 | Fast Company | 5 |
 | 9 | Vox | 5 |
-| 10 | Washington Post | 5 |
+| 10 | Ars Technica | 4 |
 
 ---
 
@@ -99,7 +99,7 @@ Links whose title names the company in 2023:
 
 - 🏆 **Most Mentioned Company:** Apple, named in 169 titles
 - 📰 **Top Daily News Source:** The Verge with 253 links
-- 📖 **Top Longreads Source:** Bloomberg (18 articles)
+- 📖 **Top Longreads Source:** Bloomberg (15 articles)
 - 📊 **Links Per Episode:** An average of 6.3 daily links kept listeners informed
 - 📅 **Consistency:** 246 daily episodes means coverage on most weekdays throughout the year
 - 🎯 **Quality Curation:** 1,722 total links from premium sources
@@ -108,7 +108,7 @@ Links whose title names the company in 2023:
 
 ## 📈 Key Takeaways
 
-The year in tech news was dominated by the AI race that ChatGPT set off, as Microsoft built OpenAI's technology into Bing and its Copilot tools, Google answered with Bard and later Gemini, and Meta released Llama models, while lawsuits over training data and calls for regulation followed close behind. OpenAI then fell into turmoil in November when Sam Altman was fired and rehired as CEO, and Microsoft was set to gain a board observer seat. Elon Musk kept remaking Twitter, renaming it X, as Meta launched Threads, which drew a rush of sign-ups, struggled to keep users and later expanded to Europe. Regulators and courts tested Big Tech's power, with Microsoft winning UK approval for its Activision deal, Adobe and Figma abandoning their merger, the FTC suing Amazon and a jury siding with Epic against Google's app store. Elsewhere, layoffs hit companies across tech, Silicon Valley Bank collapsed, Sam Bankman-Fried was found guilty of fraud as the SEC went after Coinbase and Binance, and Apple unveiled its Vision Pro headset.
+In 2023, ChatGPT set off an AI race in which Microsoft rebuilt Bing around OpenAI's technology, Google answered with Bard and later Gemini, and Meta released Llama 2, while authors, artists and eventually The New York Times went to court over how AI systems used their work. OpenAI itself was thrown into turmoil in November, when Sam Altman was fired and then rehired as chief executive. Elon Musk renamed Twitter to X, and Meta launched Threads as a rival that signed up users quickly, struggled to keep them and later expanded into Europe. Apple unveiled its Vision Pro headset and moved the iPhone 15 to USB-C, while Silicon Valley Bank collapsed, the SEC sued Coinbase and Binance, and Sam Bankman-Fried was found guilty of fraud. Regulators and courts also tested Big Tech's power, as Microsoft fought to win approval for its Activision Blizzard deal, the FTC sued Amazon, and Google faced a U.S. monopoly trial and lost an app store case to Epic.
 
 ---
 

@@ -44,10 +44,10 @@
 
 | Rank | Source | Articles |
 | --- | --- | --- |
-| 🥇 | **Bloomberg** | 26 |
-| 🥈 | **NYTimes** | 19 |
-| 🥉 | **WSJ** | 19 |
-| 4 | Wired | 15 |
+| 🥇 | **Bloomberg** | 24 |
+| 🥈 | **WSJ** | 19 |
+| 🥉 | **NYTimes** | 16 |
+| 4 | Wired | 16 |
 | 5 | The Verge | 14 |
 | 6 | The Atlantic | 8 |
 | 7 | Fast Company | 7 |
@@ -98,7 +98,7 @@ Links whose title names the company in 2022:
 
 - 🏆 **Most Mentioned Company:** Apple, named in 168 titles
 - 📰 **Top Daily News Source:** The Verge with 242 links
-- 📖 **Top Longreads Source:** Bloomberg (26 articles)
+- 📖 **Top Longreads Source:** Bloomberg (24 articles)
 - 📊 **Links Per Episode:** An average of 6.5 daily links kept listeners informed
 - 📅 **Consistency:** 246 daily episodes means coverage on most weekdays throughout the year
 - 🎯 **Quality Curation:** 1,864 total links from premium sources
@@ -107,7 +107,7 @@ Links whose title names the company in 2022:
 
 ## 📈 Key Takeaways
 
-In 2022, Elon Musk went from taking a stake in Twitter to agreeing to buy it, trying to back out, getting sued and finally taking over, after which the company saw layoffs, a troubled paid-verification rollout, advertiser departures and account suspensions. Crypto unraveled as the Terra stablecoin collapsed in May, lenders such as Celsius and Voyager sought bankruptcy protection, and FTX's failure in November led to Sam Bankman-Fried's arrest on U.S. charges in December. The wider downturn brought job cuts at Meta, where Mark Zuckerberg's costly metaverse push drew criticism, while Netflix lost subscribers and then moved to an ad-supported tier. Image generators such as DALL-E 2 and Stable Diffusion stirred excitement and artists' objections before ChatGPT raised questions late in the year about the future of Google Search. Russia's invasion of Ukraine also pulled tech companies into the conflict, and Washington tightened restrictions on China's access to advanced chip technology.
+Elon Musk's pursuit of Twitter ran through much of 2022, moving from a surprise stake to an accepted buyout, an attempt to back out, a lawsuit and finally a takeover followed by layoffs, a rocky relaunch of paid verification and suspensions of journalists. Crypto unraveled as the Terra collapse was followed by trouble at Celsius and Three Arrows Capital, and later by FTX's bankruptcy and Sam Bankman-Fried's arrest on U.S. criminal charges. The wider downturn brought job cuts at companies including Meta, Snap and Stripe, while Meta also faced doubts about Mark Zuckerberg's costly metaverse bet. Russia's invasion of Ukraine drew sanctions and service restrictions from tech companies, chips became a front in U.S. tensions with China, and Microsoft's deal to buy Activision Blizzard drew regulatory scrutiny. Generative AI gathered momentum with DALL-E 2 and Stable Diffusion, and by December ChatGPT was being described as a serious threat to Google's search business.
 
 ---
 

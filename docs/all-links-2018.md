@@ -44,7 +44,7 @@
   * [Facebook Is Developing a Cryptocurrency for WhatsApp Transfers, Sources Say](https://www.bloomberg.com/news/articles/2018-12-21/facebook-is-said-to-develop-stablecoin-for-whatsapp-transfers) (Bloomberg)
   * [At Blind, a security lapse revealed private complaints from Silicon Valley employees](https://techcrunch.com/2018/12/20/blind-anonymous-app-data-exposure/) (TechCrunch)
   * [Apple AI Chief John Giannandrea Gets Promotion to Senior Vice President](https://www.macrumors.com/2018/12/20/apple-ai-chief-john-giannandrea-promotion/) (MacRumors)
-  * [Annual Smart Speaker IQ Test](https://loupventures.com/annual-smart-speaker-iq-test/) (LoopVentures)
+  * [Annual Smart Speaker IQ Test](https://loupventures.com/annual-smart-speaker-iq-test/) (Loop Ventures)
 
 
 
@@ -54,7 +54,7 @@
   * [Justice Department charges Chinese nationals in ‘extensive’ global hacking campaign](https://www.cnbc.com/2018/12/20/doj-china-national-security-law-enforcement-action.html) (CNBC)
   * [Uber's self-driving cars return to public roads after fatal crash](https://www.cnet.com/news/ubers-self-driving-cars-return-to-public-roads-after-fatal-crash/?ftag=COS-05-10aaa0b&linkId=61372821) (CNET)
   * [Drones cause holiday chaos at one of London's busiest airports](https://www.engadget.com/2018/12/20/drone-delays-gatwick-airport/) (Engadget)
-  * [Gatwick Airport: Drones ground flights](https://www.bbc.com/news/uk-england-sussex-46623754) (BBC News)
+  * [Gatwick Airport: Drones ground flights](https://www.bbc.com/news/uk-england-sussex-46623754) (BBC)
   * [Pinterest Readies Itself for Early 2019 IPO](https://www.wsj.com/articles/pinterest-readies-itself-for-early-2019-ipo-11545251368) (WSJ)
   * [FORTNITE KEEPS STEALING DANCES — AND NO ONE KNOWS IF IT’S ILLEGAL](https://www.theverge.com/2018/12/20/18149869/fortnite-dance-emote-lawsuit-milly-rock-floss-carlton) (The Verge)
 
@@ -136,14 +136,14 @@
   * [At this new online banking platform, customers are the owners](https://www.fastcompany.com/90276403/at-this-new-online-bank-customers-are-the-owners) (Fast Company)
   * [Apple’s ‘Netflix for Magazines’ Getting a Chilly Reception](https://www.bloomberg.com/news/articles/2018-12-12/apple-s-netflix-for-magazines-is-said-to-rankle-publishers) (Bloomberg)
   * [Dell’s long game is in hybrid and private clouds](https://techcrunch.com/2018/12/11/dells-long-game-is-in-hybrid-and-private-clouds/) (TechCrunch)
-  * [U.S. internet speeds rose nearly 40 percent this year](https://www.recode.net/2018/12/12/18134899/internet-broafband-faster-ookla) (ReCode)
+  * [U.S. internet speeds rose nearly 40 percent this year](https://www.recode.net/2018/12/12/18134899/internet-broafband-faster-ookla) (Recode)
 
 
 
 **Tuesday, December 11 2018 - Mr. Pichai Goes to Washington**
 
   * [Google moves up Google+ consumer shutdown to April 2019](https://venturebeat.com/2018/12/10/google-moves-up-google-consumer-shutdown-to-april-2019/) (VentureBeat)
-  * [Uber customers and drivers are furious after a major outage causes all kinds of issues](https://www.businessinsider.com/uber-outage-leaves-customers-drivers-furious-2018-12?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+typepad%2Falleyinsider%2Fsilicon_alley_insider+%28Silicon+Alley+Insider%29) (BusinessInsider)
+  * [Uber customers and drivers are furious after a major outage causes all kinds of issues](https://www.businessinsider.com/uber-outage-leaves-customers-drivers-furious-2018-12?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+typepad%2Falleyinsider%2Fsilicon_alley_insider+%28Silicon+Alley+Insider%29) (Business Insider)
   * [Social media outpaces print newspapers in the U.S. as a news source](http://www.pewresearch.org/fact-tank/2018/12/10/social-media-outpaces-print-newspapers-in-the-u-s-as-a-news-source/) (Pew Research Center)
   * [Fintech start-up Plaid raises $250 million at $2.7 billion valuation, adds Mary Meeker to board](https://www.cnbc.com/2018/12/11/plaids-250-million-funding-round-propels-it-to-2point7-billion-valuation.html) (CNBC)
   * [Vroom nabs $146M from AutoNation, VCs for its used car site](https://techcrunch.com/2018/12/11/vroom-nabs-146m-from-autonation-vcs-for-its-online-used-car-marketplace/) (TechCrunch)
@@ -179,7 +179,7 @@
   * [Microsoft is rebuilding its Edge browser on Chrome and bringing it to the Mac](https://www.theverge.com/2018/12/6/18128648/microsoft-edge-chrome-chromium-browser-changes) (The Verge)
   * [Google is shutting down Allo](https://www.theverge.com/2018/12/5/18127540/google-kills-allo-end-date) (The Verge)
   * [Ride-hail firm Lyft races to leave Uber behind in IPO chase](https://www.reuters.com/article/us-lyft-ipo/ride-hailing-firm-lyft-inc-files-for-ipo-idUSKBN1O51AA?il=0) (Reuters)
-  * [These Confidential Charts Show Why Facebook Bought WhatsApp](https://www.buzzfeednews.com/article/charliewarzel/why-facebook-bought-whatsapp) (Buzzfeed)
+  * [These Confidential Charts Show Why Facebook Bought WhatsApp](https://www.buzzfeednews.com/article/charliewarzel/why-facebook-bought-whatsapp) (BuzzFeed)
   * [Firefly Nets $21.5 Million Seed Round To Boost Ride-Hail Driver Revenues With On-Car Ads](https://news.crunchbase.com/news/firefly-nets-21-5-million-seed-round-to-boost-ride-hail-driver-revenues-with-on-car-ads/) (Crunchbase News)
   * [Cuba to roll out mobile internet for the first time](https://www.cnbc.com/2018/12/05/cuba-to-roll-out-mobile-internet-for-the-first-time.html) (CNBC)
   * [Robot Accidentally Hospitalises 24 Amazon Workers After It Sprays Them With Bear Repellent](https://www.huffingtonpost.co.uk/entry/robot-accidentally-hospitalises-24-amazon-workers-after-it-sprays-them-with-bear-repellent_uk_5c09036fe4b069028dc6dbb3?ncid=other_twitter_cooo9wqtham&utm_campaign=share_twitter&guce_referrer_us=aHR0cHM6Ly90LmNvL0dFdG8yRFZ0VWI&guce_referrer_cs=B0oLJlKk29Cdie2OlBI7Yg&guccounter=2) (Huffington Post)
@@ -331,7 +331,7 @@
   * [Ford partners with Walmart and Postmates to test autonomous grocery delivery](https://techcrunch.com/2018/11/14/ford-partners-with-walmart-and-postmates-to-test-autonomous-grocery-delivery/) (TechCrunch)
   * [A STARTUP IS SETTING DRONES FREE BY TYING THEM TO THE GROUND](https://www.wired.com/story/startup-setting-drones-free-tying-them-to-the-ground/) (Wired)
   * [Amazon’s HQ2 stunt could come back to haunt it](https://www.theverge.com/2018/11/14/18093726/amazon-hq2-backlash-giveaway-public-records) (The Verge)
-  * [This time, Amazon has gone too far: Jeff Bezos's company is profiting and taxpayers are paying the price](http://www.nydailynews.com/opinion/ny-oped-this-time-amazon-has-gone-too-far-20181113-story.html) (NYDailyNews)
+  * [This time, Amazon has gone too far: Jeff Bezos's company is profiting and taxpayers are paying the price](http://www.nydailynews.com/opinion/ny-oped-this-time-amazon-has-gone-too-far-20181113-story.html) (NY Daily News)
   * [Uber launches rider loyalty Rewards like credits & upgrades 9 cities](https://techcrunch.com/2018/11/14/uber-rewards/) (TechCrunch)
   * [Amazon's Microwave With Alexa Makes Life Marginally Better](https://www.buzzfeednews.com/article/nicolenguyen/amazonbasics-microwave-with-alexa-review) (BuzzFeed)
 
@@ -339,7 +339,7 @@
 
 **Tuesday, November 13 2018 - LeBron's "The Decision" But For Amazon HQ2**
 
-  * [Amazon selects New York City and Northern Virginia for new headquarters](https://blog.aboutamazon.com/company-news/amazon-selects-new-york-city-and-northern-virginia-for-new-headquarters) (Amazon DayOne Blog)
+  * [Amazon selects New York City and Northern Virginia for new headquarters](https://blog.aboutamazon.com/company-news/amazon-selects-new-york-city-and-northern-virginia-for-new-headquarters) (Amazon Day One Blog)
   * [Amazon HQ2 decision: Amazon splits prize between Crystal City and New York](https://www.washingtonpost.com/local/amazon-hq2-decision-amazon-splits-hq2-prize-between-crystal-city-and-new-york/2018/11/12/316d2a32-e2c9-11e8-8f5f-a55347f48762_story.html?utm_term=.1909782fe38d) (Washington Post)
   * [Pandora brings its Genome technology to podcast recommendations](https://techcrunch.com/2018/11/13/pandora-brings-its-genome-technology-to-podcast-recommendations/) (TechCrunch)
   * [Waymo to Start First Driverless Car Service Next Month](https://www.bloomberg.com/news/articles/2018-11-13/waymo-to-start-first-driverless-car-service-next-month) (Bloomberg)
@@ -354,7 +354,7 @@
   * [SAP to buy Qualtrics for $8 billion](https://www.axios.com/sap-to-buy-qualtrics-for-8-billion-1541977708-2936da4b-aeae-4ad2-9888-3dc384e08823.html) (Axios)
   * [How One Family Built $8 Billion Startup Far From Silicon Valley](https://www.bloomberg.com/news/articles/2018-11-12/how-one-family-built-8-billion-startup-far-from-silicon-valley) (Bloomberg)
   * [Samsung Electronics to release first foldable smartphone in March: sources](http://english.yonhapnews.co.kr/business/2018/11/12/0504000000AEN20181112003100320.html) (Yonhap News Agency)
-  * [Snap’s former No. 2 exec Imran Khan is building an online shopping startup](https://www.recode.net/2018/11/12/18085266/imran-khan-new-startup-commerce-snapchat) (ReCode)
+  * [Snap’s former No. 2 exec Imran Khan is building an online shopping startup](https://www.recode.net/2018/11/12/18085266/imran-khan-new-startup-commerce-snapchat) (Recode)
   * [Facebook quietly launches a TikTok competitor app called Lasso](https://www.theverge.com/2018/11/9/18080280/facebook-lasso-tiktok-competitor-app) (The Verge)
   * [A Guide to TikTok for Anyone Who Isn’t a Teen](https://slate.com/technology/2018/09/tiktok-app-musically-guide.html) (Slate)
   * [Netflix to Test Lower-Price Plans as It Seeks More Asian Users](https://www.bloomberg.com/news/articles/2018-11-12/netflix-to-test-lower-price-plans-as-it-seeks-more-asian-users) (Bloomberg)
@@ -366,7 +366,7 @@
 
 **Friday, November 09 2018 - Amazon and Apple Cut a Deal**
 
-  * [Amazon is finally selling new iPhones after a long and complicated 'turf war' with Apple](https://www.businessinsider.com/amazon-selling-apple-iphones-ipads-after-turf-war-with-apple-2018-11?op=1) (BusinessInsider)
+  * [Amazon is finally selling new iPhones after a long and complicated 'turf war' with Apple](https://www.businessinsider.com/amazon-selling-apple-iphones-ipads-after-turf-war-with-apple-2018-11?op=1) (Business Insider)
   * [A note to our employees](https://www.blog.google/inside-google/company-announcements/note-our-employees/) (Google)
   * [#GoogleWalkout update: Collective action works, and we need to keep working. True equity depends on it.](https://medium.com/@GoogleWalkout/googlewalkout-update-collective-action-works-but-we-need-to-keep-working-b17f673ad513) (Google Walkout For Real Change)
   * [Amazon Execs Addressed Concerns About Amazon Rekognition And ICE At An All-Hands Meeting](https://www.buzzfeednews.com/article/daveyalba/amazon-all-hands-facial-rekognition-ice) (BuzzFeed)
@@ -381,7 +381,7 @@
   * [Google says Android will natively support ‘foldables’ to limit fragmentation](https://www.theverge.com/2018/11/7/18071720/google-android-foldables-fragmentation-displays) (The Verge)
   * [Amazon is mailing a printed holiday toy catalog to millions of customers](https://www.cnbc.com/2018/11/06/amazon-begins-mailing-printed-holiday-toy-catalog.html) (CNBC)
   * [Google Plans Large New York City Expansion](https://www.wsj.com/articles/google-plans-large-new-york-city-expansion-1541636579) (WSJ)
-  * [The Anchor Tenant](https://avc.com/2018/11/the-anchor-tenant/) (Fred Wilson)
+  * [The Anchor Tenant](https://avc.com/2018/11/the-anchor-tenant/) (AVC)
   * [Google's Gift to NYC](https://continuations.com/post/32040035/googles-gift-to-nyc/amp?__twitter_impression=true) (Albert Wenger)
   * [Ford buys electric scooter startup Spin](https://techcrunch.com/2018/11/07/ford-buys-electric-scooter-startup-spin/) (TechCrunch)
   * [Comcast is developing a video-streaming platform for broadband-only customers](https://www.cnbc.com/2018/11/07/comcast-making-video-streaming-box-for-broadband-only-customers.html) (CNBC)
@@ -395,9 +395,9 @@
   * [Scoop: AT&T to cut off some customers' service in piracy crackdown](https://www.axios.com/scoop-att-to-terminate-service-over-piracy-for-first-time-1541465187-749442e3-7b71-4cc7-a694-865779b6fb96.html) (Axios)
   * [Why robocalls have taken over your phone](https://www.theverge.com/2018/11/7/18069178/end-robocalls-lawsuits-do-not-call-registry-ftc) (The Verge)
   * [Amazon gained a huge perk from its HQ2 contest that's worth far more than any tax break](https://www.businessinsider.com/amazon-hq2-search-data-2018-11) (Business Insider)
-  * [Chinese ‘gait recognition’ tech IDs people by how they walk](https://apnews.com/bf75dd1c26c947b7826d270a16e2658a) (The Associated Press)
+  * [Chinese ‘gait recognition’ tech IDs people by how they walk](https://apnews.com/bf75dd1c26c947b7826d270a16e2658a) (AP)
   * [RapidSOS, an emergency response data provider, raises $30M as it grows from 10K users to 250M](https://techcrunch.com/2018/11/06/rapidsos-an-emergency-response-data-provider-raises-30m-as-it-grows-from-10k-users-to-250m/) (TechCrunch)
-  * [Newsonomics: “Digital defeats print” is the headline as Gannett steps away from printed election results](http://www.niemanlab.org/2018/11/newsonomics-digital-defeats-print-is-the-headline-as-gannett-steps-away-from-printed-election-results/) (NiemanLab)
+  * [Newsonomics: “Digital defeats print” is the headline as Gannett steps away from printed election results](http://www.niemanlab.org/2018/11/newsonomics-digital-defeats-print-is-the-headline-as-gannett-steps-away-from-printed-election-results/) (Nieman Lab)
 
 
 
@@ -432,9 +432,9 @@
   * [Apple results: A record September quarter with $62.9B revenue](https://sixcolors.com/post/2018/11/reminder-apple-financial-results-released-today/) (Six Colors)
   * [Apple’s price hike strategy is paying off](https://www.theverge.com/2018/11/1/18053012/apple-q4-earnings-report-iphone-ipad-macbook-price-bump) (The Verge)
   * [Flickr will end 1TB of free storage and limit free users to 1,000 photos](https://www.theverge.com/2018/11/1/18051950/flickr-1000-photo-limit-free-accounts-changes-pro-subscription-smugmug) (The Verge)
-  * [Several thoughts from your old pal Jason](https://twitter.com/textfiles/status/1058012283761319936?s=11) (Twitter)
+  * [Several thoughts from your old pal Jason](https://twitter.com/textfiles/status/1058012283761319936?s=11) (Twitter/X)
   * [The Cartoon That Invented Internet Culture Gets a High-Definition Rerelease](http://nymag.com/intelligencer/2018/11/don-hertzfeldts-famous-cartoon-rejected-is-in-hd.html) (Intelligencer)
-  * [Private messages from 81,000 hacked Facebook accounts for sale](https://www.bbc.com/news/technology-46065796) (BBC News)
+  * [Private messages from 81,000 hacked Facebook accounts for sale](https://www.bbc.com/news/technology-46065796) (BBC)
   * [It’s not your imagination: Phone battery life is getting worse](https://www.washingtonpost.com/technology/2018/11/01/its-not-your-imagination-phone-battery-life-is-getting-worse/?utm_term=.9aad01b3e25b) (Washington Post)
   * [‘How the Internet Happened’ Review: Building a World Online](https://www.wsj.com/articles/how-the-internet-happened-review-building-a-world-online-1541111101) (WSJ)
 
@@ -444,7 +444,7 @@
 
   * [Google walkout: Pictures of Google workers leaving their desks in protest over sexual misconduct](https://www.businessinsider.com/google-walkout-live-pictures-of-protesting-google-workers-2018-11#the-protesters-have-a-list-of-five-demands-16) (Business Insider)
   * [Recode Tech and Media Website to Be Folded Into Vox.com](https://www.wsj.com/articles/tech-and-media-website-recode-to-be-folded-into-vox-com-1541081229) (WSJ)
-  * [New MacBook Air threatens both MacBook and MacBook Pro with Function Keys](https://appleinsider.com/articles/18/10/31/new-macbook-air-threatens-both-macbook-and-macbook-pro-with-function-keys) (Apple Insider)
+  * [New MacBook Air threatens both MacBook and MacBook Pro with Function Keys](https://appleinsider.com/articles/18/10/31/new-macbook-air-threatens-both-macbook-and-macbook-pro-with-function-keys) (AppleInsider)
   * [Opinion: The 2018 MacBook Air is the iPhone X’s ASP strategy all over again](https://9to5mac.com/2018/10/31/asp/) (9to5Mac)
   * [Apple's new T2 security chip will prevent hackers from eavesdropping on your microphone](https://techcrunch.com/2018/10/30/apple-t2-security-chip-microphone-eavesdropping/) (TechCrunch)
   * [WhatsApp found a place to show you ads](https://www.theverge.com/2018/11/1/18051294/whatsapp-status-advert-instagram-stories) (The Verge)
@@ -481,7 +481,7 @@
   * [Forget Watson, the Red Hat acquisition may be the thing that saves IBM](https://techcrunch.com/2018/10/28/forget-watson-the-red-hat-acquisition-may-be-the-thing-that-saves-ibm/) (TechCrunch)
   * [IBM’s Old Playbook](https://stratechery.com/2018/ibms-old-playbook/) (Stratechery)
   * [Copyright Law Just Got Better for Video Game History](https://motherboard.vice.com/en_us/article/zm9az5/copyright-law-just-got-better-for-video-game-history) (Motherboard)
-  * [Exemption to Prohibition on Circumvention of Copyright Protection Systems for Access Control Technologies](https://s3.amazonaws.com/public-inspection.federalregister.gov/2018-23241.pdf) (PDF)
+  * [Exemption to Prohibition on Circumvention of Copyright Protection Systems for Access Control Technologies](https://s3.amazonaws.com/public-inspection.federalregister.gov/2018-23241.pdf) (PDF - US Copyright Office, Library of Congress)
   * [Here are the 20 games shipping with the PlayStation Classic](https://techcrunch.com/2018/10/29/here-are-the-20-games-shipping-with-the-playstation-classic) (TechCrunch)
   * [DJI's latest Mavic 2 drone is built for search and rescue](https://www.engadget.com/2018/10/29/dji-mavic-2-enterprise-drone-search-rescue/) (Engadget)
   * [Two more platforms have suspended Gab in the wake of Pittsburgh shooting](https://www.theverge.com/2018/10/28/18034126/gab-social-network-stripe-joyent-deplatforming-hate-speech-pittsburgh-shooting) (TechCrunch)
@@ -498,7 +498,7 @@
   * [Snap Hits All-Time Low After Lackluster Earnings Report](https://www.cnbc.com/2018/10/25/snap-earnings-q3-2018.html) (CNBC)
   * [Copyright Office Ruling Issues Sweeping Right to Repair Reforms](https://ifixit.org/blog/11951/1201-copyright-final-rule/) (iFixit)
   * [In Groundbreaking Decision, Feds Say Hacking DRM to Fix Your Electronics Is Legal](https://motherboard.vice.com/en_us/article/xw9bwd/1201-exemptions-right-to-repair) (Motherboard)
-  * [How China's GPS 'Rival' Beidou is Plotting to Go Global](https://www.bbc.com/news/technology-45471959) (BBC News)
+  * [How China's GPS 'Rival' Beidou is Plotting to Go Global](https://www.bbc.com/news/technology-45471959) (BBC)
   * [AI Art at Christie’s Sells for $432,500](https://www.nytimes.com/2018/10/25/arts/design/ai-art-sold-christies.html) (NYTimes)
 
 
@@ -512,7 +512,7 @@
   * [The Team Behind XOXO is Taking Over Kickstarter’s Drip Crowdfunding Community](https://techcrunch.com/2018/10/24/xoxo-drip-kickstarter-xoxo-fest/) (TechCrunch)
   * [Older People Are Worse Than Young People at Telling Fact from Opinion](https://www.theatlantic.com/technology/archive/2018/10/older-people-are-worse-than-young-people-at-telling-fact-from-opinion/573739/) (The Atlantic)
   * [Younger Americans Are Better than Older Americans at Telling Factual News Statements from Opinions](http://www.pewresearch.org/fact-tank/2018/10/23/younger-americans-are-better-than-older-americans-at-telling-factual-news-statements-from-opinions/) (Pew Research Center)
-  * [VIDEO: Joseph Saelee vs. Jonas Neubeauer in CTWC 2018 Finals](https://twitter.com/Wario64/status/1054157968948645888) (Twitter)
+  * [VIDEO: Joseph Saelee vs. Jonas Neubeauer in CTWC 2018 Finals](https://twitter.com/Wario64/status/1054157968948645888) (Twitter/X)
 
 
 
@@ -529,7 +529,7 @@
 **Tuesday, October 23 2018 - iPhone XR Reviews**
 
   * [Amazon cloud chief Jassy follows Apple in calling for retraction of Chinese spy chip story](https://www.cnbc.com/2018/10/22/aws-ceo-jassy-follows-apple-calls-for-spy-chip-story-retraction.html) (CNBC)
-  * [Apple CEO Tim Cook Is Calling For Bloomberg To Retract Its Chinese Spy Chip Story](https://www.buzzfeednews.com/article/johnpaczkowski/apple-tim-cook-bloomberg-retraction) (Buzzfeed)
+  * [Apple CEO Tim Cook Is Calling For Bloomberg To Retract Its Chinese Spy Chip Story](https://www.buzzfeednews.com/article/johnpaczkowski/apple-tim-cook-bloomberg-retraction) (BuzzFeed)
   * [Supermicro CEO Joins Cook in Calling for Bloomberg to Retract Supply Chain Hack Story](https://www.macrumors.com/2018/10/22/supermicro-calls-for-hack-story-retraction/) (MacRumors)
   * [Oculus co-founder is leaving Facebook after cancellation of ‘Rift 2’ headset](https://techcrunch.com/2018/10/22/oculus-co-founder-is-leaving-facebook-after-cancellation-of-rift-2-headset/) (TechCrunch)
   * [Former Facebook engineer quit to build the programming tool he always wanted](https://www.cnbc.com/2018/10/22/andreessen-horowitz-leads-4point5-million-seed-round-in-replit.html) (CNBC)
@@ -606,7 +606,7 @@
   * [THE NEW PALM IS A TINY PHONE TO KEEP YOU AWAY FROM YOUR PHONE](https://www.theverge.com/2018/10/15/17974850/new-palm-smartphone-android-lifemode-time-well-spent-verizon) (The Verge)
   * [GENOME HACKERS SHOW NO ONE’S DNA IS ANONYMOUS ANYMORE](https://www.wired.com/story/genome-hackers-show-no-ones-dna-is-anonymous-anymore/) (Wired)
   * [Blockchain isn't about democracy and decentralisation – it's about greed](https://www.theguardian.com/technology/2018/oct/15/blockchain-democracy-decentralisation-bitcoin-price-cryptocurrencies) (The Guardian)
-  * [Tweetstorm about Google+ from](https://twitter.com/morganknutson/status/1049523067506966529) (Twitter)
+  * [Tweetstorm about Google+ from](https://twitter.com/morganknutson/status/1049523067506966529) (Twitter/X)
 
 
 
@@ -626,7 +626,7 @@
 
   * [Facebook purged over 800 accounts and pages pushing political messages for profit](https://www.washingtonpost.com/technology/2018/10/11/facebook-purged-over-accounts-pages-pushing-political-messages-profit/?utm_term=.602cd75f280c) (Washington Post)
   * [Apple inks $600M deal to license IP, acquire assets and talent from Dialog to expand chipmaking in Europe](https://techcrunch.com/2018/10/10/apple-is-paying-300m-in-cash-to-buy-a-part-of-dialog-semiconductor-and-expand-its-chipmaking-in-europe/) (TechCrunch)
-  * [Apple buys machine learning AR firm specializing in mixed realities](https://appleinsider.com/articles/18/10/10/apple-buys-machine-learning-ar-firm-specializing-in-mixed-realities) (Apple Insider)
+  * [Apple buys machine learning AR firm specializing in mixed realities](https://appleinsider.com/articles/18/10/10/apple-buys-machine-learning-ar-firm-specializing-in-mixed-realities) (AppleInsider)
   * [Samsung hopes these four cameras will save its mid-range phone lineup](https://www.theverge.com/2018/10/11/17963172/samsung-galaxy-a9-release-date-news-features-four-cameras) (The Verge)
   * [Gartner: Microsoft passes Acer to become top 5 PC vendor in the U.S.](https://venturebeat.com/2018/10/10/gartner-microsoft-passes-acer-to-become-top-5-pc-vendor-in-the-u-s/) (VentureBeat)
   * [Apple plans to give away original content for free to device owners as part of new digital TV strategy](https://www.cnbc.com/2018/10/10/apple-plans-to-give-away-original-content-for-free-to-device-owners.html) (CNBC)
@@ -667,7 +667,7 @@
   * [Facebook launches Portal auto-zooming video chat screens for $199/$349](https://techcrunch.com/2018/10/08/facebook-portal/) (TechCrunch)
   * [THE NEW AMAZON ECHO SHOW’S IMPROVED SCREEN AND BETTER SPEAKERS AREN’T ENOUGH](https://www.theverge.com/2018/10/8/17944022/new-amazon-echo-show-review-2018-alexa-speaker-video-camera) (The Verge)
   * [Microsoft’s xCloud service streams Xbox games to PCs, consoles, and mobile devices](https://www.theverge.com/2018/10/8/17950878/microsoft-xcloud-game-streaming-xbox-games-features) (The Verge)
-  * [Intel Announces 9th Gen Core CPUs](https://www.anandtech.com/show/13401/intel-9th-gen-cpus-9900k-9700k-9600k) (AnAndTech)
+  * [Intel Announces 9th Gen Core CPUs](https://www.anandtech.com/show/13401/intel-9th-gen-cpus-9900k-9700k-9600k) (AnandTech)
   * [Google Exposed User Data, Feared Repercussions of Disclosing to Public](https://www.wsj.com/articles/google-exposed-user-data-feared-repercussions-of-disclosing-to-public-1539017194?mod=e2twd) (WSJ)
   * [Supply Chain Security is the Whole Enchilada, But Who’s Willing to Pay for It?](https://krebsonsecurity.com/2018/10/supply-chain-security-is-the-whole-enchilada-but-whos-willing-to-pay-for-it/) (Krebs on Security)
   * [The Internet’s keepers? “Some call us hoarders—I like to say we’re archivists”](https://arstechnica.com/gaming/2018/10/the-internets-keepers-some-call-us-hoarders-i-like-to-say-were-archivists/) (Ars Technica)
@@ -689,7 +689,7 @@
 **Thursday, October 04 2018 - Biggest Hardware Hack Ever?**
 
   * [The Big Hack: How China Used a Tiny Chip to Infiltrate U.S. Companies](https://www.bloomberg.com/news/features/2018-10-04/the-big-hack-how-china-used-a-tiny-chip-to-infiltrate-america-s-top-companies) (Bloomberg Businessweek)
-  * [Russia cyber-plots: US, UK and Netherlands allege hacking](https://www.bbc.com/news/world-europe-45746837) (BBC News)
+  * [Russia cyber-plots: US, UK and Netherlands allege hacking](https://www.bbc.com/news/world-europe-45746837) (BBC)
   * [Nintendo Plans New Version of Switch Next Year](https://www.wsj.com/articles/nintendo-plans-new-version-of-switch-next-year-1538629322) (WSJ)
   * [LG V40 THINQ REVIEW: ONE PHONE, FIVE CAMERAS](https://www.theverge.com/2018/10/3/17933558/lg-v40-thinq-review-cameras-5-features-battery-screen-photo-quality) (The Verge)
   * [Verizon’s Severance Offer Goes to About 44,000 Employees](https://www.wsj.com/articles/verizons-severance-offer-goes-to-about-44-000-employees-1538587179?mod=rss_Technology&utm_source=dlvr.it&utm_medium=twitter) (WSJ)
@@ -715,7 +715,7 @@
 
   * [Amazon raises minimum wage to $15 for all US employees](https://www.cnbc.com/2018/10/02/amazon-raises-minimum-wage-to-15-for-all-us-employees.html) (CNBC)
   * [The Story of Henry Ford's $5 a Day Wages: It's Not What You Think](https://www.forbes.com/sites/timworstall/2012/03/04/the-story-of-henry-fords-5-a-day-wages-its-not-what-you-think/#7c39df1f766d) (Forbes)
-  * [Tesla delivered over 55,000 Model 3s in Q3](https://www.cnet.com/roadshow/news/tesla-q3-production/#ftag=COS-05-10aaa2h) (Road Show)
+  * [Tesla delivered over 55,000 Model 3s in Q3](https://www.cnet.com/roadshow/news/tesla-q3-production/#ftag=COS-05-10aaa2h) (CNET)
   * [Three US universities now let students use iPhone and Apple Watch as their campus ID card](https://9to5mac.com/2018/10/02/campus-id-cards-apple-wallet/) (9to5Mac)
   * [THESE TECH COMPANIES WILL NEED MORE WOMEN ON THEIR BOARDS](https://www.wired.com/story/these-tech-companies-will-need-more-women-on-boards/) (Wired)
   * [Google's Project Stream lets you play Assassin's Creed Odyssey in Chrome](https://www.cnet.com/news/googles-project-stream-lets-you-play-assassins-creed-odyssey-in-chrome/) (CNET)
@@ -815,7 +815,7 @@
 
 **Wednesday, September 19 2018 - HQ Wants to Play Wheel of Fortune**
 
-  * [The ACLU Is Charging Facebook With Gender Discrimination In Its Targeted Ads](https://www.buzzfeednews.com/article/nicolenguyen/aclu-is-charging-facebook-with-gender-discrimination-ad) (Buzzfeed News)
+  * [The ACLU Is Charging Facebook With Gender Discrimination In Its Targeted Ads](https://www.buzzfeednews.com/article/nicolenguyen/aclu-is-charging-facebook-with-gender-discrimination-ad) (BuzzFeed News)
   * [Facebook Is Letting Job Advertisers Target Only Men](https://www.propublica.org/article/facebook-is-letting-job-advertisers-target-only-men) (ProPublica)
   * [Amazon becoming 3rd-biggest digital ad platform](https://www.axios.com/amazon-becoming-3rd-biggest-digital-ad-platform-37338b9c-54f5-42cd-b081-79698e89f559.html) (Axios)
   * [Google Home Mini was the best-selling smart speaker in Q2](https://techcrunch.com/2018/09/19/google-home-mini-was-the-best-selling-smart-speaker-in-q2/) (TechCrunch)
@@ -841,7 +841,7 @@
 
   * [Are there any other billionaires out there to buy Fortune or Sports Illustrated?](https://www.recode.net/2018/9/16/17867814/sports-illustrated-fortune-money-buyers-financials-meredith-marc-benioff-salesforce) (Recode)
   * [Mobile social network Path, once a challenger to Facebook, is closing down](https://techcrunch.com/2018/09/17/rip-path/) (TechCrunch)
-  * [Here are over 150 new features and changes in iOS 12 for iPhone and iPad](https://appleinsider.com/articles/18/06/15/here-are-over-150-new-features-and-changes-in-ios-12-for-iphone-and-ipad) (Apple Insider)
+  * [Here are over 150 new features and changes in iOS 12 for iPhone and iPad](https://appleinsider.com/articles/18/06/15/here-are-over-150-new-features-and-changes-in-ios-12-for-iphone-and-ipad) (AppleInsider)
   * [Amazon Investigates Employees Leaking Data for Bribes](https://www.wsj.com/articles/amazon-investigates-employees-leaking-data-for-bribes-1537106401) (WSJ)
   * [Amazon Storefronts is a new retail hub exclusively for US small businesses](https://www.theverge.com/2018/9/17/17869198/amazon-storefronts-us-small-medium-businesses-featured-products-deals) (The Verge)
   * [Linus Torvalds apologizes for years of being a jerk, takes time off to learn empathy](https://arstechnica.com/gadgets/2018/09/linus-torvalds-apologizes-for-years-of-being-a-jerk-takes-time-off-to-learn-empathy/) (Ars Technica)
@@ -851,7 +851,7 @@
 
 **Friday, September 14 2018 - More Drama Inside Google**
 
-  * [Google Employees Are Quitting Over The Company’s Secretive China Search Project](https://www.buzzfeednews.com/article/carolineodonovan/google-project-dragonfly-employees-quitting) (Buzzfeed News)
+  * [Google Employees Are Quitting Over The Company’s Secretive China Search Project](https://www.buzzfeednews.com/article/carolineodonovan/google-project-dragonfly-employees-quitting) (BuzzFeed News)
   * [Google’s internal political battles keep spilling out into the public](https://www.theverge.com/2018/9/13/17853192/google-leaked-video-breitbart-2016-election-politics) (The Verge)
   * [The new heart-monitoring capabilities on the Apple Watch aren’t all that](https://qz.com/1389202/the-apple-watch-series-4-health-features-arent-all-that-impressive/) (Quartz)
   * [iPhone XS Max and Apple Watch Series 4 shipping dates now slipping into October](https://9to5mac.com/2018/09/14/iphone-xs-max-and-apple-watch-series-4-shipping-dates-now-slipping-into-october/) (9to5Mac)
@@ -865,7 +865,7 @@
 
   * [The iPhone Franchise](https://stratechery.com/2018/the-iphone-franchise/) (Stratechery)
   * [Making sense of the most confusing new iPhone lineup ever](https://www.fastcompany.com/90236094/making-sense-of-the-most-confusing-new-iphone-lineup-ever) (Fast Company)
-  * [Inbox, Google’s playground for email innovation, is going bye-bye](https://www.fastcompany.com/90235559/inbox-googles-playground-for-email-innovation-is-going-bye-bye) (Fact Company)
+  * [Inbox, Google’s playground for email innovation, is going bye-bye](https://www.fastcompany.com/90235559/inbox-googles-playground-for-email-innovation-is-going-bye-bye) (Fast Company)
   * [The Nintendo Switch online service is launching on September 18th](https://www.theverge.com/2018/9/12/17850516/nintendo-switch-online-service-release-date) (The Verge)
   * [How Procore Built The Cloud’s Hottest Unicorn By Bringing Software To Low-Tech Construction Sites](https://www.forbes.com/sites/alexkonrad/2018/09/12/how-procore-built-the-clouds-hottest-unicorn-bringing-software-to-low-tech-construction-sites/) (Forbes)
   * [Where in the World Is Larry Page?](https://www.bloomberg.com/news/features/2018-09-13/larry-page-is-a-no-show-with-google-under-a-harsh-spotlight) (Bloomberg Businessweek)
@@ -909,7 +909,7 @@
 
   * [Verizon’s Internet Boss Tim Armstrong in Talks to Leave](https://www.wsj.com/articles/verizons-internet-boss-in-talks-to-leave-1536321413) (WSJ)
   * [Tim Armstrong is headed out of Verizon. What happens to the $9 billion content company he is leaving behind?](https://www.recode.net/2018/9/7/17831210/tim-armstrong-leaving-verizon-oath-yahoo-aol-spinout) (Recode)
-  * [Charlie Warzel Twitter Thread](https://twitter.com/cwarzel/status/1037805443605643264) (Twitter)
+  * [Charlie Warzel Twitter Thread](https://twitter.com/cwarzel/status/1037805443605643264) (Twitter/X)
   * [HOW THAT MAGICAL JACK DORSEY–ALEX JONES PHOTO HAPPENED](https://www.wired.com/story/jack-dorsey-alex-jones-photo/) (Wired)
   * [A Facebook scientist tied to Cambridge Analytica has quietly left Facebook](https://www.fastcompany.com/90231904/a-facebook-employee-tied-to-cambridge-analytica-quietly-left-facebook) (Fast Company)
   * [Weed, whiskey, Tesla and a flamethrower: Elon Musk meets Joe Rogan](https://money.cnn.com/2018/09/07/technology/elon-musk-joe-rogan/index.html) (CNN Tech)
@@ -921,7 +921,7 @@
 
   * [U.S. charges North Korean operative in conspiracy to hack Sony Pictures, banks](https://www.washingtonpost.com/world/national-security/justice-department-to-announce-hacking-charges-against-north-korean-operative-the-charge--stemming-from-the-2014-sony-pictures-case--is-the-first-against-a-pyongyang-spy/2018/09/06/f477bfb2-b1d0-11e8-9a6a-565d92a3585d_story.html?utm_term=.9acd894f5135) (Washington Post)
   * [Lyft rolls out its first electric scooters in Denver](https://www.theverge.com/2018/9/6/17824040/lyft-electric-scooter-denver-dockless-public-transportation) (The Verge)
-  * [You Will Soon Be Able to Control Your Xbox With Alexa and Cortana](https://www.thurrott.com/xbox/xbox-one/172797/you-will-soon-be-able-to-control-your-xbox-with-alexa-and-cortana) (Thurrott)
+  * [You Will Soon Be Able to Control Your Xbox With Alexa and Cortana](https://www.thurrott.com/xbox/xbox-one/172797/you-will-soon-be-able-to-control-your-xbox-with-alexa-and-cortana) (Thurrott.com)
   * [Walmart partners with delivery logistics platform Bringg on last-mile grocery delivery](https://techcrunch.com/2018/09/06/walmart-partners-with-delivery-logistics-platform-bringg-on-last-mile-grocery-delivery/) (TechCrunch)
   * [The new Roomba could be the end of vacuuming](https://qz.com/1379965/the-new-roomba-could-be-the-end-of-vacuuming/) (Quartz)
   * [Kids' gaming platform Roblox raises $150M](https://techcrunch.com/2018/09/05/roblox-series-f/) (TechCrunch)
@@ -1014,7 +1014,7 @@
 **Monday, August 27 2018 - The Three New iPhones to Expect Next Month**
 
   * [Apple to Embrace iPhone X Design With New Colors, Bigger Screens](https://www.bloomberg.com/news/articles/2018-08-27/apple-to-embrace-iphone-x-design-with-new-colors-bigger-screens) (Bloomberg)
-  * [Berkshire Hathaway in talks for a stake in Paytm](https://tech.economictimes.indiatimes.com/news/internet/berkshire-hathaway-in-talks-for-a-stake-in-paytm/65555466) (Economic Times)
+  * [Berkshire Hathaway in talks for a stake in Paytm](https://tech.economictimes.indiatimes.com/news/internet/berkshire-hathaway-in-talks-for-a-stake-in-paytm/65555466) (The Economic Times)
   * [Microsoft Announces Xbox All Access](https://www.thurrott.com/xbox/xbox-one/166532/microsoft-announces-xbox-access) (Thurrott.com)
   * [Public Bravado, Private Doubts: Inside the Unraveling of Elon Musk’s Tesla Buyout](https://www.wsj.com/articles/public-bravado-private-doubts-how-elon-musks-tesla-plan-unraveled-1535326249) (WSJ)
   * [Why Elon Musk Reversed Course on Taking Tesla Private](https://www.nytimes.com/2018/08/25/business/elon-musk-tesla-private.html) (NYTimes)
@@ -1027,7 +1027,7 @@
 **Friday, August 24 2018 - Facebook Summons the Five Families**
 
   * [Google finds evidence of attack linked to Iran state media](https://www.axios.com/google-finds-evidence-of-attack-linked-to-iran-backed-media-1535046370-573d2b45-06eb-4499-802f-dcd8e8076bf7.html) (Axios)
-  * [Tech Companies Are Gathering For A Secret Meeting To Prepare A 2018 Election Strategy](https://www.buzzfeednews.com/article/kevincollier/tech-companies-are-gathering-for-a-secret-meeting-to) (Buzzfeed News)
+  * [Tech Companies Are Gathering For A Secret Meeting To Prepare A 2018 Election Strategy](https://www.buzzfeednews.com/article/kevincollier/tech-companies-are-gathering-for-a-secret-meeting-to) (BuzzFeed News)
   * [Microsoft Hit With U.S. Bribery Probe Over Deals in Hungary](https://www.wsj.com/articles/microsoft-hit-with-u-s-bribery-probe-over-deals-in-hungary-1535055576?mod=e2twd) (WSJ)
   * [23andMe will no longer let app developers read your DNA data](https://www.cnbc.com/2018/08/23/23andme-is-telling-developers-that-it-plans-to-shut-off-its-api-in-two-weeks.html) (CNBC)
   * [The Impossible Job: Inside Facebook’s Struggle to Moderate Two Billion People](https://motherboard.vice.com/en_us/article/xwk9zd/how-facebook-content-moderation-works) (Motherboard)
@@ -1041,7 +1041,7 @@
   * [DJI Mavic 2 Pro, Mavic 2 Zoom add Hasselblad quality and optical zoom to folding drones](https://www.cnet.com/reviews/dji-mavic-2-pro-preview/) (CNET)
   * [How the U.S. Has Failed to Protect the 2018 Election--and Four Ways to Protect 2020](https://www.lawfareblog.com/how-us-has-failed-protect-2018-election-and-four-ways-protect-2020) (Lawfare)
   * [Apple and Google Face Growing Revolt Over App Store ‘Tax’](https://www.bloomberg.com/news/articles/2018-08-22/apple-and-google-face-growing-revolt-over-app-store-tax) (Bloomberg)
-  * [The 30% Tax](https://avc.com/2018/08/the-30-tax/) (Fred Wilson)
+  * [The 30% Tax](https://avc.com/2018/08/the-30-tax/) (AVC)
 
 
 
@@ -1075,7 +1075,7 @@
   * [EU Weighs Regulations For Terrorist Content](https://www.ft.com/content/a4068e88-a22a-11e8-85da-eeb7a9ce36e4) (FT)
   * [‘Minecraft: Education Edition’ comes to iPad, as education features expand to mainstream version of game](https://www.geekwire.com/2018/minecraft-education-edition-comes-apples-ipad-education-features-expand-mainstream-version-game/) (GeekWire)
   * [Karma raises $12 million for marketplace that helps restaurants and supermarkets reduce food waste](https://venturebeat.com/2018/08/15/karma-raises-12-million-for-marketplace-that-helps-restaurants-and-supermarkets-reduce-food-waste/) (VentureBeat)
-  * [Arm Unveils Client CPU Performance Roadmap Through 2020 - Taking Intel Head On](https://www.anandtech.com/show/13226/arm-unveils-client-cpu-performance-roadmap) (AnAndTech)
+  * [Arm Unveils Client CPU Performance Roadmap Through 2020 - Taking Intel Head On](https://www.anandtech.com/show/13226/arm-unveils-client-cpu-performance-roadmap) (AnandTech)
   * [How TripAdvisor changed travel](https://www.theguardian.com/news/2018/aug/17/how-tripadvisor-changed-travel) (The Guardian)
   * [Women are 79 percent more likely to spend money on mobile games](https://www.theverge.com/2018/8/20/17759522/mobile-games-in-app-purchase-women-female-users-ios-android) (The Verge)
 
@@ -1084,8 +1084,8 @@
 **Friday, August 17 2018 - The Secret Netflix Subcategories**
 
   * [Google to debut display-equipped AI speaker before holidays](https://asia.nikkei.com/Business/Business-Trends/Google-to-debut-display-equipped-AI-speaker-before-holidays) (Nikkei Asian Review)
-  * [APNewsBreak: Google clarifies location-tracking policy](https://apnews.com/ef95c6a91eeb4d8e9dda9cad887bf211) (The Associated Press)
-  * [Crypto crash: Despite a strong quarter, Nvidia shares fall on disappointing forecast](https://siliconangle.com/2018/08/16/despite-another-strong-quarter-nvidia-shares-fall-disappointing-forecast/) (SiliconAngle)
+  * [APNewsBreak: Google clarifies location-tracking policy](https://apnews.com/ef95c6a91eeb4d8e9dda9cad887bf211) (AP)
+  * [Crypto crash: Despite a strong quarter, Nvidia shares fall on disappointing forecast](https://siliconangle.com/2018/08/16/despite-another-strong-quarter-nvidia-shares-fall-disappointing-forecast/) (SiliconANGLE)
   * [Wish, an Internet Dollar Store, Struggles to Keep Customers](https://www.theinformation.com/articles/wish-an-internet-dollar-store-struggles-to-keep-customers) (The Information)
   * [Silicon Valley is dismantling a priceless piece of its history](https://www.fastcompany.com/90220148/silicon-valley-is-dismantling-a-priceless-piece-of-its-history) (Fast Company)
   * [The Netflix ID Bible – Every Category on Netflix](https://www.whats-on-netflix.com/news/the-netflix-id-bible-every-category-on-netflix/?utm_medium=301&utm_source=whatsonnetflix) (What's on Netflix)
@@ -1127,11 +1127,11 @@
 
 **Monday, August 13 2018 - Does Google Track Even When You Say No?**
 
-  * [Lenovo Launches Ultra-Thin ThinkPad P1: X1 Carbon Meets Workstation](https://www.anandtech.com/show/13208/lenovo-launches-ultra-thin-thinkpad-p1) (AnAndTech)
+  * [Lenovo Launches Ultra-Thin ThinkPad P1: X1 Carbon Meets Workstation](https://www.anandtech.com/show/13208/lenovo-launches-ultra-thin-thinkpad-p1) (AnandTech)
   * [EVEN ANONYMOUS CODERS LEAVE FINGERPRINTS](https://www.wired.com/story/machine-learning-identify-anonymous-code) (Wired)
   * [Update on Taking Tesla Private](https://www.tesla.com/blog/update-taking-tesla-private) (Tesla)
   * [China has outspent the US by $24 billion in 5G technology since 2015, study shows](https://www.cnbc.com/2018/08/07/china-outspent-us-by-24-billion-in-5g-technology-since-2015.html) (CNBC)
-  * [An 11-Year-Old Changed The Results Of Florida's Presidential Vote At A Hacker Convention. Discuss.](https://www.buzzfeednews.com/article/kevincollier/voting-hackers-defcon-failures-manufacturers-ess) (Buzzfeed News)
+  * [An 11-Year-Old Changed The Results Of Florida's Presidential Vote At A Hacker Convention. Discuss.](https://www.buzzfeednews.com/article/kevincollier/voting-hackers-defcon-failures-manufacturers-ess) (BuzzFeed News)
   * [Dozens of Vegas slots went offline simultaneously during a hacker convention](https://mashable.com/2018/08/12/linq-casino-slots-offline-def-con-hackers/#zb2me2yBnqqM) (Mashable)
 
 
@@ -1305,7 +1305,7 @@
   * [Full transcript: Facebook CEO Mark Zuckerberg on Recode Decode](https://www.recode.net/2018/7/18/17575158/mark-zuckerberg-facebook-interview-full-transcript-kara-swisher) (Recode)
   * [Mark Zuckerberg clarifies: ‘I personally find Holocaust denial deeply offensive, and I absolutely didn’t intend to defend the intent of people who deny that.’](https://www.recode.net/2018/7/18/17588116/mark-zuckerberg-clarifies-holocaust-denial-offensive) (Recode)
   * [REDDIT REINVENTS THE CHAT ROOM WITH COMMUNITY CHAT](https://www.wired.com/story/reddit-introduces-subreddit-chat) (Wired)
-  * [The European Commission Versus Android](https://stratechery.com/2018/the-european-commission-versus-android/?utm_source=Memberful&utm_campaign=32467c5178-weekly_article_2018_07_19&utm_medium=email&utm_term=0_d4c7fece27-32467c5178-110902405) (Stretechery)
+  * [The European Commission Versus Android](https://stratechery.com/2018/the-european-commission-versus-android/?utm_source=Memberful&utm_campaign=32467c5178-weekly_article_2018_07_19&utm_medium=email&utm_term=0_d4c7fece27-32467c5178-110902405) (Stratechery)
   * [Project ‘Fuchsia’: Google Is Quietly Working on a Successor to Android](https://www.bloomberg.com/news/articles/2018-07-19/google-team-is-said-to-plot-android-successor-draw-skepticism) (Bloomberg)
   * [Google’s Fuchsia OS on the Pixelbook: It works! It actually works!](https://arstechnica.com/gadgets/2018/01/googles-fuchsia-os-on-the-pixelbook-it-works-it-actually-works/) (Ars Technica)
 
@@ -1394,7 +1394,7 @@
   * [Alphabet adds to transport bets with scooter deal](https://www.ft.com/content/821f4410-7bf4-11e8-bc55-50daf11b720d) (FT)
   * [N.S.A. Purges Hundreds of Millions of Call and Text Records](https://www.nytimes.com/2018/06/29/us/politics/nsa-call-records-purged.html) (NYTimes)
   * [IPO Market Posts Blistering First Half](https://www.wsj.com/articles/ipo-market-posts-blistering-first-half-1530523801?redirect=amp) (WSJ)
-  * [In Q2 2018, Global VC Scales Tipped In Favor Of Chinese Startups Over North America](https://news.crunchbase.com/news/in-q2-2018-global-vc-scales-tipped-in-favor-chinese-startups-over-north-america/) (CrunchBase)
+  * [In Q2 2018, Global VC Scales Tipped In Favor Of Chinese Startups Over North America](https://news.crunchbase.com/news/in-q2-2018-global-vc-scales-tipped-in-favor-chinese-startups-over-north-america/) (Crunchbase)
   * [These are the top iPhone apps of all time](https://techcrunch.com/2018/07/02/these-are-the-top-iphone-apps-of-all-time/) (TechCrunch)
   * [“Perhaps it is simpler to say that Intel…was disrupted”](https://medium.learningbyshipping.com/intel-disruption-594f806cfc21) (Steven Sinofsky)
 
@@ -1435,9 +1435,9 @@
 
   * [Uber wins the right to keep operating in London](https://www.theverge.com/2018/6/26/17500510/uber-london-license-appeal-court-decision) (The Verge)
   * [Wi-Fi security is starting to get its biggest upgrade in over a decade](https://www.theverge.com/circuitbreaker/2018/6/26/17501594/wpa3-wifi-security-certification) (The Verge)
-  * [Fortnite is generating more revenue than any other free game ever](https://www.recode.net/2018/6/26/17502072/fortnite-revenue-game-growth-318-million) (ReCode)
+  * [Fortnite is generating more revenue than any other free game ever](https://www.recode.net/2018/6/26/17502072/fortnite-revenue-game-growth-318-million) (Recode)
   * [Intel and the Danger of Integration](https://stratechery.com/2018/intel-and-the-danger-of-integration/) (Stratechery)
-  * [Steven Sinofsky Tweet Thread on the Above](https://twitter.com/stevesi/status/1011284522179031040) (Twitter)
+  * [Steven Sinofsky Tweet Thread on the Above](https://twitter.com/stevesi/status/1011284522179031040) (Twitter/X)
 
 
 
@@ -1445,7 +1445,7 @@
 
   * [Apple to Unveil High-End AirPods, Over-Ear Headphones For 2019](https://www.bloomberg.com/news/articles/2018-06-25/apple-is-said-to-amplify-its-audio-device-strategy-in-2019) (Bloomberg)
   * [The US now officially has the world's fastest supercomputer, knocking China off the top spot](https://www.techspot.com/news/75222-us-now-officially-has-world-fastest-supercomputer-knocking.html) (TechSport)
-  * [Is there a next act for one of Silicon Valley’s top investors after Uber? Benchmark and Bill Gurley are about to find out.](https://www.recode.net/2018/6/25/17466508/benchmark-bill-gurley-changes-vc-firm-fund) (ReCode)
+  * [Is there a next act for one of Silicon Valley’s top investors after Uber? Benchmark and Bill Gurley are about to find out.](https://www.recode.net/2018/6/25/17466508/benchmark-bill-gurley-changes-vc-firm-fund) (Recode)
   * [Here’s How That Tablet On The Table At Your Favorite Restaurant Is Hurting Your Waiter](https://www.buzzfeed.com/carolineodonovan/ziosk-presto-tabletop-tablet-restaurant-rating-servers?utm_term=.udW6G1L9K#.kqoaqk3oR) (BuzzFeed)
 
 
@@ -1513,7 +1513,7 @@
 
 **Wednesday, June 13 2018 - Major Twitter Changes**
 
-  * [Intel makes it a three-way race with AMD and Nvidia on graphics chips](https://www.marketwatch.com/story/intel-makes-it-a-three-way-race-with-amd-and-nvidia-on-graphics-chips-2018-06-12) (Marketwatch)
+  * [Intel makes it a three-way race with AMD and Nvidia on graphics chips](https://www.marketwatch.com/story/intel-makes-it-a-three-way-race-with-amd-and-nvidia-on-graphics-chips-2018-06-12) (MarketWatch)
   * [Bitcoin’s Price Was Artificially Inflated Last Year, Researchers Say](https://www.nytimes.com/2018/06/13/technology/bitcoin-price-manipulation.html) (NYTimes)
   * [E-Commerce Might Help Solve the Mystery of Low Inflation](https://www.nytimes.com/2018/06/11/business/economy/inflation-internet.html) (NYTimes)
   * [Fortnite on the Switch is good enough to make Sony’s cross-play policy look even more stupid](https://www.theverge.com/2018/6/13/17457738/fortnite-switch-review-ps4-xbox-cross-play) (The Verge)
@@ -1524,8 +1524,8 @@
 
   * [Scooter startup Bird is seeking a $2 billion valuation](https://www.axios.com/scooter-startup-bird-is-seeking-a-2-billion-valuation-1528813078-11187061-2a49-440c-a2e6-65e74faad5ec.html) (Axios)
   * [Microsoft’s Next-Gen Xbox Will Arrive in 2020](https://www.thurrott.com/xbox/161232/microsofts-next-gen-xbox-will-arrive-2020) (Thurrott.com)
-  * [The Guy Tapping His Head Meme Explained](http://nymag.com/selectall/2017/02/roll-safe-the-guy-tapping-head-meme-explained.html) (NYMag)
-  * [Inside the Binge Factory](http://www.vulture.com/2018/06/how-netflix-swallowed-tv-industry.html) (NYMag)
+  * [The Guy Tapping His Head Meme Explained](http://nymag.com/selectall/2017/02/roll-safe-the-guy-tapping-head-meme-explained.html) (New York Magazine)
+  * [Inside the Binge Factory](http://www.vulture.com/2018/06/how-netflix-swallowed-tv-industry.html) (New York Magazine)
   * [Blockchain's Once-Feared 51% Attack Is Now Becoming Regular](https://www.coindesk.com/blockchains-feared-51-attack-now-becoming-regular/) (CoinDesk)
   * [TED Residency](https://www.ted.com/about/programs-initiatives/ted-residency) (TED)
 
@@ -1570,9 +1570,9 @@
 
 **Tuesday, June 05 2018 - Intel Says "F— Everything! We're Doing 28 Cores!"**
 
-  * [Microsoft’s GitHub takeover sends shockwaves through the open-source developer ecosystem](https://siliconangle.com/blog/2018/06/04/microsofts-github-takeover-sends-shockwaves-open-source-developer-ecosystem/) (SiliconAngle)
+  * [Microsoft’s GitHub takeover sends shockwaves through the open-source developer ecosystem](https://siliconangle.com/blog/2018/06/04/microsofts-github-takeover-sends-shockwaves-open-source-developer-ecosystem/) (SiliconANGLE)
   * [Behind the Messy, Expensive Split Between Facebook and WhatsApp’s Founders](https://www.wsj.com/articles/behind-the-messy-expensive-split-between-facebook-and-whatsapps-founders-1528208641) (WSJ)
-  * [Are you scared yet? Meet Norman, the psychopathic AI](https://www.bbc.com/news/technology-44040008) (BBC News)
+  * [Are you scared yet? Meet Norman, the psychopathic AI](https://www.bbc.com/news/technology-44040008) (BBC)
   * [I Have No Mouth, and I Must Scream](https://en.wikipedia.org/wiki/I_Have_No_Mouth%2C_and_I_Must_Scream) (Wikipedia)
   * [Roko's basilisk](https://wiki.lesswrong.com/wiki/Roko%27s_basilisk) (LessWrong)
 
@@ -1591,7 +1591,7 @@
   * [Angry Facebook shareholders challenge Zuckerberg over 'corporate dictatorship'](https://www.theguardian.com/technology/2018/may/31/facebook-shareholder-meeting-mark-zuckerberg) (The Guardian)
   * [Apple Is Set to Unveil AR Upgrade, Software to Manage iPhone Use](https://www.bloomberg.com/news/articles/2018-05-31/apple-to-tout-digital-health-ar-features-at-software-conference) (Bloomberg)
   * [Apple’s WWDC 2018: iOS 12, macOS, and what else to expect](https://www.theverge.com/2018/5/31/17409110/apple-wwdc-rumors-ios-12-mac-os-2018-keynote-date) (The Verge)
-  * [WWDC 2018: What to expect from Apple’s big event](https://www.macworld.com/article/3275364/ios/wwdc-2018-how-to-watch-what-to-expect.html) (MacWorld)
+  * [WWDC 2018: What to expect from Apple’s big event](https://www.macworld.com/article/3275364/ios/wwdc-2018-how-to-watch-what-to-expect.html) (Macworld)
 
 
 
@@ -1617,12 +1617,12 @@
 
   * [Uber adds a panic button in its app](https://www.theverge.com/2018/5/29/17402172/uber-911-panic-button-app-live-us) (The Verge)
   * [Uber’s Exit From Southeast Asia Upsets Regulators and Drivers](https://www.nytimes.com/2018/05/28/technology/uber-grab-southeast-asia.html) (NYTimes)
-  * [Apple’s HomePod Speaker Finally Gets Multi-Room Audio And Stereo Mode](https://www.buzzfeed.com/nicolenguyen/apple-homepod-multi-room-stereo-mode) (Buzzfeed)
+  * [Apple’s HomePod Speaker Finally Gets Multi-Room Audio And Stereo Mode](https://www.buzzfeed.com/nicolenguyen/apple-homepod-multi-room-stereo-mode) (BuzzFeed)
   * [Papua New Guinea To Shutdown Facebook](http://news.pngfacts.com/2018/05/papua-new-guinea-to-shutdown-facebook.html) (Post Courier)
   * [Mark Zuckerberg on Facebook’s hardest year, and what comes next](https://www.vox.com/2018/4/2/17185052/mark-zuckerberg-facebook-interview-fake-news-bots-cambridge) (Vox)
-  * [Bid to Block Trump's Deal on ZTE Would Have Support, Rubio Says](https://www.bloomberg.com/news/articles/2018-05-27/rubio-sees-supermajority-backing-for-possible-bid-to-block-zte) (Bloomberg News)
+  * [Bid to Block Trump's Deal on ZTE Would Have Support, Rubio Says](https://www.bloomberg.com/news/articles/2018-05-27/rubio-sees-supermajority-backing-for-possible-bid-to-block-zte) (Bloomberg)
   * [The Next Privacy Battle in Europe Is Over This New Law](https://www.nytimes.com/2018/05/27/technology/europe-eprivacy-regulation-battle.html) (NYTimes)
-  * [How The Internet Is Changing The Way Dogs Find Homes](https://www.buzzfeed.com/graychapman/social-media-viral-memes-dog-rescue-adoption?utm_term=.dvyWqy6G78#.ph2V8eOA1K) (Buzzfeed)
+  * [How The Internet Is Changing The Way Dogs Find Homes](https://www.buzzfeed.com/graychapman/social-media-viral-memes-dog-rescue-adoption?utm_term=.dvyWqy6G78#.ph2V8eOA1K) (BuzzFeed)
 
 
 
@@ -1633,7 +1633,7 @@
   * [Tesla settles on auto-pilot](https://www.reuters.com/article/us-tesla-autopilot-lawsuit/tesla-settles-class-action-lawsuit-over-dangerous-autopilot-system-idUSKCN1IQ1SH) (Reuters)
   * [Alexa forwards private conversation by couple](https://www.kiro7.com/news/local/woman-says-her-amazon-device-recorded-private-conversation-sent-it-out-to-random-contact/755507974) (KIRO)
   * [Amazon’s statement on Alexa recording and forwarding](https://www.recode.net/2018/5/24/17391480/amazon-alexa-woman-secret-recording-echo-explanation) (Recode)
-  * [Piles of bike-sharing cycles](https://www.theatlantic.com/photo/2018/03/bike-share-oversupply-in-china-huge-piles-of-abandoned-and-broken-bicycles/556268/) (Atlantic)
+  * [Piles of bike-sharing cycles](https://www.theatlantic.com/photo/2018/03/bike-share-oversupply-in-china-huge-piles-of-abandoned-and-broken-bicycles/556268/) (The Atlantic)
 
 
 
@@ -1672,7 +1672,7 @@
 
 **Friday, May 18 2018 - Fortnite Comes to Android**
 
-  * [Tracking Firm LocationSmart Leaked Location Data for Customers of All Major U.S. Mobile Carriers Without Consent in Real Time Via Its Web Site](https://krebsonsecurity.com/2018/05/tracking-firm-locationsmart-leaked-location-data-for-customers-of-all-major-u-s-mobile-carriers-in-real-time-via-its-web-site/) (KrebsonSecurity)
+  * [Tracking Firm LocationSmart Leaked Location Data for Customers of All Major U.S. Mobile Carriers Without Consent in Real Time Via Its Web Site](https://krebsonsecurity.com/2018/05/tracking-firm-locationsmart-leaked-location-data-for-customers-of-all-major-u-s-mobile-carriers-in-real-time-via-its-web-site/) (Krebs on Security)
   * [The first wireless flying robotic insect takes off](http://www.washington.edu/news/2018/05/15/robofly/) (University of Washington)
   * [This Armada of Saildrones Could Conquer the Ocean](https://www.bloomberg.com/news/features/2018-05-15/this-man-is-building-an-armada-of-saildrones-to-conquer-the-ocean) (Bloomberg)
 
@@ -1748,7 +1748,7 @@
 **Tuesday, May 08 2018 - Google I/O Highlights**
 
   * [Link to the video of the full I/O keynote](https://youtu.be/ogfYd705cRs)
-  * [Best video I could find (in a rush) of the Duplex Demo](https://twitter.com/journeydan/status/993908878818529280) (Twitter)
+  * [Best video I could find (in a rush) of the Duplex Demo](https://twitter.com/journeydan/status/993908878818529280) (Twitter/X)
   * [Twitter has an unlaunched ‘Secret’ encrypted messages feature](https://techcrunch.com/2018/05/07/encrypted-dms/) (TechCrunch)
   * [Bitcoin Sees Wall Street Warm to Trading Virtual Currency](https://www.nytimes.com/2018/05/07/technology/bitcoin-new-york-stock-exchange.html) (NYTimes)
   * [Uber shows its flying car prototype, which looks like a giant drone](https://www.cnbc.com/2018/05/08/uber-flying-car-prototype.html) (CNBC)
@@ -1767,7 +1767,7 @@
 **Friday, May 04 2018 - Would You Pay For Facebook?**
 
   * [Facebook Weighs Ad-Free Subscription Option](https://www.bloomberg.com/news/articles/2018-05-04/facebook-is-said-to-research-ad-free-subscription-based-version) (Bloomberg)
-  * [Facebook May Have Secret Plans to Build a Satellite-Based Internet](https://spectrum.ieee.org/tech-talk/aerospace/satellites/facebook-may-have-secret-plans-to-launch-a-internet-satellite) (ieee spectrum)
+  * [Facebook May Have Secret Plans to Build a Satellite-Based Internet](https://spectrum.ieee.org/tech-talk/aerospace/satellites/facebook-may-have-secret-plans-to-launch-a-internet-satellite) (IEEE Spectrum)
   * [Instagram quietly launches payments for commerce](https://techcrunch.com/2018/05/03/instagram-payments/) (TechCrunch)
   * [Buffett's Berkshire Hathaway bought a stunning 75 million Apple shares in first quarter](https://www.cnbc.com/2018/05/03/buffetts-berkshire-hathaway-bought-stunning-75-million-apple-shares-in-first-quarter.html) (CNBC)
   * [Why Regulators Should Approve the T-Mobile/Sprint Deal](https://techpinions.com/why-regulators-should-approve-the-t-mobile-sprint-deal/52813) (Tech.pinions)

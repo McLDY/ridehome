@@ -46,7 +46,7 @@ title: Weekend Longreads 2020
 
 **Friday, December 11 2020**
 
-  * [Social Strikes Back](https://a16z.com/social-strikes-back/) (A16Z)
+  * [Social Strikes Back](https://a16z.com/social-strikes-back/) (a16z)
   * [“A damn stupid thing to do”—the origins of C](https://arstechnica.com/features/2020/12/a-damn-stupid-thing-to-do-the-origins-of-c/) (Ars Technica)
   * [7 Rejections](https://medium.com/@bchesky/7-rejections-7d894cbaa084) (Brian Chesky)
   * [Facebook Sees WhatsApp As Its Future, Antitrust Suit or Not](https://www.bloomberg.com/news/features/2020-12-09/facebook-fb-plans-to-turn-messaging-app-whatsapp-into-a-moneymaking-business?sref=sZAFdZwV) (Bloomberg Businessweek)
@@ -141,7 +141,7 @@ title: Weekend Longreads 2020
 
 **Friday, October 09 2020**
 
-  * [Inside the US campaign to cut China out of the tech supply chain](https://asia.nikkei.com/Spotlight/The-Big-Story/Inside-the-US-campaign-to-cut-China-out-of-the-tech-supply-chain) (NikkeiAsia)
+  * [Inside the US campaign to cut China out of the tech supply chain](https://asia.nikkei.com/Spotlight/The-Big-Story/Inside-the-US-campaign-to-cut-China-out-of-the-tech-supply-chain) (Nikkei Asia)
   * [Why media formats (like Snapchat Stories and TikTok music videos) become hits?](https://medium.com/@efeng/why-media-formats-like-snapchat-stories-and-tiktok-music-videos-become-hits-c6d2b9c79371) (Medium)
   * [THE MASK BARONS OF ETSY](https://www.theverge.com/21446951/etsy-mask-sales-sellers-shops-garment-industry-los-angeles) (The Verge)
   * [A Major Online Learning Platform Was Created by a Subterranean Religious ‘Cult’ Whose Leader Has Been Accused of Violence and Abuse](https://onezero.medium.com/a-major-online-learning-platform-was-created-by-a-subterranean-religious-cult-whose-leader-has-cec99e7adcaf) (OneZero)
@@ -175,7 +175,7 @@ title: Weekend Longreads 2020
   * [Exclusive: The Billionaire Who Wanted To Die Broke . . . Is Now Officially Broke](https://www.forbes.com/sites/stevenbertoni/2020/09/15/exclusive-the-billionaire-who-wanted-to-die-brokeis-now-officially-broke/#11a5ad443a2a) (Forbes)
   * [‘Interactive entertainment is the standard bearer of the entertainment business’](https://www.protocol.com/take-two-strauss-zelnick) (Protocol)
   * [Remote Work Is Killing the Hidden Trillion-Dollar Office Economy](https://marker.medium.com/remote-work-is-killing-the-hidden-trillion-dollar-office-economy-5800af06b007) (Marker)
-  * [Your Teenage Email Account Is a Lost Time Capsule](https://onezero.medium.com/your-teenage-email-account-is-a-lost-time-capsule-a7627d53c466) (One Zero)
+  * [Your Teenage Email Account Is a Lost Time Capsule](https://onezero.medium.com/your-teenage-email-account-is-a-lost-time-capsule-a7627d53c466) (OneZero)
   * [Why the Apple II Didn’t Support Lowercase Letters](https://www.vintagecomputing.com/index.php/archives/2833/why-the-apple-ii-didnt-support-lowercase-letters) (Vintage Computing And Gaming)
   * [This unheard Steve Jobs tape is part of an amazing trove of tech history](https://www.fastcompany.com/90541084/this-unheard-steve-jobs-tape-is-part-of-an-amazing-trove-of-tech-history?partner=feedburner&utm_source=feedly&utm_medium=webfeeds&utm_campaign=Feed:+fastcompany/headlines+\(Fast+Company\) (Fast Company)
 
@@ -194,7 +194,7 @@ title: Weekend Longreads 2020
 **Friday, September 04 2020**
 
   * [Cash App’s Surge During Covid-19 Pandemic Fuels Square Stock](https://www.wsj.com/articles/cash-apps-surge-during-covid-19-pandemic-fuels-square-stock-11599039003?mod=djemalertNEWS) (WSJ)
-  * [The Digital Future of Tabletop Games](https://a16z.com/2020/09/01/tabletop-games-go-digital/) (A16Z)
+  * [The Digital Future of Tabletop Games](https://a16z.com/2020/09/01/tabletop-games-go-digital/) (a16z)
   * [Robot Boats Leave Autonomous Cars in Their Wake](https://www.wsj.com/articles/robot-boats-leave-autonomous-cars-in-their-wake-11598673601?mod=djemalertNEWS) (WSJ)
   * [Tech Startup, Trying to Be Amazon for Farms, Runs Into Ag Giants](https://www.wsj.com/articles/tech-startup-trying-to-be-amazon-for-farms-runs-into-ag-giants-11598811850) (WSJ)
   * [Inside Fitbit’s Plan to Detect Covid Symptoms With a New Wearable](https://onezero.medium.com/inside-fitbits-plan-to-detect-covid-symptoms-with-a-new-wearable-f9888dd2b7f6) (OneZero)
@@ -230,7 +230,7 @@ title: Weekend Longreads 2020
   * [The Secret SIMs Used By Criminals to Spoof Any Number](https://www.vice.com/en_us/article/n7w9pw/russian-sims-encrypted) (Motherboard)
   * [How We Got the Favicon](https://thehistoryoftheweb.com/how-we-got-the-favicon/) (The History of the Web)
   * [The Black Internet Gold Rush That Wiped Away $75 Million in 18 Months](https://level.medium.com/the-black-internet-gold-rush-that-wiped-away-75-million-in-18-months-7c6be78ddc95) (Level)
-  * [A college kid’s fake, AI-generated blog fooled tens of thousands. This is how he made it.](https://www.technologyreview.com/2020/08/14/1006780/ai-gpt-3-fake-blog-reached-top-of-hacker-news/) (Technology Review)
+  * [A college kid’s fake, AI-generated blog fooled tens of thousands. This is how he made it.](https://www.technologyreview.com/2020/08/14/1006780/ai-gpt-3-fake-blog-reached-top-of-hacker-news/) (MIT Technology Review)
   * [The Return of Anonymous](https://www.theatlantic.com/technology/archive/2020/08/hacker-group-anonymous-returns/615058/) (The Atlantic)
 
 
@@ -241,7 +241,7 @@ title: Weekend Longreads 2020
   * [The New Network](https://thebulwark.com/the-new-network/) (The Bulwark)
   * [The Vigilante Hunting Down Cheaters in Video Games](https://www.vice.com/en_us/article/bv857z/gamerdoc-catching-banning-cheaters-hackers-overwatch-valorant) (Motherboard)
   * [The Next 'Mafia'? Mapping The Alumni Of Square](https://www.protocol.com/newsletters/pipeline/square-founders-alumni-mafia?rebelltitem=1#rebelltitem1) (Protocol)
-  * [Dan Rose Kindle Tweet Thread](https://twitter.com/drose_999/status/1287944667414196225) (Twitter)
+  * [Dan Rose Kindle Tweet Thread](https://twitter.com/drose_999/status/1287944667414196225) (Twitter/X)
   * [How TikTok’s Owner Tried, and Failed, to Cross the U.S.-China Divide](https://www.nytimes.com/2020/08/03/technology/tiktok-bytedance-us-china.html) (NYTimes)
 
 
@@ -259,8 +259,8 @@ title: Weekend Longreads 2020
 **Friday, July 24 2020**
 
   * [Robinhood Has Lured Young Traders, Sometimes With Devastating Results](https://www.nytimes.com/2020/07/08/technology/robinhood-risky-trading.html) (NYTimes)
-  * [Robinhood and How to Lose Money](https://themargins.substack.com/p/robinhood-and-how-to-lose-money) (The Margins)
-  * [Want to buy a parrot? Please login via Facebook.](https://restofworld.org/2020/bangladesh-economy-runs-on-facebook/) (Rest Of World)
+  * [Robinhood and How to Lose Money](https://themargins.substack.com/p/robinhood-and-how-to-lose-money) (Margins)
+  * [Want to buy a parrot? Please login via Facebook.](https://restofworld.org/2020/bangladesh-economy-runs-on-facebook/) (Rest of World)
   * [The Inside Story of How a Sleep Tracker Became the Hottest Device of the Pandemic](https://marker.medium.com/amp/p/e308a6cb5fbe?source=social.tw&__twitter_impression=true&s=09) (Marker)
   * [How Harvard’s Star Computer-Science Professor Built a Distance-Learning Empire](https://www.newyorker.com/news/our-local-correspondents/how-harvards-star-computer-science-professor-built-a-distance-learning-empire) (The New Yorker)
   * [The case for and against banning TikTok](https://www.vox.com/the-goods/2020/7/23/21334871/tiktok-ban-us-trump-china?scrolla=5eb6d68b7fedc32c19ef33b4) (Vox)
@@ -274,8 +274,8 @@ title: Weekend Longreads 2020
   * [Google’s secretive ATAP lab is imagining the future of smart devices](https://www.fastcompany.com/90525392/googles-secretive-atap-lab-is-imagining-the-future-of-smart-devices) (Fast Company)
   * [Inside Peacock’s Ambitious Plan to Crash a Crowded Streaming Field](https://variety.com/2020/tv/features/peacock-launch-streaming-comcast-nbcuniversal-1234697590/) (Variety)
   * [Everything you need to know about Palantir, the secretive company coming for all your data](https://www.vox.com/recode/2020/7/16/21323458/palantir-ipo-hhs-protect-peter-thiel-cia-intelligence) (Recode)
-  * [Sale of the Century: The Inside Story of Ethereum’s 2014 Premine](https://www.coindesk.com/sale-of-the-century-the-inside-story-of-ethereums-2014-premine) (Coindesk)
-  * [Apple Silicon: The Passing of Wintel](https://mondaynote.com/apple-silicon-the-passing-of-wintel-79a5ef66ad2b) (MondayNote)
+  * [Sale of the Century: The Inside Story of Ethereum’s 2014 Premine](https://www.coindesk.com/sale-of-the-century-the-inside-story-of-ethereums-2014-premine) (CoinDesk)
+  * [Apple Silicon: The Passing of Wintel](https://mondaynote.com/apple-silicon-the-passing-of-wintel-79a5ef66ad2b) (Monday Note)
 
 
 
@@ -297,7 +297,7 @@ title: Weekend Longreads 2020
   * [There are more streaming choices than ever — why are prices going up?](https://www.theverge.com/21310442/tv-streaming-youtube-fubo-price-increases-carrier-fees-disputes-costs-cable-television?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Apple’s Relentless Strategy, Execution, and Point of View](https://medium.learningbyshipping.com/apples-relentless-strategy-and-execution-7544a76aa26) (Learn By Shipping)
   * [Strategy Behind Blockbuster Grubhub Deal: Don’t Deliver](https://www.wsj.com/articles/strategy-behind-blockbuster-grubhub-deal-dont-deliver-11593266407?mod=djemalertNEWS) (WSJ)
-  * [Networks of self-driving trucks are becoming a reality in the US](https://www.vox.com/recode/2020/7/1/21308539/self-driving-autonomous-trucks-ups-freight-network?utm_campaign=vox&utm_content=chorus&utm_medium=social&utm_source=twitter) (recode)
+  * [Networks of self-driving trucks are becoming a reality in the US](https://www.vox.com/recode/2020/7/1/21308539/self-driving-autonomous-trucks-ups-freight-network?utm_campaign=vox&utm_content=chorus&utm_medium=social&utm_source=twitter) (Recode)
   * [Did a Chinese Hack Kill Canada’s Greatest Tech Company?](https://www.bloomberg.com/news/features/2020-07-01/did-china-steal-canada-s-edge-in-5g-from-nortel?cmpid=socialflow-twitter-business&utm_campaign=socialflow-organic&utm_source=twitter&utm_content=business&utm_medium=social&sref=MzDxCtkS) (Bloomberg Businessweek)
   * [Disney's Developed Movie-Quality Face-Swapping Technology That Promises to Change Filmmaking](https://gizmodo.com/disneys-developed-movie-quality-face-swapping-technolog-1844202003?scrolla=5eb6d68b7fedc32c19ef33b4) (Gizmodo)
 
@@ -393,10 +393,10 @@ title: Weekend Longreads 2020
 
 **Friday, May 01 2020**
 
-  * [Common Sense Comes Closer to Computers](https://www.quantamagazine.org/common-sense-comes-to-computers-20200430/) (Quanta)
+  * [Common Sense Comes Closer to Computers](https://www.quantamagazine.org/common-sense-comes-to-computers-20200430/) (Quanta Magazine)
   * [The challenges of developing autonomous vehicles during a pandemic](https://venturebeat.com/2020/04/28/challenges-of-developing-autonomous-vehicles-during-coronavirus-covid-19-pandemic/) (VentureBeat)
   * [This Should Be V.R.’s Moment. Why Is It Still So Niche?](https://www.nytimes.com/2020/04/30/technology/virtual-reality.html) (NYTimes)
-  * [Apple still depends on traditional American engineers, and is slowly losing them](https://appleinsider.com/articles/20/04/30/apple-still-depends-on-traditional-american-engineers-and-is-slowly-losing-them) (Apple Insider)
+  * [Apple still depends on traditional American engineers, and is slowly losing them](https://appleinsider.com/articles/20/04/30/apple-still-depends-on-traditional-american-engineers-and-is-slowly-losing-them) (AppleInsider)
   * [How Well Can Algorithms Recognize Your Masked Face?](https://www.wired.com/story/algorithms-recognize-masked-face/) (Wired)
   * [Inside the MIT spinoff that’s making Inception-style dream manipulation possible](https://www.digitaltrends.com/features/mit-dormio-dream-tracking-glove/) (Digital Trends)
   * [You Have a TikTok Hit! Now, Quick — Change the Title](https://www.rollingstone.com/music/music-features/tik-tok-hits-changing-titles-983383/) (Rolling Stone)
@@ -426,7 +426,7 @@ title: Weekend Longreads 2020
 
 **Friday, April 10 2020**
 
-  * [Can Airbnb Survive Coronavirus?](https://www.citylab.com/life/2020/04/coronavirus-safe-travel-airbnb-rental-business-host-bailout/608917/) (Citylab)
+  * [Can Airbnb Survive Coronavirus?](https://www.citylab.com/life/2020/04/coronavirus-safe-travel-airbnb-rental-business-host-bailout/608917/) (CityLab)
   * [Atlassian’s tools helped build today’s tech. How’s it prepping for the future?](https://www.protocol.com/atlassian-scott-farquhar-jira--transformation) (Protocol)
   * [Zuckerberg’s Jealousy Held Back Instagram and Drove Off Founders](https://www.bloomberg.com/news/features/2020-04-07/zuckerberg-s-jealousy-held-back-instagram-and-drove-off-founders) (Bloomberg Businessweek)
   * [Was Leisure Suit Larry Really an Accomplice in Early Banking Cyberattacks?](https://www.vice.com/en_us/article/epg9be/did-sierra-create-leisure-suit-larry-virus-stop-piracy) (Vice)
@@ -448,12 +448,12 @@ title: Weekend Longreads 2020
 
 **Friday, March 27 2020**
 
-  * [Everything Is So Fucked, You Might As Well Get A Facebook Portal](https://www.buzzfeednews.com/article/katienotopoulos/the-facebook-portal-is-good-now-unfortunately) (Buzzfeed News)
+  * [Everything Is So Fucked, You Might As Well Get A Facebook Portal](https://www.buzzfeednews.com/article/katienotopoulos/the-facebook-portal-is-good-now-unfortunately) (BuzzFeed News)
   * [We Need A Massive Surveillance Program](https://idlewords.com/2020/03/we_need_a_massive_surveillance_program.htm) (IdleWords.com)
   * [Bosses Panic-Buy Spy Software to Keep Tabs on Remote Workers](https://www.bloomberg.com/news/features/2020-03-27/bosses-panic-buy-spy-software-to-keep-tabs-on-remote-workers) (Bloomberg)
   * [Why Don’t We Just Ban Targeted Advertising?](https://www.wired.com/story/why-dont-we-just-ban-targeted-advertising/) (Wired)
-  * [DJI Won the Drone Wars, and Now It’s Paying the Price](https://www.bloomberg.com/news/features/2020-03-26/dji-s-drone-supremacy-comes-at-a-price) (BusinessWeek)
-  * [We visited a small Virginia town where drone deliveries have begun for real](https://www.inputmag.com/features/wing-google-alphabet-drone-delivery-christiansburg-virginia-medicine-supplies) (Input Magazine)
+  * [DJI Won the Drone Wars, and Now It’s Paying the Price](https://www.bloomberg.com/news/features/2020-03-26/dji-s-drone-supremacy-comes-at-a-price) (Bloomberg Businessweek)
+  * [We visited a small Virginia town where drone deliveries have begun for real](https://www.inputmag.com/features/wing-google-alphabet-drone-delivery-christiansburg-virginia-medicine-supplies) (Input)
 
 
 
@@ -461,7 +461,7 @@ title: Weekend Longreads 2020
 
   * [How Reddit's coronavirus community became a destination](https://www.nbcnews.com/tech/tech-news/how-reddit-s-coronavirus-community-became-destination-n1162661) (NBC News)
   * [Can Smart Thermometers Track the Spread of the Coronavirus?](https://www.nytimes.com/2020/03/18/health/coronavirus-fever-thermometers.html) (NYTimes)
-  * [Correlation and Market Meltdowns](https://avc.com/2020/03/correlation-and-market-meltdowns/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+AVc+%28A+VC%29) (Fred Wilson)
+  * [Correlation and Market Meltdowns](https://avc.com/2020/03/correlation-and-market-meltdowns/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+AVc+%28A+VC%29) (AVC)
   * [Zoom conquered video chat — now it has even bigger plans](https://www.protocol.com/zoom-videoconferencing-history-profit) (Protocol)
   * [The tech industry’s quest to help us sleep better is just beginning](https://www.fastcompany.com/90478002/jack-dorsey-is-sleeping-just-fine-thank-you) (Fast Company)
   * [How TikTok Is Taking the Tunes out of Pop](https://www.highsnobiety.com/p/tik-tok-renegade-no-melody-rap/?curator=MusicREDEF) (HighSnobiety)
@@ -482,12 +482,12 @@ title: Weekend Longreads 2020
 **Friday, March 06 2020**
 
   * [So you wanna buy a used IP address block?](https://blog.strom.com/wp/?p=7561) (Web Informant)
-  * [The Untold Story of the Man That Made Mainstream Encryption Possible](https://onezero.medium.com/the-untold-story-of-the-man-that-made-mainstream-encryption-possible-231c749d5005) (One Zero)
+  * [The Untold Story of the Man That Made Mainstream Encryption Possible](https://onezero.medium.com/the-untold-story-of-the-man-that-made-mainstream-encryption-possible-231c749d5005) (OneZero)
   * [Sportswriting’s future may depend on the Athletic, which is either reassuring or terrifying](https://www.washingtonpost.com/sports/2020/03/03/the-athletic-sports-media-future/) (Washington Post)
   * [Hideo Kojima’s Strange, Unforgettable Video-Game Worlds](https://www.nytimes.com/2020/03/03/magazine/hideo-kojima-death-stranding-video-game.html) (NYTimes Magazine)
   * [Can You Really Hire a Hit Man on the Dark Web?](https://www.nytimes.com/2020/03/04/technology/can-you-hire-a-hit-man-online.html) (NYTimes)
   * [This Utility Heats New York State—And Mines Its Own Bitcoin](https://www.bloomberg.com/news/articles/2020-03-05/this-utility-heats-new-york-state-and-mines-its-own-bitcoin?utm_source=twitter&utm_campaign=socialflow-organic&utm_medium=social&utm_content=crypto) (Bloomberg)
-  * [Classic iPod Hackers Say There’s No Better Way to Listen to Music](https://onezero.medium.com/classic-ipod-hackers-say-theres-no-better-way-to-listen-to-music-da754fa9ad35) (One Zero)
+  * [Classic iPod Hackers Say There’s No Better Way to Listen to Music](https://onezero.medium.com/classic-ipod-hackers-say-theres-no-better-way-to-listen-to-music-da754fa9ad35) (OneZero)
 
 
 
@@ -510,7 +510,7 @@ title: Weekend Longreads 2020
   * [How the BBC’s Netflix-killing plan was snuffed by myopic regulation](https://www.wired.co.uk/article/bbc-netflix-rival-failure) (Wired)
   * [Could micro-credentials compete with traditional degrees?](https://www.bbc.com/worklife/article/20200212-could-micro-credentials-compete-with-traditional-degrees?ocid=global_worklife_rss) (BBC)
   * [Debt is Coming](https://alexdanco.com/2020/02/07/debt-is-coming/) (AlexDanco.com)
-  * [The New Business of AI (and How It’s Different From Traditional Software)](https://a16z.com/2020/02/16/the-new-business-of-ai-and-how-its-different-from-traditional-software/) (A16Z)
+  * [The New Business of AI (and How It’s Different From Traditional Software)](https://a16z.com/2020/02/16/the-new-business-of-ai-and-how-its-different-from-traditional-software/) (a16z)
   * [Aircraft, Big and Small, Are Changing Our Relationship With Flight](https://www.nytimes.com/2020/02/19/technology/aviation-planes-drones.html) (NYTimes)
 
 
@@ -539,9 +539,9 @@ title: Weekend Longreads 2020
 
 **Friday, January 31 2020**
 
-  * [Every Company Will Be a Fintech Company](https://a16z.com/2020/01/21/every-company-will-be-a-fintech-company/) (Angela Strange)
+  * [Every Company Will Be a Fintech Company](https://a16z.com/2020/01/21/every-company-will-be-a-fintech-company/) (a16z)
   * [Don't Brush Off Mouth Tech As a Passing Fad](https://www.wired.com/story/mouth-tech/) (Wired)
-  * [The iPad's original software designer and program lead look back on the device's first 10 years](https://www.inputmag.com/tech/the-ipads-original-software-designer-and-program-lead-look-back-on-the-devices-first-10-years) (InPut)
+  * [The iPad's original software designer and program lead look back on the device's first 10 years](https://www.inputmag.com/tech/the-ipads-original-software-designer-and-program-lead-look-back-on-the-devices-first-10-years) (Input)
   * [Super Bowl 2020: The madness and magic behind the game’s first 4K HDR broadcast](https://www.digitaltrends.com/home-theater/super-bowl-2020-behind-the-scenes-first-4k-hdr-broadcast/) (Digital Trends)
   * [Researchers Are Racing to Make a Coronavirus Vaccine. Will It Help?](https://www.nytimes.com/2020/01/28/health/coronavirus-vaccine.html) (NYTimes)
   * [How Do Bats Live With So Many Viruses?](https://www.nytimes.com/2020/01/28/science/bats-coronavirus-Wuhan.html) (NYTimes)
@@ -567,7 +567,7 @@ title: Weekend Longreads 2020
 
   * [How Mormons Built the Next Silicon Valley While No One Was Looking](https://marker.medium.com/how-mormons-built-the-next-silicon-valley-while-no-one-was-looking-c50add577478) (Marker)
   * [All the money in the world couldn’t make Kinect happen](https://www.polygon.com/2020/1/14/21064608/microsoft-kinect-history-rise-and-fall) (Polygon)
-  * [The Promise of Cloud-Native Games](https://a16z.com/2020/01/14/cloud-native-games/) (A16Z)
+  * [The Promise of Cloud-Native Games](https://a16z.com/2020/01/14/cloud-native-games/) (a16z)
   * [The Metaverse: What It Is, Where to Find it, Who Will Build It, and Fortnite](https://www.matthewball.vc/all/themetaverse) (MatthewBall.vc)
   * [Islamic fintechs are on the rise — but how viable is this tailored offering?](https://sifted.eu/articles/islamic-fintechs-europe-survive/) (Sifted)
   * [The Big Question Now Facing Apple](https://www.aboveavalon.com/notes/2020/1/16/the-big-question-now-facing-apple) (Above Avalon)

@@ -44,16 +44,16 @@
 
 | Rank | Source | Articles |
 | --- | --- | --- |
-| 🥇 | **Bloomberg** | 15 |
-| 🥈 | **NYTimes** | 12 |
+| 🥇 | **NYTimes** | 12 |
+| 🥈 | **Bloomberg** | 11 |
 | 🥉 | **The Verge** | 11 |
 | 4 | Wired | 10 |
 | 5 | WSJ | 8 |
 | 6 | The Atlantic | 5 |
 | 7 | The New Yorker | 5 |
 | 8 | Ars Technica | 4 |
-| 9 | FT | 3 |
-| 10 | New York Magazine | 3 |
+| 9 | Bloomberg Businessweek | 4 |
+| 10 | FT | 4 |
 
 ---
 
@@ -99,7 +99,7 @@ Links whose title names the company in 2024:
 
 - 🏆 **Most Mentioned Company:** Apple, named in 218 titles
 - 📰 **Top Daily News Source:** Bloomberg with 250 links
-- 📖 **Top Longreads Source:** Bloomberg (15 articles)
+- 📖 **Top Longreads Source:** NYTimes (12 articles)
 - 📊 **Links Per Episode:** An average of 6.4 daily links kept listeners informed
 - 📅 **Consistency:** 245 daily episodes means coverage on most weekdays throughout the year
 - 🎯 **Quality Curation:** 1,676 total links from premium sources
@@ -108,7 +108,7 @@ Links whose title names the company in 2024:
 
 ## 📈 Key Takeaways
 
-In 2024, the AI race ran through nearly everything, as OpenAI introduced Sora, GPT-4o and its o1 reasoning model, Google rebranded its AI as Gemini and put AI Overviews into Search, Anthropic and Meta pushed Claude and Llama forward, and demand for Nvidia's chips surged while Intel cut jobs and parted with CEO Pat Gelsinger. Apple launched the Vision Pro and later scaled back its production, wound down its car project, and turned to Apple Intelligence and a ChatGPT partnership. Courts and regulators pressed Big Tech, with a judge ruling that Google had illegally monopolized search before the government sought a sale of Chrome, while Apple faced a US antitrust suit and changed its App Store rules in Europe. TikTok went from facing a House bill to losing an appeals court challenge to the law requiring its sale or ban, then took its fight to the Supreme Court, where Donald Trump also asked for a pause. The year also brought the CrowdStrike outage, the arrest of Telegram's Pavel Durov in France, and a surge of new users to Bluesky as an alternative to Elon Musk's X.
+The AI race ran through 2024, as OpenAI introduced Sora, GPT-4o and its o1 reasoning model, Google rebranded its AI as Gemini, Anthropic released new Claude models, and Nvidia rode the demand for AI chips, while Intel's struggles ended with CEO Pat Gelsinger's exit. Apple launched the Vision Pro early in the year, though reports later described scaled-back production, and it brought Apple Intelligence to iPhones in the fall. Regulators pressed Big Tech hard, with the EU forcing App Store changes, the U.S. suing Apple, and a judge ruling that Google had illegally monopolized search, after which U.S. regulators sought a sale of Chrome. TikTok went from facing a bill in Congress to asking the Supreme Court to block the law that threatened to ban it, and a faulty CrowdStrike update-linked Windows crash disrupted banks, airlines and broadcasters along the way.
 
 ---
 

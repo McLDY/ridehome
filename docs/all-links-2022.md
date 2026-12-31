@@ -29,7 +29,7 @@
 **Thursday, December 22 2022 - Thu. 12/22 – Caroline Drops A Dime**
 
   * [Two Bankman-Fried colleagues plead guilty to fraud](https://www.washingtonpost.com/business/2022/12/21/caroline-ellison-fraud-charges/) (Washington Post)
-  * [Twitter adds BTC and ETH price indexes to search function](https://cointelegraph.com/news/twitter-quietly-adds-btc-and-eth-price-indexes-to-search-function) (CoinTelegraph)
+  * [Twitter adds BTC and ETH price indexes to search function](https://cointelegraph.com/news/twitter-quietly-adds-btc-and-eth-price-indexes-to-search-function) (Cointelegraph)
   * [A New Chat Bot Is a ‘Code Red’ for Google’s Search Business](https://www.nytimes.com/2022/12/21/technology/ai-chatgpt-google-search.html) (NYTimes)
   * [YouTube Paying Roughly $2 Billion a Year for NFL Sunday Ticket](https://www.wsj.com/articles/youtube-cements-its-tv-shift-with-nfl-sunday-ticket-deal-11671711836?mod=djemalertNEWS) (WSJ)
   * [FCC proposes record $300 million fine against auto warranty robocall campaign](https://www.cyberscoop.com/fcc-robocall-fine-autowarranty/) (CyberScoop)
@@ -52,7 +52,7 @@
   * [Amazon Agrees to Settle EU Antitrust Cases, Avoiding Fines](https://www.wsj.com/articles/amazon-agrees-to-settle-eu-antitrust-cases-avoiding-fines-11671538014?mod=djemalertNEWS) (WSJ)
   * [Bitcoin Addresses Tied to Defunct Canadian Crypto Exchange QuadrigaCX Wake Up](https://www.coindesk.com/policy/2022/12/19/bitcoin-addresses-tied-to-defunct-canadian-crypto-exchange-quadrigacx-wake-up/) (CoinDesk)
   * [TikTok’s new feature will tell you why a particular video appeared in your For You feed](https://techcrunch.com/2022/12/20/tiktoks-tell-you-why-a-particular-video-appeared-in-for-you-feed/) (TechCrunch)
-  * [Apple to start making MacBooks in Vietnam by mid-2023](https://asia.nikkei.com/Spotlight/Supply-Chain/Apple-to-start-making-MacBooks-in-Vietnam-by-mid-2023) (NikkeiAsia)
+  * [Apple to start making MacBooks in Vietnam by mid-2023](https://asia.nikkei.com/Spotlight/Supply-Chain/Apple-to-start-making-MacBooks-in-Vietnam-by-mid-2023) (Nikkei Asia)
   * [Netflix’s Ad-Supported Tier Was Its Least Popular Plan, Analytics Firm Estimates](https://www.wsj.com/articles/netflixs-ad-supported-tier-was-its-least-popular-plan-in-launch-month-analytics-firm-estimates-11671539939?mod=djemalertNEWS) (WSJ)
   * [More than two million users have flocked to Mastodon since Elon Musk took over Twitter](https://www.theverge.com/2022/12/20/23518325/mastodon-monthly-active-users-twitter-elon-musk) (The Verge)
   * [Magna to Buy Veoneer Vehicle Safety Unit for $1.5 Billion](https://www.bloomberg.com/news/articles/2022-12-20/magna-to-buy-veoneer-vehicle-safety-unit-for-1-5-billion?sref=Szq5ylDR) (Bloomberg)
@@ -75,7 +75,7 @@
 **Friday, December 16 2022 - Fri. 12/16 – I Lied. More Twitter News Today.**
 
   * [Twitter suspends Mastodon’s account and bans links to Mastodon servers](https://techcrunch.com/2022/12/15/elon-musk-suspends-mastodon-twitter-account-over-elonjet-tracking/) (TechCrunch)
-  * [Twitter suspends journalists who have been covering Elon Musk and the company](https://www.nbcnews.com/tech/social-media/twitter-suspends-journalists-covering-elon-musk-company-rcna62032) (NBCNews)
+  * [Twitter suspends journalists who have been covering Elon Musk and the company](https://www.nbcnews.com/tech/social-media/twitter-suspends-journalists-covering-elon-musk-company-rcna62032) (NBC News)
   * [Accountant That Vetted Binance Reserves Halts Crypto Work](https://www.bloomberg.com/news/articles/2022-12-16/mazars-to-pause-all-work-for-crypto-clients-binance-says-lbqbamw7?sref=Szq5ylDR) (Bloomberg)
   * [Netflix lets advertisers take their money back after missing viewership targets](https://digiday.com/future-of-tv/netflix-lets-advertisers-take-their-money-back-after-missing-viewership-targets/) (Digiday)
 
@@ -111,7 +111,7 @@
 
   * [Federal prosecutors, SEC unveil charges against Sam Bankman-Fried](https://www.washingtonpost.com/technology/2022/12/13/sam-bankman-fried-ftx-hearing-bahamas-live/) (Washington Post)
   * [FTX founder Sam Bankman-Fried arrested in the Bahamas after U.S. files criminal charges](https://www.cnbc.com/2022/12/12/ftx-founder-sam-bankman-fried-arrested-in-the-bahamas-after-us-files-criminal-charges.html) (CNBC)
-  * [Jim Edwards thread summarizing the SEC complaint](https://twitter.com/Jim_Edwards/status/1602625628972490752) (Twitter)
+  * [Jim Edwards thread summarizing the SEC complaint](https://twitter.com/Jim_Edwards/status/1602625628972490752) (Twitter/X)
   * [Binance CEO addresses USDC outflows: 'feel free to withdraw any other stablecoin'](https://www.theblock.co/post/194398/binance-ceo-usdc-outflow) (The Block)
   * [AI art apps are cluttering the App Store’s Top Charts following Lensa AI’s success](https://techcrunch.com/2022/12/12/ai-art-apps-are-cluttering-the-app-stores-top-charts-following-lensa-ais-success/) (TechCrunch)
   * [Elon says Twitter will remove all legacy verifications ‘in a few months’](https://techcrunch.com/2022/12/12/elon-says-twitter-will-remove-all-legacy-verifications-in-a-few-months/) (TechCrunch)
@@ -125,7 +125,7 @@
   * [The Xiaomi 13 series launches as true Qualcomm Snapdragon 8 Gen 2 darling](https://www.androidpolice.com/xiaomi-13-pro-series-launch/) (Android Police)
   * [Binance Is Trying to Calm Investors, but Its Finances Remain a Mystery](https://www.wsj.com/articles/binance-is-trying-to-calm-investors-but-its-finances-remain-a-mystery-11670679351?mod=djemalertNEWS) (WSJ)
   * ['Abnormal' Altcoin Trading on Binance 'Just Market Behavior,' Says CEO](https://decrypt.co/116917/abnormal-altcoin-trading-on-binance-just-market-behavior-says-ceo) (Decrypt)
-  * [US Prosecutors Look to Charge Binance, Executives on Possible Money Laundering Violations: Reuters](https://www.coindesk.com/business/2022/12/12/us-prosecutors-look-to-charge-binance-and-cz-for-possible-money-laundering-violations-reuters/) (Coindesk)
+  * [US Prosecutors Look to Charge Binance, Executives on Possible Money Laundering Violations: Reuters](https://www.coindesk.com/business/2022/12/12/us-prosecutors-look-to-charge-binance-and-cz-for-possible-money-laundering-violations-reuters/) (CoinDesk)
   * [Twitter Blue to Relaunch Monday, With Blue Check Mark, Higher iOS Price, Company Says](https://www.cnet.com/news/social-media/twitter-blue-to-relaunch-monday-with-blue-check-mark-higher-ios-price-company-says/) (CNET)
   * [US Says Scientists Make Breakthrough in Nuclear Fusion Energy](https://www.bloomberg.com/news/articles/2022-12-12/nuclear-fusion-energy-breakthrough-made-by-scientists-in-us?sref=Szq5ylDR) (Bloomberg)
   * [The New Chatbots Could Change the World. Can You Trust Them?](https://www.nytimes.com/2022/12/10/technology/ai-chat-bot-chatgpt.html) (NYTimes)
@@ -144,7 +144,7 @@
 **Thursday, December 08 2022 - Thu. 12/08 – Explaining Those Lensa Magic Avatars**
 
   * [Apple Plans New Encryption System to Ward Off Hackers and Protect iCloud Data](https://www.wsj.com/articles/apple-plans-new-encryption-system-to-ward-off-hackers-and-protect-icloud-data-11670435635?mod=djemalertNEWS) (WSJ)
-  * [@matthew_d_green's twitter thread on Apple's new encryption push](https://twitter.com/matthew_d_green/status/1600567604015497216) (Twitter)
+  * [@matthew_d_green's twitter thread on Apple's new encryption push](https://twitter.com/matthew_d_green/status/1600567604015497216) (Twitter/X)
   * [FTX Founder Sam Bankman-Fried Is Said to Face Market Manipulation Inquiry](https://www.nytimes.com/2022/12/07/business/ftx-sbf-crypto-market-investigation.html) (NYTimes)
   * [Coinbase CEO Sees Revenue Falling 50% or More on Crypto Rout](https://www.bloomberg.com/news/articles/2022-12-07/coinbase-crypto-ceo-brian-armstrong-sees-revenue-falling-by-half-in-2022?sref=Szq5ylDR) (Bloomberg)
   * [AI selfies — and their critics — are taking the internet by storm](https://www.washingtonpost.com/technology/2022/12/08/lensa-ai-portraits/) (Washington Post)
@@ -172,7 +172,7 @@
   * [Exclusive: Musk’s Neuralink faces federal probe, employee backlash over animal tests](https://www.reuters.com/technology/musks-neuralink-faces-federal-probe-employee-backlash-over-animal-tests-2022-12-05/) (Reuters)
   * [Google Pixel 7 just got a bunch of exciting features — here’s what’s new](https://www.tomsguide.com/news/google-pixel-7-just-got-a-bunch-of-exciting-features-heres-whats-new) (Tom's Guide)
   * [Microsoft Raising Prices on New, First-Party Games Built for Xbox Series X|S to $70 in 2023](https://www.ign.com/articles/microsoft-raising-prices-new-first-party-games-xbox-series-70-2023-redfall-starfield) (IGN)
-  * [@sama's Tweets about ChatGPT](https://twitter.com/sama/status/1599668808285028353) (Twitter)
+  * [@sama's Tweets about ChatGPT](https://twitter.com/sama/status/1599668808285028353) (Twitter/X)
   * [Google Search brings continuous scrolling to desktop](https://www.theverge.com/2022/12/6/23495973/google-search-desktop-continuous-scrolling) (The Verge)
   * [Facebook threatens to ban news from platform if U.S. bill passes](https://www.marketwatch.com/story/facebook-threatens-to-ban-news-from-platform-if-u-s-bill-passes-11670275220) (MarketWatch)
   * [TSMC triples Arizona chip investment to $40bn](https://www.ft.com/content/f098bf3f-1ec6-4433-b4e2-fc1acde05628) (FT)
@@ -197,7 +197,7 @@
   * [Andreessen Horowitz's buzzy tech publication Future is shutting down](https://www.businessinsider.com/a16z-future-closes-staff-exit-2022-11?op=1) (Insider)
   * [Payments giant Stripe jumps into Web3 with tool that helps companies turn cash to crypto](https://fortune.com/crypto/2022/12/01/stripe-web3-new-tool-cash-to-crypto-payments/) (Fortune Crypto)
   * [AWS launches Application Composer, a low-code tool for building serverless apps](https://techcrunch.com/2022/12/01/aws-launches-application-composer-a-low-code-tool-for-building-serverless-apps/) (TechCrunch)
-  * [No more airplane mode? EU to allow calls on flights](https://www.bbc.com/news/technology-63786591) (BBC News)
+  * [No more airplane mode? EU to allow calls on flights](https://www.bbc.com/news/technology-63786591) (BBC)
   * [Silicon Valley startup beaming electricity wirelessly raises $30 million](https://www.reuters.com/technology/silicon-valley-startup-beaming-electricity-wirelessly-raises-30-million-2022-12-02/) (Reuters)
 
 
@@ -219,7 +219,7 @@
   * [India Becomes Biggest Smartwatch Market in Q3 2022](https://www.counterpointresearch.com/india-becomes-biggest-smartwatch-market-q3-2022/) (Counterpoint)
   * [Amazon Security Lake is a standards-based data lake for security data](https://techcrunch.com/2022/11/29/awss-new-amazon-security-lake-is-a-standards-based-data-lake-for-security-data/) (TechCrunch)
   * [Amazon Kindle Scribe review: absolutely adequate](https://www.theverge.com/23484927/amazon-kindle-scribe-e-reader-notetaking-pen-review) (The Verge)
-  * [Apple Music reveals top music in 2022 and listener charts](https://apnews.com/article/technology-entertainment-music-elton-john-cd536b3a09f22565bbeb26fe0d75d03a) (AP News)
+  * [Apple Music reveals top music in 2022 and listener charts](https://apnews.com/article/technology-entertainment-music-elton-john-cd536b3a09f22565bbeb26fe0d75d03a) (AP)
   * [Gorilla Glass Victus 2 could save your big phone from disastrous falls on concrete](https://www.techradar.com/news/gorilla-glass-victus-2-could-save-your-big-phone-from-disastrous-falls-on-concrete) (TechRadar)
   * [Sony is getting into the metaverse with a new motion-tracking system](https://www.theverge.com/2022/11/30/23485732/sony-mocopi-motion-capture-metaverse-vr-avatar-announcement-price?utm_campaign=theverge&utm_content=chorus&utm_medium=social&utm_source=twitter) (The Verge)
 
@@ -284,7 +284,7 @@
 **Friday, November 18 2022 - Fri. 11/18 – Twitter: Not Dead At The Time Of This Posting**
 
   * [Hundreds of employees say no to being part of Elon Musk’s ‘extremely hardcore’ Twitter](https://www.theverge.com/2022/11/17/23465274/hundreds-of-twitter-employees-resign-from-elon-musk-hardcore-deadline) (The Verge)
-  * [Tweet thread on why @peterclowes left Twitter](https://twitter.com/peterclowes/status/1593458225533313025) (Twitter)
+  * [Tweet thread on why @peterclowes left Twitter](https://twitter.com/peterclowes/status/1593458225533313025) (Twitter/X)
   * [Masayoshi Son owes $4.7bn to SoftBank following tech rout](https://www.ft.com/content/4e709f78-48fc-4713-8904-cf1d8588116c) (FT)
   * [End of an Era: Facebook Takes Sexuality, Religion, Address, and Politics Off of Your Profile](https://gizmodo.com/facebook-cuts-interested-in-religion-address-politics-1849796195) (Gizmodo)
 
@@ -299,7 +299,7 @@
   * [Google rolls out new features across Maps, Search and Shopping](https://techcrunch.com/2022/11/17/google-new-features-across-maps-search-shopping/) (TechCrunch)
   * [Intel unveils real-time deepfake detector, claims 96% accuracy rate](https://venturebeat.com/ai/intel-unveils-real-time-deepfake-detector-claims-96-accuracy-rate/) (VentureBeat)
   * [Cloud computing: Microsoft and Nvidia are building a 'massive' AI supercomputer. Here's why](https://www.zdnet.com/article/microsoft-nvidia-partner-to-build-a-massive-ai-supercomputer-in-the-cloud/) (ZDNet)
-  * [Microsoft and Nvidia team up to build massive cloud AI supercomputer](https://www.siliconrepublic.com/machines/microsoft-and-nvidia-team-up-to-build-massive-ai-cloud-supercomputer) (SiliconRepublic)
+  * [Microsoft and Nvidia team up to build massive cloud AI supercomputer](https://www.siliconrepublic.com/machines/microsoft-and-nvidia-team-up-to-build-massive-ai-cloud-supercomputer) (Silicon Republic)
 
 
 
@@ -349,7 +349,7 @@
 **Thursday, November 10 2022 - Thu. 11/10 – Binance Lets FTX Dangle**
 
   * [Binance Walks Away From Deal to Rescue FTX](https://www.wsj.com/articles/binance-is-said-to-be-likely-to-walk-away-from-deal-to-buy-ftx-11668020963?mod=djemalertNEWS) (WSJ)
-  * [SBF Tweet Storm This Morning](https://twitter.com/sbf_ftx/status/1590709166515310593) (Twitter)
+  * [SBF Tweet Storm This Morning](https://twitter.com/sbf_ftx/status/1590709166515310593) (Twitter/X)
   * [FTX’s Collapse Spurs $10 Billion Drop in Decentralized Finance](https://www.bloomberg.com/news/articles/2022-11-09/ftx-s-collapse-spurs-10-billion-drop-in-decentralized-finance?sref=Szq5ylDR) (Bloomberg)
   * [Twitter begins to roll out, then kills, grey checkmarks for high-profile accounts](https://techcrunch.com/2022/11/09/twitter-begins-to-roll-out-grey-checkmarks-for-high-profile-accounts/) (TechCrunch)
   * [Apple will spend $450 million with Globalstar and others to enable emergency satellite texting](https://www.cnbc.com/2022/11/10/apple-spending-450-million-with-globalstar-others-for-satellite-texting.html) (CNBC)
@@ -365,7 +365,7 @@
   * [Twitter’s solution for ruining verification is another check mark](https://www.theverge.com/2022/11/8/23448184/twitter-verification-official-checkmark-gray-blue) (The Verge)
   * [Disney+ reaches 164.2M subscribers as it prepares for ad-supported tier launch](https://techcrunch.com/2022/11/08/disney-reports-fourth-quarter-results-2022/) (TechCrunch)
   * [The Story of Sam Bankman-Fried’s Backroom Deal With Binance’s CZ](https://www.coindesk.com/layer2/2022/11/08/the-story-of-sam-bankman-frieds-backroom-deal-with-binances-cz/) (CoinDesk)
-  * [Lucas Nuzzi (Twitter Thread)](https://twitter.com/LucasNuzzi/status/1590122590206824448) (Twitter)
+  * [Lucas Nuzzi (Twitter Thread)](https://twitter.com/LucasNuzzi/status/1590122590206824448) (Twitter/X)
   * [FTX Venture Investors Fear Total Wipeout in Binance Rescue Deal](https://www.theinformation.com/articles/ftx-venture-investors-fear-total-wipeout-in-binance-rescue-deal?rc=64g9cw) (The Information)
 
 
@@ -386,7 +386,7 @@
   * [Apple Issues iPhone 14 Pro Shipment Warning Ahead of Holiday Shopping Season](https://www.macrumors.com/2022/11/06/apple-warns-of-lower-iphone-14-pro-shipments/) (MacRumors)
   * [Apple’s Next Change for Siri: Dropping ‘Hey’ From ‘Hey Siri’ Trigger](https://www.bloomberg.com/news/newsletters/2022-11-06/apple-s-next-change-for-siri-dropping-the-hey-in-hey-siri-trigger-phrase-la5gup9j?sref=Szq5ylDR) (Bloomberg)
   * [Airbnb to Make Cleaning Fees Clearer on Searches After Customer Complaints](https://www.wsj.com/articles/airbnb-cleaning-fees-rates-departure-11667779247?mod=djemalertNEWS) (WSJ)
-  * [Elon Musk Appears To Threaten Advertisers Wary Of His Twitter Takeover](https://www.huffpost.com/entry/elon-musk-advertisers-twitter-takeover_n_63668d58e4b06f38ded50364) (HuffingtonPost)
+  * [Elon Musk Appears To Threaten Advertisers Wary Of His Twitter Takeover](https://www.huffpost.com/entry/elon-musk-advertisers-twitter-takeover_n_63668d58e4b06f38ded50364) (Huffington Post)
 
 
 
@@ -416,7 +416,7 @@
 **Wednesday, November 02 2022 - Wed. 11/02 – PlayStation VR2 Deets Revealed**
 
   * [PlayStation VR2 launches on February 22nd for $549.99](https://www.theverge.com/2022/11/2/23436550/sony-playstation-vr2-release-date-price-features-games) (The Verge)
-  * [Elon Musk to charge verified Twitter users to give ‘power to the people’](https://www.siliconrepublic.com/business/elon-musk-twitter-verified-blue-tick-subscription-advertising) (SiliconRepublic)
+  * [Elon Musk to charge verified Twitter users to give ‘power to the people’](https://www.siliconrepublic.com/business/elon-musk-twitter-verified-blue-tick-subscription-advertising) (Silicon Republic)
   * [Elon Musk’s Twitter is working on paid-video feature with ‘high’ risk](https://www.washingtonpost.com/technology/2022/11/01/elon-musk-twitter-paywalled-video/) (Washington Post)
   * [Tumblr will now allow nudity but not explicit sex](https://www.theverge.com/2022/11/1/23435516/tumblr-porn-ban-modified-nudity-allowed-sexually-explicit-depictions-banned) (The Verge)
   * [Twitch opens Guest Star up so anyone can run their own talk show not](https://techcrunch.com/2022/11/01/twitch-guest-star-wide-release/) (TechCrunch)
@@ -432,7 +432,7 @@
   * [YouTube’s Primetime Channels bring streaming movies and TV into the YouTube app](https://www.theverge.com/2022/11/1/23433617/youtube-primetime-channels-streaming-tv-movies) (The Verge)
   * [Amazon Prime now comes with a full music catalog of 100 million songs and ad-free podcasts](https://techcrunch.com/2022/11/01/amazon-prime-now-comes-with-a-full-music-catalog-of-100-million-songs-and-ad-free-podcasts/) (TechCrunch)
   * [Uber Shares Jump as Strong Ridership Eases Inflation Worries](https://www.bloomberg.com/news/articles/2022-11-01/uber-beats-sales-estimates-on-strong-ridership-driver-supply?sref=Szq5ylDR) (Bloomberg)
-  * [PlayStation Plus has lost nearly 2 million subscribers since its revamp](https://www.videogameschronicle.com/news/playstation-plus-has-lots-nearly-2-million-subscribers-since-its-revamp/) (VGC)
+  * [PlayStation Plus has lost nearly 2 million subscribers since its revamp](https://www.videogameschronicle.com/news/playstation-plus-has-lots-nearly-2-million-subscribers-since-its-revamp/) (Video Games Chronicle)
 
 
 
@@ -534,7 +534,7 @@
 
   * [Netflix adds more than 2.4 million subscribers, reveals details about password-sharing crackdown](https://www.cnbc.com/2022/10/18/netflix-nflx-earnings-q3-2022.html) (CNBC)
   * [The New Netflix Age Has Arrived](https://puck.news/the-new-netflix-age-has-arrived/?_cio_id=f6c6060685df01a6dd0c&utm_campaign=What+I%27m+Hearing%2B+-+LEADS+%2810%2F18%2F22%29&utm_content=What+I%27m+Hearing%2B+-+LEADS+%2810%2F18%2F22%29&utm_medium=email_action&utm_source=customer.io) (Puck)
-  * [The iPad’s erratic odyssey continues](https://sixcolors.com/post/2022/10/the-ipads-erratic-odyssey-continues/) (Jason Snell)
+  * [The iPad’s erratic odyssey continues](https://sixcolors.com/post/2022/10/the-ipads-erratic-odyssey-continues/) (Six Colors)
   * [Jack Dorsey-Founded Bluesky Unveils Roadmap for Decentralized Social Networks](https://decrypt.co/112332/jack-dorsey-founded-bluesky-unveils-roadmap-for-decentralized-social-network) (Decrypt)
   * [AI content platform Jasper raises $125M at a $1.5B valuation](https://techcrunch.com/2022/10/18/ai-content-platform-jasper-raises-125m-at-a-1-7b-valuation/) (TechCrunch)
 
@@ -694,7 +694,7 @@
   * [Apple Ditches iPhone Production Increase After Demand Falters](https://www.bloomberg.com/news/articles/2022-09-28/apple-iphone-14-sales-not-strong-enough-to-trigger-production-boost?sref=Szq5ylDR) (Bloomberg)
   * [The latest iPadOS 16 beta brings Stage Manager to older iPad Pro models](https://www.engadget.com/apple-ipad-os-16-stage-manager-for-older-i-pads-171218520.html) (Engadget)
   * [Intel’s 13th Gen processors arrive October 20th with $589 flagship Core i9-13900K](https://www.theverge.com/2022/9/27/23374386/intel-13th-gen-processors-release-date-price-raptor-lake?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Intel Arc A770 graphics card to launch October 12 for $329](https://www.pcgamer.com/intel-arc-a770-price-release-date/) (PCGamer)
+  * [Intel Arc A770 graphics card to launch October 12 for $329](https://www.pcgamer.com/intel-arc-a770-price-release-date/) (PC Gamer)
   * [NFT Trading Volumes Collapse 97% From January Peak](https://www.bloomberg.com/news/articles/2022-09-28/nft-volumes-tumble-97-from-2022-highs-as-frenzy-fades-chart?sref=Szq5ylDR) (Bloomberg)
   * [Twitter says Elon Musk’s own data scientists did not back up bots claims](https://www.ft.com/content/3ca2e577-0115-40d7-b4ae-96e800e8c0eb) (FT)
   * [Turnstile is Cloudflare’s latest attempt to rid the web of CAPTCHAs](https://www.theverge.com/2022/9/28/23367035/cloudflare-turnstile-captcha-bot-blocker-beta) (The Verge)
@@ -812,7 +812,7 @@
   * [U.S. Treasury Department releases Tornado Cash guidance](https://www.axios.com/2022/09/13/us-treasury-department-tornado-cash-guidance) (Axios)
   * [Google Suffers Setback in Court Fight to Topple Record EU Fine](https://www.bloomberg.com/news/articles/2022-09-14/google-loses-most-of-its-eu-case-over-record-android-fine?sref=Szq5ylDR) (Bloomberg)
   * [EA will debut new anti-cheat tech with 'FIFA 23' on PC](https://www.engadget.com/ea-anti-cheat-tech-fifa-23-pc-kernel-191136885.html) (Engadget)
-  * [Apple to use TSMC's next 3-nm chip tech in iPhones, Macs next year](https://asia.nikkei.com/Business/Tech/Semiconductors/Apple-to-use-TSMC-s-next-3-nm-chip-tech-in-iPhones-Macs-next-year) (NikkeiAsia)
+  * [Apple to use TSMC's next 3-nm chip tech in iPhones, Macs next year](https://asia.nikkei.com/Business/Tech/Semiconductors/Apple-to-use-TSMC-s-next-3-nm-chip-tech-in-iPhones-Macs-next-year) (Nikkei Asia)
   * [We finally got our hands and eyes on the PlayStation VR2](https://www.theverge.com/2022/9/14/23351946/playstation-vr-psvr-2-hands-on-impressions-horizon-call-of-the-mountain-sony?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [What we learned when Twitter whistleblower Mudge testified to Congress](https://techcrunch.com/2022/09/13/twitter-whistleblower-mudge-congress/) (TechCrunch)
   * [Apple iPhone 14 review: meet the iPhone 13S](https://www.theverge.com/23352282/iphone-14-review-apple?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
@@ -825,7 +825,7 @@
   * [Google canceled its next Pixelbook and shut down the team building it](https://www.theverge.com/2022/9/12/23348999/google-pixelbook-canceled-team-shut-down?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Twitter starts rolling out podcasts to Blue subscribers](https://www.engadget.com/twitter-space-tab-podcasts-twitter-blue-subscribers-211205990.html) (Engadget)
   * [Extreme California heat knocks key Twitter data center offline](https://www.cnn.com/2022/09/12/tech/twitter-data-center-california-heat-wave/) (CNN)
-  * [Splatoon 3 has smashed Switch launch records in Japan](https://www.videogameschronicle.com/news/splatoon-3-has-smashed-switch-launch-records-in-japan/) (VideoGamesChronicle)
+  * [Splatoon 3 has smashed Switch launch records in Japan](https://www.videogameschronicle.com/news/splatoon-3-has-smashed-switch-launch-records-in-japan/) (Video Games Chronicle)
   * [The Cheapest Kindle Is Now Less Cheap, but It’s Got a Better Screen](https://gizmodo.com/kindle-cheapest-version-upgrade-more-expensive-screen-1849525251?scrolla=5eb6d68b7fedc32c19ef33b4) (Gizmodo)
   * [Intel just leaked its 13th Gen processor specs](https://www.theverge.com/2022/9/13/23350509/intel-13th-gen-core-i5-i7-i9-specs-leak?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [iOS 16 review: unlocking the lock screen](https://www.theverge.com/23347903/ios-16-review-iphone-apple?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
@@ -873,7 +873,7 @@
   * [Google confirms Pixel 7 series will run on new ‘Tensor G2’ chip](https://9to5google.com/2022/09/06/pixel-7-google-tensor-g2/) (9to5Google)
   * [Meta Connect Is A One-Day Virtual Event On October 11th](https://uploadvr.com/meta-connect-date-october-11/) (UploadVR)
   * [Ring finally brings end-to-end encryption to its flagship video doorbells](https://www.theverge.com/2022/9/7/23340150/ring-end-to-end-encryption-video-doorbell-security-camera-battery?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Albania cuts diplomatic ties with Iran over July cyberattack](https://apnews.com/article/nato-technology-iran-middle-east-6be153b291f42bd549d5ecce5941c32a) (APNews)
+  * [Albania cuts diplomatic ties with Iran over July cyberattack](https://apnews.com/article/nato-technology-iran-middle-east-6be153b291f42bd549d5ecce5941c32a) (AP)
 
 
 
@@ -894,7 +894,7 @@
   * [Apple settles lawsuit with developer over App Store rejections and scams](https://techcrunch.com/2022/09/01/apple-settles-lawsuit-with-developer-over-app-store-rejections-and-scams/) (TechCrunch)
   * [Meta, Qualcomm sign pact on custom virtual reality chips](https://www.reuters.com/technology/meta-qualcomm-strike-agreement-custom-virtual-reality-chips-2022-09-02/) (Reuters)
   * [Next-gen USB promises to be twice as fast, using cables you may already own](https://www.theverge.com/2022/9/1/23332838/usb-4-version-2-80-gbps-thunderbolt?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [More USB-C speed won't fix users' problems with cables](https://appleinsider.com/articles/22/09/02/more-usb-c-speed-wont-fix-users-problems-with-cables) (Apple Insider)
+  * [More USB-C speed won't fix users' problems with cables](https://appleinsider.com/articles/22/09/02/more-usb-c-speed-wont-fix-users-problems-with-cables) (AppleInsider)
 
 
 
@@ -906,7 +906,7 @@
   * [Disney Explores Membership Program Like Amazon Prime to Offer Discounts and Perks](https://www.wsj.com/articles/disney-explores-amazon-prime-like-membership-program-to-offer-discounts-and-perks-11661978329?mod=djemalertNEWS) (WSJ)
   * [Lenovo’s ThinkPad X1 Fold Gen 2 is bigger, better, and way more powerful](https://www.xda-developers.com/lenovo-thinkpad-x1-fold-gen-2-announcement/) (XDA Developers)
   * [An AI-Generated Artwork Won First Place at a State Fair Fine Arts Competition, and Artists Are Pissed](https://www.vice.com/en/article/bvmvqm/an-ai-generated-artwork-won-first-place-at-a-state-fair-fine-arts-competition-and-artists-are-pissed) (Motherboard)
-  * [Stable Diffusion is a really big deal](https://simonwillison.net/2022/Aug/29/stable-diffusion/) (Simon Willison's Weblog)
+  * [Stable Diffusion is a really big deal](https://simonwillison.net/2022/Aug/29/stable-diffusion/) (Simon Willison)
 
 
 
@@ -943,7 +943,7 @@
   * [Meta and Jio launch grocery shopping on WhatsApp in India](https://techcrunch.com/2022/08/29/meta-jiomart-whatsapp/) (TechCrunch)
   * [WhatsApp’s super app ambitions are starting to come true in India](https://www.theverge.com/2022/8/29/23326687/whatsapp-jiomart-india-super-app-grocery-shopping?utm_campaign=theverge&utm_content=chorus&utm_medium=social&utm_source=twitter) (The Verge)
   * [MTV VMAs: Eminem and Snoop Dogg Perform as Bored Apes in the Metaverse](https://www.cnet.com/culture/entertainment/mtv-vmas-eminem-and-snoop-dogg-perform-as-bored-apes-in-the-metaverse/) (CNET)
-  * [Looks bare: OpenSea turns into NFT ghost-town after volume plunges 99% in 90 days](https://cointelegraph.com/news/looks-bare-opensea-turns-into-nft-ghost-town-after-volume-plunges-99-in-90-days) (CoinTelegraph)
+  * [Looks bare: OpenSea turns into NFT ghost-town after volume plunges 99% in 90 days](https://cointelegraph.com/news/looks-bare-opensea-turns-into-nft-ghost-town-after-volume-plunges-99-in-90-days) (Cointelegraph)
 
 
 
@@ -1034,7 +1034,7 @@
   * [Wall Street's Record Fines Over WhatsApp Use Were Years in the Making](https://www.bloomberg.com/news/articles/2022-08-16/wall-street-sticker-shock-whatsapp-fines-were-years-in-making?sref=Szq5ylDR) (Bloomberg)
   * [Amazon is raising seller fees for the holidays to manage through surging inflation](https://www.cnbc.com/2022/08/16/amazon-to-raise-seller-fulfillment-fees-for-the-holidays.html) (CNBC)
   * [Mid-year Crypto Crime Update: Illicit Activity Falls With Rest of Market, With Some Notable Exceptions](https://blog.chainalysis.com/reports/crypto-crime-midyear-update-2022/) (Chainalysis)
-  * [Google invested a whopping $1.5B into blockchain companies since September](https://cointelegraph.com/news/google-invested-a-whopping-1-5b-into-blockchain-companies-since-september) (CoinTelegraph)
+  * [Google invested a whopping $1.5B into blockchain companies since September](https://cointelegraph.com/news/google-invested-a-whopping-1-5b-into-blockchain-companies-since-september) (Cointelegraph)
   * [Google’s New Robot Learned to Take Orders by Scraping the Web](https://www.wired.com/story/google-robot-learned-to-take-orders-by-scraping-the-web/) (Wired)
 
 
@@ -1079,7 +1079,7 @@
   * [iOS Privacy: Instagram and Facebook can track anything you do on any website in their in-app browser](https://krausefx.com/blog/ios-privacy-instagram-and-facebook-can-track-anything-you-do-on-any-website-in-their-in-app-browser) (Felix Krause)
   * [FCC denies Starlink’s application for $885M subsidy](https://techcrunch.com/2022/08/10/fcc-denies-starlinks-application-for-885m-subsidy/) (TechCrunch)
   * [Ethereum's final proof-of-stake 'test merge' is live on Goerli](https://www.theblock.co/post/162913/ethereums-final-proof-of-stake-test-merge-is-live-on-goerli) (The Block)
-  * [Teens, Social Media and Technology 2022](https://www.pewresearch.org/internet/2022/08/10/teens-social-media-and-technology-2022/) (PEW Research Center)
+  * [Teens, Social Media and Technology 2022](https://www.pewresearch.org/internet/2022/08/10/teens-social-media-and-technology-2022/) (Pew Research Center)
 
 
 
@@ -1152,7 +1152,7 @@
 
 **Tuesday, August 02 2022 - Tue. 08/02 – What Is It With Bridges?**
 
-  * [Nomad token bridge drained of $190M in funds in security exploit](https://cointelegraph.com/news/nomad-token-bridge-drained-of-190m-in-funds-in-security-exploit) (CoinTelegraph)
+  * [Nomad token bridge drained of $190M in funds in security exploit](https://cointelegraph.com/news/nomad-token-bridge-drained-of-190m-in-funds-in-security-exploit) (Cointelegraph)
   * [Robinhood’s Crypto Unit Fined $30 Million by New York’s Top Financial Regulator](https://www.wsj.com/articles/robinhoods-crypto-unit-fined-30-million-by-new-yorks-top-financial-regulator-11659445200?mod=djemalertNEWS) (WSJ)
   * [Twitter is probing Elon Musk’s social circle in broad legal requests](https://www.washingtonpost.com/technology/2022/08/01/musk-twitter-subpoena/) (Washington Post)
   * [As worldwide tablet shipments grow, Chromebooks face a different reality](https://www.zdnet.com/article/as-worldwide-tablet-shipments-grow-chromebooks-face-a-different-reality/) (ZDNet)
@@ -1167,7 +1167,7 @@
   * [Apple Pay may finally work on Chrome, Edge, and Firefox in iOS 16](https://www.theverge.com/2022/7/30/23284992/apple-pay-compatible-edge-chrome-firefox-ios-16-beta-browsers-safari?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Why dangerous content thrives on Facebook and TikTok in Kenya](https://www.washingtonpost.com/world/2022/07/31/kenya-meta-tiktok-facebook-disinformation/) (Washington Post)
   * [Bolt Mobility has vanished, leaving e-bikes, unanswered calls behind in several US cities](https://techcrunch.com/2022/07/31/bolt-mobility-has-vanished-leaving-e-bikes-unanswered-calls-behind-in-several-us-cities/) (TechCrunch)
-  * [Japan, U.S. to launch R&D for 2-nm chip mass production](https://asia.nikkei.com/Business/Tech/Semiconductors/Japan-U.S.-to-launch-R-D-for-2-nm-chip-mass-production) (NikkeiAsia)
+  * [Japan, U.S. to launch R&D for 2-nm chip mass production](https://asia.nikkei.com/Business/Tech/Semiconductors/Japan-U.S.-to-launch-R-D-for-2-nm-chip-mass-production) (Nikkei Asia)
   * [Chipmakers battle for slice of US government support](https://www.ft.com/content/f108567d-4e8f-4561-9486-d80bb164812a) (FT)
   * [DELL XPS 13 PLUS REVIEW: XPS PLUS, BATTERY MINUS](https://www.theverge.com/23284276/dell-xps-13-plus-intel-2022-review?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 
@@ -1188,14 +1188,14 @@
   * [Jack Ma Plans to Cede Control of Ant Group](https://www.wsj.com/articles/jack-ma-plans-to-cede-control-of-ant-group-11659002402?mod=djemalertNEWS) (WSJ)
   * [Google delays when Chrome will phase out third-party cookies to 2024](https://9to5google.com/2022/07/27/chrome-third-party-cookies-2024/) (9to5Google)
   * [Gmail’s new look is now rolling out to everyone](https://www.theverge.com/2022/7/27/23281237/google-gmail-redesign-ui-opt-out-chat-meet-spaces?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [DeepMind's protein-folding AI cracks biology's biggest problem](https://www.newscientist.com/article/2330866-deepminds-protein-folding-ai-cracks-biologys-biggest-problem/) (NewScientist)
+  * [DeepMind's protein-folding AI cracks biology's biggest problem](https://www.newscientist.com/article/2330866-deepminds-protein-folding-ai-cracks-biologys-biggest-problem/) (New Scientist)
 
 
 
 **Wednesday, July 27 2022 - Wed. 07/27 – Inflation Hits The Metaverse**
 
   * [Techmeme headlines from this morning running down earnings](https://www.techmeme.com/220727/h0825) (Techmeme, 8:25am eastern today)
-  * [IBM Security report finds data breaches are costlier than ever before](https://siliconangle.com/2022/07/27/ibm-security-report-finds-data-breaches-costlier-ever/) (SiliconAngle)
+  * [IBM Security report finds data breaches are costlier than ever before](https://siliconangle.com/2022/07/27/ibm-security-report-finds-data-breaches-costlier-ever/) (SiliconANGLE)
   * [Discovery of new UEFI rootkit exposes an ugly truth: The attacks are invisible to us](https://arstechnica.com/information-technology/2022/07/researchers-unpack-unkillable-uefi-rootkit-that-survives-os-reinstalls/) (Ars Technica)
   * [Senate’s Antitrust Crackdown Sputters as Schumer Signals Doubts](https://www.bloomberg.com/news/articles/2022-07-27/schumer-tells-donors-tech-antitrust-measure-is-unlikely-to-pass?sref=Szq5ylDR) (Bloomberg)
   * [Quest 2 Price Jumps To $399 As Meta Costs Rise](https://uploadvr.com/quest-2-meta-price/) (UploadVR)
@@ -1242,7 +1242,7 @@
   * [Microsoft Cuts Many Open Job Listings in Weakening Economy](https://www.bloomberg.com/news/articles/2022-07-20/microsoft-cuts-many-open-job-listings-in-weakening-economy?sref=Szq5ylDR) (Bloomberg)
   * [Google Announces Hiring Pause](https://www.theinformation.com/articles/google-announces-hiring-pause?rc=64g9cw) (The Information)
   * [Elon Musk’s Tesla Has Sold 75% of Its Bitcoin Holdings](https://decrypt.co/105594/elon-musk-tesla-sold-75-percent-bitcoin) (Decrypt)
-  * [@CryptoKaleo Tweet](https://twitter.com/cryptokaleo/status/1549851605520064513) (Twitter)
+  * [@CryptoKaleo Tweet](https://twitter.com/cryptokaleo/status/1549851605520064513) (Twitter/X)
   * [TextExpander, which lets users build shortcuts to speed up business communications, raises $41.4M, its first-ever funding](https://techcrunch.com/2022/07/21/textexpander-which-lets-users-build-shortcuts-to-speed-up-business-communications-raises-41-4m-its-first-ever-funding/) (TechCrunch)
   * [OpenAI expands access to DALL-E 2, its powerful image-generating AI system](https://techcrunch.com/2022/07/20/openai-expands-access-to-dall-e-2-its-powerful-image-generating-ai-system/) (TechCrunch)
 
@@ -1254,7 +1254,7 @@
   * [Twitter-Musk trial on $44 billion deal set to begin in October after Musk loses effort to delay](https://www.cnbc.com/2022/07/19/twitter-wins-bid-for-expedited-trial-to-force-musk-to-close-deal.html) (CNBC)
   * [A Neuralink cofounder left Elon Musk's brain-chip company, leaving it with just 2 of its 8 founding members](https://www.businessinsider.com/elon-musk-brain-chip-company-neuralink-cofounder-paul-merolla-leaves-2022-7?op=1&scrolla=5eb6d68b7fedc32c19ef33b4) (Insider)
   * [Google Begins Publicly Testing Its AR Glasses](https://www.cnet.com/tech/computing/google-begins-publicly-testing-its-ar-glasses/) (CNET)
-  * [Fad or frenzy, BeReal is having a real moment right now](https://www.fastcompany.com/90770543/fad-or-frenzy-bereal-is-having-a-real-moment-right-now) (FastCompany)
+  * [Fad or frenzy, BeReal is having a real moment right now](https://www.fastcompany.com/90770543/fad-or-frenzy-bereal-is-having-a-real-moment-right-now) (Fast Company)
   * [Why BeReal is breaking out](https://www.platformer.news/p/why-bereal-is-having-a-moment?utm_source=email) (Platformer)
 
 
@@ -1334,8 +1334,8 @@
   * [Here’s how North Korean operatives are trying to infiltrate US crypto firms](https://www.cnn.com/2022/07/10/politics/north-korean-hackers-crypto-currency-firms-infiltrate/) (CNN)
   * [Andreessen Horowitz, Thrive Go Bargain Hunting for Beaten-Down Tech Stocks](https://www.theinformation.com/articles/andreessen-horowitz-thrive-go-bargain-hunting-for-beaten-down-stocks?rc=64g9cw) (The Information)
   * [Elon’s Out](https://www.bloomberg.com/opinion/articles/2022-07-09/elon-s-out?sref=Szq5ylDR) (Bloomberg)
-  * [Tweet Storm #1](https://twitter.com/RMFifthCircuit/status/1545593855013265409) (Twitter)
-  * [Tweet Storm #2](https://twitter.com/courtneymilan/status/1545597073092857856) (Twitter)
+  * [Tweet Storm #1](https://twitter.com/RMFifthCircuit/status/1545593855013265409) (Twitter/X)
+  * [Tweet Storm #2](https://twitter.com/courtneymilan/status/1545597073092857856) (Twitter/X)
 
 
 
@@ -1370,7 +1370,7 @@
   * [Klarna in Talks to Raise Fresh Cash at Slashed $6.5 Billion Valuation](https://www.wsj.com/articles/klarna-to-raise-fresh-cash-at-slashed-6-5-billion-valuation-11656692324?mod=djemalertNEWS) (WSJ)
   * [Hackers Claim Theft of Police Info in China’s Largest Data Leak](https://www.bloomberg.com/news/articles/2022-07-04/hackers-claim-theft-of-police-info-in-china-s-largest-data-leak?sref=Szq5ylDR) (Bloomberg)
   * [AI-powered technology will be used to speed up VAR offside calls at World Cup](https://www.theguardian.com/football/2022/jul/01/fifa-ai-powered-technology-var-offside-world-cup) (The Guardian)
-  * [Google patches new Chrome zero-day flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/google-patches-new-chrome-zero-day-flaw-exploited-in-attacks/) (Bleeping Computer)
+  * [Google patches new Chrome zero-day flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/google-patches-new-chrome-zero-day-flaw-exploited-in-attacks/) (BleepingComputer)
   * [President Biden to award Steve Jobs with posthumous Medal of Freedom](https://9to5mac.com/2022/07/01/steve-jobs-medal-of-freedom-biden/) (9to5Mac)
 
 
@@ -1423,7 +1423,7 @@
   * [Zendesk to be acquired by investor group for $10.2 billion](https://www.cnbc.com/2022/06/24/zendesk-to-be-acquired-by-investor-group-for-10point2-billion.html) (CNBC)
   * [Google is notifying Android users targeted by Hermit government-grade spyware](https://techcrunch.com/2022/06/23/hermit-zero-day-android-spyware/) (TechCrunch)
   * [CISA, US Coast Guard warn of Log4Shell attacks after 130GB data breach in May](https://therecord.media/cisa-us-coast-guard-warn-of-log4shell-attacks-after-130gb-data-breach-in-may/) (The Record)
-  * [Breaking: Harmony’s Horizon Bridge hacked for $100M](https://cointelegraph.com/news/breaking-harmony-one-s-horizon-bridge-hacked-for-100m) (CoinTelegraph)
+  * [Breaking: Harmony’s Horizon Bridge hacked for $100M](https://cointelegraph.com/news/breaking-harmony-one-s-horizon-bridge-hacked-for-100m) (Cointelegraph)
   * [Amazon launches CodeWhisperer, a GitHub Copilot-like AI pair programming tool](https://techcrunch.com/2022/06/23/amazon-launches-codewhisperer-its-ai-pair-programming-tool/) (TechCrunch)
   * [TikTok Turns On the Money Machine](https://www.bloomberg.com/news/features/2022-06-23/tiktok-becomes-cash-machine-with-revenue-tripling-to-12-billion?utm_source=google&utm_medium=bd&cmpId=google&sref=Szq5ylDR) (Bloomberg)
 
@@ -1435,7 +1435,7 @@
   * [That agent who sounds like they’re from Paris, Texas? Try Paris, France](https://techcrunch.com/2022/06/22/that-agent-who-sounds-like-theyre-from-paris-texas-try-paris-france/) (TechCrunch)
   * [Cerebras Slays GPUs, Breaks Record for Largest AI Models Trained on a Single Device](https://www.tomshardware.com/news/cerebras-slays-gpus-breaks-record-for-largest-ai-models-trained-on-a-single-device) (Tom's Hardware)
   * [Instagram Tests Child Age Verification, but Falls Short of Full ID Checks](https://www.wsj.com/articles/instagram-tests-child-age-verification-but-falls-short-of-full-id-checks-11655953547?mod=djemalertNEWS) (WSJ)
-  * [Privacy-focused Brave Search grew by 5,000% in a year](https://www.bleepingcomputer.com/news/software/privacy-focused-brave-search-grew-by-5-000-percent-in-a-year/) (Bleeping Computer)
+  * [Privacy-focused Brave Search grew by 5,000% in a year](https://www.bleepingcomputer.com/news/software/privacy-focused-brave-search-grew-by-5-000-percent-in-a-year/) (BleepingComputer)
   * [NBCUniversal, Google Compete to Help Netflix Develop Ad-Backed Tier](https://www.wsj.com/articles/comcasts-nbcuniversal-google-among-frontrunners-to-partner-with-netflix-to-help-create-ad-supported-tier-11655921297?mod=djemalertNEWS) (WSJ)
 
 
@@ -1446,7 +1446,7 @@
   * [GitHub’s AI-powered Copilot will help you write code for $10 a month](https://www.theverge.com/2022/6/21/23176574/github-copilot-launch-pricing-release-date?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Twitter to expand into long-form content with upcoming Twitter Notes feature](https://techcrunch.com/2022/06/21/twitter-to-expand-into-long-form-content-with-upcoming-twitter-notes-feature/) (TechCrunch)
   * [Amazon announces its first fully autonomous mobile warehouse robot](https://www.theverge.com/2022/6/21/23177756/amazon-warehouse-robots-proteus-autonomous-cart-delivery?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Leaked Amazon memo warns the company is running out of people to hire](https://www.vox.com/recode/23170900/leaked-amazon-memo-warehouses-hiring-shortage?scrolla=5eb6d68b7fedc32c19ef33b4) (Vox)
+  * [Leaked Amazon memo warns the company is running out of people to hire](https://www.vox.com/recode/23170900/leaked-amazon-memo-warehouses-hiring-shortage?scrolla=5eb6d68b7fedc32c19ef33b4) (Recode)
   * [Why You Might Buy Your Next Car Online](https://www.nytimes.com/2022/06/21/business/tesla-online-sales-dealerships.html) (NYTimes)
   * [Announcing StackHawk’s $20.7 Million in Series B Funding to Drive Developer-First Security](https://www.stackhawk.com/blog/proudly-announcing-stackhawks-series-b/) (StackHawk)
 
@@ -1480,7 +1480,7 @@
   * [Samsung Wallet is back to organize your ID, keys, and crypto](https://www.theverge.com/2022/6/16/23169586/samsung-wallet-pay-pass-id-keys-boarding-pass?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [SONOS VOICE CONTROL REVIEW: A SPEEDY, PRIVATE, MUSIC-FOCUSED ASSISTANT](https://www.theverge.com/23166701/sonos-voice-control-review?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [A Warming Arctic Emerges as a Route for Subsea Cables](https://www.wsj.com/articles/a-warming-arctic-emerges-as-a-route-for-subsea-cables-11655323903?mod=djemalertNEWS) (WSJ)
-  * [Internet Explorer shutdown to cause Japan headaches 'for months'](https://asia.nikkei.com/Business/Technology/Internet-Explorer-shutdown-to-cause-Japan-headaches-for-months) (NikkeiAsia)
+  * [Internet Explorer shutdown to cause Japan headaches 'for months'](https://asia.nikkei.com/Business/Technology/Internet-Explorer-shutdown-to-cause-Japan-headaches-for-months) (Nikkei Asia)
 
 
 
@@ -1552,7 +1552,7 @@
   * [Citadel Securities Is Building a Crypto Trading Marketplace With Virtu Financial: Sources](https://www.coindesk.com/business/2022/06/07/citadel-is-building-a-crypto-trading-marketplace-with-virtu-financial-sources/) (CoinDesk)
   * [Salesforce takes crypto plunge with new NFT cloud](https://techcrunch.com/2022/06/08/salesforce-takes-crypto-plunge-with-new-nft-cloud/) (TechCrunch)
   * [US: Chinese govt hackers breached telcos to snoop on network traffic](https://www.bleepingcomputer.com/news/security/us-chinese-govt-hackers-breached-telcos-to-snoop-on-network-traffic/) (BleepingComputer)
-  * [Tech Layoffs In 2022: The U.S. Companies That Have Cut Jobs](https://news.crunchbase.com/startups/tech-layoffs-2022/) (CrunchBase News)
+  * [Tech Layoffs In 2022: The U.S. Companies That Have Cut Jobs](https://news.crunchbase.com/startups/tech-layoffs-2022/) (Crunchbase News)
   * [Inside Roku, talk is heating up about an acquisition by Netflix](https://www.businessinsider.com/roku-employees-talk-possible-acquisition-by-netflix-2022-6?r=US&IR=T) (Insider)
   * [Apple Just Killed the Password—for Real This Time](https://www.wired.com/story/apple-passkeys-password-ios16-ventura/) (Wired)
 
@@ -1625,7 +1625,7 @@
   * [Kuo: PlayStation VR2 Mass Production To Start H2 2022](https://uploadvr.com/kuo-psvr-mass-production-h2-2022/) (UploadVR)
   * [China Is Leading the Global Decline in Venture Capital Deals](https://www.bloomberg.com/news/articles/2022-05-30/china-is-leading-the-global-contraction-in-venture-capital-deals?sref=Szq5ylDR) (Bloomberg)
   * [Uber and Lyft’s New Road: Fewer Drivers, Thrifty Riders and Jittery Investors](https://www.wsj.com/articles/uber-and-lyfts-new-road-fewer-drivers-thrifty-riders-and-jittery-investors-11653651912?mod=djemalertNEWS) (WSJ)
-  * [Nothing could slow inDriver’s rise from Siberian startup to global Uber competitor. Then Russia invaded Ukraine](https://restofworld.org/2022/indriver-siberia-russia/) (Rest Of World)
+  * [Nothing could slow inDriver’s rise from Siberian startup to global Uber competitor. Then Russia invaded Ukraine](https://restofworld.org/2022/indriver-siberia-russia/) (Rest of World)
   * [Can Paramount Go It Alone?](https://www.nytimes.com/2022/05/29/business/media/paramount-streaming.html) (NYTimes)
 
 
@@ -1656,15 +1656,15 @@
 
 **Wednesday, May 25 2022 - Wed. 05/25 – Seth Green Wants His Apes Back**
 
-  * [Someone Stole Seth Green's Bored Ape, Which Was Supposed To Star In His New Show](https://www.buzzfeednews.com/article/sarahemerson/seth-green-bored-ape-stolen-tv-show?scrolla=5eb6d68b7fedc32c19ef33b4) (Buzzfeed News)
+  * [Someone Stole Seth Green's Bored Ape, Which Was Supposed To Star In His New Show](https://www.buzzfeednews.com/article/sarahemerson/seth-green-bored-ape-stolen-tv-show?scrolla=5eb6d68b7fedc32c19ef33b4) (BuzzFeed News)
   * [Andreessen Horowitz bets on crypto ‘golden era’ with new $4.5bn fund](https://www.ft.com/content/47b05080-67ac-4468-b530-76325d6aba35) (FT)
   * [Microsoft’s Power Platform can now build websites and turn images into apps](https://www.xda-developers.com/microsoft-power-platform-build-websites-apps-images/) (XDA Developers)
   * [Microsoft brings support for Arm-based AI chips to Windows](https://techcrunch.com/2022/05/24/microsoft-brings-support-for-arm-based-ai-chips-to-windows/) (TechCrunch)
   * [Microsoft Dev Box is a cloud-powered developer workstation](https://www.theverge.com/2022/5/24/23137602/microsoft-dev-box-azure-workstation-cloud-build) (The Verge)
-  * [DuckDuckGo browser allows Microsoft trackers due to search agreement](https://www.bleepingcomputer.com/news/security/duckduckgo-browser-allows-microsoft-trackers-due-to-search-agreement/) (Bleeping Computer)
+  * [DuckDuckGo browser allows Microsoft trackers due to search agreement](https://www.bleepingcomputer.com/news/security/duckduckgo-browser-allows-microsoft-trackers-due-to-search-agreement/) (BleepingComputer)
   * [Do Kwon's plan to rebirth the Terra blockchain gets approved](https://www.theblockcrypto.com/post/148629/do-kwons-plan-to-rebirth-the-terra-blockchain-gets-approved) (The Block)
   * [Terra Collapse Triggers $83 Billion Decentralized Finance Slump](https://www.bloomberg.com/news/articles/2022-05-24/terra-collapse-triggers-83-billion-decentralized-finance-slump?sref=Szq5ylDR) (Bloomberg)
-  * [Ukraine Is Using Quiet Electric Bikes to Haul Anti-Tank Weapons](https://www.vice.com/en/article/xgde8k/ukraine-is-using-quiet-electric-bikes-to-haul-anti-tank-weapons) (Vice)
+  * [Ukraine Is Using Quiet Electric Bikes to Haul Anti-Tank Weapons](https://www.vice.com/en/article/xgde8k/ukraine-is-using-quiet-electric-bikes-to-haul-anti-tank-weapons) (Motherboard)
   * [Zotac's minuscule Windows 11 Pro desktop PC is only slightly bigger than your phone](https://www.techspot.com/news/94705-zotac-minuscule-windows-11-pro-desktop-pc-only.html) (TechSpot)
 
 
@@ -1693,7 +1693,7 @@
 
   * [Qualcomm announces Snapdragon 8 Plus Gen 1, for when flagship isn’t flagship enough](https://www.theverge.com/23131792/qualcomm-snapdragon-8-gen-1-plus-soc-cpu-gpu?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Apple Shows AR/VR Headset to Board in Sign of Progress on Key Project](https://www.bloomberg.com/news/articles/2022-05-19/apple-shows-headset-to-board-in-sign-it-s-reached-advanced-stage?sref=Szq5ylDR) (Bloomberg)
-  * [Stablegains Faces Lawsuit After Losing $44M on UST](https://cryptobriefing.com/yield-app-stablegains-faces-lawsuit-after-losing-44m-on-ust/) (CryptoBriefing)
+  * [Stablegains Faces Lawsuit After Losing $44M on UST](https://cryptobriefing.com/yield-app-stablegains-faces-lawsuit-after-losing-44m-on-ust/) (Crypto Briefing)
   * [Coinbase Slashes Costs, Freezes Hiring Amid Crypto Crash](https://www.theinformation.com/articles/coinbase-memos-detail-cost-cuts-employee-stock-grant-boost?rc=64g9cw) (The Information)
   * [A SpaceX flight attendant said Elon Musk exposed himself and propositioned her for sex, documents show. The company paid $250,000 for her silence.](https://www.businessinsider.com/spacex-paid-250000-to-a-flight-attendant-who-accused-elon-musk-of-sexual-misconduct-2022-5?op=1&scrolla=5eb6d68b7fedc32c19ef33b4) (Insider)
   * [Elon Musk’s Twitter Deal Is Proceeding, Not ‘On Hold,’ Executives Tell Staff](https://www.bloomberg.com/news/articles/2022-05-19/twitter-deal-is-proceeding-not-on-hold-executives-tell-staff?sref=Szq5ylDR) (Bloomberg)
@@ -1743,7 +1743,7 @@
 
   * [Netflix Exploring Live Streaming For First Time; Plans To Roll Out For Unscripted Series & Stand-Up Specials](https://deadline.com/2022/05/netflix-live-streaming-1235023539/) (Deadline)
   * [LFG Reserves Dwindle to Just 313 Bitcoins From 80K After UST Crash](https://www.coindesk.com/business/2022/05/16/luna-foundation-guard-left-with-313-bitcoin-after-ust-crash/) (CoinDesk)
-  * [Exclusive: Spotify tests letting artists promote NFTs on their profiles](https://musically.com/2022/05/13/spotify-artists-promote-nfts/) (MusicAlly)
+  * [Exclusive: Spotify tests letting artists promote NFTs on their profiles](https://musically.com/2022/05/13/spotify-artists-promote-nfts/) (Music Ally)
   * [OpenSea is adding NFT copy detection and verification features](https://www.theverge.com/2022/5/11/23067192/opensea-nfts-copying-plagiarism-copymint-verification-bayc?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Uber Eats pilots autonomous delivery with Serve Robotics, Motional](https://techcrunch.com/2022/05/15/uber-eats-pilots-autonomous-delivery-with-serve-robotics-motional/) (TechCrunch)
   * [Tech groups ask Supreme Court to block Texas social media law](https://www.washingtonpost.com/technology/2022/05/13/texas-social-media-supreme-court/) (Washington Post)
@@ -1874,7 +1874,7 @@
 
   * [Snap announces a mini drone called Pixy](https://techcrunch.com/2022/04/28/snap-announces-a-mini-drone-called-pixy/) (TechCrunch)
   * [Snap Pixy Review: Don’t Call It a Drone or a Selfie Stick—Even Though It’s Both](https://www.wsj.com/articles/snap-pixy-review-dont-call-it-a-drone-or-a-selfie-stickeven-though-its-both-11651165460?mod=djemalertNEWS) (WSJ)
-  * [Apple Reports Second Quarter Results](https://www.businesswire.com/news/home/20220428006221/en/Apple-Reports-Second-Quarter-Results) (BusinessWire)
+  * [Apple Reports Second Quarter Results](https://www.businesswire.com/news/home/20220428006221/en/Apple-Reports-Second-Quarter-Results) (Business Wire)
   * [The Twitter Thread With The Charts On Amazon](https://twitter.com/juokaz/status/1519786715409485831?s=12&t=FbIMCAWxePEkkujbXevCWw) (@juokaz)
   * [Bolt, a Checkout Startup Worth $11 Billion, Lost Customers as Revenue Stalled](https://www.theinformation.com/articles/bolt-a-checkout-startup-worth-11-billion-has-been-losing-customers-as-revenue-stalls?rc=64g9cw) (The Information)
 
@@ -1887,8 +1887,8 @@
   * [Meta's Bleak Q1; Spotify's Netflix Moment](https://www.theinformation.com/articles/meta-s-bleak-q1-spotify-s-netflix-moment?rc=64g9cw) (The Information)
   * [Apple to face fresh antitrust charges in Brussels](https://www.ft.com/content/44e93ede-60b5-4eb2-8548-61ad13a7550e) (FT)
   * [Google may now remove search results that dox you](https://www.theverge.com/2022/4/27/23044951/google-search-results-personal-information-address-phone-number?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Bitcoin becomes official currency in Central African Republic](https://www.bbc.com/news/world-africa-61248809) (BBCNews)
-  * [NSA Re-awards Secret $10 Billion Contract to Amazon](https://www.nextgov.com/emerging-tech/2022/04/nsa-re-awards-secret-10-billion-contract-amazon/366184/) (NextGov)
+  * [Bitcoin becomes official currency in Central African Republic](https://www.bbc.com/news/world-africa-61248809) (BBC)
+  * [NSA Re-awards Secret $10 Billion Contract to Amazon](https://www.nextgov.com/emerging-tech/2022/04/nsa-re-awards-secret-10-billion-contract-amazon/366184/) (Nextgov)
   * [How the pandemic is changing home design](https://www.axios.com/post-pandemic-home-design-open-plan-architecture-4ef06bef-dd4b-457d-a69b-ffda14050238.html) (Axios)
 
 
@@ -1954,7 +1954,7 @@
 
 **Wednesday, April 20 2022 - Wed. 04/20 – Netflix Earnings Bomb; Ads To The Rescue?**
 
-  * [Netflix Q1 net subscribers unexpectedly decline, revenue misses expectations](https://finance.yahoo.com/news/netflix-earnings-preview-q1-2022-subscribers-145328663.html) (Yahoo!Finance)
+  * [Netflix Q1 net subscribers unexpectedly decline, revenue misses expectations](https://finance.yahoo.com/news/netflix-earnings-preview-q1-2022-subscribers-145328663.html) (Yahoo Finance)
   * [Netflix Plans to Launch Cheaper Ad-Supported Plans](https://www.hollywoodreporter.com/business/digital/netflix-launching-ad-supported-plans-1235132378/) (The Hollywood Reporter)
   * [Just Eat Weighs Grubhub Sale in Tough Food Delivery Market](https://www.bloomberg.com/news/articles/2022-04-20/just-eat-takeaway-considers-selling-grubhub-as-sales-slump?sref=Szq5ylDR) (Bloomberg)
   * [Coinbase NFT marketplace goes live in beta for select customers](https://www.theblockcrypto.com/post/142684/coinbase-nft-marketplace-beta-launch) (The Block)
@@ -2010,7 +2010,7 @@
   * [Big cuts coming for CNN+ after slow start](https://www.axios.com/cnn-plus-cuts-warner-brothers-discovery-1be0ac3a-6952-4af0-b8e2-03dd6ae0839c.html) (Axios)
   * [Elon Musk Sued Over Delay in Disclosing Twitter Stake](https://www.bloomberg.com/news/articles/2022-04-12/elon-musk-sued-over-delay-in-disclosing-twitter-holdings?sref=Szq5ylDR) (Bloomberg)
   * [Meta's New 47.5% Fee on Metaverse Items Has NFT Twitter Pissed](https://www.cnet.com/personal-finance/metas-new-47-5-fee-on-metaverse-items-has-nft-twitter-pissed/) (CNET)
-  * [Meta: 124 Quest Apps Have Earned More Than $1M, 8 Have Earned More Than $20M](https://www.roadtovr.com/oculus-quest-store-revenue-stats-data-apps-earning-1-million-meta-gdc/) (RoadToVR)
+  * [Meta: 124 Quest Apps Have Earned More Than $1M, 8 Have Earned More Than $20M](https://www.roadtovr.com/oculus-quest-store-revenue-stats-data-apps-earning-1-million-meta-gdc/) (Road to VR)
   * [DuckDuckGo’s Privacy Browser Finally Lands on Desktop](https://www.wired.com/story/duckduckgo-browser-mac-app/) (Wired)
 
 
@@ -2043,7 +2043,7 @@
   * [Elon Musk to address Twitter staff after internal outcry](https://www.washingtonpost.com/technology/2022/04/07/musk-twitter-employee-outcry/) (Washington Post)
   * [Twitter test lets you 'unmention' yourself in tweets](https://www.engadget.com/twitter-unmention-web-test-191218964.html) (Engadget)
   * [Robinhood widens user access for crypto wallet transfers, unveils plan to support Lightning payments for bitcoin](https://www.theblockcrypto.com/post/141008/robinhood-widens-user-access-for-crypto-wallet-transfers-unveils-plan-to-support-lightning-payments-for-bitcoin) (The Block)
-  * [Gartner forecasts global tech spending to hit $4.4 trillion this year, up 4%](https://siliconangle.com/2022/04/06/gartner-forecasts-global-tech-spending-hit-4-4-trillion-year-4/) (Silicon Angle)
+  * [Gartner forecasts global tech spending to hit $4.4 trillion this year, up 4%](https://siliconangle.com/2022/04/06/gartner-forecasts-global-tech-spending-hit-4-4-trillion-year-4/) (SiliconANGLE)
   * [Internet ‘algospeak’ is changing our language in real time, from ‘nip nobs’ to ‘le dollar bean’](https://www.washingtonpost.com/technology/2022/04/08/algospeak-tiktok-le-dollar-bean/) (Washington Post)
 
 
@@ -2147,10 +2147,10 @@
 
   * [Apple Is First Streamer to Win Best Picture Oscar for ‘CODA’](https://variety.com/2022/film/news/apple-best-picture-oscar-coda-1235213717/) (Variety)
   * [Kuo: iPhone 14 Pro's Larger Camera Bump Due to New 48MP Camera System](https://www.macrumors.com/2022/03/27/iphone-14-pro-larger-camera-bump-48mp-system/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
-  * [Apple to cut iPhone, AirPods output amid Ukraine war uncertainty](https://asia.nikkei.com/Spotlight/Supply-Chain/Apple-to-cut-iPhone-AirPods-output-amid-Ukraine-war-uncertainty) (NikkeiAsia)
+  * [Apple to cut iPhone, AirPods output amid Ukraine war uncertainty](https://asia.nikkei.com/Spotlight/Supply-Chain/Apple-to-cut-iPhone-AirPods-output-amid-Ukraine-war-uncertainty) (Nikkei Asia)
   * [HP buys Poly for $3.3 billion to ride hybrid work boom](https://techstartups.com/2022/03/28/hp-buys-poly-3-3-billion-lead-work-home-revolution-workplace-collaboration-video-conferencing-solutions/) (TechStartups)
   * [Emergency Google Chrome update fixes zero-day used in attacks](https://www.bleepingcomputer.com/news/security/emergency-google-chrome-update-fixes-zero-day-used-in-attacks/) (BleepingComputer)
-  * [That smiling LinkedIn profile face might be a computer-generated fake](https://www.npr.org/2022/03/27/1088140809/fake-linkedin-profiles) (WNYC)
+  * [That smiling LinkedIn profile face might be a computer-generated fake](https://www.npr.org/2022/03/27/1088140809/fake-linkedin-profiles) (NPR)
   * [NFT Collection Failures Begin to Mount in Flashback to ICO Bust](https://www.bloomberg.com/news/articles/2022-03-26/nft-collection-failures-begin-to-mount-in-flashback-to-ico-bust?sref=Szq5ylDR) (Bloomberg)
   * [Metaverse Fashion Week Draws Big Brands, Startups](https://www.wsj.com/articles/metaverse-fashion-week-draws-big-brands-startups-11648166916?mod=djemalertNEWS) (WSJ)
 
@@ -2165,7 +2165,7 @@
   * [https://novaukraine.org/donate/](https://mailtrack.io/trace/link/96dd62e13f4a2163f186b6dcae3c477be7cbe87a?url=https%3A%2F%2Fnovaukraine.org%2Fdonate%2F&userId=5147503&signature=d1eaf780eab9e182)
   * [EU negotiators agree new rules to rein in tech giants](https://www.politico.eu/article/eus-digital-markets-act-adopted/) (Politico)
   * [Apple Is Working on a Hardware Subscription Service for iPhones](https://www.bloomberg.com/news/articles/2022-03-24/apple-is-working-on-a-hardware-subscription-service-for-iphones?sref=Szq5ylDR) (Bloomberg)
-  * [Lapsus$: Oxford teen accused of being multi-millionaire cyber-criminal](https://www.bbc.com/news/technology-60864283) (BBC News)
+  * [Lapsus$: Oxford teen accused of being multi-millionaire cyber-criminal](https://www.bbc.com/news/technology-60864283) (BBC)
   * [Instacart Slashes Its Valuation by Almost 40% to $24 Billion](https://www.bloomberg.com/news/articles/2022-03-25/instacart-slashes-its-valuation-by-almost-40-to-24-billion?sref=Szq5ylDR) (Bloomberg)
 
 
@@ -2173,7 +2173,7 @@
 **Thursday, March 24 2022 - Thu. 03/24 – Is A 16-Year-Old Behind Lapsus$?**
 
   * [Teen Suspected by Cyber Researchers of Being Lapsus$ Mastermind](https://www.bloomberg.com/news/articles/2022-03-23/teen-suspected-by-cyber-researchers-of-being-lapsus-mastermind?sref=Szq5ylDR) (Bloomberg)
-  * [A Closer Look at the LAPSUS$ Data Extortion Group](https://krebsonsecurity.com/2022/03/a-closer-look-at-the-lapsus-data-extortion-group/) (KrebsonSecurity)
+  * [A Closer Look at the LAPSUS$ Data Extortion Group](https://krebsonsecurity.com/2022/03/a-closer-look-at-the-lapsus-data-extortion-group/) (Krebs on Security)
   * [Google Play to pilot third-party billing option, starting with Spotify](https://techcrunch.com/2022/03/23/google-play-to-pilot-third-party-billing-option-globally-starting-with-spotify/) (TechCrunch)
   * [Twitter’s DM search will finally actually help you find conversations](https://www.theverge.com/2022/3/23/22993688/twitter-dm-search-keyword-conversation-results?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Uber Reaches Deal to List All New York City Taxis on Its App](https://www.wsj.com/articles/uber-reaches-deal-to-list-all-new-york-city-taxis-on-its-app-11648123201?mod=djemalertNEWS) (WSJ)
@@ -2217,7 +2217,7 @@
   * [Chipmakers face two-year shortage of critical equipment](https://www.ft.com/content/763c9e15-44ab-43bc-b3e9-0d03bf27e841) (FT)
   * [Toronto, the Quietly Booming Tech Town](https://www.nytimes.com/2022/03/21/technology/toronto-tech-boom.html) (NYTimes)
   * [Apple Should Make Home Wi-Fi Routers Again as Part of Mac Reboot](https://www.bloomberg.com/news/newsletters/2022-03-20/does-apple-aapl-sell-a-wireless-router-what-happened-to-the-apple-airport-l0zbztrg?sref=Szq5ylDR) (Bloomberg)
-  * [TV, merchant media and the unbundling of advertising](https://www.ben-evans.com/benedictevans/2022/3/18/unbundling-advertising) (Ben)
+  * [TV, merchant media and the unbundling of advertising](https://www.ben-evans.com/benedictevans/2022/3/18/unbundling-advertising) (Ben-Evans.com)
 
 
 
@@ -2256,7 +2256,7 @@
 **Tuesday, March 15 2022 - Tue. 03/15 – Rebuilding The Cable Bundle, Example #937**
 
   * [UK chipmaker Arm to cut up to 1,000 jobs after $40bn sale collapses](https://www.theguardian.com/business/2022/mar/15/uk-chipmaker-arm-cut-jobs-sale-uk-us-nvidia) (The Guardian)
-  * [Get Ready for Faster Game Load Times With DirectStorage for Windows](https://www.pcmag.com/news/get-ready-for-faster-game-load-times-with-directstorage-for-windows) (PC Mag)
+  * [Get Ready for Faster Game Load Times With DirectStorage for Windows](https://www.pcmag.com/news/get-ready-for-faster-game-load-times-with-directstorage-for-windows) (PCMag)
   * [Twitter rolls back its decision to force you into the out-of-order timeline](https://www.theverge.com/2022/3/14/22977782/twitter-default-home-algorithmic-timeline-feed-reverse-chronological?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [iOS 15.4 now live as Universal Control comes to iPads and Macs](https://www.theverge.com/2022/3/14/22976606/ios-15-4-mask-compatible-face-id-emoji-tap-to-pay-airtags-stalking-update-release-date-features?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Apple releases macOS 12.3 with Universal Control, new emoji, head tracking for Spatial Audio, more](https://9to5mac.com/2022/03/14/apple-releases-macos-12-3-with-universal-control/) (9to5Mac)
@@ -2318,7 +2318,7 @@
   * [Apple unveils the M1 Ultra, its most powerful chip yet](https://www.engadget.com/apple-m1-ultra-chip-183009164.html) (Engadget)
   * [Apple unveils iPhone SE 3 with A15 chip, same home button design](https://9to5mac.com/2022/03/08/apple-unveils-iphone-se-3-with-a15-chip-same-home-button-design/) (9to5Mac)
   * [Google is buying the cybersecurity company that uncovered the SolarWinds hack](https://www.theverge.com/2022/3/8/22966907/google-buying-mandiant-cybersecurity-outfit-5-4-billion?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Cloudflare, CrowdStrike and Ping Identity to provide free cybersecurity to vulnerable industries](https://siliconangle.com/2022/03/07/cloudflare-cloudstrike-ping-identity-provide-free-cybersecurity-vulnerable-industries/) (Silicon Angle)
+  * [Cloudflare, CrowdStrike and Ping Identity to provide free cybersecurity to vulnerable industries](https://siliconangle.com/2022/03/07/cloudflare-cloudstrike-ping-identity-provide-free-cybersecurity-vulnerable-industries/) (SiliconANGLE)
   * [Amazon launches a ‘live radio’ app, Amp, which lets you play DJ with music and call-ins](https://techcrunch.com/2022/03/08/amazon-launches-a-live-radio-app-amp-which-lets-you-play-dj-with-the-amazon-music-catalog/) (TechCrunch)
   * [Android 12L will come to Samsung, Lenovo, and Microsoft devices](https://www.theverge.com/2022/3/7/22965155/android-12l-update-release-devices-lenovo-microsoft-samsung-google?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 
@@ -2327,8 +2327,8 @@
 **Monday, March 07 2022 - Mon. 03/07 – Samsung Source Code Leaked?**
 
   * [Cybercriminals who breached Nvidia issue one of the most unusual demands ever](https://arstechnica.com/information-technology/2022/03/cybercriminals-who-breached-nvidia-issue-one-of-the-most-unusual-demands-ever/) (Ars Technica)
-  * [Malware now using NVIDIA's stolen code signing certificates](https://www.bleepingcomputer.com/news/security/malware-now-using-nvidias-stolen-code-signing-certificates/) (Bleeping Computer)
-  * [Hackers leak 190GB of alleged Samsung data, source code](https://www.bleepingcomputer.com/news/security/hackers-leak-190gb-of-alleged-samsung-data-source-code/) (Bleeping Computer)
+  * [Malware now using NVIDIA's stolen code signing certificates](https://www.bleepingcomputer.com/news/security/malware-now-using-nvidias-stolen-code-signing-certificates/) (BleepingComputer)
+  * [Hackers leak 190GB of alleged Samsung data, source code](https://www.bleepingcomputer.com/news/security/hackers-leak-190gb-of-alleged-samsung-data-source-code/) (BleepingComputer)
   * [Kuo: 27-inch Apple external display coming this year, new iMac Pro and Mac Pro in 2023](https://9to5mac.com/2022/03/06/kuo-27-inch-external-display-imac-pro-mac-pro-delayed/) (9to5Mac)
   * [TikTok Suspends Livestreaming in Russia on ‘Fake News’ Law](https://www.bloomberg.com/news/articles/2022-03-06/tiktok-says-it-is-suspending-livestreaming-in-russia?sref=Szq5ylDR) (Bloomberg)
   * [How are the Big Sanctions hurting Russia so far?](https://noahpinion.substack.com/p/how-are-the-big-sanctions-hurting?s=r) (NoahPinion Substack)
@@ -2364,8 +2364,8 @@
   * [Prominent tech companies that originated from Ukraine](https://analyticsindiamag.com/prominent-tech-companies-that-originated-from-ukraine/#:~:text=Samsung%2C%20Microsoft%2C%20Ring%2C%20Snap,such%20as%20Britain%20and%20Poland) (Analytics India)
   * [Fitbit recall confirms its Ionic smartwatch could overheat and burn you](https://www.engadget.com/fitibit-recall-ionic-smartwatches-burn-hazard-131539888.html) (Engadget)
   * [New UCIe Chiplet Standard Supported by Intel, AMD, and Arm](https://www.tomshardware.com/news/new-ucie-chiplet-standard-supported-by-intel-amd-and-arm) (Tom's Hardware)
-  * [Meta Releases New 'Widely Viewed Content' Report for Facebook, Which Continues to be a Baffling Overview](https://www.socialmediatoday.com/news/meta-releases-new-widely-viewed-content-report-for-facebook-which-contin/619645/) (SocialMediaToday)
-  * [Netflix to buy mobile game developer Next Games to strengthen its games business](https://www.moneycontrol.com/news/technology/netflix-to-buy-mobile-game-developer-next-games-to-strengthen-its-games-business-8183551.html) (Money Control)
+  * [Meta Releases New 'Widely Viewed Content' Report for Facebook, Which Continues to be a Baffling Overview](https://www.socialmediatoday.com/news/meta-releases-new-widely-viewed-content-report-for-facebook-which-contin/619645/) (Social Media Today)
+  * [Netflix to buy mobile game developer Next Games to strengthen its games business](https://www.moneycontrol.com/news/technology/netflix-to-buy-mobile-game-developer-next-games-to-strengthen-its-games-business-8183551.html) (Moneycontrol)
   * [The Metaverse Finally Has a Killer App: Poker](https://www.bloomberg.com/news/articles/2022-03-01/what-is-decentraland-metaverse-is-often-used-for-crypto-poker?sref=Szq5ylDR) (Bloomberg Businessweek)
 
 
@@ -2387,14 +2387,14 @@
   * [Customers of banks targeted by Russia sanctions are unable to use Apple Pay or Google Pay](https://www.businessinsider.com/russian-banks-sanctions-apple-google-pay-ukraine-invasion-money-cards-2022-2?op=1&scrolla=5eb6d68b7fedc32c19ef33b4) (Insider)
   * [Google blocks RT, other Russian channels from earning ad dollars](https://www.reuters.com/technology/youtube-blocks-rt-other-russian-channels-generating-revenue-2022-02-26/) (Reuters)
   * [Meta to bar Russian state media from running ads, monetizing on platform](https://www.reuters.com/technology/meta-bar-russian-state-media-running-ads-monetizing-platform-2022-02-26/) (Reuters)
-  * [Facebook, Twitter remove disinformation accounts targeting Ukrainians](https://www.nbcnews.com/tech/internet/facebook-twitter-remove-disinformation-accounts-targeting-ukrainians-rcna17880) (NBCNews)
+  * [Facebook, Twitter remove disinformation accounts targeting Ukrainians](https://www.nbcnews.com/tech/internet/facebook-twitter-remove-disinformation-accounts-targeting-ukrainians-rcna17880) (NBC News)
   * [Russia demands Google restore access to its media YouTube channels in Ukraine](https://www.reuters.com/world/europe/russia-demands-google-restore-access-its-media-youtube-channels-ukraine-2022-02-27/) (Reuters)
   * [Crypto Donations to Ukraine Jump to $20M](https://www.coindesk.com/business/2022/02/28/crypto-donations-to-ukraine-near-10m/) (CoinDesk)
   * [Computer chip industry begins halting deliveries to Russia in response to U.S. sanctions](https://www.washingtonpost.com/technology/2022/02/25/ukraine-russia-chips-sanctions-tsmc/) (Washington Post)
   * [Airbnb to Provide Housing for 100,000 Ukrainian Refugees](https://www.bloomberg.com/news/articles/2022-02-28/airbnb-to-provide-accommodation-for-100-000-ukrainian-refugees?sref=Szq5ylDR) (Bloomberg)
   * [Google Maps temporarily disables live traffic data in Ukraine](https://www.axios.com/google-maps-live-traffic-data-disabled-ukraine-f4c0bf7a-249a-4fcc-8e65-49642f728d26.html) (Axios)
   * [Facebook, Apple and Other Tech Giants Face Rising Pressure Over Ukraine](https://www.wsj.com/articles/facebook-apple-and-other-tech-giants-face-rising-pressure-over-ukraine-11645918413?mod=djemalertNEWS) (WSJ)
-  * [TikTok is taking aim at YouTube with longer 10-minute video uploads](https://www.androidcentral.com/tiktok-rolling-out-10-minute-video-uploads) (AndroidCentral)
+  * [TikTok is taking aim at YouTube with longer 10-minute video uploads](https://www.androidcentral.com/tiktok-rolling-out-10-minute-video-uploads) (Android Central)
   * [Qualcomm's X70 5G modem has an AI processor to improve signal strength](https://www.engadget.com/qualcomm-x70-annoucement-mwc-2022-133015807.html) (Engadget)
   * [Lenovo announces new IdeaPads and tablets with 12th-gen Intel CPUs](https://www.xda-developers.com/lenovo-ideapad-mwc-2022/) (XDA Developers)
   * [Dutch App Store change complies with law, says Apple, as antitrust regulator rejects proposal](https://9to5mac.com/2022/02/28/dutch-app-store-change-complies-with-law-says-apple/) (9to5Mac)
@@ -2464,7 +2464,7 @@
   * [You’ll need a Microsoft account to set up future versions of Windows 11 Pro](https://arstechnica.com/gadgets/2022/02/new-preview-build-adds-microsoft-account-requirement-to-windows-11-pro/) (Ars Technica)
   * [Intel Discloses Multi-Generation Xeon Scalable Roadmap](https://www.anandtech.com/show/17259/intel-discloses-multigeneration-xeon-scalable-roadmap-new-ecore-only-xeons-in-2024) (AnandTech)
   * [Meta’s social VR platform Horizon hits 300,000 users](https://www.theverge.com/2022/2/17/22939297/meta-social-vr-platform-horizon-300000-users?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Biden seen issuing crypto oversight exec order next week](https://finance.yahoo.com/news/biden-order-on-crypto-oversight-expected-next-week-source-says-173452499.html) (Yahoo!Finance)
+  * [Biden seen issuing crypto oversight exec order next week](https://finance.yahoo.com/news/biden-order-on-crypto-oversight-expected-next-week-source-says-173452499.html) (Yahoo Finance)
 
 
 
@@ -2506,8 +2506,8 @@
 **Monday, February 14 2022 - Mon. 02/14 – The Big Game Is Big For Crypto**
 
   * [Crypto apps soar in popularity after Super Bowl splurge](https://www.theblockcrypto.com/linked/134101/crypto-apps-soar-in-popularity-after-super-bowl-splurge) (The Block)
-  * [iOS jailbreak dev wins $2M bounty for finding critical Optimism bug](https://cointelegraph.com/news/ios-jailbreak-dev-wins-2m-bounty-for-finding-critical-optimism-bug) (CoinTelegraph)
-  * [HMRC seizes NFT for first time in £1.4m fraud case](https://www.bbc.com/news/business-60369879) (BBCNews)
+  * [iOS jailbreak dev wins $2M bounty for finding critical Optimism bug](https://cointelegraph.com/news/ios-jailbreak-dev-wins-2m-bounty-for-finding-critical-optimism-bug) (Cointelegraph)
+  * [HMRC seizes NFT for first time in £1.4m fraud case](https://www.bbc.com/news/business-60369879) (BBC)
   * [Digital euro bill due early 2023](https://www.politico.eu/article/digital-euro-bill-due-early-2023/) (Politico)
   * [Viam closes $30 Million Series A funding round](https://www.therobotreport.com/viam-closes-30-million-series-a-funding-round/) (The Robot Report)
   * [Jio Platforms invests $200 million in Google-backed Glance](https://techcrunch.com/2022/02/14/jio-platforms-ambani-glance/) (TechCrunch)
@@ -2627,8 +2627,8 @@
 
   * [Apple CEO: ‘We Don’t Make Purely Financial Decisions’ About Apple TV Plus Content](https://variety.com/2022/digital/news/apple-tv-plus-purely-financial-decisions-ceo-tim-cook-1235165656/) (Variety)
   * [iOS 15.4 Beta Lets You Use Face ID With a Mask On](https://www.macrumors.com/2022/01/27/face-id-mask-ios-15-4/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
-  * [White House reportedly preparing executive order on crypto](https://cointelegraph.com/news/white-house-reportedly-preparing-executive-order-on-crypto) (CoinTelegraph)
-  * [The new version of GPT-3 is much better behaved (and should be less toxic)](https://www.technologyreview.com/2022/01/27/1044398/new-gpt3-openai-chatbot-language-model-ai-toxic-misinformation/) (Technology Review)
+  * [White House reportedly preparing executive order on crypto](https://cointelegraph.com/news/white-house-reportedly-preparing-executive-order-on-crypto) (Cointelegraph)
+  * [The new version of GPT-3 is much better behaved (and should be less toxic)](https://www.technologyreview.com/2022/01/27/1044398/new-gpt3-openai-chatbot-language-model-ai-toxic-misinformation/) (MIT Technology Review)
 
 
 
@@ -2663,7 +2663,7 @@
   * [Twitter's new Flock feature takes aim at Instagram Close Friends](https://www.inputmag.com/tech/twitters-new-flock-feature-takes-aim-at-instagram-close-friends) (Input)
   * [Meta has built an AI supercomputer it says will be world’s fastest by end of 2022](https://www.theverge.com/2022/1/24/22898651/meta-artificial-intelligence-ai-supercomputer-rsc-2022?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Hactivists say they hacked Belarus rail system to stop Russian military buildup](https://arstechnica.com/information-technology/2022/01/hactivists-say-they-hacked-belarus-rail-system-to-stop-russian-military-buildup/) (Ars Technica)
-  * [DHS warns of Russian cyberattack on US if it responds to Ukraine invasion](https://abcnews.go.com/Politics/dhs-warns-russian-cyberattack-us-responds-ukraine-invasion/story?id=82441727) (ABCNews)
+  * [DHS warns of Russian cyberattack on US if it responds to Ukraine invasion](https://abcnews.go.com/Politics/dhs-warns-russian-cyberattack-us-responds-ukraine-invasion/story?id=82441727) (ABC News)
 
 
 
@@ -2700,7 +2700,7 @@
   * [Crypto.com Says Regulators Haven’t Reached Out After Hack](https://www.bloomberg.com/news/articles/2022-01-19/crypto-com-ceo-says-regulators-haven-t-reached-out-after-hack?sref=Szq5ylDR) (Bloomberg)
   * [Web3 ‘Proof of attendance’ startup raises $10M to mint shared memories as NFTs](https://techcrunch.com/2022/01/19/web3-proof-of-attendance-startup-raises-10m-to-mint-shared-memories-as-nfts/) (TechCrunch)
   * [IRS Will Require Facial Recognition Scans to Access Your Taxes Online](https://gizmodo.com/irs-will-require-facial-recognition-scans-to-access-you-1848387715?scrolla=5eb6d68b7fedc32c19ef33b4) (Gizmodo)
-  * [IRS Will Soon Require Selfies for Online Access](https://krebsonsecurity.com/2022/01/irs-will-soon-require-selfies-for-online-access/) (KrebsonSecurity)
+  * [IRS Will Soon Require Selfies for Online Access](https://krebsonsecurity.com/2022/01/irs-will-soon-require-selfies-for-online-access/) (Krebs on Security)
 
 
 
@@ -2726,7 +2726,7 @@
   * [Crypto.com Suffers Hack for At Least $15M in Ethereum](https://decrypt.co/90590/crypto-com-suffers-hack-at-least-15m-ethereum) (Decrypt)
   * [Samsung begins mass production of Exynos 2200 smartphone processor](https://www.zdnet.com/article/samsung-begins-mass-production-of-exynos-2200-smartphone-processor/) (ZDNet)
   * [Cross-country Exposure - Analysis of the MY2022 Olympics app](https://citizenlab.ca/2022/01/cross-country-exposure-analysis-my2022-olympics-app/) (Citizenlab.ca)
-  * [Olympic burner phones? Athletes warned about bringing personal devices to China for 2022 Beijing Games](https://www.usatoday.com/story/sports/olympics/2022/01/13/2022-olympics-china-athletes-warned-over-personal-phones-beijing/9198411002/) (USAToday)
+  * [Olympic burner phones? Athletes warned about bringing personal devices to China for 2022 Beijing Games](https://www.usatoday.com/story/sports/olympics/2022/01/13/2022-olympics-china-athletes-warned-over-personal-phones-beijing/9198411002/) (USA Today)
 
 
 
@@ -2838,9 +2838,9 @@
   * [Kuo: AirPods Pro 2 to Feature Lossless Support and Sound-Emitting Charging Case](https://www.macrumors.com/2022/01/02/airpods-pro-2-lossless-and-sound-emitting-case/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
   * [Apple Set to Step Up Product Launches in 2022 After Modest 2021](https://www.bloomberg.com/news/newsletters/2022-01-02/what-s-apple-aapl-releasing-in-2022-iphone-14-airpods-pro-2-imac-pro-ipads-kxxmcej5?sref=Szq5ylDR) (Bloomberg)
   * [Metaverse Needs More Than VR Christmas Bump](https://www.wsj.com/articles/metaverse-needs-more-than-vr-christmas-bump-11641135782?mod=djemalertNEWS) (WSJ)
-  * [China gaming crackdown: freeze on new video game licences extends into 2022 as 14,000 gaming-related firms shut down](https://www.scmp.com/tech/policy/article/3161717/china-gaming-crackdown-freeze-new-video-game-licences-extends-2022) (SCMP)
+  * [China gaming crackdown: freeze on new video game licences extends into 2022 as 14,000 gaming-related firms shut down](https://www.scmp.com/tech/policy/article/3161717/china-gaming-crackdown-freeze-new-video-game-licences-extends-2022) (South China Morning Post)
   * [Airlines Warn of Flight Delays as AT&T, Verizon Balk at 5G Delay](https://www.bloomberg.com/news/articles/2022-01-02/at-t-verizon-reject-u-s-request-for-delay-in-new-5g-service?sref=Szq5ylDR) (Bloomberg)
-  * [OpenSea freezes $2.2M of stolen Bored Apes](https://cointelegraph.com/news/opensea-freezes-2-2m-of-stolen-bored-apes) (CoinTelegraph)
+  * [OpenSea freezes $2.2M of stolen Bored Apes](https://cointelegraph.com/news/opensea-freezes-2-2m-of-stolen-bored-apes) (Cointelegraph)
   * [How NFTs became a $40bn market in 2021](https://www.ft.com/content/e95f5ac2-0476-41f4-abd4-8a99faa7737d) (FT)
 
 
