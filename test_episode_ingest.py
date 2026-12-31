@@ -80,7 +80,7 @@ class TestSources(IngestTest):
 class TestStoring(IngestTest):
     def test_stores_show_links_and_longreads(self):
         result = self.ingest(episode('e1', '<p>Links:</p>' + links('A', 'B') + '<p>Weekend Longreads:</p>' + links('C'),
-                                     title='The Ride Home - Big News'))
+                                     title='Tue. 11/10 - Big News'))
         self.assertEqual((result.added, result.corrected), (3, 0))
         self.assertEqual(self.titles(), ['A', 'B'])
         self.assertEqual(self.titles('longread'), ['C'])
@@ -155,6 +155,20 @@ class TestChangedEpisodes(IngestTest):
         # A late link joins the episode as it was first stored
         self.assertEqual(self.query('SELECT DISTINCT date, date_unix, episode_title FROM links'),
                          [('2026-11-10', calendar.timegm((2026, 11, 10, 17, 0, 0)), 'An Episode')])
+
+
+class TestTitles(IngestTest):
+    def test_only_a_date_at_the_start_is_dropped(self):
+        for title, stored in (
+                ('Wed. 10/03 - Presidential Alert - No Action Is Needed', 'Presidential Alert - No Action Is Needed'),
+                ('Friday, July 6, 2018 - Memes Are Safe!', 'Memes Are Safe!'),
+                ('Monday, Apr. 30, 2018 - The Merger', 'The Merger'),
+                ('Mon., 03/04 - USB 4 Wishes', 'USB 4 Wishes'),
+                ('(BNS) The Golden Girls - With Christina Warren', '(BNS) The Golden Girls - With Christina Warren'),
+                ('Mon. 06/06 \u2013 WWDC 2022', 'Mon. 06/06 \u2013 WWDC 2022')):
+            with self.subTest(title=title):
+                self.ingest(episode(title, links(title), title=title))
+                self.assertIn((stored,), self.query('SELECT episode_title FROM links'))
 
 
 class TestLinksStoredBeforeIds(IngestTest):

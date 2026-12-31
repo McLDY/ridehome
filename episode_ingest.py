@@ -16,15 +16,13 @@ from contextlib import closing
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 
-from bs4 import BeautifulSoup
-
 from archive import PACIFIC_TZ
 from db_schema import create_schema, ensure_schema
-from html_parser import find_links_section, find_longreads_section
-from sources import source_of, update_stored_sources
+from episode_notes import read_notes
+from sources import update_stored_sources
 
-# Zero-width characters the host's editor leaves around titles
-INVISIBLE = re.compile('[\u200b\u2060\ufeff]')
+# Titles once started with the day: "Wed. 10/03 - Title" or "Friday, July 6, 2018 - Title"
+DATE_PREFIX = re.compile(r'^((mon|tue|wed|thu|fri|sat|sun)\w*[.,]*\s*)?(\d+[/.]\d+|\w+\.? \d+, \d{4})\s+-\s+', re.I)
 
 WINDOW = timedelta(days=14)
 WARN_WITHIN = timedelta(days=3)
@@ -104,57 +102,17 @@ def _open(db_path, dry_run):
 # Reading an episode
 
 def _read_episode(entry, published):
-    notes = _notes_html(entry)
-    longreads = _links_in(find_longreads_section(notes), 'longread')
-    show_links = _links_in(find_links_section(notes), 'showlink')
-
-    # Without a "Links" header the first list is assumed to be show links, but
-    # a longreads header above that same list settles it.
-    if [link['url'] for link in show_links] == [link['url'] for link in longreads]:
-        show_links = []
-
-    links = {}
-    for link in show_links + longreads:
-        links.setdefault(link['url'], link)
-
-    text = BeautifulSoup(notes, 'html5lib').get_text(' ')
-    unreadable = []
-    if not show_links and re.search(r'\bLinks\b', text):
-        unreadable.append('links')
-    if not longreads and re.search(r'long\s?read', text, re.I):
-        unreadable.append('longreads')
-
-    # Titles were once written "Show - Title"
-    parts = entry.title.split(' - ')
-    title = parts[1] if len(parts) > 1 else parts[0]
-
-    return Episode(entry.id, title, published, list(links.values()), unreadable)
+    notes = read_notes(_notes_html(entry))
+    title = DATE_PREFIX.sub('', entry.title, count=1)
+    return Episode(entry.id, title, published, notes.links, notes.unreadable)
 
 
 def _notes_html(entry):
     blocks = entry.get('content') or []
     for block in blocks:
         if block.get('type', '').lower() in ('text/html', 'html'):
-            return block.value.replace('\n', '')
-    html = blocks[0].value if blocks else entry.get('summary', '')
-    return html.replace('\n', '')
-
-
-def _links_in(section, link_type):
-    links = []
-    for item in section.find_all('li') if section else []:
-        anchor = item.find('a')
-        if not anchor or not anchor.get('href'):
-            continue
-        # The source follows the link: "Title (Source)"
-        source = re.search(r'\(([^\)]+)\)\s*$', item.get_text())
-        links.append({
-            'title': INVISIBLE.sub('', anchor.get_text()).strip(),
-            'url': anchor['href'],
-            'source': source_of(source and source.group(1), anchor['href']),
-            'link_type': link_type,
-        })
-    return links
+            return block.value
+    return blocks[0].value if blocks else entry.get('summary', '')
 
 
 # Storing an episode
