@@ -481,7 +481,7 @@
   * [Intel unit Mobileye prices IPO above range to raise $861 mln](https://www.reuters.com/markets/asia/intel-unit-mobileye-prices-ipo-above-range-raise-861-mln-source-2022-10-25/) (Reuters)
   * [Developers Complain About Gambling Ads Appearing in Their App Store Listings](https://www.macrumors.com/2022/10/25/app-store-gambling-ads-complaints/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
   * [First on CNN: LinkedIn knows there are fake accounts on its site. Now it wants to help users spot them](https://www.cnn.com/2022/10/25/tech/linkedin-bot-fake-accounts-new-features/) (CNN Business)
-  * [The billion-dollar tech unicorn is becoming rare again](https://www.washingtonpost.com/technology/2022/10/26/end-of-tech-unicorn-start-ups/) (The Washington Post)
+  * [The billion-dollar tech unicorn is becoming rare again](https://www.washingtonpost.com/technology/2022/10/26/end-of-tech-unicorn-start-ups/) (Washington Post)
 
 
 
@@ -2083,7 +2083,7 @@
   * [Axie Infinity Was Losing Gamers Even Before Record Crypto Hack](https://www.bloomberg.com/news/articles/2022-04-04/axie-infinity-was-losing-gamers-even-before-record-crypto-hack?sref=Szq5ylDR) (Bloomberg)
   * [The Hottest NFT Marketplace is Mostly Users Selling to Themselves](https://www.bloomberg.com/news/articles/2022-04-05/hottest-nft-marketplace-is-mostly-users-selling-to-themselves?sref=Szq5ylDR) (Bloomberg)
   * [Hackers breach MailChimp's internal tools to target crypto customers](https://www.bleepingcomputer.com/news/security/hackers-breach-mailchimps-internal-tools-to-target-crypto-customers/) (BleepingComputer)
-  * [Internet communities are battling over pixels](https://www.washingtonpost.com/technology/2022/04/04/reddit-place-internet-communities/) (The Washington Post)
+  * [Internet communities are battling over pixels](https://www.washingtonpost.com/technology/2022/04/04/reddit-place-internet-communities/) (Washington Post)
 
 
 
@@ -2526,7 +2526,7 @@
 **Thursday, February 10 2022 - Thu. 02/10 – Code Hints Of Apple’s “realityOS”**
 
   * [Is ‘realityOS’ Apple’s newest operating system?](https://www.theverge.com/22925038/apple-realityos-augmented-reality-headset-operating-system-rumors?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [In a bid to appease regulators, Microsoft announces new app store principles](https://www.washingtonpost.com/technology/2022/02/09/microsoft-app-store-principles/) (The Washington Post)
+  * [In a bid to appease regulators, Microsoft announces new app store principles](https://www.washingtonpost.com/technology/2022/02/09/microsoft-app-store-principles/) (Washington Post)
   * [Western Digital, Kioxia Lose 'At Least' 6.5 Exabytes of 3D NAND Due to Contamination (Updated)](https://www.tomshardware.com/news/western-digital-and-kioxia-report-3d-nand-contamination-impacts-at-least-65-exabytes) (Tom's Hardware)
   * [Why Static Video Memes Are All Over Instagram](https://www.theinformation.com/articles/why-static-video-memes-are-all-over-instagram?rc=64g9cw) (The Information)
   * [Gopuff stocks its warehouses with items purchased from Instacart, spending tens of thousands per month on the service](https://www.businessinsider.com/gopuff-instacart-stock-warehouse-ultrafast-delivery-ecosystem-2022-2) (Insider)

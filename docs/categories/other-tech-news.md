@@ -18,8 +18,8 @@ layout: category
 
 - [Sources: Jensen Huang tells employees Nvidia doesn't need a succession plan because of its unique business model, and that such a plan would create unnecessary hierarchy](https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-employee-meeting.html) (CNBC)
 - [Jensen Huang returned to Nvidia HQ to chants from employees, said "I'm terribly sorry for putting all of you through all of this," and promised to be "a better CEO the second time around"](https://www.businessinsider.com/jensen-huang-returns-to-nvidia-hq-im-terribly-sorry-2026-11) (Business Insider)
-- [Current and former Nvidia staffers describe decades of abusive behavior and humiliation by Jensen Huang, who they say ruled through fear](https://www.nytimes.com/2026/11/20/technology/jensen-huang-nvidia-culture.html?unlocked_article_code=1.R1E.IEmx.Gn88RJ0uVjFO) (The New York Times)
-- [Sources say: Jensen Huang’s daughter Madison remains in a senior Nvidia role, where she acted as his de facto chief of staff, raising questions for interim CEO Colette Kress](https://www.nytimes.com/2026/11/16/technology/nvidia-jensen-madison-huang.html?unlocked_article_code=1.RFE.d0Ui.v_uJvV3zdxPR) (The New York Times)
+- [Current and former Nvidia staffers describe decades of abusive behavior and humiliation by Jensen Huang, who they say ruled through fear](https://www.nytimes.com/2026/11/20/technology/jensen-huang-nvidia-culture.html?unlocked_article_code=1.R1E.IEmx.Gn88RJ0uVjFO) (NYTimes)
+- [Sources say: Jensen Huang’s daughter Madison remains in a senior Nvidia role, where she acted as his de facto chief of staff, raising questions for interim CEO Colette Kress](https://www.nytimes.com/2026/11/16/technology/nvidia-jensen-madison-huang.html?unlocked_article_code=1.RFE.d0Ui.v_uJvV3zdxPR) (NYTimes)
 - [Jensen Huang breaks silence, saying he is willing to return as Nvidia CEO if the board decides it is in the best interest of shareholders, employees, and the US](https://www.wsj.com/tech/jensen-huang-statement-nvidia-ceo-9dedca36?st=1Tm7UU) (WSJ)
 - [Sources: Jensen Huang has discussed a comeback as Nvidia’s CEO with confidants, as allies form a “war room” to lobby for his return and seek White House support](https://www.ft.com/content/45383d86-33c4-4d99-86e5-5e058d3567c1?accessToken=zwAAAaHhCqBRkc9FOD2GM8RNmdOG5V4FjTVnwQ.MEYCIQCZEg_GADuUi3HMzfVy4L3GgdXzwW5GpeLTdxDHbMhYXQIhAKQz7pVUZgb0WKGUJq30p1B5vEF2gPlUop1e8Yzyol24&sharetype=gift&token=35d995ef-ed14-4cc4-8323-31a3da06ba1b) (FT)
 - [A “Stand with Jensen” petition to reinstate Huang topped 100K signatures, including Elon Musk, Tim Sweeney, and Garry Tan, with organizers saying the board removed him without due process](https://www.businessinsider.com/petition-reinstate-jensen-huang-nvidia-elon-musk-2026-11) (Business Insider)
@@ -88,7 +88,7 @@ layout: category
 
 ### June
 
-- [Sources: Meta is building a standalone prediction markets app internally called Arena, which would probably use video game-like points instead of money wagers](https://www.nytimes.com/2026/06/23/technology/meta-prediction-markets-app.html) (The New York Times)
+- [Sources: Meta is building a standalone prediction markets app internally called Arena, which would probably use video game-like points instead of money wagers](https://www.nytimes.com/2026/06/23/technology/meta-prediction-markets-app.html) (NYTimes)
 - [HEADLINE TBD — couldn't read it](https://www.theverge.com/tech/954052/meta-glasses-hands-on-kylie-jenner-smart-glasses-price-battery-privacy) (The Verge)
 - [South Korea's tech-heavy Kospi index falls 10%, dragged down by SK Hynix and Samsung; STMicro and ASML fall ~7%, and US tech stocks fall in pre-market trading](https://www.cnbc.com/2026/06/23/tech-stocks-sell-off-mag7-samsung-sk-hynix.html) (CNBC)
 - [A look at Anthropic's hiring process, which prohibits AI use in interviews and features a culture interview that candidates describe as highly intense](https://www.bloomberg.com/news/features/2026-05-28/anthropic-job-recruiting-brings-in-diverse-careers-to-build-claude) (Bloomberg)
@@ -201,7 +201,7 @@ layout: category
 
 - [Some People Can’t See Mental Images. The Consequences Are Profound](https://www.newyorker.com/magazine/2025/11/03/some-people-cant-see-mental-images-the-consequences-are-profound) (The New Yorker)
 - [Grammarly is changing its name to Superhuman](https://www.theverge.com/news/808472/grammarly-superhuman-ai-rebrand-relaunch) (The Verge)
-- [Elon Musk launches a Wikipedia rival that extols his own ‘vision’](https://www.washingtonpost.com/technology/2025/10/27/grokipedia-wikipedia-musk-/) (The Washington Post)
+- [Elon Musk launches a Wikipedia rival that extols his own ‘vision’](https://www.washingtonpost.com/technology/2025/10/27/grokipedia-wikipedia-musk-/) (Washington Post)
 - [$10,000 Card Shufflers Hit the Spotlight After NBA Poker Scandal](https://www.bloomberg.com/news/articles/2025-10-24/poker-indictment-puts-spotlight-on-10-000-card-shufflers) (Bloomberg)
 - [Uber Launches Data Tasks as Option for Some US Drivers to Earn Money](https://www.bloomberg.com/news/articles/2025-10-16/uber-giving-some-us-drivers-option-to-earn-money-from-tasks-like-uploading-menus) (Bloomberg)
 - [Joshua Kushner, Thrive Capital, and the American dream](https://joincolossus.com/article/joshua-kushner-thrive-new-world/)
@@ -705,7 +705,7 @@ layout: category
 - [Sergey Brin Has a Secret Plan to Put Airships Back in the Skies](https://www.bloomberg.com/news/features/2023-05-25/inside-google-founder-sergey-brin-s-secret-plan-to-build-airships?sref=Szq5ylDR) (Bloomberg)
 - [A Paralyzed Man Can Walk Naturally Again With Brain and Spine Implants](https://www.nytimes.com/2023/05/24/science/paralysis-brain-implants-ai.html) (NYTimes)
 - [Indonesian agritech firm eFishery hits unicorn status with $108m series D](https://www.techinasia.com/indonesian-agritech-efishery-hits-unicorn-status-with-108m-series-d) (TechInAsia)
-- [Elon Musk’s right-wing media venture scores another big win](https://www.washingtonpost.com/politics/2023/05/23/musk-desantis-analysis/) (WashingtonPost)
+- [Elon Musk’s right-wing media venture scores another big win](https://www.washingtonpost.com/politics/2023/05/23/musk-desantis-analysis/) (Washington Post)
 - [How China’s ShareIt became the world’s go-to file-transfer app](https://restofworld.org/2023/china-shareit-world-go-to-app-file-transfers/) (Rest of World)
 - [Neeva, the would-be Google competitor, is shutting down its search engine](https://www.theverge.com/2023/5/20/23731397/neeva-search-engine-google-shutdown) (The Verge)
 - [Japan’s sleepy tech scene is ready for a comeback](https://restofworld.org/2023/japan-tech-industry-jobs-growing/) (Rest of World)
@@ -857,7 +857,7 @@ layout: category
 - [Meta Plummets 25% as Zuckerberg’s Plea for ‘Patience’ Falls Flat](https://www.bloomberg.com/news/articles/2022-10-26/meta-s-zuckerberg-asks-for-patience-as-costs-spook-investors?sref=Szq5ylDR) (Bloomberg)
 - [It’s Official: Meta Is a Disaster](https://nymag.com/intelligencer/2022/10/meta-earnings-company-formerly-known-as-facebook-is-a-mess.html) (Intelligencer)
 - [Mark Zuckerberg Is Going To Kill His Company](https://ez.substack.com/p/mark-zuckerberg-is-going-to-kill) (Ed Zitron's Where's Your Ed At)
-- [The billion-dollar tech unicorn is becoming rare again](https://www.washingtonpost.com/technology/2022/10/26/end-of-tech-unicorn-start-ups/) (The Washington Post)
+- [The billion-dollar tech unicorn is becoming rare again](https://www.washingtonpost.com/technology/2022/10/26/end-of-tech-unicorn-start-ups/) (Washington Post)
 - [China Stocks Crater in US as Alibaba Leads $130 Billion Wipeout](https://www.bloomberg.com/news/articles/2022-10-24/alibaba-jd-com-tumble-in-us-as-xi-asserts-full-control-in-china?sref=Szq5ylDR) (Bloomberg)
 - [Bono on the birth of U2, that iTunes album and Live Aid: ‘There’s only one thing I can see when I watch it: the mullet’](https://www.theguardian.com/music/2022/oct/22/bono-memoir-birth-of-u2-itunes-album-live-aid-mullet) (The Guardian)
 - [Microsoft becomes latest tech firm to cut staff](https://www.axios.com/2022/10/18/microsoft-layoffs-latest-tech-firm-cuts) (Axios)
@@ -1939,7 +1939,7 @@ layout: category
 - [Cloudflare stock pops 20% in first day of trading](https://www.cnbc.com/2019/09/13/cloudflare-stock-pops-20percent-in-first-day-of-trading.html) (CNBC)
 - [What Happened to Urban Dictionary?](https://www.wired.com/story/urban-dictionary-20-years/) (Wired)
 - [From Communism To Coding: How Daniel Dines Of $7 Billion UiPath Became The First Bot Billionaire](https://www.forbes.com/sites/alexkonrad/2019/09/11/from-communism-to-coding-how--daniel-dines-of-7-billion-uipath-became-the-first-bot-billionaire/#1ad1e891206e) (Forbes)
-- [Healthy.io raises $60 million to help patients complete urine tests on their phone](https://venturebeat.com/2019/09/11/healthy-io-raises-60-million-for-smartphone-based-urinalysis-tests/) (Venture Beat)
+- [Healthy.io raises $60 million to help patients complete urine tests on their phone](https://venturebeat.com/2019/09/11/healthy-io-raises-60-million-for-smartphone-based-urinalysis-tests/) (VentureBeat)
 - [An Exoplanet Like No Other Yet Found](https://www.theatlantic.com/science/archive/2019/09/water-vapor-explonet-atmosphere/597850/) (The Atlantic)
 - [Uber lays off 435 people across engineering and product teams](https://techcrunch.com/2019/09/10/uber-lays-off-435-people-across-engineering-and-product-teams/) (TechCrunch)
 - [Uber Undone](https://thebaffler.com/latest/uber-undone-kulwin) (The Baffler)
@@ -2200,7 +2200,7 @@ layout: category
 - [Amazon’s HQ2 stunt could come back to haunt it](https://www.theverge.com/2018/11/14/18093726/amazon-hq2-backlash-giveaway-public-records) (The Verge)
 - [This time, Amazon has gone too far: Jeff Bezos's company is profiting and taxpayers are paying the price](http://www.nydailynews.com/opinion/ny-oped-this-time-amazon-has-gone-too-far-20181113-story.html) (NYDailyNews)
 - [Amazon selects New York City and Northern Virginia for new headquarters](https://blog.aboutamazon.com/company-news/amazon-selects-new-york-city-and-northern-virginia-for-new-headquarters) (Amazon DayOne Blog)
-- [Amazon HQ2 decision: Amazon splits prize between Crystal City and New York](https://www.washingtonpost.com/local/amazon-hq2-decision-amazon-splits-hq2-prize-between-crystal-city-and-new-york/2018/11/12/316d2a32-e2c9-11e8-8f5f-a55347f48762_story.html?utm_term=.1909782fe38d) (The Washington Post)
+- [Amazon HQ2 decision: Amazon splits prize between Crystal City and New York](https://www.washingtonpost.com/local/amazon-hq2-decision-amazon-splits-hq2-prize-between-crystal-city-and-new-york/2018/11/12/316d2a32-e2c9-11e8-8f5f-a55347f48762_story.html?utm_term=.1909782fe38d) (Washington Post)
 - [Eric Chien 2018 Fism Grand Prix Magic Act](https://www.youtube.com/watch?v=CvzMqIQLiXE) (YouTube)
 - [How One Family Built $8 Billion Startup Far From Silicon Valley](https://www.bloomberg.com/news/articles/2018-11-12/how-one-family-built-8-billion-startup-far-from-silicon-valley) (Bloomberg)
 - [The Fading Battlefields of World War I](https://www.theatlantic.com/amp/photo/561353/) (The Atlantic)
@@ -2225,7 +2225,7 @@ layout: category
 - [The Encyclopedia of the Missing](https://longreads.com/2018/01/11/the-encylopedia-of-the-missing/) (Longreads)
 - [Recode Tech and Media Website to Be Folded Into Vox.com](https://www.wsj.com/articles/tech-and-media-website-recode-to-be-folded-into-vox-com-1541081229) (WSJ)
 - [Opinion: The 2018 MacBook Air is the iPhone X’s ASP strategy all over again](https://9to5mac.com/2018/10/31/asp/) (9to5Mac)
-- [Liftoff: Mobile users are embracing subscription app economy](https://venturebeat.com/2018/10/31/liftoff-mobile-users-are-embracing-subscription-app-economy/) (Venture Beat)
+- [Liftoff: Mobile users are embracing subscription app economy](https://venturebeat.com/2018/10/31/liftoff-mobile-users-are-embracing-subscription-app-economy/) (VentureBeat)
 
 ### October
 

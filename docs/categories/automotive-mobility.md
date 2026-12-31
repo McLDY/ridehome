@@ -215,7 +215,7 @@ layout: category
 
 ### January
 
-- [DOJ and SEC investigate GM-owned self-driving car company Cruise](https://www.washingtonpost.com/technology/2024/01/25/cruise-investigation-doj-sec/) (WashingtonPost)
+- [DOJ and SEC investigate GM-owned self-driving car company Cruise](https://www.washingtonpost.com/technology/2024/01/25/cruise-investigation-doj-sec/) (Washington Post)
 - [Apple Dials Back Car’s Self-Driving Features and Delays Launch to 2028](https://www.bloomberg.com/news/articles/2024-01-23/apple-car-ev-set-to-debut-in-2028-with-limited-autonomous-driving?sref=Szq5ylDR) (Bloomberg)
 - [Exclusive: Uber steps up efforts to get drivers into Teslas](https://www.axios.com/2024/01/16/uber-tesla-incentives-data) (Axios)
 - [Volkswagen says it’s putting ChatGPT in its cars for ‘enriching conversations’](https://www.theverge.com/2024/1/8/24027112/volkswagen-chatgpt-openai-voice-assistant-cars-ces) (The Verge)
@@ -531,7 +531,7 @@ layout: category
 - [SPACEX MARS CITY: WERNER HERZOG ISSUES A STARK WARNING TO ELON MUSK](https://www.inverse.com/innovation/spacex-mars-city-werner-herzog) (Inverse)
 - [Robotaxi companies get the green light to charge for rides in California](https://techcrunch.com/2020/11/19/robotaxi-companies-get-the-green-light-to-charge-for-rides-in-california/) (TechCrunch)
 - [VIRGIN HYPERLOOP HITS AN IMPORTANT MILESTONE: THE FIRST HUMAN PASSENGER TEST](https://www.theverge.com/2020/11/8/21553014/virgin-hyperloop-first-human-test-speed-pod-tube) (The Verge)
-- [Walmart and Cruise launch pilot to deliver orders via self-driving cars](https://venturebeat.com/2020/11/10/walmart-and-cruise-launch-pilot-to-deliver-orders-via-self-driving-cars/) (Venture Beat)
+- [Walmart and Cruise launch pilot to deliver orders via self-driving cars](https://venturebeat.com/2020/11/10/walmart-and-cruise-launch-pilot-to-deliver-orders-via-self-driving-cars/) (VentureBeat)
 
 ### October
 
@@ -676,7 +676,7 @@ layout: category
 
 - [Tesla starts rolling out biggest software update ever with Spotify, Netflix, YouTube, and more](https://www.theverge.com/2019/9/26/20885822/tesla-software-version-10-now-available-features-netflix-youtube-spotify) (The Verge)
 - [Built Robotics raises $33M for its self-driving construction equipment](https://techcrunch.com/2019/09/19/built-robotics-raises-33m-for-its-self-driving-construction-equipment/) (TechCrunch)
-- [Daimler brings driverless truck tests to public roads in Virginia](https://venturebeat.com/2019/09/09/daimler-brings-driverless-truck-tests-to-public-roads-in-virginia/) (Venture Beat)
+- [Daimler brings driverless truck tests to public roads in Virginia](https://venturebeat.com/2019/09/09/daimler-brings-driverless-truck-tests-to-public-roads-in-virginia/) (VentureBeat)
 
 ### August
 
@@ -685,7 +685,7 @@ layout: category
 - [SpaceX’s First Astronauts Train Up for Space, but Crew Dragon Faces Delays](https://www.inverse.com/article/58433-spacex-s-first-astronauts-train-up-for-space) (Inverse.com)
 - [UPS has been quietly delivering cargo using self-driving trucks](https://www.theverge.com/2019/8/15/20805994/ups-self-driving-trucks-autonomous-delivery-tusimple) (The Verge)
 - [Navy Reverting DDGs Back to Physical Throttles, After Fleet Rejects Touchscreen Controls](https://news.usni.org/2019/08/09/navy-reverting-ddgs-back-to-physical-throttles-after-fleet-rejects-touchscreen-controls) (USNI News)
-- [Amazon’s Scout robots roll out in Southern California](https://venturebeat.com/2019/08/06/amazons-scout-robots-roll-out-in-southern-california/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+venturebeat%2FSZYF+%28VentureBeat%29) (Venture Beat)
+- [Amazon’s Scout robots roll out in Southern California](https://venturebeat.com/2019/08/06/amazons-scout-robots-roll-out-in-southern-california/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+venturebeat%2FSZYF+%28VentureBeat%29) (VentureBeat)
 - [NOW ON USED CAR LOTS: GREAT ELECTRIC VEHICLES FOR CHEAP](https://www.wired.com/story/now-used-car-lot-great-electric-vehicles-cheap/) (Wired)
 - [Bird’s new electric scooter has a better battery and anti-vandalism sensors](https://www.theverge.com/2019/8/1/20749511/bird-two-electric-scooter-battery-autonomous-sensors) (The Verge)
 - [Solar-sailing satellite proves it can use light to propel through space](https://www.theverge.com/2019/7/31/20748894/lightsail-2-mission-solar-sail-planetary-society-success-demonstration) (The Verge)
@@ -693,7 +693,7 @@ layout: category
 ### July
 
 - [Telsa reports larger-than-expected losses of $408 million in second quarter](https://techcrunch.com/2019/07/24/tesla-reports-larger-than-expected-losses-of-408-million-in-second-quarter/) (TechCrunch)
-- [GM’s Cruise delays driverless taxi service, plans to build country’s largest EV fast charger station](https://venturebeat.com/2019/07/24/gms-cruise-delays-driverless-taxi-service-plans-to-build-countrys-largest-ev-fast-charger-station/) (Venture Beat)
+- [GM’s Cruise delays driverless taxi service, plans to build country’s largest EV fast charger station](https://venturebeat.com/2019/07/24/gms-cruise-delays-driverless-taxi-service-plans-to-build-countrys-largest-ev-fast-charger-station/) (VentureBeat)
 
 ### May
 

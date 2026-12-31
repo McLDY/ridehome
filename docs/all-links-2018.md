@@ -131,7 +131,7 @@
   * [AN INTEL BREAKTHROUGH RETHINKS HOW CHIPS ARE MADE](https://www.wired.com/story/intel-foveros-chips-breakthrough/) (Wired)
   * [Marriott Data Breach Is Traced to Chinese Hackers as U.S. Readies Crackdown on Beijing](https://www.nytimes.com/2018/12/11/us/politics/trump-china-trade.html) (NYTimes)
   * [Apple Suppliers Are Considering Moving iPhone Output if Tariffs Hit 25%](https://www.bloomberg.com/news/articles/2018-12-12/apple-is-said-to-mull-moving-iphone-output-if-tariffs-hit-25) (Bloomberg)
-  * [U.S. investigators point to China in Marriott hack affecting 500 million guests](https://www.washingtonpost.com/technology/2018/12/12/us-investigators-point-china-marriott-hack-affecting-million-travelers/?utm_term=.4a60cd87248b) (The Washington Post)
+  * [U.S. investigators point to China in Marriott hack affecting 500 million guests](https://www.washingtonpost.com/technology/2018/12/12/us-investigators-point-china-marriott-hack-affecting-million-travelers/?utm_term=.4a60cd87248b) (Washington Post)
   * [Indonesia e-commerce leader Tokopedia raises $1.1B from Alibaba and SoftBank's Vision Fund](https://techcrunch.com/2018/12/11/tokopedia-raises-1-1b/) (TechCrunch)
   * [At this new online banking platform, customers are the owners](https://www.fastcompany.com/90276403/at-this-new-online-bank-customers-are-the-owners) (Fast Company)
   * [Apple’s ‘Netflix for Magazines’ Getting a Chilly Reception](https://www.bloomberg.com/news/articles/2018-12-12/apple-s-netflix-for-magazines-is-said-to-rankle-publishers) (Bloomberg)
@@ -340,7 +340,7 @@
 **Tuesday, November 13 2018 - LeBron's "The Decision" But For Amazon HQ2**
 
   * [Amazon selects New York City and Northern Virginia for new headquarters](https://blog.aboutamazon.com/company-news/amazon-selects-new-york-city-and-northern-virginia-for-new-headquarters) (Amazon DayOne Blog)
-  * [Amazon HQ2 decision: Amazon splits prize between Crystal City and New York](https://www.washingtonpost.com/local/amazon-hq2-decision-amazon-splits-hq2-prize-between-crystal-city-and-new-york/2018/11/12/316d2a32-e2c9-11e8-8f5f-a55347f48762_story.html?utm_term=.1909782fe38d) (The Washington Post)
+  * [Amazon HQ2 decision: Amazon splits prize between Crystal City and New York](https://www.washingtonpost.com/local/amazon-hq2-decision-amazon-splits-hq2-prize-between-crystal-city-and-new-york/2018/11/12/316d2a32-e2c9-11e8-8f5f-a55347f48762_story.html?utm_term=.1909782fe38d) (Washington Post)
   * [Pandora brings its Genome technology to podcast recommendations](https://techcrunch.com/2018/11/13/pandora-brings-its-genome-technology-to-podcast-recommendations/) (TechCrunch)
   * [Waymo to Start First Driverless Car Service Next Month](https://www.bloomberg.com/news/articles/2018-11-13/waymo-to-start-first-driverless-car-service-next-month) (Bloomberg)
   * [Apple confirms its T2 security chip blocks some third-party repairs of new Macs](https://www.theverge.com/2018/11/12/18077166/apple-macbook-air-mac-mini-t2-chip-security-repair-replacement-tool) (The Verge)
@@ -371,7 +371,7 @@
   * [#GoogleWalkout update: Collective action works, and we need to keep working. True equity depends on it.](https://medium.com/@GoogleWalkout/googlewalkout-update-collective-action-works-but-we-need-to-keep-working-b17f673ad513) (Google Walkout For Real Change)
   * [Amazon Execs Addressed Concerns About Amazon Rekognition And ICE At An All-Hands Meeting](https://www.buzzfeednews.com/article/daveyalba/amazon-all-hands-facial-rekognition-ice) (BuzzFeed)
   * [Vine co-founder plans to launch successor Byte in Spring 2019](https://techcrunch.com/2018/11/08/vine-co-founder-plans-to-launch-successor-byte-in-spring-2019/) (TechCrunch)
-  * [GitHub passes 100 million repositories](https://venturebeat.com/2018/11/08/github-passes-100-million-repositories/) (Venture Beat)
+  * [GitHub passes 100 million repositories](https://venturebeat.com/2018/11/08/github-passes-100-million-repositories/) (VentureBeat)
 
 
 
@@ -417,7 +417,7 @@
 **Monday, November 05 2018 - iPad Pro Reviews Are Mixed**
 
   * [Amazon in Late-Stage Talks With Cities Including Crystal City, Va., Dallas, New York City for HQ2](https://www.wsj.com/articles/amazon-in-late-stage-talks-with-cities-including-crystal-city-va-dallas-new-york-city-for-hq2-1541359441) (WSJ)
-  * [Amazon waives $25 minimum spend to offer free Christmas deliveries for all U.S. customers](https://venturebeat.com/2018/11/05/amazon-waives-25-minimum-spend-to-offer-free-christmas-deliveries-for-all-u-s-customers/) (Venture Beat)
+  * [Amazon waives $25 minimum spend to offer free Christmas deliveries for all U.S. customers](https://venturebeat.com/2018/11/05/amazon-waives-25-minimum-spend-to-offer-free-christmas-deliveries-for-all-u-s-customers/) (VentureBeat)
   * [APPLE IPAD PRO REVIEW 2018: THE FASTEST IPAD IS STILL AN IPAD](https://www.theverge.com/2018/11/5/18062612/apple-ipad-pro-review-2018-screen-usb-c-pencil-price-features) (The Verge)
   * [Apple’s first 5G iPhone will arrive in 2020](https://www.fastcompany.com/90261969/source-apples-first-5g-iphone-will-arrive-in-2020) (Fast Company)
   * [YOU TOO CAN BUILD YOUR OWN CHIP – FOR ONLY $30 MILLION](https://digitstodollars.com/2018/11/01/you-too-can-build-your-own-chip-for-only-30-million/) (Digits to Dollars)
@@ -450,7 +450,7 @@
   * [WhatsApp found a place to show you ads](https://www.theverge.com/2018/11/1/18051294/whatsapp-status-advert-instagram-stories) (The Verge)
   * [Google My Business Adds Setting For Google Assistant Calls Over Duplex](https://www.seroundtable.com/google-my-business-google-assistant-duplex-26603.html) (Search Engine Roundtable)
   * [Spotify is just $6.8 million away from profitability](https://www.engadget.com/2018/11/01/spotify-2018-q3/) (Engadget)
-  * [Liftoff: Mobile users are embracing subscription app economy](https://venturebeat.com/2018/10/31/liftoff-mobile-users-are-embracing-subscription-app-economy/) (Venture Beat)
+  * [Liftoff: Mobile users are embracing subscription app economy](https://venturebeat.com/2018/10/31/liftoff-mobile-users-are-embracing-subscription-app-economy/) (VentureBeat)
 
 
 
@@ -601,7 +601,7 @@
 
   * [FINALLY: REAL PHOTOSHOP ON THE IPAD](https://www.theverge.com/2018/10/15/17969754/adobe-photoshop-apple-ipad-creative-cloud) (The Verge)
   * [Adobe launches new AR and drawing tools](https://techcrunch.com/2018/10/15/adobe-launches-new-ar-and-drawing-tools/) (TechCrunch)
-  * [Adobe launches Premiere Rush, a cross-platform video editor](https://venturebeat.com/2018/10/15/adobe-premiere-rush-news/) (Venture Beat)
+  * [Adobe launches Premiere Rush, a cross-platform video editor](https://venturebeat.com/2018/10/15/adobe-premiere-rush-news/) (VentureBeat)
   * [Apple acquires music analytics startup Asaii](https://www.axios.com/apple-acquires-asaii-music-streaming-analytics-4463b3fc-88c7-42a6-8093-7651edddf579.html) (Axios)
   * [THE NEW PALM IS A TINY PHONE TO KEEP YOU AWAY FROM YOUR PHONE](https://www.theverge.com/2018/10/15/17974850/new-palm-smartphone-android-lifemode-time-well-spent-verizon) (The Verge)
   * [GENOME HACKERS SHOW NO ONE’S DNA IS ANONYMOUS ANYMORE](https://www.wired.com/story/genome-hackers-show-no-ones-dna-is-anonymous-anymore/) (Wired)
@@ -624,11 +624,11 @@
 
 **Thursday, October 11 2018 - F*** Everything, We're Doing 4 Cameras!**
 
-  * [Facebook purged over 800 accounts and pages pushing political messages for profit](https://www.washingtonpost.com/technology/2018/10/11/facebook-purged-over-accounts-pages-pushing-political-messages-profit/?utm_term=.602cd75f280c) (The Washington Post)
+  * [Facebook purged over 800 accounts and pages pushing political messages for profit](https://www.washingtonpost.com/technology/2018/10/11/facebook-purged-over-accounts-pages-pushing-political-messages-profit/?utm_term=.602cd75f280c) (Washington Post)
   * [Apple inks $600M deal to license IP, acquire assets and talent from Dialog to expand chipmaking in Europe](https://techcrunch.com/2018/10/10/apple-is-paying-300m-in-cash-to-buy-a-part-of-dialog-semiconductor-and-expand-its-chipmaking-in-europe/) (TechCrunch)
   * [Apple buys machine learning AR firm specializing in mixed realities](https://appleinsider.com/articles/18/10/10/apple-buys-machine-learning-ar-firm-specializing-in-mixed-realities) (Apple Insider)
   * [Samsung hopes these four cameras will save its mid-range phone lineup](https://www.theverge.com/2018/10/11/17963172/samsung-galaxy-a9-release-date-news-features-four-cameras) (The Verge)
-  * [Gartner: Microsoft passes Acer to become top 5 PC vendor in the U.S.](https://venturebeat.com/2018/10/10/gartner-microsoft-passes-acer-to-become-top-5-pc-vendor-in-the-u-s/) (Venture Beat)
+  * [Gartner: Microsoft passes Acer to become top 5 PC vendor in the U.S.](https://venturebeat.com/2018/10/10/gartner-microsoft-passes-acer-to-become-top-5-pc-vendor-in-the-u-s/) (VentureBeat)
   * [Apple plans to give away original content for free to device owners as part of new digital TV strategy](https://www.cnbc.com/2018/10/10/apple-plans-to-give-away-original-content-for-free-to-device-owners.html) (CNBC)
   * [Coinbase's Active Customers Drop 80% in Crypto Slump, Study Says](https://www.bloomberg.com/news/articles/2018-10-11/coinbase-s-active-customers-drop-80-in-crypto-slump-study-says) (Bloomberg)
   * [Plan to Fix Journalism With Cryptocurrency Draws Skepticism](https://www.wsj.com/articles/plan-to-fix-journalism-with-cryptocurrency-draws-skepticism-1539206132) (WSJ)
@@ -727,7 +727,7 @@
 
 **Monday, October 01 2018 - Tim Berners-Lee's Plan To Save The Web**
 
-  * [The Trump administration is suing California to quash its new net neutrality law](https://www.washingtonpost.com/technology/2018/10/01/trump-administration-is-suing-california-quash-its-new-net-neutrality-law/?utm_term=.07a47f6f2ada) (The Washington Post)
+  * [The Trump administration is suing California to quash its new net neutrality law](https://www.washingtonpost.com/technology/2018/10/01/trump-administration-is-suing-california-quash-its-new-net-neutrality-law/?utm_term=.07a47f6f2ada) (Washington Post)
   * [Justice Department Sues to Stop California Net Neutrality Law](https://www.nytimes.com/2018/09/30/technology/net-neutrality-california.html) (NYTimes)
   * [SEC settles charges with Tesla's Elon Musk, will remain as CEO but relinquish chairman role and pay stiff fine](https://www.cnbc.com/2018/09/29/sec-settles-charges-with-teslas-elon-musk-will-remain-as-ceo.html) (CNBC)
   * [Internet, social media use and device ownership in U.S. have plateaued after years of growth](http://www.pewresearch.org/fact-tank/2018/09/28/internet-social-media-use-and-device-ownership-in-u-s-have-plateaued-after-years-of-growth/) (Pew Research Center)
@@ -919,7 +919,7 @@
 
 **Thursday, September 06 2018 - More iPhone Event Rumor Bingo**
 
-  * [U.S. charges North Korean operative in conspiracy to hack Sony Pictures, banks](https://www.washingtonpost.com/world/national-security/justice-department-to-announce-hacking-charges-against-north-korean-operative-the-charge--stemming-from-the-2014-sony-pictures-case--is-the-first-against-a-pyongyang-spy/2018/09/06/f477bfb2-b1d0-11e8-9a6a-565d92a3585d_story.html?utm_term=.9acd894f5135) (The Washington Post)
+  * [U.S. charges North Korean operative in conspiracy to hack Sony Pictures, banks](https://www.washingtonpost.com/world/national-security/justice-department-to-announce-hacking-charges-against-north-korean-operative-the-charge--stemming-from-the-2014-sony-pictures-case--is-the-first-against-a-pyongyang-spy/2018/09/06/f477bfb2-b1d0-11e8-9a6a-565d92a3585d_story.html?utm_term=.9acd894f5135) (Washington Post)
   * [Lyft rolls out its first electric scooters in Denver](https://www.theverge.com/2018/9/6/17824040/lyft-electric-scooter-denver-dockless-public-transportation) (The Verge)
   * [You Will Soon Be Able to Control Your Xbox With Alexa and Cortana](https://www.thurrott.com/xbox/xbox-one/172797/you-will-soon-be-able-to-control-your-xbox-with-alexa-and-cortana) (Thurrott)
   * [Walmart partners with delivery logistics platform Bringg on last-mile grocery delivery](https://techcrunch.com/2018/09/06/walmart-partners-with-delivery-logistics-platform-bringg-on-last-mile-grocery-delivery/) (TechCrunch)
@@ -935,7 +935,7 @@
 **Wednesday, September 05 2018 - Another Congressional Apology Tour**
 
   * [Video of the Hearings](https://www.intelligence.senate.gov/hearings/open-hearing-foreign-influence-operations%E2%80%99-use-social-media-platforms) (The US Senate)
-  * [Facebook and Twitter testified before Congress. Conservative conspiracy theorists lurked behind them.](https://www.washingtonpost.com/technology/2018/09/05/facebook-twitter-sandberg-dorsey-congress-tech-hearings/?utm_term=.aa2d584416e9) (The Washington Post)
+  * [Facebook and Twitter testified before Congress. Conservative conspiracy theorists lurked behind them.](https://www.washingtonpost.com/technology/2018/09/05/facebook-twitter-sandberg-dorsey-congress-tech-hearings/?utm_term=.aa2d584416e9) (Washington Post)
   * [Blood-Testing Firm Theranos to Dissolve](https://www.wsj.com/articles/blood-testing-firm-theranos-to-dissolve-1536115130) (WSJ)
   * [HOW GOOGLE CHROME SPENT A DECADE MAKING THE WEB MORE SECURE](https://www.wired.com/story/chrome-decade-making-the-web-more-secure/) (Wired)
   * [GOOGLE WANTS TO KILL THE URL](https://www.wired.com/story/google-wants-to-kill-the-url) (Wired)
@@ -943,7 +943,7 @@
   * [Instagram is building a standalone app for shopping](https://www.theverge.com/2018/9/4/17819766/instagram-shopping-app-e-commerce) (The Verge)
   * [Snap launches new styles of Spectacles that look more like traditional sunglasses](https://www.theverge.com/circuitbreaker/2018/9/5/17821016/snap-spectacles-2-styles-nico-veronica-pricing-features) (The Verge)
   * [Vimeo pivots business from media to tech](https://www.axios.com/vimeo-pivots-business-model-from-media-to-tech-1536090779-1c425d8e-7f04-4511-9daa-b0c1f713c128.html) (Axios)
-  * [Vimeo launches stock video marketplace starting at $79 per clip](https://venturebeat.com/2018/09/05/vimeo-launches-stock-video-marketplace-starting-at-79-per-clip/) (Venture Beat)
+  * [Vimeo launches stock video marketplace starting at $79 per clip](https://venturebeat.com/2018/09/05/vimeo-launches-stock-video-marketplace-starting-at-79-per-clip/) (VentureBeat)
 
 
 
@@ -967,7 +967,7 @@
   * [Huawei’s AI Cube is a 4G router and Alexa speaker, not a cube](https://www.theverge.com/circuitbreaker/2018/8/31/17803516/huawei-ai-cube-alexa-speaker-4g-router-amazon-ifa-2018) (The Verge)
   * [Huawei's Google Home clone has Alexa inside](https://www.engadget.com/2018/08/31/huawei-ai-cube-alexa-speaker-hands-on/) (Engadget)
   * [Scooters will return to San Francisco, but Bird and Lime aren’t invited](https://www.theverge.com/2018/8/30/17800960/scooters-sf-permits-bird-lime-uber-lyft-scoot-skip) (The Verge)
-  * [Mozilla announces Firefox will block trackers by default](https://venturebeat.com/2018/08/30/mozilla-announces-firefox-will-block-trackers-by-default/) (Venture Beat)
+  * [Mozilla announces Firefox will block trackers by default](https://venturebeat.com/2018/08/30/mozilla-announces-firefox-will-block-trackers-by-default/) (VentureBeat)
   * [Google and Mastercard Cut a Secret Ad Deal to Track Retail Sales](https://www.bloomberg.com/news/articles/2018-08-30/google-and-mastercard-cut-a-secret-ad-deal-to-track-retail-sales) (Bloomberg)
 
 
@@ -1047,7 +1047,7 @@
 
 **Wednesday, August 22 2018 - Fake Russians are Back. And Now There Are Fake Iranians Also!**
 
-  * [Sprawling Iranian influence operation globalizes tech’s war on disinformation](https://www.washingtonpost.com/technology/2018/08/21/russian-iran-created-facebook-pages-groups-accounts-mislead-users-around-world-company-says/?utm_term=.5d639827ccc3) (The Washington Post)
+  * [Sprawling Iranian influence operation globalizes tech’s war on disinformation](https://www.washingtonpost.com/technology/2018/08/21/russian-iran-created-facebook-pages-groups-accounts-mislead-users-around-world-company-says/?utm_term=.5d639827ccc3) (Washington Post)
   * [Verizon throttled fire department’s “unlimited” data during Calif. wildfire](https://arstechnica.com/tech-policy/2018/08/verizon-throttled-fire-departments-unlimited-data-during-calif-wildfire/) (Ars Technica)
   * [Google Assistant's latest feature delivers just the 'good news'](https://techcrunch.com/2018/08/21/google-assistants-latest-feature-delivers-just-the-good-news/) (TechCrunch)
   * [Walmart takes another jab at Amazon as it begins selling e-books for first time](https://www.usatoday.com/story/money/2018/08/22/walmart-takes-amazon-starts-selling-e-books-first-time/1054103002/) (USA Today)
@@ -1063,7 +1063,7 @@
   * [Apple Is Planning a New Low-Cost MacBook, Pro-Focused Mac Mini](https://www.bloomberg.com/news/articles/2018-08-20/apple-is-said-to-plan-revamped-low-cost-macs-to-reignite-sales) (Bloomberg)
   * [Netflix Tests Promotional Videos but Users See ‘Commercials’](https://www.nytimes.com/2018/08/20/business/media/netflix-commercials-videos-ads.html) (NYTimes)
   * [Netflix tests a bypass of iTunes billing in 33 markets](https://techcrunch.com/2018/08/21/netflix-itunes-2/) (TechCrunch)
-  * [Facebook is rating the trustworthiness of its users on a scale from zero to 1](https://www.washingtonpost.com/technology/2018/08/21/facebook-is-rating-trustworthiness-its-users-scale-zero-one/?noredirect=on&utm_term=.fbdeb941cdfe) (The Washington Post)
+  * [Facebook is rating the trustworthiness of its users on a scale from zero to 1](https://www.washingtonpost.com/technology/2018/08/21/facebook-is-rating-trustworthiness-its-users-scale-zero-one/?noredirect=on&utm_term=.fbdeb941cdfe) (Washington Post)
   * [Amazon Isn’t Paying Its Electric Bills. You Might Be](https://www.bloomberg.com/news/articles/2018-08-20/amazon-isn-t-paying-its-electric-bills-you-might-be) (Bloomberg Businessweek)
   * [Here are the 63 startups that launched today at Y Combinator’s S18 Demo Day 1](https://techcrunch.com/2018/08/20/here-are-the-63-startups-that-launched-today-at-y-combinators-s18-demo-day-1/) (TechCrunch)
 
@@ -1074,7 +1074,7 @@
   * [With Charge 3, Fitbit blurs the smartwatch line](https://techcrunch.com/2018/08/20/with-charge-3-fitbit-blurs-the-smartwatch-line/) (TechCrunch)
   * [EU Weighs Regulations For Terrorist Content](https://www.ft.com/content/a4068e88-a22a-11e8-85da-eeb7a9ce36e4) (FT)
   * [‘Minecraft: Education Edition’ comes to iPad, as education features expand to mainstream version of game](https://www.geekwire.com/2018/minecraft-education-edition-comes-apples-ipad-education-features-expand-mainstream-version-game/) (GeekWire)
-  * [Karma raises $12 million for marketplace that helps restaurants and supermarkets reduce food waste](https://venturebeat.com/2018/08/15/karma-raises-12-million-for-marketplace-that-helps-restaurants-and-supermarkets-reduce-food-waste/) (Venture Beat)
+  * [Karma raises $12 million for marketplace that helps restaurants and supermarkets reduce food waste](https://venturebeat.com/2018/08/15/karma-raises-12-million-for-marketplace-that-helps-restaurants-and-supermarkets-reduce-food-waste/) (VentureBeat)
   * [Arm Unveils Client CPU Performance Roadmap Through 2020 - Taking Intel Head On](https://www.anandtech.com/show/13226/arm-unveils-client-cpu-performance-roadmap) (AnAndTech)
   * [How TripAdvisor changed travel](https://www.theguardian.com/news/2018/aug/17/how-tripadvisor-changed-travel) (The Guardian)
   * [Women are 79 percent more likely to spend money on mobile games](https://www.theverge.com/2018/8/20/17759522/mobile-games-in-app-purchase-women-female-users-ios-android) (The Verge)

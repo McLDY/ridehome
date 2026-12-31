@@ -75,7 +75,7 @@
   * [Trump meets with TikTok CEO as video app challenges potential ban](https://www.nbcnews.com/tech/social-media/trump-meets-tiktok-ceo-video-app-challenges-potential-ban-rcna184450) (NBCNews)
   * [TikTok Asks Supreme Court to Block Law Banning Its U.S. Operations](https://www.nytimes.com/2024/12/16/us/politics/tiktok-ban-supreme-court-first-amendment.html) (NYTimes)
   * [Google DeepMind unveils a new video model to rival Sora](https://techcrunch.com/2024/12/16/google-deepmind-unveils-a-new-video-model-to-rival-sora/) (TechCrunch)
-  * [FTC issues rules requiring hotels, ticket sellers to reveal ‘junk fees’](https://www.washingtonpost.com/business/2024/12/17/ftc-cracks-down-on-junk-fees/) (WashingtonPost)
+  * [FTC issues rules requiring hotels, ticket sellers to reveal ‘junk fees’](https://www.washingtonpost.com/business/2024/12/17/ftc-cracks-down-on-junk-fees/) (Washington Post)
   * [Waymo to begin testing in Tokyo, its first international destination](https://www.cnbc.com/2024/12/16/waymo-to-begin-testing-in-tokyo-its-first-international-destination-.html) (CNBC)
   * [His Startup Is Now Worth $62 Billion. It Gave Away Its First Product Free.](https://www.wsj.com/tech/ali-ghodsi-databricks-ceo-ai-4a1043aa?st=F4GpJJ&reflink=desktopwebshare_permalink) (WSJ)
   * [Google’s Whisk AI generator will ‘remix’ the pictures you plug in](https://www.theverge.com/2024/12/16/24322614/google-whisk-ai-generator-remix-pictures-plug-in) (The Verge)
@@ -318,7 +318,7 @@
 
   * [Meta fined nearly €800mn for breaking EU law over classified ads practices](https://www.ft.com/content/8dc18484-ee7d-4008-95dc-cc76320441ab) (FT)
   * [Polymarket Investigated by DOJ for Allegedly Letting US Users Bet on Platform](https://www.bloomberg.com/news/articles/2024-11-13/polymarket-investigated-by-doj-for-letting-us-users-bet-on-platform?sref=Szq5ylDR) (Bloomberg)
-  * [CFPB looks to place Google under federal supervision, setting up clash](https://www.washingtonpost.com/business/2024/11/14/cfpb-google-federal-supervision/) (WashingtonPost)
+  * [CFPB looks to place Google under federal supervision, setting up clash](https://www.washingtonpost.com/business/2024/11/14/cfpb-google-federal-supervision/) (Washington Post)
   * [OpenAI Nears Launch of AI Agent Tool to Automate Tasks for Users](https://www.bloomberg.com/news/articles/2024-11-13/openai-nears-launch-of-ai-agents-to-automate-tasks-for-users?sref=Szq5ylDR) (Bloomberg)
   * [Live Scam Detection in calls rolling out to Pixel 6-9 Phone app](https://9to5google.com/2024/11/13/pixel-phone-scam-detection/) (9to5Google)
   * [Apple Releases Updates to Final Cut Pro and Logic Pro for the Mac and iPad](https://www.macstories.net/news/apple-releases-updates-to-final-cut-pro-and-logic-pro-for-the-mac-and-ipad/) (MacStories)
@@ -2187,7 +2187,7 @@
 
 **Thursday, March 14 2024 - Thu. 03/14 – Who Wants TikTok?**
 
-  * [House passes TikTok bill that could ban app in the U.S., spawning Senate support](https://www.washingtonpost.com/technology/2024/03/13/tiktok-ban-passes-house-vote/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzEwMzAyNDAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzExNjg0Nzk5LCJpYXQiOjE3MTAzMDI0MDAsImp0aSI6IjJjOTkwZDhmLTdjZjAtNDEyMC1hNWVkLTI1NmM1YmJlOWQ4ZiIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS90ZWNobm9sb2d5LzIwMjQvMDMvMTMvdGlrdG9rLWJhbi1wYXNzZXMtaG91c2Utdm90ZS8ifQ.23FNxNpGz4ua8Sh7AaxWOFdo5itmy00LnbLWuEdChdo) (The Washington Post)
+  * [House passes TikTok bill that could ban app in the U.S., spawning Senate support](https://www.washingtonpost.com/technology/2024/03/13/tiktok-ban-passes-house-vote/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzEwMzAyNDAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzExNjg0Nzk5LCJpYXQiOjE3MTAzMDI0MDAsImp0aSI6IjJjOTkwZDhmLTdjZjAtNDEyMC1hNWVkLTI1NmM1YmJlOWQ4ZiIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS90ZWNobm9sb2d5LzIwMjQvMDMvMTMvdGlrdG9rLWJhbi1wYXNzZXMtaG91c2Utdm90ZS8ifQ.23FNxNpGz4ua8Sh7AaxWOFdo5itmy00LnbLWuEdChdo) (Washington Post)
   * [Microsoft has added the GPT-4 Turbo LLM to the free version of Copilot](https://www.neowin.net/news/microsoft-has-added-the-gpt-4-turbo-llm-to-the-free-version-of-copilot/) (Neowin)
   * [Microsoft says new AI security chatbot pricing model lets customers ‘buy what they need’](https://www.cnbc.com/2024/03/13/microsoft-uses-compute-units-to-charge-customers-for-security-copilot.html) (CNBC)
   * [Microsoft Teams is finally moving to a single app for personal and work](https://www.theverge.com/2024/3/13/24099723/microsoft-teams-unified-app-personal-work-accounts) (The Verge)
@@ -2248,7 +2248,7 @@
 
   * [Apple kills Epic’s iOS game store plans over App Store criticism](https://www.theverge.com/2024/3/6/24092158/epic-apple-developer-account-terminated-digital-markets-act-alternative-ios-app-store) (The Verge)
   * [Apple Set to Be Quizzed by EU Over ‘Fortnite’ Maker Shutout](https://www.bloomberg.com/news/articles/2024-03-07/apple-set-to-be-quizzed-by-eu-over-fortnite-maker-shutout?sref=Szq5ylDR) (Bloomberg)
-  * [Big Tech howled over E.U. antitrust law. The White House declined a rescue.](https://www.washingtonpost.com/technology/2024/03/07/eu-digital-markets-act-biden-dma/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzA5Nzg3NjAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzExMTY2Mzk5LCJpYXQiOjE3MDk3ODc2MDAsImp0aSI6ImE4Yjk4YzFmLWZhNjgtNDM2ZS1hNDk5LTNlZjk4NjNhN2E4YiIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS90ZWNobm9sb2d5LzIwMjQvMDMvMDcvZXUtZGlnaXRhbC1tYXJrZXRzLWFjdC1iaWRlbi1kbWEvIn0.S3YooBwlkqJHMUqaprXGKLDueDwS-shxhJO4HIJ6pQw) (The Washington Post)
+  * [Big Tech howled over E.U. antitrust law. The White House declined a rescue.](https://www.washingtonpost.com/technology/2024/03/07/eu-digital-markets-act-biden-dma/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzA5Nzg3NjAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzExMTY2Mzk5LCJpYXQiOjE3MDk3ODc2MDAsImp0aSI6ImE4Yjk4YzFmLWZhNjgtNDM2ZS1hNDk5LTNlZjk4NjNhN2E4YiIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS90ZWNobm9sb2d5LzIwMjQvMDMvMDcvZXUtZGlnaXRhbC1tYXJrZXRzLWFjdC1iaWRlbi1kbWEvIn0.S3YooBwlkqJHMUqaprXGKLDueDwS-shxhJO4HIJ6pQw) (Washington Post)
   * [W.H. works with Hill to ban TikTok](https://punchbowl.news/article/gallagher-krishnamoorthi-tiktok-bill-gets-white-house-backing/) (Punchbowl News)
   * [Kuo: Apple actively working on 20.3-inch foldable MacBook](https://9to5mac.com/2024/03/06/apple-foldable-macbook/) (9to5Mac)
   * [AI Prompt Engineering Is Dead Long live AI prompt engineering](https://spectrum.ieee.org/prompt-engineering-is-dead) (IEEE Spectrum)
@@ -2584,7 +2584,7 @@
   * [Apple opens App Store to game streaming services](https://www.theverge.com/2024/1/25/24050430/apple-app-store-game-streaming) (The Verge)
   * [Apple's EU Core Technology Fee Could Bankrupt Freemium App Developers](https://www.macrumors.com/2024/01/25/apple-eu-fees-could-bankrupt-app-developers/) (MacRumors)
   * [OpenAI drops prices and fixes ‘lazy’ GPT-4 that refused to work](https://techcrunch.com/2024/01/25/openai-drops-prices-and-fixes-lazy-gpt-4-that-refused-to-work/) (TechCrunch)
-  * [DOJ and SEC investigate GM-owned self-driving car company Cruise](https://www.washingtonpost.com/technology/2024/01/25/cruise-investigation-doj-sec/) (WashingtonPost)
+  * [DOJ and SEC investigate GM-owned self-driving car company Cruise](https://www.washingtonpost.com/technology/2024/01/25/cruise-investigation-doj-sec/) (Washington Post)
 
 
 

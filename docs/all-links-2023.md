@@ -1014,7 +1014,7 @@
 **Wednesday, August 16 2023 - Wed. 08/16 – And Now I’m A Blue Subscriber**
 
   * [TweetDeck is officially becoming a paid service](https://www.theverge.com/2023/8/15/23833707/tweetdeck-xpro-paid-service-x-premium-twitter) (The Verge)
-  * [Elon Musk’s X is throttling traffic to websites he dislikes](https://www.washingtonpost.com/technology/2023/08/15/twitter-x-links-delayed/) (The Washington Post)
+  * [Elon Musk’s X is throttling traffic to websites he dislikes](https://www.washingtonpost.com/technology/2023/08/15/twitter-x-links-delayed/) (Washington Post)
   * [Coinbase obtains regulatory approval to offer crypto futures trading to eligible clients](https://www.theblock.co/post/245626/coinbase-obtains-regulatory-approval-to-offer-crypto-futures-trading-to-eligible-clients) (The Block)
   * [Google’s AI search experience adds AI-powered summaries, definitions and coding improvements](https://techcrunch.com/2023/08/15/googles-ai-search-experience-adds-ai-powered-summaries-definitions-and-coding-improvements/) (TechCrunch)
   * [Google Tests an A.I. Assistant That Offers Life Advice](https://www.nytimes.com/2023/08/16/technology/google-ai-life-advice.html) (NYTimes)
@@ -1652,7 +1652,7 @@
   * [Microsoft’s Azure AI Studio lets developers build their own AI ‘copilots’](https://techcrunch.com/2023/05/23/microsoft-debuts-azure-ai-studio-to-let-developers-build-their-own-ai-copilots/) (TechCrunch)
   * [Microsoft’s Copilot and Bing AI plug-ins will be interoperable with ChatGPT](https://www.theverge.com/2023/5/23/23732505/microsoft-ai-bing-copilot-chatgpt-interoperability-support-build) (The Verge)
   * [Netflix’s password-sharing crackdown is here — and it costs $7.99 per month](https://www.theverge.com/2023/5/23/23734725/netflix-password-sharing-us-pricing-streaming) (The Verge)
-  * [Elon Musk’s right-wing media venture scores another big win](https://www.washingtonpost.com/politics/2023/05/23/musk-desantis-analysis/) (WashingtonPost)
+  * [Elon Musk’s right-wing media venture scores another big win](https://www.washingtonpost.com/politics/2023/05/23/musk-desantis-analysis/) (Washington Post)
   * [Uber teams up with Waymo to add robotaxis to its app](https://www.theverge.com/2023/5/23/23733547/uber-waymo-robotaxi-phoenix-delivery-autonomous-ridehail) (The Verge)
   * [PSVR2’s early sales beat the original, Sony claims](https://www.videogameschronicle.com/news/psvr2s-early-sales-beat-the-original-sony-claims/) (VideoGamesChronicle)
   * [That podcast ad you're listening to may soon be AI. Spotify is reportedly developing bots to mimic your favorite hosts.](https://www.businessinsider.com/spotify-developing-ai-bots-ads-based-on-podcast-hosts-report-2023-5?op=1) (Insider)
@@ -2300,7 +2300,7 @@
 **Monday, March 06 2023 - Mon. 03/06 – AI And The Golden Age Of Scamming**
 
   * [Microsoft’s Latest AI Assistant Is Meant for Marketers, Customer Reps and Work Apps](https://www.bloomberg.com/news/articles/2023-03-06/microsoft-s-latest-ai-assistant-takes-on-oracle-salesforce-in-applications?sref=Szq5ylDR) (Bloomberg)
-  * [They thought loved ones were calling for help. It was an AI scam.](https://www.washingtonpost.com/technology/2023/03/05/ai-voice-scam/) (WashingtonPost)
+  * [They thought loved ones were calling for help. It was an AI scam.](https://www.washingtonpost.com/technology/2023/03/05/ai-voice-scam/) (Washington Post)
   * [OpenAI Rival Stable Diffusion Maker Seeks to Raise Funds at $4 Billion Valuation](https://www.bloomberg.com/news/articles/2023-03-03/openai-rival-stable-diffusion-maker-seeks-to-raise-funds-at-4-billion-valuation?sref=Szq5ylDR) (Bloomberg)
   * [Multicoin Capital’s Hedge Fund Lost 91.4% Last Year, Investor Letter Reveals](https://www.coindesk.com/business/2023/03/04/multicoin-capitals-hedge-fund-lost-914-last-year-investor-letter-reveals/) (CoinDesk)
   * [Apple Readies Its Next Range of Macs, Including — Finally — a New iMac](https://www.bloomberg.com/news/newsletters/2023-03-05/when-is-apple-aapl-releasing-new-mac-pro-15-inch-macbook-air-new-imac-m3-levgn4yc?sref=Szq5ylDR) (Bloomberg)

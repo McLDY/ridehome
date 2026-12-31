@@ -25,7 +25,7 @@ title: Weekend Longreads 2020
 
   * [Our Digital Lives Drive a Brick-and-Mortar Boom in Data Centers](https://www.nytimes.com/2020/12/22/business/data-storage-centers-coronavirus.html) (NYTimes)
   * [The North Carolina Kid Who Cracked YouTube’s Secret Code](https://www.bloomberg.com/news/articles/2020-12-22/who-is-mrbeast-meet-youtube-s-top-creator-of-2020?sref=sZAFdZwV) (Bloomberg)
-  * [What if life were a video game? These 650,000 people imagine it that way.](https://www.washingtonpost.com/technology/2020/12/22/reddit-outside-video-game/) (The Washington Post)
+  * [What if life were a video game? These 650,000 people imagine it that way.](https://www.washingtonpost.com/technology/2020/12/22/reddit-outside-video-game/) (Washington Post)
   * [Czech Startup Founders Turn Billionaires Without VC Help](https://www.bloomberg.com/news/articles/2020-12-18/czech-startup-founders-turn-billionaires-without-vc-help?sref=sZAFdZwV) (Bloomberg)
   * [Inside the Whale: An Interview with an Anonymous Amazonian](https://logicmag.io/commons/inside-the-whale-an-interview-with-an-anonymous-amazonian/) (Logic Magazine)
   * [Star Wars toys keep changing, and leaving kids behind](https://www.polygon.com/star-wars/2020/12/21/22063580/star-wars-toys-action-figures-collectors-mandalorian-replicas?utm_campaign=polygon&utm_content=chorus&utm_medium=social&utm_source=twitter) (Polygon)
@@ -440,7 +440,7 @@ title: Weekend Longreads 2020
   * [Google Data Centers’ Secret Cost: Billions of Gallons of Water](https://www.bloomberg.com/news/features/2020-04-01/how-much-water-do-google-data-centers-use-billions-of-gallons) (Bloomberg Green)
   * [Microsoft Edge is becoming the browser you didn’t know you needed](https://arstechnica.com/gadgets/2020/04/microsoft-edge-is-becoming-the-browser-you-didnt-know-you-needed/) (Ars Technica)
   * [The Xbox Series X master plan](https://www.polygon.com/2020/4/1/21197360/xbox-series-x-launch-microsoft-phil-spencer-analysis) (Polygon)
-  * [From courts to consoles: With live sports canceled, pro athletes join the streaming surge](https://www.washingtonpost.com/video-games/esports/2020/03/30/athletes-streaming-twitch-video-games-coronavirus/) (The Washington Post)
+  * [From courts to consoles: With live sports canceled, pro athletes join the streaming surge](https://www.washingtonpost.com/video-games/esports/2020/03/30/athletes-streaming-twitch-video-games-coronavirus/) (Washington Post)
   * [Telemedicine, Once a Hard Sell, Can’t Keep Up With Demand](https://www.wsj.com/articles/telemedicine-once-a-hard-sell-cant-keep-up-with-demand-11585734425) (WSJ)
   * [The Medical News Site That Saw the Coronavirus Coming Months Ago](https://www.nytimes.com/2020/03/30/business/media/stat-news-boston-coronavirus.html) (NYTimes)
 

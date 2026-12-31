@@ -24,7 +24,7 @@ title: Weekend Longreads 2026
 
 **Friday, November 20 2026**
 
-  * [Current and former Nvidia staffers describe decades of abusive behavior and humiliation by Jensen Huang, who they say ruled through fear](https://www.nytimes.com/2026/11/20/technology/jensen-huang-nvidia-culture.html?unlocked_article_code=1.R1E.IEmx.Gn88RJ0uVjFO) (The New York Times)
+  * [Current and former Nvidia staffers describe decades of abusive behavior and humiliation by Jensen Huang, who they say ruled through fear](https://www.nytimes.com/2026/11/20/technology/jensen-huang-nvidia-culture.html?unlocked_article_code=1.R1E.IEmx.Gn88RJ0uVjFO) (NYTimes)
 
 
 
@@ -36,7 +36,7 @@ title: Weekend Longreads 2026
 
 **Friday, November 06 2026**
 
-  * [How employees at Microsoft, long known for its stability in the tech industry, are grappling with its decision to offer buyouts to 60,000 people as AI spending grows](https://www.nytimes.com/2026/11/06/technology/microsoft-buyouts.html) (The New York Times)
+  * [How employees at Microsoft, long known for its stability in the tech industry, are grappling with its decision to offer buyouts to 60,000 people as AI spending grows](https://www.nytimes.com/2026/11/06/technology/microsoft-buyouts.html) (NYTimes)
 
 
 
@@ -109,7 +109,7 @@ title: Weekend Longreads 2026
 
 **Friday, August 07 2026**
 
-  * [Scientists trained AI on genetic sequences to design viruses not found in nature, yielding 16 viable viruses that can infect bacteria but don't threaten humans](https://www.nytimes.com/2026/08/06/science/ai-viruses-bacteria-arc.html?unlocked_article_code=1.3VA.u8aT.vCeLPF02XbEp) (The New York Times)
+  * [Scientists trained AI on genetic sequences to design viruses not found in nature, yielding 16 viable viruses that can infect bacteria but don't threaten humans](https://www.nytimes.com/2026/08/06/science/ai-viruses-bacteria-arc.html?unlocked_article_code=1.3VA.u8aT.vCeLPF02XbEp) (NYTimes)
   * [David Imel: you could be taking way better photos on your phone](https://www.theverge.com/tech/973055/how-to-take-better-smartphone-photos) (The Verge)
 
 

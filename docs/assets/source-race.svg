@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 958.582 453.243" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 945.852 453.243" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-30T15:54:05.966919</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -22,8 +21,8 @@
  <g id="figure_1">
   <g id="patch_1">
    <path d="M 0 453.243 
-L 958.582 453.243 
-L 958.582 0 
+L 945.852 453.243 
+L 945.852 0 
 L 0 0 
 z
 " style="fill: #fdf6e3"/>
@@ -41,12 +40,12 @@ z
     <g id="xtick_1">
      <g id="line2d_1">
       <defs>
-       <path id="md6f61b6c58" d="M 0 0 
+       <path id="mae1626eb46" d="M 0 0 
 L 0 3.5 
 " style="stroke: #556873; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#md6f61b6c58" x="76.477841" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="76.477841" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_1">
@@ -57,7 +56,7 @@ L 0 3.5
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use xlink:href="#md6f61b6c58" x="107.355311" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="107.355311" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
@@ -68,7 +67,7 @@ L 0 3.5
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use xlink:href="#md6f61b6c58" x="138.232782" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="138.232782" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
@@ -79,7 +78,7 @@ L 0 3.5
     <g id="xtick_4">
      <g id="line2d_4">
       <g>
-       <use xlink:href="#md6f61b6c58" x="169.110252" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="169.110252" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_4">
@@ -90,7 +89,7 @@ L 0 3.5
     <g id="xtick_5">
      <g id="line2d_5">
       <g>
-       <use xlink:href="#md6f61b6c58" x="199.987722" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="199.987722" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_5">
@@ -101,7 +100,7 @@ L 0 3.5
     <g id="xtick_6">
      <g id="line2d_6">
       <g>
-       <use xlink:href="#md6f61b6c58" x="230.865193" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="230.865193" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_6">
@@ -112,7 +111,7 @@ L 0 3.5
     <g id="xtick_7">
      <g id="line2d_7">
       <g>
-       <use xlink:href="#md6f61b6c58" x="261.742663" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="261.742663" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_7">
@@ -123,7 +122,7 @@ L 0 3.5
     <g id="xtick_8">
      <g id="line2d_8">
       <g>
-       <use xlink:href="#md6f61b6c58" x="292.620133" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="292.620133" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_8">
@@ -134,7 +133,7 @@ L 0 3.5
     <g id="xtick_9">
      <g id="line2d_9">
       <g>
-       <use xlink:href="#md6f61b6c58" x="323.497604" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="323.497604" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_9">
@@ -145,7 +144,7 @@ L 0 3.5
     <g id="xtick_10">
      <g id="line2d_10">
       <g>
-       <use xlink:href="#md6f61b6c58" x="354.375074" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="354.375074" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_10">
@@ -156,7 +155,7 @@ L 0 3.5
     <g id="xtick_11">
      <g id="line2d_11">
       <g>
-       <use xlink:href="#md6f61b6c58" x="385.252544" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="385.252544" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_11">
@@ -167,7 +166,7 @@ L 0 3.5
     <g id="xtick_12">
      <g id="line2d_12">
       <g>
-       <use xlink:href="#md6f61b6c58" x="416.130015" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="416.130015" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_12">
@@ -178,7 +177,7 @@ L 0 3.5
     <g id="xtick_13">
      <g id="line2d_13">
       <g>
-       <use xlink:href="#md6f61b6c58" x="447.007485" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="447.007485" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_13">
@@ -189,7 +188,7 @@ L 0 3.5
     <g id="xtick_14">
      <g id="line2d_14">
       <g>
-       <use xlink:href="#md6f61b6c58" x="477.884956" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="477.884956" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_14">
@@ -200,7 +199,7 @@ L 0 3.5
     <g id="xtick_15">
      <g id="line2d_15">
       <g>
-       <use xlink:href="#md6f61b6c58" x="508.762426" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="508.762426" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_15">
@@ -211,7 +210,7 @@ L 0 3.5
     <g id="xtick_16">
      <g id="line2d_16">
       <g>
-       <use xlink:href="#md6f61b6c58" x="539.639896" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="539.639896" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_16">
@@ -222,7 +221,7 @@ L 0 3.5
     <g id="xtick_17">
      <g id="line2d_17">
       <g>
-       <use xlink:href="#md6f61b6c58" x="570.517367" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="570.517367" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_17">
@@ -233,7 +232,7 @@ L 0 3.5
     <g id="xtick_18">
      <g id="line2d_18">
       <g>
-       <use xlink:href="#md6f61b6c58" x="601.394837" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="601.394837" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_18">
@@ -244,7 +243,7 @@ L 0 3.5
     <g id="xtick_19">
      <g id="line2d_19">
       <g>
-       <use xlink:href="#md6f61b6c58" x="632.272307" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="632.272307" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_19">
@@ -255,7 +254,7 @@ L 0 3.5
     <g id="xtick_20">
      <g id="line2d_20">
       <g>
-       <use xlink:href="#md6f61b6c58" x="663.149778" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="663.149778" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_20">
@@ -266,7 +265,7 @@ L 0 3.5
     <g id="xtick_21">
      <g id="line2d_21">
       <g>
-       <use xlink:href="#md6f61b6c58" x="694.027248" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="694.027248" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_21">
@@ -277,7 +276,7 @@ L 0 3.5
     <g id="xtick_22">
      <g id="line2d_22">
       <g>
-       <use xlink:href="#md6f61b6c58" x="724.904718" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="724.904718" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_22">
@@ -288,7 +287,7 @@ L 0 3.5
     <g id="xtick_23">
      <g id="line2d_23">
       <g>
-       <use xlink:href="#md6f61b6c58" x="755.782189" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="755.782189" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_23">
@@ -299,7 +298,7 @@ L 0 3.5
     <g id="xtick_24">
      <g id="line2d_24">
       <g>
-       <use xlink:href="#md6f61b6c58" x="786.659659" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#mae1626eb46" x="786.659659" y="419.955" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_24">
@@ -313,16 +312,16 @@ L 0 3.5
      <g id="line2d_25">
       <path d="M 40.96875 402.315 
 L 822.16875 402.315 
-" clip-path="url(#p4e016a53d3)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #93a1a1; stroke-opacity: 0.35; stroke-width: 0.8"/>
+" clip-path="url(#padaa889889)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #93a1a1; stroke-opacity: 0.35; stroke-width: 0.8"/>
      </g>
      <g id="line2d_26">
       <defs>
-       <path id="m1e64380ab1" d="M 0 0 
+       <path id="m15ec9c6745" d="M 0 0 
 L -3.5 0 
 " style="stroke: #556873; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m1e64380ab1" x="40.96875" y="402.315" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#m15ec9c6745" x="40.96875" y="402.315" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_25">
@@ -333,11 +332,11 @@ L -3.5 0
      <g id="line2d_27">
       <path d="M 40.96875 359.551364 
 L 822.16875 359.551364 
-" clip-path="url(#p4e016a53d3)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #93a1a1; stroke-opacity: 0.35; stroke-width: 0.8"/>
+" clip-path="url(#padaa889889)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #93a1a1; stroke-opacity: 0.35; stroke-width: 0.8"/>
      </g>
      <g id="line2d_28">
       <g>
-       <use xlink:href="#m1e64380ab1" x="40.96875" y="359.551364" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#m15ec9c6745" x="40.96875" y="359.551364" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_26">
@@ -348,11 +347,11 @@ L 822.16875 359.551364
      <g id="line2d_29">
       <path d="M 40.96875 316.787727 
 L 822.16875 316.787727 
-" clip-path="url(#p4e016a53d3)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #93a1a1; stroke-opacity: 0.35; stroke-width: 0.8"/>
+" clip-path="url(#padaa889889)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #93a1a1; stroke-opacity: 0.35; stroke-width: 0.8"/>
      </g>
      <g id="line2d_30">
       <g>
-       <use xlink:href="#m1e64380ab1" x="40.96875" y="316.787727" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#m15ec9c6745" x="40.96875" y="316.787727" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_27">
@@ -363,11 +362,11 @@ L 822.16875 316.787727
      <g id="line2d_31">
       <path d="M 40.96875 274.024091 
 L 822.16875 274.024091 
-" clip-path="url(#p4e016a53d3)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #93a1a1; stroke-opacity: 0.35; stroke-width: 0.8"/>
+" clip-path="url(#padaa889889)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #93a1a1; stroke-opacity: 0.35; stroke-width: 0.8"/>
      </g>
      <g id="line2d_32">
       <g>
-       <use xlink:href="#m1e64380ab1" x="40.96875" y="274.024091" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#m15ec9c6745" x="40.96875" y="274.024091" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_28">
@@ -378,11 +377,11 @@ L 822.16875 274.024091
      <g id="line2d_33">
       <path d="M 40.96875 231.260455 
 L 822.16875 231.260455 
-" clip-path="url(#p4e016a53d3)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #93a1a1; stroke-opacity: 0.35; stroke-width: 0.8"/>
+" clip-path="url(#padaa889889)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #93a1a1; stroke-opacity: 0.35; stroke-width: 0.8"/>
      </g>
      <g id="line2d_34">
       <g>
-       <use xlink:href="#m1e64380ab1" x="40.96875" y="231.260455" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#m15ec9c6745" x="40.96875" y="231.260455" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_29">
@@ -393,11 +392,11 @@ L 822.16875 231.260455
      <g id="line2d_35">
       <path d="M 40.96875 188.496818 
 L 822.16875 188.496818 
-" clip-path="url(#p4e016a53d3)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #93a1a1; stroke-opacity: 0.35; stroke-width: 0.8"/>
+" clip-path="url(#padaa889889)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #93a1a1; stroke-opacity: 0.35; stroke-width: 0.8"/>
      </g>
      <g id="line2d_36">
       <g>
-       <use xlink:href="#m1e64380ab1" x="40.96875" y="188.496818" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#m15ec9c6745" x="40.96875" y="188.496818" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_30">
@@ -408,11 +407,11 @@ L 822.16875 188.496818
      <g id="line2d_37">
       <path d="M 40.96875 145.733182 
 L 822.16875 145.733182 
-" clip-path="url(#p4e016a53d3)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #93a1a1; stroke-opacity: 0.35; stroke-width: 0.8"/>
+" clip-path="url(#padaa889889)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #93a1a1; stroke-opacity: 0.35; stroke-width: 0.8"/>
      </g>
      <g id="line2d_38">
       <g>
-       <use xlink:href="#m1e64380ab1" x="40.96875" y="145.733182" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#m15ec9c6745" x="40.96875" y="145.733182" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_31">
@@ -423,11 +422,11 @@ L 822.16875 145.733182
      <g id="line2d_39">
       <path d="M 40.96875 102.969545 
 L 822.16875 102.969545 
-" clip-path="url(#p4e016a53d3)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #93a1a1; stroke-opacity: 0.35; stroke-width: 0.8"/>
+" clip-path="url(#padaa889889)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #93a1a1; stroke-opacity: 0.35; stroke-width: 0.8"/>
      </g>
      <g id="line2d_40">
       <g>
-       <use xlink:href="#m1e64380ab1" x="40.96875" y="102.969545" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#m15ec9c6745" x="40.96875" y="102.969545" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_32">
@@ -438,11 +437,11 @@ L 822.16875 102.969545
      <g id="line2d_41">
       <path d="M 40.96875 60.205909 
 L 822.16875 60.205909 
-" clip-path="url(#p4e016a53d3)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #93a1a1; stroke-opacity: 0.35; stroke-width: 0.8"/>
+" clip-path="url(#padaa889889)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #93a1a1; stroke-opacity: 0.35; stroke-width: 0.8"/>
      </g>
      <g id="line2d_42">
       <g>
-       <use xlink:href="#m1e64380ab1" x="40.96875" y="60.205909" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
+       <use xlink:href="#m15ec9c6745" x="40.96875" y="60.205909" style="fill: #556873; stroke: #556873; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_33">
@@ -478,7 +477,7 @@ L 694.027248 252.642273
 L 724.904718 167.115 
 L 755.782189 209.878636 
 L 786.659659 241.951364 
-" clip-path="url(#p4e016a53d3)" style="fill: none; stroke: #268bd2; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#padaa889889)" style="fill: none; stroke: #268bd2; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_44">
     <path d="M 76.477841 145.733182 
@@ -505,7 +504,7 @@ L 694.027248 177.805909
 L 724.904718 199.187727 
 L 755.782189 306.096818 
 L 786.659659 295.405909 
-" clip-path="url(#p4e016a53d3)" style="fill: none; stroke: #dc322f; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#padaa889889)" style="fill: none; stroke: #dc322f; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_45">
     <path d="M 76.477841 316.787727 
@@ -532,7 +531,7 @@ L 694.027248 284.715
 L 724.904718 306.096818 
 L 755.782189 252.642273 
 L 786.659659 327.478636 
-" clip-path="url(#p4e016a53d3)" style="fill: none; stroke: #2aa198; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#padaa889889)" style="fill: none; stroke: #2aa198; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_46">
     <path d="M 76.477841 220.569545 
@@ -559,7 +558,7 @@ L 694.027248 284.715
 L 724.904718 284.715 
 L 755.782189 359.551364 
 L 786.659659 306.096818 
-" clip-path="url(#p4e016a53d3)" style="fill: none; stroke: #d33682; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#padaa889889)" style="fill: none; stroke: #d33682; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_47">
     <path d="M 76.477841 306.096818 
@@ -586,7 +585,7 @@ L 694.027248 338.169545
 L 724.904718 306.096818 
 L 755.782189 284.715 
 L 786.659659 338.169545 
-" clip-path="url(#p4e016a53d3)" style="fill: none; stroke: #859900; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#padaa889889)" style="fill: none; stroke: #859900; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_48">
     <path d="M 76.477841 348.860455 
@@ -613,7 +612,7 @@ L 694.027248 338.169545
 L 724.904718 348.860455 
 L 755.782189 338.169545 
 L 786.659659 316.787727 
-" clip-path="url(#p4e016a53d3)" style="fill: none; stroke: #b58900; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#padaa889889)" style="fill: none; stroke: #b58900; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_49">
     <path d="M 76.477841 348.860455 
@@ -633,14 +632,14 @@ L 477.884956 338.169545
 L 508.762426 359.551364 
 L 539.639896 338.169545 
 L 570.517367 284.715 
-L 601.394837 359.551364 
+L 601.394837 306.096818 
 L 632.272307 370.242273 
-L 663.149778 391.624091 
-L 694.027248 391.624091 
-L 724.904718 391.624091 
-L 755.782189 338.169545 
-L 786.659659 306.096818 
-" clip-path="url(#p4e016a53d3)" style="fill: none; stroke: #6c71c4; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
+L 663.149778 316.787727 
+L 694.027248 306.096818 
+L 724.904718 348.860455 
+L 755.782189 252.642273 
+L 786.659659 295.405909 
+" clip-path="url(#padaa889889)" style="fill: none; stroke: #6c71c4; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_50">
     <path d="M 76.477841 338.169545 
@@ -667,7 +666,7 @@ L 694.027248 306.096818
 L 724.904718 348.860455 
 L 755.782189 359.551364 
 L 786.659659 338.169545 
-" clip-path="url(#p4e016a53d3)" style="fill: none; stroke: #cb4b16; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#padaa889889)" style="fill: none; stroke: #cb4b16; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_51">
     <path d="M 76.477841 370.242273 
@@ -694,34 +693,7 @@ L 694.027248 348.860455
 L 724.904718 359.551364 
 L 755.782189 380.933182 
 L 786.659659 402.315 
-" clip-path="url(#p4e016a53d3)" style="fill: none; stroke: #586e75; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_52">
-    <path d="M 76.477841 402.315 
-L 107.355311 402.315 
-L 138.232782 402.315 
-L 169.110252 402.315 
-L 199.987722 402.315 
-L 230.865193 402.315 
-L 261.742663 402.315 
-L 292.620133 402.315 
-L 323.497604 402.315 
-L 354.375074 402.315 
-L 385.252544 402.315 
-L 416.130015 402.315 
-L 447.007485 402.315 
-L 477.884956 402.315 
-L 508.762426 402.315 
-L 539.639896 402.315 
-L 570.517367 402.315 
-L 601.394837 348.860455 
-L 632.272307 402.315 
-L 663.149778 327.478636 
-L 694.027248 316.787727 
-L 724.904718 359.551364 
-L 755.782189 316.787727 
-L 786.659659 391.624091 
-" clip-path="url(#p4e016a53d3)" style="fill: none; stroke: #073642; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#padaa889889)" style="fill: none; stroke: #586e75; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
     <path d="M 40.96875 419.955 
@@ -735,7 +707,7 @@ L 822.16875 419.955
    </g>
    <g id="dot-Bloomberg-0"><title>Bloomberg • Jan &#x27;25: 23</title>
     <defs>
-     <path id="m7b74a4a27f" d="M 0 2.5 
+     <path id="mc8c562cfe8" d="M 0 2.5 
 C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
 C 2.236584 1.29895 2.5 0.663008 2.5 0 
 C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
@@ -747,128 +719,128 @@ C -1.29895 2.236584 -0.663008 2.5 0 2.5
 z
 " style="stroke: #268bd2"/>
     </defs>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="76.477841" y="156.424091" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="76.477841" y="156.424091" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-1"><title>Bloomberg • Feb &#x27;25: 26</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="107.355311" y="124.351364" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="107.355311" y="124.351364" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-2"><title>Bloomberg • Mar &#x27;25: 32</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="138.232782" y="60.205909" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="138.232782" y="60.205909" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-3"><title>Bloomberg • Apr &#x27;25: 28</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="169.110252" y="102.969545" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="169.110252" y="102.969545" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-4"><title>Bloomberg • May &#x27;25: 24</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="199.987722" y="145.733182" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="199.987722" y="145.733182" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-5"><title>Bloomberg • Jun &#x27;25: 22</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="230.865193" y="167.115" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="230.865193" y="167.115" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-6"><title>Bloomberg • Jul &#x27;25: 28</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="261.742663" y="102.969545" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="261.742663" y="102.969545" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-7"><title>Bloomberg • Aug &#x27;25: 19</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="292.620133" y="199.187727" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="292.620133" y="199.187727" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-8"><title>Bloomberg • Sep &#x27;25: 21</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="323.497604" y="177.805909" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="323.497604" y="177.805909" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-9"><title>Bloomberg • Oct &#x27;25: 20</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="354.375074" y="188.496818" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="354.375074" y="188.496818" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-10"><title>Bloomberg • Nov &#x27;25: 14</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="385.252544" y="252.642273" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="385.252544" y="252.642273" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-11"><title>Bloomberg • Dec &#x27;25: 19</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="416.130015" y="199.187727" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="416.130015" y="199.187727" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-12"><title>Bloomberg • Jan &#x27;26: 13</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="447.007485" y="263.333182" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="447.007485" y="263.333182" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-13"><title>Bloomberg • Feb &#x27;26: 17</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="477.884956" y="220.569545" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="477.884956" y="220.569545" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-14"><title>Bloomberg • Mar &#x27;26: 22</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="508.762426" y="167.115" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="508.762426" y="167.115" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-15"><title>Bloomberg • Apr &#x27;26: 24</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="539.639896" y="145.733182" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="539.639896" y="145.733182" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-16"><title>Bloomberg • May &#x27;26: 14</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="570.517367" y="252.642273" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="570.517367" y="252.642273" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-17"><title>Bloomberg • Jun &#x27;26: 23</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="601.394837" y="156.424091" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="601.394837" y="156.424091" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-18"><title>Bloomberg • Jul &#x27;26: 33</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="632.272307" y="49.515" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="632.272307" y="49.515" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-19"><title>Bloomberg • Aug &#x27;26: 17</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="663.149778" y="220.569545" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="663.149778" y="220.569545" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-20"><title>Bloomberg • Sep &#x27;26: 14</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="694.027248" y="252.642273" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="694.027248" y="252.642273" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-21"><title>Bloomberg • Oct &#x27;26: 22</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="724.904718" y="167.115" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="724.904718" y="167.115" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-22"><title>Bloomberg • Nov &#x27;26: 18</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="755.782189" y="209.878636" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="755.782189" y="209.878636" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-Bloomberg-23"><title>Bloomberg • Dec &#x27;26: 15</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7b74a4a27f" x="786.659659" y="241.951364" style="fill: #268bd2; stroke: #268bd2"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mc8c562cfe8" x="786.659659" y="241.951364" style="fill: #268bd2; stroke: #268bd2"/>
     </g>
    </g>
    <g id="dot-The_Verge-0"><title>The Verge • Jan &#x27;25: 24</title>
     <defs>
-     <path id="m121fbf6694" d="M 0 2.5 
+     <path id="mee9b9abc1f" d="M 0 2.5 
 C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
 C 2.236584 1.29895 2.5 0.663008 2.5 0 
 C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
@@ -880,128 +852,128 @@ C -1.29895 2.236584 -0.663008 2.5 0 2.5
 z
 " style="stroke: #dc322f"/>
     </defs>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="76.477841" y="145.733182" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="76.477841" y="145.733182" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-1"><title>The Verge • Feb &#x27;25: 16</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="107.355311" y="231.260455" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="107.355311" y="231.260455" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-2"><title>The Verge • Mar &#x27;25: 24</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="138.232782" y="145.733182" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="138.232782" y="145.733182" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-3"><title>The Verge • Apr &#x27;25: 13</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="169.110252" y="263.333182" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="169.110252" y="263.333182" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-4"><title>The Verge • May &#x27;25: 17</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="199.987722" y="220.569545" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="199.987722" y="220.569545" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-5"><title>The Verge • Jun &#x27;25: 14</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="230.865193" y="252.642273" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="230.865193" y="252.642273" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-6"><title>The Verge • Jul &#x27;25: 12</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="261.742663" y="274.024091" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="261.742663" y="274.024091" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-7"><title>The Verge • Aug &#x27;25: 15</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="292.620133" y="241.951364" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="292.620133" y="241.951364" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-8"><title>The Verge • Sep &#x27;25: 16</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="323.497604" y="231.260455" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="323.497604" y="231.260455" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-9"><title>The Verge • Oct &#x27;25: 21</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="354.375074" y="177.805909" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="354.375074" y="177.805909" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-10"><title>The Verge • Nov &#x27;25: 19</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="385.252544" y="199.187727" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="385.252544" y="199.187727" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-11"><title>The Verge • Dec &#x27;25: 9</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="416.130015" y="306.096818" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="416.130015" y="306.096818" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-12"><title>The Verge • Jan &#x27;26: 14</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="447.007485" y="252.642273" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="447.007485" y="252.642273" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-13"><title>The Verge • Feb &#x27;26: 15</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="477.884956" y="241.951364" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="477.884956" y="241.951364" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-14"><title>The Verge • Mar &#x27;26: 18</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="508.762426" y="209.878636" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="508.762426" y="209.878636" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-15"><title>The Verge • Apr &#x27;26: 11</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="539.639896" y="284.715" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="539.639896" y="284.715" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-16"><title>The Verge • May &#x27;26: 7</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="570.517367" y="327.478636" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="570.517367" y="327.478636" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-17"><title>The Verge • Jun &#x27;26: 10</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="601.394837" y="295.405909" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="601.394837" y="295.405909" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-18"><title>The Verge • Jul &#x27;26: 11</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="632.272307" y="284.715" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="632.272307" y="284.715" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-19"><title>The Verge • Aug &#x27;26: 15</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="663.149778" y="241.951364" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="663.149778" y="241.951364" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-20"><title>The Verge • Sep &#x27;26: 21</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="694.027248" y="177.805909" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="694.027248" y="177.805909" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-21"><title>The Verge • Oct &#x27;26: 19</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="724.904718" y="199.187727" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="724.904718" y="199.187727" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-22"><title>The Verge • Nov &#x27;26: 9</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="755.782189" y="306.096818" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="755.782189" y="306.096818" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-The_Verge-23"><title>The Verge • Dec &#x27;26: 10</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m121fbf6694" x="786.659659" y="295.405909" style="fill: #dc322f; stroke: #dc322f"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mee9b9abc1f" x="786.659659" y="295.405909" style="fill: #dc322f; stroke: #dc322f"/>
     </g>
    </g>
    <g id="dot-WSJ-0"><title>WSJ • Jan &#x27;25: 8</title>
     <defs>
-     <path id="md1a9bea17b" d="M 0 2.5 
+     <path id="m9ce64e3eba" d="M 0 2.5 
 C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
 C 2.236584 1.29895 2.5 0.663008 2.5 0 
 C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
@@ -1013,128 +985,128 @@ C -1.29895 2.236584 -0.663008 2.5 0 2.5
 z
 " style="stroke: #2aa198"/>
     </defs>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="76.477841" y="316.787727" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="76.477841" y="316.787727" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-1"><title>WSJ • Feb &#x27;25: 14</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="107.355311" y="252.642273" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="107.355311" y="252.642273" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-2"><title>WSJ • Mar &#x27;25: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="138.232782" y="348.860455" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="138.232782" y="348.860455" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-3"><title>WSJ • Apr &#x27;25: 7</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="169.110252" y="327.478636" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="169.110252" y="327.478636" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-4"><title>WSJ • May &#x27;25: 8</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="199.987722" y="316.787727" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="199.987722" y="316.787727" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-5"><title>WSJ • Jun &#x27;25: 9</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="230.865193" y="306.096818" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="230.865193" y="306.096818" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-6"><title>WSJ • Jul &#x27;25: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="261.742663" y="348.860455" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="261.742663" y="348.860455" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-7"><title>WSJ • Aug &#x27;25: 13</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="292.620133" y="263.333182" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="292.620133" y="263.333182" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-8"><title>WSJ • Sep &#x27;25: 13</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="323.497604" y="263.333182" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="323.497604" y="263.333182" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-9"><title>WSJ • Oct &#x27;25: 11</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="354.375074" y="284.715" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="354.375074" y="284.715" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-10"><title>WSJ • Nov &#x27;25: 13</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="385.252544" y="263.333182" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="385.252544" y="263.333182" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-11"><title>WSJ • Dec &#x27;25: 21</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="416.130015" y="177.805909" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="416.130015" y="177.805909" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-12"><title>WSJ • Jan &#x27;26: 10</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="447.007485" y="295.405909" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="447.007485" y="295.405909" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-13"><title>WSJ • Feb &#x27;26: 11</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="477.884956" y="284.715" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="477.884956" y="284.715" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-14"><title>WSJ • Mar &#x27;26: 16</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="508.762426" y="231.260455" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="508.762426" y="231.260455" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-15"><title>WSJ • Apr &#x27;26: 11</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="539.639896" y="284.715" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="539.639896" y="284.715" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-16"><title>WSJ • May &#x27;26: 10</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="570.517367" y="295.405909" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="570.517367" y="295.405909" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-17"><title>WSJ • Jun &#x27;26: 12</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="601.394837" y="274.024091" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="601.394837" y="274.024091" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-18"><title>WSJ • Jul &#x27;26: 9</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="632.272307" y="306.096818" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="632.272307" y="306.096818" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-19"><title>WSJ • Aug &#x27;26: 11</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="663.149778" y="284.715" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="663.149778" y="284.715" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-20"><title>WSJ • Sep &#x27;26: 11</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="694.027248" y="284.715" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="694.027248" y="284.715" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-21"><title>WSJ • Oct &#x27;26: 9</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="724.904718" y="306.096818" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="724.904718" y="306.096818" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-22"><title>WSJ • Nov &#x27;26: 14</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="755.782189" y="252.642273" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="755.782189" y="252.642273" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-WSJ-23"><title>WSJ • Dec &#x27;26: 7</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#md1a9bea17b" x="786.659659" y="327.478636" style="fill: #2aa198; stroke: #2aa198"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m9ce64e3eba" x="786.659659" y="327.478636" style="fill: #2aa198; stroke: #2aa198"/>
     </g>
    </g>
    <g id="dot-TechCrunch-0"><title>TechCrunch • Jan &#x27;25: 17</title>
     <defs>
-     <path id="mf7d9571a9a" d="M 0 2.5 
+     <path id="m5cc3a15be1" d="M 0 2.5 
 C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
 C 2.236584 1.29895 2.5 0.663008 2.5 0 
 C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
@@ -1146,128 +1118,128 @@ C -1.29895 2.236584 -0.663008 2.5 0 2.5
 z
 " style="stroke: #d33682"/>
     </defs>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="76.477841" y="220.569545" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="76.477841" y="220.569545" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-1"><title>TechCrunch • Feb &#x27;25: 12</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="107.355311" y="274.024091" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="107.355311" y="274.024091" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-2"><title>TechCrunch • Mar &#x27;25: 10</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="138.232782" y="295.405909" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="138.232782" y="295.405909" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-3"><title>TechCrunch • Apr &#x27;25: 21</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="169.110252" y="177.805909" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="169.110252" y="177.805909" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-4"><title>TechCrunch • May &#x27;25: 16</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="199.987722" y="231.260455" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="199.987722" y="231.260455" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-5"><title>TechCrunch • Jun &#x27;25: 13</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="230.865193" y="263.333182" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="230.865193" y="263.333182" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-6"><title>TechCrunch • Jul &#x27;25: 10</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="261.742663" y="295.405909" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="261.742663" y="295.405909" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-7"><title>TechCrunch • Aug &#x27;25: 10</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="292.620133" y="295.405909" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="292.620133" y="295.405909" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-8"><title>TechCrunch • Sep &#x27;25: 11</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="323.497604" y="284.715" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="323.497604" y="284.715" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-9"><title>TechCrunch • Oct &#x27;25: 7</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="354.375074" y="327.478636" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="354.375074" y="327.478636" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-10"><title>TechCrunch • Nov &#x27;25: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="385.252544" y="348.860455" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="385.252544" y="348.860455" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-11"><title>TechCrunch • Dec &#x27;25: 4</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="416.130015" y="359.551364" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="416.130015" y="359.551364" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-12"><title>TechCrunch • Jan &#x27;26: 8</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="447.007485" y="316.787727" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="447.007485" y="316.787727" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-13"><title>TechCrunch • Feb &#x27;26: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="477.884956" y="338.169545" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="477.884956" y="338.169545" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-14"><title>TechCrunch • Mar &#x27;26: 10</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="508.762426" y="295.405909" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="508.762426" y="295.405909" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-15"><title>TechCrunch • Apr &#x27;26: 4</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="539.639896" y="359.551364" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="539.639896" y="359.551364" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-16"><title>TechCrunch • May &#x27;26: 9</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="570.517367" y="306.096818" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="570.517367" y="306.096818" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-17"><title>TechCrunch • Jun &#x27;26: 11</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="601.394837" y="284.715" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="601.394837" y="284.715" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-18"><title>TechCrunch • Jul &#x27;26: 2</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="632.272307" y="380.933182" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="632.272307" y="380.933182" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-19"><title>TechCrunch • Aug &#x27;26: 9</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="663.149778" y="306.096818" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="663.149778" y="306.096818" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-20"><title>TechCrunch • Sep &#x27;26: 11</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="694.027248" y="284.715" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="694.027248" y="284.715" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-21"><title>TechCrunch • Oct &#x27;26: 11</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="724.904718" y="284.715" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="724.904718" y="284.715" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-22"><title>TechCrunch • Nov &#x27;26: 4</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="755.782189" y="359.551364" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="755.782189" y="359.551364" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-TechCrunch-23"><title>TechCrunch • Dec &#x27;26: 9</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#mf7d9571a9a" x="786.659659" y="306.096818" style="fill: #d33682; stroke: #d33682"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#m5cc3a15be1" x="786.659659" y="306.096818" style="fill: #d33682; stroke: #d33682"/>
     </g>
    </g>
    <g id="dot-FT-0"><title>FT • Jan &#x27;25: 9</title>
     <defs>
-     <path id="m7703259146" d="M 0 2.5 
+     <path id="mb14d2998f7" d="M 0 2.5 
 C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
 C 2.236584 1.29895 2.5 0.663008 2.5 0 
 C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
@@ -1279,128 +1251,128 @@ C -1.29895 2.236584 -0.663008 2.5 0 2.5
 z
 " style="stroke: #859900"/>
     </defs>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="76.477841" y="306.096818" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="76.477841" y="306.096818" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-1"><title>FT • Feb &#x27;25: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="107.355311" y="338.169545" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="107.355311" y="338.169545" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-2"><title>FT • Mar &#x27;25: 7</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="138.232782" y="327.478636" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="138.232782" y="327.478636" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-3"><title>FT • Apr &#x27;25: 7</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="169.110252" y="327.478636" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="169.110252" y="327.478636" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-4"><title>FT • May &#x27;25: 12</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="199.987722" y="274.024091" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="199.987722" y="274.024091" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-5"><title>FT • Jun &#x27;25: 7</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="230.865193" y="327.478636" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="230.865193" y="327.478636" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-6"><title>FT • Jul &#x27;25: 12</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="261.742663" y="274.024091" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="261.742663" y="274.024091" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-7"><title>FT • Aug &#x27;25: 9</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="292.620133" y="306.096818" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="292.620133" y="306.096818" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-8"><title>FT • Sep &#x27;25: 16</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="323.497604" y="231.260455" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="323.497604" y="231.260455" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-9"><title>FT • Oct &#x27;25: 11</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="354.375074" y="284.715" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="354.375074" y="284.715" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-10"><title>FT • Nov &#x27;25: 9</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="385.252544" y="306.096818" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="385.252544" y="306.096818" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-11"><title>FT • Dec &#x27;25: 12</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="416.130015" y="274.024091" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="416.130015" y="274.024091" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-12"><title>FT • Jan &#x27;26: 14</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="447.007485" y="252.642273" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="447.007485" y="252.642273" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-13"><title>FT • Feb &#x27;26: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="477.884956" y="348.860455" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="477.884956" y="348.860455" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-14"><title>FT • Mar &#x27;26: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="508.762426" y="338.169545" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="508.762426" y="338.169545" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-15"><title>FT • Apr &#x27;26: 14</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="539.639896" y="252.642273" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="539.639896" y="252.642273" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-16"><title>FT • May &#x27;26: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="570.517367" y="348.860455" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="570.517367" y="348.860455" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-17"><title>FT • Jun &#x27;26: 12</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="601.394837" y="274.024091" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="601.394837" y="274.024091" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-18"><title>FT • Jul &#x27;26: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="632.272307" y="338.169545" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="632.272307" y="338.169545" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-19"><title>FT • Aug &#x27;26: 3</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="663.149778" y="370.242273" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="663.149778" y="370.242273" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-20"><title>FT • Sep &#x27;26: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="694.027248" y="338.169545" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="694.027248" y="338.169545" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-21"><title>FT • Oct &#x27;26: 9</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="724.904718" y="306.096818" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="724.904718" y="306.096818" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-22"><title>FT • Nov &#x27;26: 11</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="755.782189" y="284.715" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="755.782189" y="284.715" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-FT-23"><title>FT • Dec &#x27;26: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m7703259146" x="786.659659" y="338.169545" style="fill: #859900; stroke: #859900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb14d2998f7" x="786.659659" y="338.169545" style="fill: #859900; stroke: #859900"/>
     </g>
    </g>
    <g id="dot-CNBC-0"><title>CNBC • Jan &#x27;25: 5</title>
     <defs>
-     <path id="m377eda8efb" d="M 0 2.5 
+     <path id="mb0b43c19a7" d="M 0 2.5 
 C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
 C 2.236584 1.29895 2.5 0.663008 2.5 0 
 C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
@@ -1412,128 +1384,128 @@ C -1.29895 2.236584 -0.663008 2.5 0 2.5
 z
 " style="stroke: #b58900"/>
     </defs>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="76.477841" y="348.860455" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="76.477841" y="348.860455" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-1"><title>CNBC • Feb &#x27;25: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="107.355311" y="338.169545" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="107.355311" y="338.169545" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-2"><title>CNBC • Mar &#x27;25: 7</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="138.232782" y="327.478636" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="138.232782" y="327.478636" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-3"><title>CNBC • Apr &#x27;25: 14</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="169.110252" y="252.642273" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="169.110252" y="252.642273" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-4"><title>CNBC • May &#x27;25: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="199.987722" y="348.860455" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="199.987722" y="348.860455" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-5"><title>CNBC • Jun &#x27;25: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="230.865193" y="338.169545" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="230.865193" y="338.169545" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-6"><title>CNBC • Jul &#x27;25: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="261.742663" y="338.169545" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="261.742663" y="338.169545" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-7"><title>CNBC • Aug &#x27;25: 7</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="292.620133" y="327.478636" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="292.620133" y="327.478636" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-8"><title>CNBC • Sep &#x27;25: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="323.497604" y="338.169545" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="323.497604" y="338.169545" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-9"><title>CNBC • Oct &#x27;25: 10</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="354.375074" y="295.405909" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="354.375074" y="295.405909" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-10"><title>CNBC • Nov &#x27;25: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="385.252544" y="338.169545" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="385.252544" y="338.169545" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-11"><title>CNBC • Dec &#x27;25: 10</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="416.130015" y="295.405909" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="416.130015" y="295.405909" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-12"><title>CNBC • Jan &#x27;26: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="447.007485" y="338.169545" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="447.007485" y="338.169545" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-13"><title>CNBC • Feb &#x27;26: 9</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="477.884956" y="306.096818" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="477.884956" y="306.096818" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-14"><title>CNBC • Mar &#x27;26: 7</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="508.762426" y="327.478636" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="508.762426" y="327.478636" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-15"><title>CNBC • Apr &#x27;26: 8</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="539.639896" y="316.787727" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="539.639896" y="316.787727" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-16"><title>CNBC • May &#x27;26: 11</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="570.517367" y="284.715" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="570.517367" y="284.715" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-17"><title>CNBC • Jun &#x27;26: 7</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="601.394837" y="327.478636" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="601.394837" y="327.478636" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-18"><title>CNBC • Jul &#x27;26: 9</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="632.272307" y="306.096818" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="632.272307" y="306.096818" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-19"><title>CNBC • Aug &#x27;26: 7</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="663.149778" y="327.478636" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="663.149778" y="327.478636" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-20"><title>CNBC • Sep &#x27;26: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="694.027248" y="338.169545" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="694.027248" y="338.169545" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-21"><title>CNBC • Oct &#x27;26: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="724.904718" y="348.860455" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="724.904718" y="348.860455" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-22"><title>CNBC • Nov &#x27;26: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="755.782189" y="338.169545" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="755.782189" y="338.169545" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-CNBC-23"><title>CNBC • Dec &#x27;26: 8</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m377eda8efb" x="786.659659" y="316.787727" style="fill: #b58900; stroke: #b58900"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mb0b43c19a7" x="786.659659" y="316.787727" style="fill: #b58900; stroke: #b58900"/>
     </g>
    </g>
    <g id="dot-NYTimes-0"><title>NYTimes • Jan &#x27;25: 5</title>
     <defs>
-     <path id="m6321fcdecd" d="M 0 2.5 
+     <path id="mf5e0a117a6" d="M 0 2.5 
 C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
 C 2.236584 1.29895 2.5 0.663008 2.5 0 
 C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
@@ -1545,128 +1517,128 @@ C -1.29895 2.236584 -0.663008 2.5 0 2.5
 z
 " style="stroke: #6c71c4"/>
     </defs>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="76.477841" y="348.860455" style="fill: #6c71c4; stroke: #6c71c4"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="76.477841" y="348.860455" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
    <g id="dot-NYTimes-1"><title>NYTimes • Feb &#x27;25: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="107.355311" y="348.860455" style="fill: #6c71c4; stroke: #6c71c4"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="107.355311" y="348.860455" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
    <g id="dot-NYTimes-2"><title>NYTimes • Mar &#x27;25: 4</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="138.232782" y="359.551364" style="fill: #6c71c4; stroke: #6c71c4"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="138.232782" y="359.551364" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
    <g id="dot-NYTimes-3"><title>NYTimes • Apr &#x27;25: 8</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="169.110252" y="316.787727" style="fill: #6c71c4; stroke: #6c71c4"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="169.110252" y="316.787727" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
    <g id="dot-NYTimes-4"><title>NYTimes • May &#x27;25: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="199.987722" y="338.169545" style="fill: #6c71c4; stroke: #6c71c4"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="199.987722" y="338.169545" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
    <g id="dot-NYTimes-5"><title>NYTimes • Jun &#x27;25: 8</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="230.865193" y="316.787727" style="fill: #6c71c4; stroke: #6c71c4"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="230.865193" y="316.787727" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
    <g id="dot-NYTimes-6"><title>NYTimes • Jul &#x27;25: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="261.742663" y="348.860455" style="fill: #6c71c4; stroke: #6c71c4"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="261.742663" y="348.860455" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
    <g id="dot-NYTimes-7"><title>NYTimes • Aug &#x27;25: 10</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="292.620133" y="295.405909" style="fill: #6c71c4; stroke: #6c71c4"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="292.620133" y="295.405909" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
    <g id="dot-NYTimes-8"><title>NYTimes • Sep &#x27;25: 2</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="323.497604" y="380.933182" style="fill: #6c71c4; stroke: #6c71c4"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="323.497604" y="380.933182" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
    <g id="dot-NYTimes-9"><title>NYTimes • Oct &#x27;25: 4</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="354.375074" y="359.551364" style="fill: #6c71c4; stroke: #6c71c4"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="354.375074" y="359.551364" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
    <g id="dot-NYTimes-10"><title>NYTimes • Nov &#x27;25: 7</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="385.252544" y="327.478636" style="fill: #6c71c4; stroke: #6c71c4"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="385.252544" y="327.478636" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
    <g id="dot-NYTimes-11"><title>NYTimes • Dec &#x27;25: 11</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="416.130015" y="284.715" style="fill: #6c71c4; stroke: #6c71c4"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="416.130015" y="284.715" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
    <g id="dot-NYTimes-12"><title>NYTimes • Jan &#x27;26: 3</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="447.007485" y="370.242273" style="fill: #6c71c4; stroke: #6c71c4"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="447.007485" y="370.242273" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
    <g id="dot-NYTimes-13"><title>NYTimes • Feb &#x27;26: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="477.884956" y="338.169545" style="fill: #6c71c4; stroke: #6c71c4"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="477.884956" y="338.169545" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
    <g id="dot-NYTimes-14"><title>NYTimes • Mar &#x27;26: 4</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="508.762426" y="359.551364" style="fill: #6c71c4; stroke: #6c71c4"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="508.762426" y="359.551364" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
    <g id="dot-NYTimes-15"><title>NYTimes • Apr &#x27;26: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="539.639896" y="338.169545" style="fill: #6c71c4; stroke: #6c71c4"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="539.639896" y="338.169545" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
    <g id="dot-NYTimes-16"><title>NYTimes • May &#x27;26: 11</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="570.517367" y="284.715" style="fill: #6c71c4; stroke: #6c71c4"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="570.517367" y="284.715" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
-   <g id="dot-NYTimes-17"><title>NYTimes • Jun &#x27;26: 4</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="601.394837" y="359.551364" style="fill: #6c71c4; stroke: #6c71c4"/>
+   <g id="dot-NYTimes-17"><title>NYTimes • Jun &#x27;26: 9</title>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="601.394837" y="306.096818" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
    <g id="dot-NYTimes-18"><title>NYTimes • Jul &#x27;26: 3</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="632.272307" y="370.242273" style="fill: #6c71c4; stroke: #6c71c4"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="632.272307" y="370.242273" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
-   <g id="dot-NYTimes-19"><title>NYTimes • Aug &#x27;26: 1</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="663.149778" y="391.624091" style="fill: #6c71c4; stroke: #6c71c4"/>
+   <g id="dot-NYTimes-19"><title>NYTimes • Aug &#x27;26: 8</title>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="663.149778" y="316.787727" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
-   <g id="dot-NYTimes-20"><title>NYTimes • Sep &#x27;26: 1</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="694.027248" y="391.624091" style="fill: #6c71c4; stroke: #6c71c4"/>
+   <g id="dot-NYTimes-20"><title>NYTimes • Sep &#x27;26: 9</title>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="694.027248" y="306.096818" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
-   <g id="dot-NYTimes-21"><title>NYTimes • Oct &#x27;26: 1</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="724.904718" y="391.624091" style="fill: #6c71c4; stroke: #6c71c4"/>
+   <g id="dot-NYTimes-21"><title>NYTimes • Oct &#x27;26: 5</title>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="724.904718" y="348.860455" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
-   <g id="dot-NYTimes-22"><title>NYTimes • Nov &#x27;26: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="755.782189" y="338.169545" style="fill: #6c71c4; stroke: #6c71c4"/>
+   <g id="dot-NYTimes-22"><title>NYTimes • Nov &#x27;26: 14</title>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="755.782189" y="252.642273" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
-   <g id="dot-NYTimes-23"><title>NYTimes • Dec &#x27;26: 9</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m6321fcdecd" x="786.659659" y="306.096818" style="fill: #6c71c4; stroke: #6c71c4"/>
+   <g id="dot-NYTimes-23"><title>NYTimes • Dec &#x27;26: 10</title>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mf5e0a117a6" x="786.659659" y="295.405909" style="fill: #6c71c4; stroke: #6c71c4"/>
     </g>
    </g>
    <g id="dot-Reuters-0"><title>Reuters • Jan &#x27;25: 6</title>
     <defs>
-     <path id="ma5716ede4c" d="M 0 2.5 
+     <path id="me1d8da6711" d="M 0 2.5 
 C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
 C 2.236584 1.29895 2.5 0.663008 2.5 0 
 C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
@@ -1678,128 +1650,128 @@ C -1.29895 2.236584 -0.663008 2.5 0 2.5
 z
 " style="stroke: #cb4b16"/>
     </defs>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="76.477841" y="338.169545" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="76.477841" y="338.169545" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-1"><title>Reuters • Feb &#x27;25: 4</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="107.355311" y="359.551364" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="107.355311" y="359.551364" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-2"><title>Reuters • Mar &#x27;25: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="138.232782" y="348.860455" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="138.232782" y="348.860455" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-3"><title>Reuters • Apr &#x27;25: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="169.110252" y="348.860455" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="169.110252" y="348.860455" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-4"><title>Reuters • May &#x27;25: 2</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="199.987722" y="380.933182" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="199.987722" y="380.933182" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-5"><title>Reuters • Jun &#x27;25: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="230.865193" y="348.860455" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="230.865193" y="348.860455" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-6"><title>Reuters • Jul &#x27;25: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="261.742663" y="348.860455" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="261.742663" y="348.860455" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-7"><title>Reuters • Aug &#x27;25: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="292.620133" y="348.860455" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="292.620133" y="348.860455" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-8"><title>Reuters • Sep &#x27;25: 3</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="323.497604" y="370.242273" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="323.497604" y="370.242273" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-9"><title>Reuters • Oct &#x27;25: 3</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="354.375074" y="370.242273" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="354.375074" y="370.242273" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-10"><title>Reuters • Nov &#x27;25: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="385.252544" y="348.860455" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="385.252544" y="348.860455" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-11"><title>Reuters • Dec &#x27;25: 4</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="416.130015" y="359.551364" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="416.130015" y="359.551364" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-12"><title>Reuters • Jan &#x27;26: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="447.007485" y="338.169545" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="447.007485" y="338.169545" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-13"><title>Reuters • Feb &#x27;26: 7</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="477.884956" y="327.478636" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="477.884956" y="327.478636" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-14"><title>Reuters • Mar &#x27;26: 8</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="508.762426" y="316.787727" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="508.762426" y="316.787727" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-15"><title>Reuters • Apr &#x27;26: 4</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="539.639896" y="359.551364" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="539.639896" y="359.551364" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-16"><title>Reuters • May &#x27;26: 3</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="570.517367" y="370.242273" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="570.517367" y="370.242273" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-17"><title>Reuters • Jun &#x27;26: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="601.394837" y="348.860455" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="601.394837" y="348.860455" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-18"><title>Reuters • Jul &#x27;26: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="632.272307" y="338.169545" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="632.272307" y="338.169545" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-19"><title>Reuters • Aug &#x27;26: 7</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="663.149778" y="327.478636" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="663.149778" y="327.478636" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-20"><title>Reuters • Sep &#x27;26: 9</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="694.027248" y="306.096818" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="694.027248" y="306.096818" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-21"><title>Reuters • Oct &#x27;26: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="724.904718" y="348.860455" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="724.904718" y="348.860455" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-22"><title>Reuters • Nov &#x27;26: 4</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="755.782189" y="359.551364" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="755.782189" y="359.551364" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-Reuters-23"><title>Reuters • Dec &#x27;26: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#ma5716ede4c" x="786.659659" y="338.169545" style="fill: #cb4b16; stroke: #cb4b16"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#me1d8da6711" x="786.659659" y="338.169545" style="fill: #cb4b16; stroke: #cb4b16"/>
     </g>
    </g>
    <g id="dot-The_Information-0"><title>The Information • Jan &#x27;25: 3</title>
     <defs>
-     <path id="m66eb085e38" d="M 0 2.5 
+     <path id="mba30f023cc" d="M 0 2.5 
 C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
 C 2.236584 1.29895 2.5 0.663008 2.5 0 
 C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
@@ -1811,256 +1783,123 @@ C -1.29895 2.236584 -0.663008 2.5 0 2.5
 z
 " style="stroke: #586e75"/>
     </defs>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="76.477841" y="370.242273" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="76.477841" y="370.242273" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-1"><title>The Information • Feb &#x27;25: 1</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="107.355311" y="391.624091" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="107.355311" y="391.624091" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-2"><title>The Information • Mar &#x27;25: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="138.232782" y="348.860455" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="138.232782" y="348.860455" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-3"><title>The Information • Apr &#x27;25: 4</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="169.110252" y="359.551364" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="169.110252" y="359.551364" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-4"><title>The Information • May &#x27;25: 3</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="199.987722" y="370.242273" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="199.987722" y="370.242273" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-5"><title>The Information • Jun &#x27;25: 8</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="230.865193" y="316.787727" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="230.865193" y="316.787727" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-6"><title>The Information • Jul &#x27;25: 8</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="261.742663" y="316.787727" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="261.742663" y="316.787727" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-7"><title>The Information • Aug &#x27;25: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="292.620133" y="338.169545" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="292.620133" y="338.169545" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-8"><title>The Information • Sep &#x27;25: 3</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="323.497604" y="370.242273" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="323.497604" y="370.242273" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-9"><title>The Information • Oct &#x27;25: 2</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="354.375074" y="380.933182" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="354.375074" y="380.933182" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-10"><title>The Information • Nov &#x27;25: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="385.252544" y="348.860455" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="385.252544" y="348.860455" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-11"><title>The Information • Dec &#x27;25: 7</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="416.130015" y="327.478636" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="416.130015" y="327.478636" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-12"><title>The Information • Jan &#x27;26: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="447.007485" y="338.169545" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="447.007485" y="338.169545" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-13"><title>The Information • Feb &#x27;26: 2</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="477.884956" y="380.933182" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="477.884956" y="380.933182" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-14"><title>The Information • Mar &#x27;26: 4</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="508.762426" y="359.551364" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="508.762426" y="359.551364" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-15"><title>The Information • Apr &#x27;26: 8</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="539.639896" y="316.787727" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="539.639896" y="316.787727" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-16"><title>The Information • May &#x27;26: 2</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="570.517367" y="380.933182" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="570.517367" y="380.933182" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-17"><title>The Information • Jun &#x27;26: 6</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="601.394837" y="338.169545" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="601.394837" y="338.169545" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-18"><title>The Information • Jul &#x27;26: 4</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="632.272307" y="359.551364" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="632.272307" y="359.551364" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-19"><title>The Information • Aug &#x27;26: 7</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="663.149778" y="327.478636" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="663.149778" y="327.478636" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-20"><title>The Information • Sep &#x27;26: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="694.027248" y="348.860455" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="694.027248" y="348.860455" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-21"><title>The Information • Oct &#x27;26: 4</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="724.904718" y="359.551364" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="724.904718" y="359.551364" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-22"><title>The Information • Nov &#x27;26: 2</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="755.782189" y="380.933182" style="fill: #586e75; stroke: #586e75"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="755.782189" y="380.933182" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="dot-The_Information-23"><title>The Information • Dec &#x27;26: 0</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#m66eb085e38" x="786.659659" y="402.315" style="fill: #586e75; stroke: #586e75"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-0"><title>The New York Times • Jan &#x27;25: 0</title>
-    <defs>
-     <path id="me4ac5daa80" d="M 0 2.5 
-C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
-C 2.236584 1.29895 2.5 0.663008 2.5 0 
-C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
-C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
-C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
-C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
-C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
-C -1.29895 2.236584 -0.663008 2.5 0 2.5 
-z
-" style="stroke: #073642"/>
-    </defs>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="76.477841" y="402.315" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-1"><title>The New York Times • Feb &#x27;25: 0</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="107.355311" y="402.315" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-2"><title>The New York Times • Mar &#x27;25: 0</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="138.232782" y="402.315" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-3"><title>The New York Times • Apr &#x27;25: 0</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="169.110252" y="402.315" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-4"><title>The New York Times • May &#x27;25: 0</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="199.987722" y="402.315" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-5"><title>The New York Times • Jun &#x27;25: 0</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="230.865193" y="402.315" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-6"><title>The New York Times • Jul &#x27;25: 0</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="261.742663" y="402.315" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-7"><title>The New York Times • Aug &#x27;25: 0</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="292.620133" y="402.315" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-8"><title>The New York Times • Sep &#x27;25: 0</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="323.497604" y="402.315" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-9"><title>The New York Times • Oct &#x27;25: 0</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="354.375074" y="402.315" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-10"><title>The New York Times • Nov &#x27;25: 0</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="385.252544" y="402.315" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-11"><title>The New York Times • Dec &#x27;25: 0</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="416.130015" y="402.315" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-12"><title>The New York Times • Jan &#x27;26: 0</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="447.007485" y="402.315" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-13"><title>The New York Times • Feb &#x27;26: 0</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="477.884956" y="402.315" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-14"><title>The New York Times • Mar &#x27;26: 0</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="508.762426" y="402.315" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-15"><title>The New York Times • Apr &#x27;26: 0</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="539.639896" y="402.315" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-16"><title>The New York Times • May &#x27;26: 0</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="570.517367" y="402.315" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-17"><title>The New York Times • Jun &#x27;26: 5</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="601.394837" y="348.860455" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-18"><title>The New York Times • Jul &#x27;26: 0</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="632.272307" y="402.315" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-19"><title>The New York Times • Aug &#x27;26: 7</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="663.149778" y="327.478636" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-20"><title>The New York Times • Sep &#x27;26: 8</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="694.027248" y="316.787727" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-21"><title>The New York Times • Oct &#x27;26: 4</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="724.904718" y="359.551364" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-22"><title>The New York Times • Nov &#x27;26: 8</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="755.782189" y="316.787727" style="fill: #073642; stroke: #073642"/>
-    </g>
-   </g>
-   <g id="dot-The_New_York_Times-23"><title>The New York Times • Dec &#x27;26: 1</title>
-    <g clip-path="url(#p4e016a53d3)">
-     <use xlink:href="#me4ac5daa80" x="786.659659" y="391.624091" style="fill: #073642; stroke: #073642"/>
+    <g clip-path="url(#padaa889889)">
+     <use xlink:href="#mba30f023cc" x="786.659659" y="402.315" style="fill: #586e75; stroke: #586e75"/>
     </g>
    </g>
    <g id="text_35">
@@ -2068,40 +1907,40 @@ z
    </g>
    <g id="legend_1">
     <g id="patch_5">
-     <path d="M 835.58075 184.795 
-L 949.782 184.795 
-Q 951.382 184.795 951.382 183.195 
-L 951.382 37.475 
-Q 951.382 35.875 949.782 35.875 
+     <path d="M 835.58075 171.475 
+L 937.052 171.475 
+Q 938.652 171.475 938.652 169.875 
+L 938.652 37.475 
+Q 938.652 35.875 937.052 35.875 
 L 835.58075 35.875 
 Q 833.98075 35.875 833.98075 37.475 
-L 833.98075 183.195 
-Q 833.98075 184.795 835.58075 184.795 
+L 833.98075 169.875 
+Q 833.98075 171.475 835.58075 171.475 
 z
 " style="fill: #eee8d5; stroke: #93a1a1; stroke-linejoin: miter"/>
     </g>
     <g id="text_36">
-     <text style="font-size: 8px; font-family: '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #485e6a" x="859.78825" y="46.691" transform="rotate(-0 859.78825 46.691)">Source (total links)</text>
+     <text style="font-size: 8px; font-family: '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #485e6a" x="853.42325" y="46.691" transform="rotate(-0 853.42325 46.691)">Source (total links)</text>
     </g>
-    <g id="line2d_53">
+    <g id="line2d_52">
      <path d="M 837.18075 57.211 
 L 845.18075 57.211 
 L 853.18075 57.211 
 " style="fill: none; stroke: #268bd2; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_37">
-     <text style="font-size: 8px; font-family: '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #556873" x="859.58075" y="60.011" transform="rotate(-0 859.58075 60.011)">Bloomberg (511)</text>
+     <text style="font-size: 8px; font-family: '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #556873" x="859.58075" y="60.011" transform="rotate(-0 859.58075 60.011)">Bloomberg (508)</text>
     </g>
-    <g id="line2d_54">
+    <g id="line2d_53">
      <path d="M 837.18075 70.531 
 L 845.18075 70.531 
 L 853.18075 70.531 
 " style="fill: none; stroke: #dc322f; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_38">
-     <text style="font-size: 8px; font-family: '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #556873" x="859.58075" y="73.331" transform="rotate(-0 859.58075 73.331)">The Verge (361)</text>
+     <text style="font-size: 8px; font-family: '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #556873" x="859.58075" y="73.331" transform="rotate(-0 859.58075 73.331)">The Verge (360)</text>
     </g>
-    <g id="line2d_55">
+    <g id="line2d_54">
      <path d="M 837.18075 83.851 
 L 845.18075 83.851 
 L 853.18075 83.851 
@@ -2110,7 +1949,7 @@ L 853.18075 83.851
     <g id="text_39">
      <text style="font-size: 8px; font-family: '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #556873" x="859.58075" y="86.651" transform="rotate(-0 859.58075 86.651)">WSJ (258)</text>
     </g>
-    <g id="line2d_56">
+    <g id="line2d_55">
      <path d="M 837.18075 97.171 
 L 845.18075 97.171 
 L 853.18075 97.171 
@@ -2119,16 +1958,16 @@ L 853.18075 97.171
     <g id="text_40">
      <text style="font-size: 8px; font-family: '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #556873" x="859.58075" y="99.971" transform="rotate(-0 859.58075 99.971)">TechCrunch (230)</text>
     </g>
-    <g id="line2d_57">
+    <g id="line2d_56">
      <path d="M 837.18075 110.491 
 L 845.18075 110.491 
 L 853.18075 110.491 
 " style="fill: none; stroke: #859900; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_41">
-     <text style="font-size: 8px; font-family: '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #556873" x="859.58075" y="113.291" transform="rotate(-0 859.58075 113.291)">FT (215)</text>
+     <text style="font-size: 8px; font-family: '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #556873" x="859.58075" y="113.291" transform="rotate(-0 859.58075 113.291)">FT (214)</text>
     </g>
-    <g id="line2d_58">
+    <g id="line2d_57">
      <path d="M 837.18075 123.811 
 L 845.18075 123.811 
 L 853.18075 123.811 
@@ -2137,25 +1976,25 @@ L 853.18075 123.811
     <g id="text_42">
      <text style="font-size: 8px; font-family: '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #556873" x="859.58075" y="126.611" transform="rotate(-0 859.58075 126.611)">CNBC (177)</text>
     </g>
-    <g id="line2d_59">
+    <g id="line2d_58">
      <path d="M 837.18075 137.131 
 L 845.18075 137.131 
 L 853.18075 137.131 
 " style="fill: none; stroke: #6c71c4; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_43">
-     <text style="font-size: 8px; font-family: '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #556873" x="859.58075" y="139.931" transform="rotate(-0 859.58075 139.931)">NYTimes (130)</text>
+     <text style="font-size: 8px; font-family: '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #556873" x="859.58075" y="139.931" transform="rotate(-0 859.58075 139.931)">NYTimes (163)</text>
     </g>
-    <g id="line2d_60">
+    <g id="line2d_59">
      <path d="M 837.18075 150.451 
 L 845.18075 150.451 
 L 853.18075 150.451 
 " style="fill: none; stroke: #cb4b16; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_44">
-     <text style="font-size: 8px; font-family: '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #556873" x="859.58075" y="153.251" transform="rotate(-0 859.58075 153.251)">Reuters (123)</text>
+     <text style="font-size: 8px; font-family: '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #556873" x="859.58075" y="153.251" transform="rotate(-0 859.58075 153.251)">Reuters (122)</text>
     </g>
-    <g id="line2d_61">
+    <g id="line2d_60">
      <path d="M 837.18075 163.771 
 L 845.18075 163.771 
 L 853.18075 163.771 
@@ -2164,20 +2003,11 @@ L 853.18075 163.771
     <g id="text_45">
      <text style="font-size: 8px; font-family: '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #556873" x="859.58075" y="166.571" transform="rotate(-0 859.58075 166.571)">The Information (105)</text>
     </g>
-    <g id="line2d_62">
-     <path d="M 837.18075 177.091 
-L 845.18075 177.091 
-L 853.18075 177.091 
-" style="fill: none; stroke: #073642; stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: square"/>
-    </g>
-    <g id="text_46">
-     <text style="font-size: 8px; font-family: '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; text-anchor: start; fill: #556873" x="859.58075" y="179.891" transform="rotate(-0 859.58075 179.891)">The New York Times (33)</text>
-    </g>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p4e016a53d3">
+  <clipPath id="padaa889889">
    <rect x="40.96875" y="31.875" width="781.2" height="388.08"/>
   </clipPath>
  </defs>

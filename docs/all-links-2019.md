@@ -194,7 +194,7 @@
   * [GOOGLE’S THIRD ERA](https://www.theverge.com/2019/12/4/20994896/google-alphabet-ceo-sundar-pichai-era-culture-antitrust-regulation?utm_campaign=backlon&utm_content=chorus&utm_medium=social&utm_source=twitter) (The Verge)
   * [Plex launches a free, ad-supported streaming service in over 200 countries](https://techcrunch.com/2019/12/04/plex-launches-a-free-ad-supported-streaming-service-in-over-200-countries/) (TechCrunch)
   * [With Outposts, Local Zones, and Verizon, AWS looks beyond the cloud](https://mostlycloudy.substack.com/p/with-outposts-local-zones-and-verizon) (Mostly Cloudy)
-  * [YouTube says viewers are spending less time watching conspiracy videos. But many still do.](https://www.washingtonpost.com/technology/2019/12/03/youtube-says-viewers-are-spending-less-time-watching-conspiracy-videos-many-still-do/) (The Washington Post)
+  * [YouTube says viewers are spending less time watching conspiracy videos. But many still do.](https://www.washingtonpost.com/technology/2019/12/03/youtube-says-viewers-are-spending-less-time-watching-conspiracy-videos-many-still-do/) (Washington Post)
   * [Instagram to collect ages in leap for youth safety, alcohol ads](https://www.reuters.com/article/us-facebook-instagram-children/instagram-to-collect-ages-in-push-for-youth-safety-alcohol-ad-dollars-idUSKBN1Y826Z) (Reuters)
   * [Reddit's monthly active user base grew 30% to reach 430M in 2019](https://techcrunch.com/2019/12/04/reddits-monthly-active-user-base-grew-30-to-reach-430m-in-2019/) (TechCrunch)
   * [Subreddit That Hates on ‘Game of Thrones’ Is the Most Popular TV Subreddit of 2019](https://www.thewrap.com/game-of-thrones-reddit-best-of-2019-freefolk-top-tv-shows/) (The Wrap)
@@ -516,7 +516,7 @@
 
 **Thursday, October 24 2019 - Is TikTok A “National Security Risk?”**
 
-  * [TikTok raises national security concerns in Congress as Schumer, Cotton ask for federal review](https://www.washingtonpost.com/technology/2019/10/24/tiktok-raises-national-security-concerns-congress-schumer-cotton-ask-federal-review/) (The Washington Post)
+  * [TikTok raises national security concerns in Congress as Schumer, Cotton ask for federal review](https://www.washingtonpost.com/technology/2019/10/24/tiktok-raises-national-security-concerns-congress-schumer-cotton-ask-federal-review/) (Washington Post)
   * [Music Video Upstart ‘Triller’ Says It’s Taking On TikTok Amid $28 Million Series B](https://www.tubefilter.com/2019/10/23/triller-taking-on-tiktok-28-million-series-b/) (TubeFilter)
   * [Twitter Q3 misses bi on revenues of $824M and EPS of $0.05 on the back of adtech glitches](https://techcrunch.com/2019/10/24/twitter-earnings-q3/) (TechCrunch)
   * [Twitter’s Growth Sags, But That Wasn’t the Worst Part](https://www.bloomberg.com/opinion/articles/2019-10-24/twitter-earnings--growth-sags-but-that-wasn-t-the-worst-part?srnd=opinion) (Bloomberg)
@@ -526,7 +526,7 @@
   * [Apple TV app launches on Amazon Fire TV devices](https://9to5mac.com/2019/10/24/apple-tv-amazon-fire/) (9to5Mac)
   * [40 Major Music Festivals Have Pledged Not to Use Facial Recognition Technology](https://www.vice.com/en_us/article/ywakpj/40-major-music-festivals-have-pledged-not-to-use-facial-recognition-technology) (Vice)
   * [BBC News launches 'dark web' Tor mirror](https://www.bbc.com/news/technology-50150981) (BBC News)
-  * [Behold the massive social media explosion from Fortnite’s Season 10 finale](https://www.washingtonpost.com/video-games/2019/10/23/behold-massive-social-media-explosion-fortnites-season-finale/) (The Washington Post)
+  * [Behold the massive social media explosion from Fortnite’s Season 10 finale](https://www.washingtonpost.com/video-games/2019/10/23/behold-massive-social-media-explosion-fortnites-season-finale/) (Washington Post)
   * [Last week's Fortnite update helped Akamai set a new CDN traffic record](https://www.zdnet.com/article/last-weeks-fortnite-update-helped-akamai-set-a-new-cdn-traffic-record/) (ZDNet)
 
 
@@ -538,7 +538,7 @@
   * [Apple Pay Overtakes Starbucks as Top Mobile Payment App in the US](https://www.emarketer.com/content/apple-pay-overtakes-starbucks-as-top-mobile-payment-app-in-the-us) (eMarketer)
   * [Google Claims a Quantum Breakthrough That Could Change Computing](https://www.nytimes.com/2019/10/23/technology/quantum-computing-google.html) (NYTimes)
   * [On “Quantum Supremacy”](https://www.ibm.com/blogs/research/2019/10/on-quantum-supremacy/) (IBM Research Blog)
-  * [A face-scanning algorithm increasingly decides whether you deserve the job](https://www.washingtonpost.com/technology/2019/10/22/ai-hiring-face-scanning-algorithm-increasingly-decides-whether-you-deserve-job/) (The Washington Post)
+  * [A face-scanning algorithm increasingly decides whether you deserve the job](https://www.washingtonpost.com/technology/2019/10/22/ai-hiring-face-scanning-algorithm-increasingly-decides-whether-you-deserve-job/) (Washington Post)
   * [Online Influencers Tell You What to Buy, Advertisers Wonder Who’s Listening](https://www.wsj.com/articles/online-influencers-tell-you-what-to-buy-advertisers-wonder-whos-listening-11571594003) (WSJ)
 
 
@@ -549,7 +549,7 @@
   * [Verizon Will Give One Year of Disney Plus for Free to All Unlimited Wireless Customers](https://variety.com/2019/digital/news/verizon-disney-plus-one-year-free-wireless-1203377660/) (Variety)
   * [Roku is buying ad tech company Dataxu in $150 million deal](https://www.cnbc.com/2019/10/22/roku-is-buying-ad-tech-company-dataxu-in-150-million-deal.html) (CNBC)
   * [Comcast’s ‘free’ streaming box actually requires an additional $13 / month fee](https://www.theverge.com/2019/10/22/20879610/comcast-flex-free-streaming-box-subscription-fee-price) (The Verge)
-  * [Forty-six attorneys general have joined a New York-led antitrust investigation of Facebook](https://www.washingtonpost.com/technology/2019/10/22/forty-six-attorneys-general-have-joined-new-york-led-antitrust-investigation-into-facebook/) (The Washington Post)
+  * [Forty-six attorneys general have joined a New York-led antitrust investigation of Facebook](https://www.washingtonpost.com/technology/2019/10/22/forty-six-attorneys-general-have-joined-new-york-led-antitrust-investigation-into-facebook/) (Washington Post)
   * [Dark Mode in iOS 13 significantly helps iPhone battery life, robotic test shows](https://9to5mac.com/2019/10/20/dark-mode-iphone-battery-life-test/) (9to5Mac)
 
 
@@ -619,7 +619,7 @@
 **Monday, October 14 2019 - Apple's Chinese Conundrum**
 
   * [How safe is Apple’s Safe Browsing?](https://blog.cryptographyengineering.com/2019/10/13/dear-apple-safe-browsing-might-not-be-that-safe/) (Matthew Green)
-  * [Chinese app on Xi’s ideology allows data access to users’ phones, report says](https://www.washingtonpost.com/world/asia_pacific/chinese-app-on-xis-ideology-allows-data-access-to-100-million-users-phones-report-says/2019/10/11/2d53bbae-eb4d-11e9-bafb-da248f8d5734_story.html) (The Washington Post)
+  * [Chinese app on Xi’s ideology allows data access to users’ phones, report says](https://www.washingtonpost.com/world/asia_pacific/chinese-app-on-xis-ideology-allows-data-access-to-100-million-users-phones-report-says/2019/10/11/2d53bbae-eb4d-11e9-bafb-da248f8d5734_story.html) (Washington Post)
   * [Kuo: iPhone SE 2 Launching in Q1 2020 with A13 at $399 Price](https://www.macrumors.com/2019/10/13/kuo-iphone-se-2-to-launch-in-q1-2020-at-399-price/) (MacRumors)
   * [Facebook’s libra cryptocurrency coalition is falling apart as eBay, Visa, Mastercard and Stripe jump ship](https://www.cnbc.com/2019/10/11/ebay-drops-out-of-facebook-libra-cryptocurrency-one-week-after-paypal.html) (CNBC)
   * [SoftBank is reportedly seeking to take control of WeWork through a financing package](https://www.cnbc.com/2019/10/13/softbank-is-seeking-to-take-control-of-wework-wsj.html) (CNBC)
@@ -653,7 +653,7 @@
 **Wednesday, October 09 2019 - Where Would We Be Without Lithium-Ion Batteries?**
 
   * [Twitter says it unintentionally misused user data for advertising](https://www.axios.com/twitter-misused-user-data-advertising-23a334c2-f6f9-4f9f-bbc9-e1d24d05c74c.html) (Axios)
-  * [Twitter says phone numbers users provided for security were ‘inadvertently’ used for ad purposes](https://www.washingtonpost.com/technology/2019/10/08/twitter-says-users-phone-numbers-provided-security-inadvertently-used-ad-purposes/) (The Washington Post)
+  * [Twitter says phone numbers users provided for security were ‘inadvertently’ used for ad purposes](https://www.washingtonpost.com/technology/2019/10/08/twitter-says-users-phone-numbers-provided-security-inadvertently-used-ad-purposes/) (Washington Post)
   * ['Protecting rioters': China warns Apple over app that tracks Hong Kong police](https://www.theguardian.com/world/2019/oct/09/protecting-rioters-china-warns-apple-over-app-that-tracks-hong-kong-police) (The Guardian)
   * ['Call of Duty: Mobile' smashes records with 100 million downloads in first week](https://www.reuters.com/article/us-activision-call-of-duty/call-of-duty-mobile-smashes-records-with-100-million-downloads-in-first-week-idUSKBN1WN190) (Reuters)
   * [Kuo: New iPad Pro and iPhone SE 2 in early 2020, followed by Apple AR headset collaboration with ‘third-party brands’](https://9to5mac.com/2019/10/09/kuo-new-ipad-pro-and-iphone-se-2-in-early-2020-followed-by-apple-ar-headset-collaboration-with-third-party-brands/) (9to5Mac)
@@ -717,7 +717,7 @@
   * [Microsoft Launches Surface Pro X With New Ultra-Thin Design, Slim Pen, Type Cover](https://www.thurrott.com/hardware/218058/microsoft-launches-surface-pro-x-with-new-ultra-thin-design-slim-pen-type-cover) (Thurott.com)
   * [MICROSOFT SURFACE NEO FIRST LOOK: THE FUTURE OF WINDOWS 10X IS DUAL-SCREEN](https://www.theverge.com/2019/10/2/20889000/microsoft-surface-neo-windows-10x-hands-on-features-price-photos-release-date) (The Verge)
   * [Microsoft surprises with new foldable Surface Duo phone running Android](https://www.theverge.com/2019/10/2/20895128/microsoft-surface-duo-phone-foldable-screen-features-specs-price-release-date) (The Verge)
-  * [Galaxy Fold: This flip phone’s a flop, but the folding trend won’t stop](https://www.washingtonpost.com/technology/2019/10/02/galaxy-fold-this-flip-phones-flop-folding-trend-wont-stop/) (The Washington Post)
+  * [Galaxy Fold: This flip phone’s a flop, but the folding trend won’t stop](https://www.washingtonpost.com/technology/2019/10/02/galaxy-fold-this-flip-phones-flop-folding-trend-wont-stop/) (Washington Post)
   * [Apple to Loosen Reins on Outside Messaging, Phone Apps Via Siri](https://www.bloomberg.com/news/articles/2019-10-02/apple-to-loosen-reins-on-outside-messaging-phone-apps-via-siri) (Bloomberg)
   * [UPS Now Runs the First Official Drone Airline](https://www.wired.com/story/ups-drone-airline-faa-certification-delivery/) (Wired)
   * [Visa, Mastercard, Others Reconsider Involvement in Facebook's Libra Network](https://www.wsj.com/articles/visa-mastercard-others-reconsider-involvement-in-facebook-s-libra-network-11569967023) (WSJ)
@@ -730,7 +730,7 @@
   * [READ THE FULL TRANSCRIPT OF MARK ZUCKERBERG’S LEAKED INTERNAL FACEBOOK MEETINGS](https://www.theverge.com/2019/10/1/20892354/mark-zuckerberg-full-transcript-leaked-facebook-meetings) (The Verge)
   * [GoPro launches two new cameras as it tries to become profitable this year](https://www.cnbc.com/2019/10/01/gopro-hero8-black-and-hero-max-price-release-date.html) (CNBC)
   * [GOPRO HERO 8 BLACK REVIEW: SMOOTH OPERATOR](https://www.theverge.com/2019/10/1/20891984/gopro-hero8-black-review-action-camera-image-stabilization-price-specs-features) (The Verge)
-  * [Appeals court upholds FCC’s cancelling of net neutrality rules](https://www.washingtonpost.com/technology/2019/10/01/appeals-court-upholds-trump-administrations-cancelling-net-neutrality-rules/) (The Washington Post)
+  * [Appeals court upholds FCC’s cancelling of net neutrality rules](https://www.washingtonpost.com/technology/2019/10/01/appeals-court-upholds-trump-administrations-cancelling-net-neutrality-rules/) (Washington Post)
   * [Microsoft makes Windows Virtual Desktop generally available globally](https://www.zdnet.com/article/microsoft-makes-windows-virtual-desktop-generally-available-globally/) (ZDNet)
   * [EOS Maker Block.One Settles With SEC Over Unregistered Securities Sale](https://www.coindesk.com/eos-maker-block-one-settles-with-sec-over-unregistered-securities-sale) (Coindesk)
   * [People Using Tesla's New Smart Summon Feature Are Already Running Into Trouble And It's Hard To Be Shocked](https://jalopnik.com/people-using-teslas-new-smart-summon-feature-are-alread-1838593877) (Jalopnik)
@@ -777,7 +777,7 @@
 **Wednesday, September 25 2019 - It's Alexas All The Way Down!**
 
   * [Amazon announces high-end $199 Echo Studio speaker](https://www.theverge.com/2019/9/25/20881841/amazon-echo-studio-speaker-features-size-specs-price-alexa) (The Verge)
-  * [Alexa gains multilingual mode, celebrity voices, and frustration detection](https://venturebeat.com/2019/09/25/alexa-gains-multilingual-mode-celebrity-voices-and-frustration-detection/) (Venture Beat)
+  * [Alexa gains multilingual mode, celebrity voices, and frustration detection](https://venturebeat.com/2019/09/25/alexa-gains-multilingual-mode-celebrity-voices-and-frustration-detection/) (VentureBeat)
   * [Amazon’s new Echo Show 8 combines the best of its big and small smart displays](https://www.theverge.com/2019/9/25/20883797/amazon-new-echo-show-8-speaker-alexa-features-specs-price-release-date-holidays) (The Verge)
   * [Amazon announces new $99 Eero mesh router with Alexa voice controls](https://www.theverge.com/2019/9/25/20883828/amazon-eero-mesh-router-price-99-features-release-date-alexa) (The Verge)
   * [Amazon Sidewalk is a new long-range wireless network for your stuff](https://techcrunch.com/2019/09/25/amazon-sidewalk-is-a-new-long-range-wireless-network-for-your-stuff/) (TechCrunch)
@@ -887,7 +887,7 @@
   * [Wi-Fi 6 officially launches today, ahead of iPhone 11 availability on Friday](https://9to5mac.com/2019/09/16/wi-fi-6/) (9to5Mac)
   * [Wi-Fi 6 certification is here to make next-gen speeds a widespread reality](https://www.cnet.com/news/wi-fi-6-certification-is-here-to-make-next-gen-speeds-a-widespread-reality-wi-fi-alliance-certified/) (CNET)
   * [Multiple camera simultaneous recording coming to iPhone XS and iPhone XR, not just iPhone 11](https://9to5mac.com/2019/09/16/multiple-camera-recording-ios-13/) (9to5Mac)
-  * [TikTok’s Beijing roots fuel censorship suspicion as it builds a huge U.S. audience](https://beta.washingtonpost.com/technology/2019/09/15/tiktoks-beijing-roots-fuel-censorship-suspicion-it-builds-huge-us-audience/) (The Washington Post)
+  * [TikTok’s Beijing roots fuel censorship suspicion as it builds a huge U.S. audience](https://beta.washingtonpost.com/technology/2019/09/15/tiktoks-beijing-roots-fuel-censorship-suspicion-it-builds-huge-us-audience/) (Washington Post)
   * [MoviePass will shut down for good on Sept. 14](https://www.cnbc.com/2019/09/13/moviepass-will-shut-down-for-good-on-sept-14.html) (CNBC)
 
 
@@ -896,7 +896,7 @@
 
   * [Cloudflare stock pops 20% in first day of trading](https://www.cnbc.com/2019/09/13/cloudflare-stock-pops-20percent-in-first-day-of-trading.html) (CNBC)
   * [WeWork’s valuation could fall to below $15 billion in IPO, down from $47 billion private valuation](https://www.cnbc.com/2019/09/13/wework-makes-sweeping-corporate-governance-changes-ahead-of-ipo.html) (CNBC)
-  * [House lawmakers ask Apple, Amazon, Facebook and Google to turn over trove of records in antitrust probe](https://beta.washingtonpost.com/technology/2019/09/13/house-lawmakers-ask-apple-amazon-facebook-google-turn-over-trove-records-antitrust-probe/) (The Washington Post)
+  * [House lawmakers ask Apple, Amazon, Facebook and Google to turn over trove of records in antitrust probe](https://beta.washingtonpost.com/technology/2019/09/13/house-lawmakers-ask-apple-amazon-facebook-google-turn-over-trove-records-antitrust-probe/) (Washington Post)
   * [Another high-flying, heavily funded AR headset startup is shutting down](https://techcrunch.com/2019/09/12/another-high-flying-heavily-funded-ar-headset-startup-is-shutting-down/) (TechCrunch)
   * [J.J. Abrams Officially Closes Sizable WarnerMedia Film, TV Partnership](https://www.hollywoodreporter.com/live-feed/jj-abrams-officially-closes-sizable-warnermedia-film-tv-partnership-1232979) (The Hollywood Reporter)
   * [The end of the backend? Disney wants to limit profit participation on its new TV shows](https://www.latimes.com/entertainment-arts/business/story/2019-09-12/disney-tv-shows-backend-profit-participation-changes) (LA Times)
@@ -910,7 +910,7 @@
   * [Slack's desktop apps get dark mode options](https://www.engadget.com/2019/09/12/slack-desktop-dark-mode/) (Engadget)
   * [The FBI is investigating a venture capital fund started by Peter Thiel for financial misconduc](https://www.vox.com/recode/2019/9/12/20859055/mithril-capital-federal-investigation-peter-thiel-ajay-royan) (Vox)
   * [Exclusive: Amazon will let anyone answer your Alexa questions now](https://www.fastcompany.com/90402924/exclusive-amazon-will-let-anyone-answer-your-alexa-questions-now) (Fast Company)
-  * [Healthy.io raises $60 million to help patients complete urine tests on their phone](https://venturebeat.com/2019/09/11/healthy-io-raises-60-million-for-smartphone-based-urinalysis-tests/) (Venture Beat)
+  * [Healthy.io raises $60 million to help patients complete urine tests on their phone](https://venturebeat.com/2019/09/11/healthy-io-raises-60-million-for-smartphone-based-urinalysis-tests/) (VentureBeat)
   * [An Exoplanet Like No Other Yet Found](https://www.theatlantic.com/science/archive/2019/09/water-vapor-explonet-atmosphere/597850/) (The Atlantic)
 
 
@@ -934,8 +934,8 @@
   * [Apple reveals the powerful new iPhone 11 Pro and Pro Max](https://www.engadget.com/2019/09/10/apple-iphone-11-pro-max/) (Engadget)
   * [Apple reveals iPhone 11 with a dual-camera system, Night mode, and new colors](https://www.theverge.com/2019/9/10/20844325/iphone-11-cheaper-phone-specs-features-announcement) (The Verge)
   * [Apple Watch Series 5 has an always-on display and comes in titanium or ceramic finishes](https://www.theverge.com/2019/9/10/20847477/new-apple-watch-series-5-2019-always-on-screen-price-specs-features) (The Verge)
-  * [Apple unveils entry-level 2019 iPad with a 10.2-inch screen](https://venturebeat.com/2019/09/10/apple-unveils-entry-level-2019-ipad-with-a-10-2-inch-screen/) (Venture Beat)
-  * [Apple TV+ costs $4.99 per month and launches on November 1](https://venturebeat.com/2019/09/10/apple-tv-pricing-availability/) (Venture Beat)
+  * [Apple unveils entry-level 2019 iPad with a 10.2-inch screen](https://venturebeat.com/2019/09/10/apple-unveils-entry-level-2019-ipad-with-a-10-2-inch-screen/) (VentureBeat)
+  * [Apple TV+ costs $4.99 per month and launches on November 1](https://venturebeat.com/2019/09/10/apple-tv-pricing-availability/) (VentureBeat)
   * [Apple Arcade is launching on September 19th for $4.99 a month](https://www.theverge.com/2019/9/10/20847520/apple-arcade-games-subscription-release-date-price-frogger-humanity-last-survivor) (The Verge)
   * [Google faces a new antitrust probe by 50 attorneys general](http://cnbc.com/2019/09/09/texas-attorney-general-leads-google-antitrust-probe.html) (CNBC)
   * [48 states are probing Google on antitrust grounds. Why isn’t California?](https://www.latimes.com/business/technology/story/2019-09-09/48-states-are-probing-google-on-antitrust-grounds-why-isnt-california) (LA Times)
@@ -950,8 +950,8 @@
   * [How Apple’s Apps Topped Rivals in the App Store It Controls](https://www.nytimes.com/interactive/2019/09/09/technology/apple-app-store-competition.html) (NYTimes)
   * [Facebook, Google face off against a formidable new foe: State attorneys general](https://www.washingtonpost.com/technology/2019/09/08/facebook-google-face-off-against-formidable-new-foe-state-attorneys-general/) (Washington Post)
   * [GOOGLE NEST HUB MAX REVIEW: BIGGER SCREEN, BETTER SOUND, AND A CAMERA](https://www.theverge.com/2019/9/9/20855944/google-nest-hub-max-review-assistant-smart-display-price-specs-features) (The Verge)
-  * [Drivetime raises $11 million for interactive audio games like Jeopardy in the car](https://venturebeat.com/2019/09/09/drivetime-raises-11-million-for-interactive-audio-games-in-the-car-including-jeopardy/) (Venture Beat)
-  * [Daimler brings driverless truck tests to public roads in Virginia](https://venturebeat.com/2019/09/09/daimler-brings-driverless-truck-tests-to-public-roads-in-virginia/) (Venture Beat)
+  * [Drivetime raises $11 million for interactive audio games like Jeopardy in the car](https://venturebeat.com/2019/09/09/drivetime-raises-11-million-for-interactive-audio-games-in-the-car-including-jeopardy/) (VentureBeat)
+  * [Daimler brings driverless truck tests to public roads in Virginia](https://venturebeat.com/2019/09/09/daimler-brings-driverless-truck-tests-to-public-roads-in-virginia/) (VentureBeat)
 
 
 
@@ -1098,7 +1098,7 @@
   * [Amazon opens its biggest global campus in India](https://www.reuters.com/article/us-amazon-com-india/amazon-opens-its-biggest-global-campus-in-india-idUSKCN1VB1EZ) (Reuters)
   * [Gmail in G Suite now uses AI for inline spelling and grammar suggestions](https://venturebeat.com/2019/08/20/g-suite-users-gain-improved-gmail-spelling-and-grammar-correction-tools/) (VentureBeat)
   * [Shazam data is powering Apple Music's newest chart, the Shazam Discovery Top 25](https://techcrunch.com/2019/08/20/shazam-data-is-powering-apple-musics-newest-chart-the-shazam-discovery-top-50/) (TechCrunch)
-  * [Apple aims to protect kids’ privacy. App makers say it could devastate their businesses.](https://www.washingtonpost.com/technology/2019/08/20/apple-aims-protect-kids-privacy-app-makers-say-it-could-devastate-their-businesses/) (The Washington Post)
+  * [Apple aims to protect kids’ privacy. App makers say it could devastate their businesses.](https://www.washingtonpost.com/technology/2019/08/20/apple-aims-protect-kids-privacy-app-makers-say-it-could-devastate-their-businesses/) (Washington Post)
   * [The WeWork IPO](https://stratechery.com/2019/the-wework-ipo/) (Stratechery)
 
 
@@ -1228,7 +1228,7 @@
   * [Microsoft launches Azure Security Lab, expands bug bounty rewards](https://www.zdnet.com/article/microsoft-announces-azure-security-lab-azure-bug-bounty-expansion/) (ZDNet)
   * [Yelp is Screwing Over Restaurants By Quietly Replacing Their Phone Numbers](https://www.vice.com/en_us/article/wjwebw/yelp-is-sneakily-replacing-restaurants-phone-numbers-so-grubhub-can-take-a-cut) (Motherboard)
   * [Amazon Squeezes Sellers That Offer Better Prices on Walmart](https://www.bloomberg.com/news/articles/2019-08-05/amazon-is-squeezing-sellers-that-offer-better-prices-on-walmart) (Bloomberg)
-  * [Amazon’s Scout robots roll out in Southern California](https://venturebeat.com/2019/08/06/amazons-scout-robots-roll-out-in-southern-california/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+venturebeat%2FSZYF+%28VentureBeat%29) (Venture Beat)
+  * [Amazon’s Scout robots roll out in Southern California](https://venturebeat.com/2019/08/06/amazons-scout-robots-roll-out-in-southern-california/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+venturebeat%2FSZYF+%28VentureBeat%29) (VentureBeat)
   * [AT&T rolls out (limited) 5g in (parts of) New York City](https://techcrunch.com/2019/08/06/att-rolls-out-limited-5g-in-parts-of-new-york-city/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+Techcrunch+%28TechCrunch%29) (TechCrunch)
   * [Note 10 Plus? Here’s what to expect from Samsung’s Galaxy Unpacked on August 7](https://www.digitaltrends.com/mobile/what-to-expect-samsung-galaxy-unpacked-august-2019/) (Digital Trends)
 
@@ -1329,7 +1329,7 @@
   * [Apple Suppliers See Demand for New IPhones Stabilizing This Year](https://www.bloomberg.com/news/articles/2019-07-25/apple-suppliers-see-demand-for-new-iphones-stabilizing-this-year) (Bloomberg)
   * [Telsa reports larger-than-expected losses of $408 million in second quarter](https://techcrunch.com/2019/07/24/tesla-reports-larger-than-expected-losses-of-408-million-in-second-quarter/) (TechCrunch)
   * [Facebook warns of costly privacy changes, discloses another U.S. probe](https://www.reuters.com/article/us-facebook-results/facebook-discloses-antitrust-probe-revenue-beats-estimates-idUSKCN1UJ2U1) (Reuters)
-  * [DeepMind and Waymo collaborate to improve AI accuracy and speed up model training](https://venturebeat.com/2019/07/25/deepmind-and-waymo-collaborate-to-improve-ai-accuracy-and-speed-up-model-training/) (Venture Beat)
+  * [DeepMind and Waymo collaborate to improve AI accuracy and speed up model training](https://venturebeat.com/2019/07/25/deepmind-and-waymo-collaborate-to-improve-ai-accuracy-and-speed-up-model-training/) (VentureBeat)
   * [AT&T is launching another new streaming service this fall called AT&T TV](https://www.cnet.com/news/at-t-is-launching-another-new-streaming-service-this-fall-called-at-t-tv/) (CNET)
   * [AT&T Chief: HBO Max Will ‘Ultimately’ Offer Live News, Sports](https://variety.com/2019/tv/news/hbo-max-investor-day-warnermedia-att-1203277816/) (Variety)
   * [IKEA SYMFONISK review: Sonos speakers at IKEA prices](https://www.engadget.com/2019/07/25/ikea-symfonisk-review/) (Gizmodo)
@@ -1339,9 +1339,9 @@
 
 **Wednesday, July 24 2019 - Is Media Piracy Coming Back?**
 
-  * [U.S. government issues stunning rebuke, historic $5 billion fine against Facebook for repeated privacy violations](https://www.washingtonpost.com/technology/2019/07/24/us-government-issues-stunning-rebuke-historic-billion-fine-against-facebook-repeated-privacy-violations/?utm_term=.f3926ee0e49c) (The Washington Post)
+  * [U.S. government issues stunning rebuke, historic $5 billion fine against Facebook for repeated privacy violations](https://www.washingtonpost.com/technology/2019/07/24/us-government-issues-stunning-rebuke-historic-billion-fine-against-facebook-repeated-privacy-violations/?utm_term=.f3926ee0e49c) (Washington Post)
   * [Google launches Gallery Go, a lightweight alternative to Google Photos](https://www.theverge.com/2019/7/24/20708261/gallery-go-google-photos-app-10mb-developing-markets-offline-image-editing-organizing) (The Verge)
-  * [GM’s Cruise delays driverless taxi service, plans to build country’s largest EV fast charger station](https://venturebeat.com/2019/07/24/gms-cruise-delays-driverless-taxi-service-plans-to-build-countrys-largest-ev-fast-charger-station/) (Venture Beat)
+  * [GM’s Cruise delays driverless taxi service, plans to build country’s largest EV fast charger station](https://venturebeat.com/2019/07/24/gms-cruise-delays-driverless-taxi-service-plans-to-build-countrys-largest-ev-fast-charger-station/) (VentureBeat)
   * [Snap shares surge as results smash estimates](https://www.cnbc.com/2019/07/23/snap-earnings-q2-2019.html) (CNBC)
   * [PLEX MAKES PIRACY JUST ANOTHER STREAMING SERVICE](https://www.theverge.com/2019/7/23/20697751/piracy-plex-netflix-hulu-streaming-wars) (The Verge)
 
@@ -1416,7 +1416,7 @@
 
   * [Exclusive: Google cancels AI ethics board in response to outcry](https://www.vox.com/future-perfect/2019/4/4/18295933/google-cancels-ai-ethics-board) (Vox)
   * [Amazon Is Making a Rival to Apple’s AirPods as Its First Alexa Wearable](https://www.bloomberg.com/news/articles/2019-04-04/amazon-is-said-to-ready-airpods-rival-as-first-alexa-wearable) (Bloomberg)
-  * [Jeff Bezos, in divorce settlement, retains 75 percent of the Amazon stock he held with his now ex-wife MacKenzie](https://www.washingtonpost.com/technology/2019/04/04/jeff-bezos-divorce-settlement-retains-percent-amazon-stock-he-held-with-his-now-ex-wife-mackenzie/?utm_term=.5f3d829e7d38) (The Washington Post)
+  * [Jeff Bezos, in divorce settlement, retains 75 percent of the Amazon stock he held with his now ex-wife MacKenzie](https://www.washingtonpost.com/technology/2019/04/04/jeff-bezos-divorce-settlement-retains-percent-amazon-stock-he-held-with-his-now-ex-wife-mackenzie/?utm_term=.5f3d829e7d38) (Washington Post)
   * [Snapchat launches Mario Party-style multiplayer games platform](https://techcrunch.com/2019/04/04/snap-games/) (TechCrunch)
   * [Snapchat will power Stories & ads in other apps](https://techcrunch.com/2019/04/04/snapchat-ad-network/) (TechCrunch)
 
@@ -1471,7 +1471,7 @@
   * [New Facebook tool answers the question 'Why am I seeing this post?'](https://techcrunch.com/2019/03/31/why-facebook/) (TechCrunch)
   * [The biggest winners of Lyft’s $24 billion IPO](https://qz.com/1583815/the-biggest-winners-from-lyfts-blockbuster-ipo/) (Quartz)
   * [The CEO behind 'Fortnite' says it's 'evolving beyond being a game' and explains the company's ambitious vision](https://www.businessinsider.com/epic-games-ceo-tim-sweeney-fortnite-unreal-engine-2019-3?op=1) (Business Insider)
-  * [Mark Zuckerberg: The Internet needs new rules. Let’s start in these four areas.](https://www.washingtonpost.com/opinions/mark-zuckerberg-the-internet-needs-new-rules-lets-start-in-these-four-areas/2019/03/29/9e6f0504-521a-11e9-a3f7-78b7525a8d5f_story.html?utm_term=.581e40ead92f) (The Washington Post)
+  * [Mark Zuckerberg: The Internet needs new rules. Let’s start in these four areas.](https://www.washingtonpost.com/opinions/mark-zuckerberg-the-internet-needs-new-rules-lets-start-in-these-four-areas/2019/03/29/9e6f0504-521a-11e9-a3f7-78b7525a8d5f_story.html?utm_term=.581e40ead92f) (Washington Post)
   * [Citizen Zuck: The making of Facebook's Mark Zuckerberg](https://www.cnet.com/news/citizen-zuck-the-making-of-facebook-mark-zuckerberg/) (CNET)
   * [Burger King begins selling the meatless Impossible Whopper](https://www.theverge.com/2019/4/1/18290336/burger-king-impossible-burger-st-louis-meat-free-meatless) (The Verge)
 
@@ -1580,7 +1580,7 @@
   * [Apple Updates iMac Lineup With Up to 8-Core 9th-Gen Intel Processors and Radeon Pro Vega Graphics Options](https://www.macrumors.com/2019/03/19/2019-imac-refresh/) (MacRumors)
   * [Instagram tests in-app shopping with Kylie Cosmetics, Nike and Huda Beauty](https://digiday.com/retail/instagram-tests-app-shopping-kylie-cosmetics-nike-huda-beauty/) (Digiday)
   * [Nvidia announces $99 AI computer for developers, makers, and researchers](https://www.theverge.com/circuitbreaker/2019/3/18/18271329/nvidia-jetson-nano-price-details-specs-devkit-gdc) (The Verge)
-  * [Intel claims Aurora will be the first U.S. supercomputer to hit 1 exaflop](https://venturebeat.com/2019/03/18/intel-claims-aurora-will-be-the-first-u-s-supercomputer-to-hit-1-exaflop/) (Venture Beat)
+  * [Intel claims Aurora will be the first U.S. supercomputer to hit 1 exaflop](https://venturebeat.com/2019/03/18/intel-claims-aurora-will-be-the-first-u-s-supercomputer-to-hit-1-exaflop/) (VentureBeat)
   * [Here are the 85+ startups that launched at YC's W19 Demo Day One](https://techcrunch.com/2019/03/18/here-are-the-85-startups-that-launched-today-at-y-combinators-w19-demo-day-1/) (TechCrunch)
 
 
@@ -1612,7 +1612,7 @@
 **Thursday, March 14 2019 - Facebook Under Criminal Investigation**
 
   * [Facebook’s Data Deals Are Under Criminal Investigation](https://www.nytimes.com/2019/03/13/technology/facebook-data-deals-investigation.html) (NYTimes)
-  * [Google launches Android Q Beta 1](https://venturebeat.com/2019/03/13/google-launches-android-q-beta-1/) (Venture Beat)
+  * [Google launches Android Q Beta 1](https://venturebeat.com/2019/03/13/google-launches-android-q-beta-1/) (VentureBeat)
   * [Telegram gained three million new users during Facebook outage](https://www.theverge.com/2019/3/14/18265231/telegram-new-users-facebook-outage-3-million) (The Verge)
   * [Tumblr traffic dropped by nearly 100M views the month after it banned porn](https://thenextweb.com/insider/2019/03/14/tumblr-traffic-dropped-by-nearly-100m-the-month-after-it-banned-porn/?fbclid=IwAR1tSYjrSTGqVdi3lE4ywvAndBLrIlixzHk9PWuLXptRwTee4QAQ27Q_y6c) (TNW)
   * [Dropbox device linking limits just got added for Basic accounts](https://www.slashgear.com/dropbox-device-linking-limits-just-got-added-for-basic-accounts-12569522/) (SlashGear)
@@ -1745,7 +1745,7 @@
   * [Apple shipped 9.2M Apple Watch units in Q4 2018 to capture half of market, report says](https://appleinsider.com/articles/19/02/27/apple-shipped-92m-apple-watch-units-in-q4-2018-to-capture-half-of-market) (AppleInsider)
   * [Uber and Lyft drivers will reportedly get stock in the highly anticipated IPOs](https://www.cnbc.com/2019/02/28/uber-and-lyft-drivers-will-reportedly-get-stock-in-the-highly-anticipated-ipos.html) (CNBC)
   * [Facebook and Telegram Are Hoping to Succeed Where Bitcoin Failed](https://www.nytimes.com/2019/02/28/technology/cryptocurrency-facebook-telegram.html) (NYTimes)
-  * [Mozilla updates Common Voice dataset with 1,400 hours of speech across 18 languages](https://venturebeat.com/2019/02/28/mozilla-updates-common-voice-dataset-with-1400-hours-of-speech-across-19-languages/) (Venture Beat)
+  * [Mozilla updates Common Voice dataset with 1,400 hours of speech across 18 languages](https://venturebeat.com/2019/02/28/mozilla-updates-common-voice-dataset-with-1400-hours-of-speech-across-19-languages/) (VentureBeat)
 
 
 
@@ -1848,7 +1848,7 @@
 
 **Friday, February 15 2019 - FTC To Fine Facebook?**
 
-  * [The U.S. government and Facebook are negotiating a record, multibillion-dollar fine for the company’s privacy lapses](https://www.washingtonpost.com/technology/2019/02/14/us-government-facebook-are-negotiating-record-multi-billion-dollar-fine-companys-privacy-lapses/?utm_term=.e8510515306a) (The Washington Post)
+  * [The U.S. government and Facebook are negotiating a record, multibillion-dollar fine for the company’s privacy lapses](https://www.washingtonpost.com/technology/2019/02/14/us-government-facebook-are-negotiating-record-multi-billion-dollar-fine-companys-privacy-lapses/?utm_term=.e8510515306a) (Washington Post)
   * [Amazon’s Escape From New York](https://www.bloomberg.com/news/articles/2019-02-14/how-amazon-lost-new-york) (Bloomberg Businessweek)
   * [Copyright Office Refuses Registration for 'Fresh Prince' Star Alfonso Ribeiro's "Carlton Dance"](https://www.hollywoodreporter.com/thr-esq/copyright-office-refuses-registration-fresh-prince-star-alfonso-ribeiros-carlton-dance-1186666) (The Hollywood Reporter)
   * [HSBC forex trading costs cut sharply by blockchain - executive](https://www.reuters.com/article/us-hsbc-blockchain/hsbc-forex-trading-costs-cut-sharply-by-blockchain-executive-idUSKCN1Q31MW) (Reuters)
@@ -1960,7 +1960,7 @@
 **Friday, February 01 2019 - The Apple/Facebook/Google Cold War**
 
   * [Apple restores Google's internal iOS apps after certificate misuse punishment](https://techcrunch.com/2019/01/31/apple-google-internal-apps/) (TechCrunch)
-  * [Twitter removed some accounts originating in Iran, Russia and Venezuela that targeted U.S. midterm election](https://www.washingtonpost.com/technology/2019/01/31/twitter-removed-some-accounts-originating-iran-russia-venezuela-that-targeted-us-midterms/?utm_term=.34f86ff04110) (The Washington Post)
+  * [Twitter removed some accounts originating in Iran, Russia and Venezuela that targeted U.S. midterm election](https://www.washingtonpost.com/technology/2019/01/31/twitter-removed-some-accounts-originating-iran-russia-venezuela-that-targeted-us-midterms/?utm_term=.34f86ff04110) (Washington Post)
   * [Vice Media to Reorganize, Lay Off 10 Percent of Staff (Exclusive)](https://www.hollywoodreporter.com/news/vice-media-reorganize-lay-10-percent-staff-1181785) (The Hollywood Reporter)
   * [Why the Outlook for Digital Media Behemoths is Worse than You Think](https://talkingpointsmemo.com/edblog/why-the-outlook-for-digital-behemoths-is-worse-than-you-think) (Talking Points Memo)
   * [Amazon Notches Third Record Profit in a Row](https://www.wsj.com/articles/amazon-reports-third-record-profit-in-a-row-11548969267) (WSJ)
@@ -2192,7 +2192,7 @@
 
   * [AT&T tries to trademark ‘Verge TV’ as if we’re going to let them get away with it](https://www.theverge.com/2019/1/3/18167137/att-verge-tv-streaming) (The Verge)
   * [Los Angeles Accuses Weather Channel App of Covertly Mining User Data](https://www.nytimes.com/2019/01/03/technology/weather-channel-app-lawsuit.html) (NYTimes)
-  * [D-Link debuts a 5G Wi-Fi router with 40 times wired broadband speeds](https://venturebeat.com/2019/01/04/d-link-debuts-a-5g-wi-fi-router-with-40-times-wired-broadband-speeds/) (Venture Beat)
+  * [D-Link debuts a 5G Wi-Fi router with 40 times wired broadband speeds](https://venturebeat.com/2019/01/04/d-link-debuts-a-5g-wi-fi-router-with-40-times-wired-broadband-speeds/) (VentureBeat)
   * [BLACK MIRROR: BANDERSNATCH COULD BECOME NETFLIX’S SECRET MARKETING WEAPON](https://www.theverge.com/2019/1/2/18165182/black-mirror-bandersnatch-netflix-interactive-strategy-marketing) (The Verge)
 
 

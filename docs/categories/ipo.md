@@ -16,7 +16,7 @@ layout: category
 ### November
 
 - [Anthropic closes up 17% at $97.17 in its Nasdaq debut, giving it a market cap of $1.3T, after opening at $111.50, up 34% from its IPO price](https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/) (Reuters)
-- [Anthropic’s first day of trading brought investors relief and minted at least eight billionaires, with about $120B raised across the IPO and a parallel private placement](https://www.nytimes.com/2026/11/19/technology/anthropic-2-trillion.html) (The New York Times)
+- [Anthropic’s first day of trading brought investors relief and minted at least eight billionaires, with about $120B raised across the IPO and a parallel private placement](https://www.nytimes.com/2026/11/19/technology/anthropic-2-trillion.html) (NYTimes)
 - [Anthropic prices its upsized IPO at $83 per share, above the $70 to $78 marketed range, raising $81.3B in the largest offering on record, topping SpaceX](https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html) (CNBC)
 - [Anthropic makes its Nasdaq debut at $111.50 per share after pricing at $83 each, giving it a ~$2T market cap, in a historic moment for the AI industry](https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html) (CNBC)
 - [Investors exhale as Anthropic’s IPO, seen as a major test for the AI trade, draws strong demand, with Dario Amodei helping ring the Nasdaq opening bell](https://www.wsj.com/livecoverage/anthropic-ipo-stock-market-today-11-19-2026) (WSJ)
@@ -36,7 +36,7 @@ layout: category
 - [Anthropic’s IPO filing contains an unusual succession plan: each co-founder can name a confidential ranked list of up to 10 successors to their voting power, subject to approval from five of the other six co-founders](https://www.forbes.com/sites/annatong/2026/10/26/anthropic-founders-can-name-secret-successors/) (Forbes)
 - [Anthropic’s 85% gross margin on serving existing models and $3.5B in free cash flow on $16.3B of first-half revenue is a reality check for skeptics of pay-as-you-go AI economics](https://www.theinformation.com/newsletters/ai-agenda/anthropics-85-margin-reality-check-skeptics?rc=i9gkgs) (The Information)
 - [Anthropic files for an IPO on the Nasdaq under the symbol ANT; the number of Class A shares to be offered and the price range is yet to be determined](https://www.anthropic.com/news/s1-sec) (Anthropic)
-- [Anthropic’s S-1 shows revenue up 14-fold to $16.3B in the first half, an $80.7B loss driven by a one-time $72.4B convertible note charge, and a possible $100B+ raise at a $2T valuation](https://www.nytimes.com/2026/10/26/technology/anthropic-ipo-finances.html) (The New York Times)
+- [Anthropic’s S-1 shows revenue up 14-fold to $16.3B in the first half, an $80.7B loss driven by a one-time $72.4B convertible note charge, and a possible $100B+ raise at a $2T valuation](https://www.nytimes.com/2026/10/26/technology/anthropic-ipo-finances.html) (NYTimes)
 - [Anthropic’s S-1 shows a real GAAP operating profit and 14x revenue growth, but also roughly $780-810B of mostly non-cancelable compute commitments, including Elon Musk as a supplier at $3.1B a month](https://www.zerohedge.com/ai/anthropics-s-1-out-974-million-operating-profit-800-billion-compute-bill-and-elon-musk-landlord) (ZeroHedge)
 - [Sources: OpenAI nears an up to $30B round led by investors from the UAE and Coatue at a $1.25T pre-money valuation, as an “opportunistic” bridge ahead of an IPO](https://www.cnbc.com/2026/10/22/openai-funding-round-uae-investors.html) (CNBC)
 - [Anthropic’s IPO prospectus: ~$16.3B in H1 2026 revenue, ~20% from two clients and up from $1.1B in H1 2025, and an $80.7B net loss, $72B from accounting charges](https://www.wsj.com/tech/ai/anthropic-revenue-growth-ipo-accaf0f1?st=YKUo1r) (WSJ)
@@ -67,7 +67,7 @@ layout: category
 
 ### June
 
-- [Sources: OpenAI leans toward holding off its IPO until 2027 after warnings that Sam Altman's desired $1T valuation may not be met in current market conditions](https://www.nytimes.com/2026/06/25/technology/openai-ipo-artificial-intelligence.html) (The New York Times)
+- [Sources: OpenAI leans toward holding off its IPO until 2027 after warnings that Sam Altman's desired $1T valuation may not be met in current market conditions](https://www.nytimes.com/2026/06/25/technology/openai-ipo-artificial-intelligence.html) (NYTimes)
 - [Sources: SpaceX COO Gwynne Shotwell told investors during an IPO roadshow SpaceX may launch a Starlink mobile product and build its own terrestrial US network](https://www.ft.com/content/42af0f15-3aa9-49b7-b429-4a39540af03e) (FT)
 - [SpaceX's stock closed up 19.6% on June 15, its first full day of trading; Musk said it "might be able to reach" ~$1T in revenue in 2030, up from $18.7B in 2025](https://www.cnbc.com/2026/06/15/spacex-stock-record-ipo-debut.html) (CNBC)
 - [SpaceX raises $75B in the biggest-ever IPO, pricing 555.6M shares at $135 each, giving it a market value of $1.77T](https://www.bloomberg.com/news/articles/2026-06-11/elon-musk-s-spacex-set-to-make-history-with-record-breaking-ipo) (Bloomberg)

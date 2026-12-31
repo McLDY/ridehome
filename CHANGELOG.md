@@ -37,7 +37,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Fixed
 - **Failed site builds passed quietly** - The run stayed green and the pages stayed old until a link changed
-- **The New York Times appeared twice in the race chart** - "The New York Times" is now stored as "NYTimes". Likewise "The Washington Post" is stored as "Washington Post" and "Venture Beat" as "VentureBeat"
+- **The New York Times appeared twice in the race chart** - "The New York Times" is now stored as "NYTimes". Likewise "The Washington Post" is stored as "Washington Post" and "Venture Beat" as "VentureBeat". The 112 links already stored under the old names were updated
 - **Category names on the homepage** - "Fintech" and "Ipo" now read "FinTech" and "IPO"
 - **Miscategorized link** - T-Mobile live translation (2026-02-11) moved from Automotive/Mobility to Other Tech News
 - **Second episode on a day was skipped** - Only episodes dated after the newest stored link were considered, which lost the evening episode of November 10, 2026. Year pages and the homepage also merged same-day episodes; they now keep them apart

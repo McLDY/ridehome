@@ -330,7 +330,7 @@ layout: category
 - [Twitter Deletes All User Photos And Links From 2011-2014](https://www.forbes.com/sites/mattnovak/2023/08/19/twitter-deletes-all-user-photos-and-links-from-2011-2014/?sh=7fb61b7978fe) (Forbes)
 - [Threads gets retweets — sorry, reposts — in the reverse-chronological feed](https://www.theverge.com/2023/8/17/23836588/threads-reposts-following-chronological-retweets) (The Verge)
 - [TweetDeck is officially becoming a paid service](https://www.theverge.com/2023/8/15/23833707/tweetdeck-xpro-paid-service-x-premium-twitter) (The Verge)
-- [Elon Musk’s X is throttling traffic to websites he dislikes](https://www.washingtonpost.com/technology/2023/08/15/twitter-x-links-delayed/) (The Washington Post)
+- [Elon Musk’s X is throttling traffic to websites he dislikes](https://www.washingtonpost.com/technology/2023/08/15/twitter-x-links-delayed/) (Washington Post)
 - [Scoop: X shuts down $100M promoted accounts ad business](https://www.axios.com/2023/08/15/x-twitter-shuts-100m-promoted-accounts-ad-biz) (Axios)
 - [You can now verify your Threads profile on Mastodon](https://www.theverge.com/2023/8/9/23826257/threads-verify-profile-mastodon-decentralized-platforms-fediverse) (The Verge)
 - [Threads user count falls to new lows, highlighting retention challenges](https://www.cnn.com/2023/08/03/tech/threads-user-count-falls/) (CNN)
@@ -682,7 +682,7 @@ layout: category
 - [Twitter is adding an edit button](https://www.theverge.com/2022/4/5/23011327/twitter-edit-button-blue-test?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Elon Musk to join Twitter’s board of directors, teases ‘significant improvements’](https://www.cnbc.com/2022/04/05/elon-musk-to-join-twitters-board-of-directors.html) (CNBC)
 - [Elon Musk Bought Some Twitter](https://www.bloomberg.com/opinion/articles/2022-04-04/elon-musk-bought-some-twitter?sref=Szq5ylDR) (Bloomberg)
-- [Internet communities are battling over pixels](https://www.washingtonpost.com/technology/2022/04/04/reddit-place-internet-communities/) (The Washington Post)
+- [Internet communities are battling over pixels](https://www.washingtonpost.com/technology/2022/04/04/reddit-place-internet-communities/) (Washington Post)
 - [Elon Musk Takes 9.2% Stake in Twitter After Hinting at Shake-Up](https://www.bloomberg.com/news/articles/2022-04-04/musk-takes-9-2-stake-in-twitter-after-questioning-platform?sref=Szq5ylDR) (Bloomberg)
 
 ### March
@@ -822,7 +822,7 @@ layout: category
 - [Messenger celebrates its 10th anniversary with new features and a plan to become the ‘connective tissue’ for real-time experiences](https://techcrunch.com/2021/08/25/messenger-celebrates-its-10th-anniversary-with-new-features-and-a-plan-to-become-the-connective-tissue-for-real-time-experiences/) (TechCrunch)
 - [Instagram is retiring the swipe up](https://www.theverge.com/2021/8/23/22638222/instagram-swipe-up-link-sticker-roll-out?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Facebook Retools Messaging Again by Adding Calling to Main App](https://www.bloomberg.com/news/articles/2021-08-23/facebook-retools-messaging-again-by-adding-calling-to-main-app?sref=Szq5ylDR) (Bloomberg)
-- [Facebook says post that cast doubt on covid-19 vaccine was most popular on the platform from January through March](https://www.washingtonpost.com/technology/2021/08/21/facebook-coronavirus-vaccine/) (The Washington Post)
+- [Facebook says post that cast doubt on covid-19 vaccine was most popular on the platform from January through March](https://www.washingtonpost.com/technology/2021/08/21/facebook-coronavirus-vaccine/) (Washington Post)
 - [Post-Culture Review Twitter Thread](https://twitter.com/postcultrev/status/1428584131835748359) (Twitter)
 - [INSIDE FACEBOOK’S METAVERSE FOR WORK](https://www.theverge.com/2021/8/19/22629942/facebook-workrooms-horizon-oculus-vr?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Facebook is sharing data to prove it’s not a political hellhole](https://www.protocol.com/facebook-most-viewed) (Protocol)
@@ -1186,7 +1186,7 @@ layout: category
 - [Facebook's 'Clear History' Tool Doesn't Clear Shit](https://gizmodo.com/facebooks-clear-history-tool-doesnt-clear-shit-1841305764) (Gizmodo)
 - [As Virus Spreads, Anger Floods Chinese Social Media](https://www.nytimes.com/2020/01/27/technology/china-coronavirus-censorship-social-media.html) (NYTimes)
 - [Product Hunt Has Released YourStack, A Social Network Where People Talk About Products](https://www.buzzfeednews.com/article/alexkantrowitz/product-hunt-has-released-yourstack-a-social-network-where) (BuzzFeed News)
-- [Facebook will now show you exactly how it stalks you — even when you’re not using Facebook](https://www.washingtonpost.com/technology/2020/01/28/off-facebook-activity-page/) (The Washington Post)
+- [Facebook will now show you exactly how it stalks you — even when you’re not using Facebook](https://www.washingtonpost.com/technology/2020/01/28/off-facebook-activity-page/) (Washington Post)
 - [Vine reboot Byte officially launches](https://techcrunch.com/2020/01/24/vine-byte/) (TechCrunch)
 - [Match Group invests in Noonlight to power new safety features in Tinder and other dating apps](https://techcrunch.com/2020/01/23/match-group-invests-in-noonlight-to-power-new-safety-features-in-tinder-and-other-dating-apps/) (TechCrunch)
 - [Instagram drops IGTV button, but only 1% downloaded the app](https://techcrunch.com/2020/01/18/igtv-button-gone/) (TechCrunch)
@@ -1213,7 +1213,7 @@ layout: category
 - [“Link In Bio” is a slow knife](https://anildash.com/2019/12/10/link-in-bio-is-how-they-tried-to-kill-the-web/) (Anil Dash)
 - [Hey @Jack Dorsey, decentralizing Twitter won’t solve hate speech problems](https://www.digitaltrends.com/social-media/jack-dorsey-decentralizing-twitter-wont-solve-your-hate-speech-problems/) (Digital Trends)
 - [The Bluesky Thread](https://twitter.com/jack/status/1204766078468911106) (@jack)
-- [YouTube says viewers are spending less time watching conspiracy videos. But many still do.](https://www.washingtonpost.com/technology/2019/12/03/youtube-says-viewers-are-spending-less-time-watching-conspiracy-videos-many-still-do/) (The Washington Post)
+- [YouTube says viewers are spending less time watching conspiracy videos. But many still do.](https://www.washingtonpost.com/technology/2019/12/03/youtube-says-viewers-are-spending-less-time-watching-conspiracy-videos-many-still-do/) (Washington Post)
 - [Instagram to collect ages in leap for youth safety, alcohol ads](https://www.reuters.com/article/us-facebook-instagram-children/instagram-to-collect-ages-in-push-for-youth-safety-alcohol-ad-dollars-idUSKBN1Y826Z) (Reuters)
 - [Reddit's monthly active user base grew 30% to reach 430M in 2019](https://techcrunch.com/2019/12/04/reddits-monthly-active-user-base-grew-30-to-reach-430m-in-2019/) (TechCrunch)
 - [Subreddit That Hates on ‘Game of Thrones’ Is the Most Popular TV Subreddit of 2019](https://www.thewrap.com/game-of-thrones-reddit-best-of-2019-freefolk-top-tv-shows/) (The Wrap)
@@ -1266,7 +1266,7 @@ layout: category
 - [Snap Detailed Facebook’s Aggressive Tactics in ‘Project Voldemort’ Dossier](https://www.wsj.com/articles/snap-detailed-facebooks-aggressive-tactics-in-project-voldemort-dossier-11569236404) (WSJ)
 - [Twitter suspends account of former top Saudi aide implicated in Khashoggi killing](https://www.washingtonpost.com/world/twitter-suspends-account-of-former-top-saudi-aide-implicated-in-khashoggi-killing/2019/09/20/9d35d96c-db8e-11e9-a1a5-162b8a9c9ca2_story.html) (Washington Post)
 - [Snapchat is adding a 3D Camera Mode, the latest salvo in its feature race with Instagram](https://techcrunch.com/2019/09/17/snapchat-is-adding-in-a-3d-camera-mode-the-latest-salvo-in-its-feature-race-with-instagram/) (TechCrunch)
-- [TikTok’s Beijing roots fuel censorship suspicion as it builds a huge U.S. audience](https://beta.washingtonpost.com/technology/2019/09/15/tiktoks-beijing-roots-fuel-censorship-suspicion-it-builds-huge-us-audience/) (The Washington Post)
+- [TikTok’s Beijing roots fuel censorship suspicion as it builds a huge U.S. audience](https://beta.washingtonpost.com/technology/2019/09/15/tiktoks-beijing-roots-fuel-censorship-suspicion-it-builds-huge-us-audience/) (Washington Post)
 - [Facebook Dating launches in the US, adds Instagram integration](https://techcrunch.com/2019/09/05/facebook-dating-launches-in-the-u-s-adds-instagram-integration/) (TechCrunch)
 
 ### August
@@ -1353,7 +1353,7 @@ layout: category
 - [Twitter Q4 Earnings](https://techcrunch.com/2019/02/07/twitter-q4-beats-on-sales-of-909m-and-eps-of-0-33-but-maus-slump-to-just-321m/) (TechCrunch)
 - [Facebook’s top PR exec is leaving](https://www.recode.net/2019/2/6/18213828/facebook-top-pr-executive-leaving) (ReCode)
 - [Zuckerberg's Facebook Post](https://www.facebook.com/zuck/posts/10106411140260321)
-- [Twitter removed some accounts originating in Iran, Russia and Venezuela that targeted U.S. midterm election](https://www.washingtonpost.com/technology/2019/01/31/twitter-removed-some-accounts-originating-iran-russia-venezuela-that-targeted-us-midterms/?utm_term=.34f86ff04110) (The Washington Post)
+- [Twitter removed some accounts originating in Iran, Russia and Venezuela that targeted U.S. midterm election](https://www.washingtonpost.com/technology/2019/01/31/twitter-removed-some-accounts-originating-iran-russia-venezuela-that-targeted-us-midterms/?utm_term=.34f86ff04110) (Washington Post)
 
 ### January
 
@@ -1420,7 +1420,7 @@ layout: category
 - [Twitter Suspends Pro-Saudi Bots Spreading Propaganda About the Murder of Jamal Khashoggi](https://gizmodo.com/twitter-suspends-pro-saudi-bots-spreading-propaganda-ab-1829859773) (Gizmodo)
 - [Twitter Pulls Down Bot Network That Pushed Pro-Saudi Talking Points about Disappeared Journalist](https://www.nbcnews.com/tech/tech-news/exclusive-twitter-pulls-down-bot-network-pushing-pro-saudi-talking-n921871) (NBC News)
 - [Twitter makes it easier to see enforcement taken on reported tweets](https://techcrunch.com/2018/10/17/twitter-makes-it-easier-to-see-enforcement-taken-on-reported-tweets/) (TechCrunch)
-- [Facebook purged over 800 accounts and pages pushing political messages for profit](https://www.washingtonpost.com/technology/2018/10/11/facebook-purged-over-accounts-pages-pushing-political-messages-profit/?utm_term=.602cd75f280c) (The Washington Post)
+- [Facebook purged over 800 accounts and pages pushing political messages for profit](https://www.washingtonpost.com/technology/2018/10/11/facebook-purged-over-accounts-pages-pushing-political-messages-profit/?utm_term=.602cd75f280c) (Washington Post)
 - [How China's biggest social network fights fake news](https://www.abacusnews.com/big-guns/wechats-rumor-debunking-add-tells-you-when-youve-read-fake-news/article/2166811) (Abacus)
 - [9 highlights from Snapchat CEO’s 6,000-word leaked memo on survival](https://techcrunch.com/2018/10/04/chat-not-snap/) (TechCrunch)
 - [Facebook Login Update](https://newsroom.fb.com/news/2018/10/facebook-login-update/) (Facebook Newsroom)
@@ -1448,7 +1448,7 @@ layout: category
 - [Charlie Warzel Twitter Thread](https://twitter.com/cwarzel/status/1037805443605643264) (Twitter)
 - [HOW THAT MAGICAL JACK DORSEY–ALEX JONES PHOTO HAPPENED](https://www.wired.com/story/jack-dorsey-alex-jones-photo/) (Wired)
 - [A Facebook scientist tied to Cambridge Analytica has quietly left Facebook](https://www.fastcompany.com/90231904/a-facebook-employee-tied-to-cambridge-analytica-quietly-left-facebook) (Fast Company)
-- [Facebook and Twitter testified before Congress. Conservative conspiracy theorists lurked behind them.](https://www.washingtonpost.com/technology/2018/09/05/facebook-twitter-sandberg-dorsey-congress-tech-hearings/?utm_term=.aa2d584416e9) (The Washington Post)
+- [Facebook and Twitter testified before Congress. Conservative conspiracy theorists lurked behind them.](https://www.washingtonpost.com/technology/2018/09/05/facebook-twitter-sandberg-dorsey-congress-tech-hearings/?utm_term=.aa2d584416e9) (Washington Post)
 - [Americans are changing their relationship with Facebook](http://www.pewresearch.org/fact-tank/2018/09/05/americans-are-changing-their-relationship-with-facebook/) (PEW Research)
 
 ### August
@@ -1457,7 +1457,7 @@ layout: category
 - [You can now apply to be verified in Instagram](https://www.theverge.com/2018/8/28/17791450/instagram-verified-request-verification-status) (The Verge)
 - [The Impossible Job: Inside Facebook’s Struggle to Moderate Two Billion People](https://motherboard.vice.com/en_us/article/xwk9zd/how-facebook-content-moderation-works) (Motherboard)
 - [Posting Instagram Sponsored Content Is the New Summer Job](https://www.theatlantic.com/technology/archive/2018/08/posting-instagram-sponsored-content-is-the-new-summer-job/568108/) (The Atlantic)
-- [Facebook is rating the trustworthiness of its users on a scale from zero to 1](https://www.washingtonpost.com/technology/2018/08/21/facebook-is-rating-trustworthiness-its-users-scale-zero-one/?noredirect=on&utm_term=.fbdeb941cdfe) (The Washington Post)
+- [Facebook is rating the trustworthiness of its users on a scale from zero to 1](https://www.washingtonpost.com/technology/2018/08/21/facebook-is-rating-trustworthiness-its-users-scale-zero-one/?noredirect=on&utm_term=.fbdeb941cdfe) (Washington Post)
 - [LET’S ALL GO BACK TO TUMBLR](https://theoutline.com/post/5811/why-tumblr-is-better-than-twitter-and-we-should-bring-it-back?zd=2&zi=us32r2sf) (The Outline)
 - [Twitter company email addresses why it’s #BreakingMyTwitter](https://techcrunch.com/2018/08/16/twitter-company-email-addresses-why-its-breakingmytwitter/) (TechCrunch)
 - [WhatsApp Co-Founder’s ‘Rest and Vest’ Reward From Facebook: $450 Million](https://www.wsj.com/articles/whatsapp-co-founders-rest-and-vest-reward-from-facebook-450-million-1534330920) (WSJ)

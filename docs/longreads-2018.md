@@ -192,7 +192,7 @@ title: Weekend Longreads 2018
   * [Bezos Unbound: Exclusive Interview With The Amazon Founder On What He Plans To Conquer Next](https://www.forbes.com/sites/randalllane/2018/08/30/bezos-unbound-exclusive-interview-with-the-amazon-founder-on-what-he-plans-to-conquer-next/) (Forbes)
   * [The Super Rich of Silicon Valley Have a Doomsday Escape Plan](https://www.bloomberg.com/features/2018-rich-new-zealand-doomsday-preppers/) (Bloomberg)
   * [What went wrong at Social Capital](https://www.axios.com/social-capital-collapse-0c3257ab-b599-4047-b5cc-5d465419b373.html) (Axios)
-  * [How Android Pie’s Adaptive Battery and Adaptive Brightness work](https://venturebeat.com/2018/08/28/how-android-pies-adaptive-battery-and-adaptive-brightness-work/) (Venture Beat)
+  * [How Android Pie’s Adaptive Battery and Adaptive Brightness work](https://venturebeat.com/2018/08/28/how-android-pies-adaptive-battery-and-adaptive-brightness-work/) (VentureBeat)
   * [The man who won the lottery 14 times](https://thehustle.co/the-man-who-won-the-lottery-14-times) (The Hustle)
 
 

@@ -11,7 +11,7 @@ layout: category
 
 - [Spotify now lets users upload their own audio to stream across devices and share with up to 10 people; uploads are capped at 10 hours on Free and 100 on Premium](https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing) (The Verge)
 - [Spotify's Local Files upgrade lets users import personal recordings from the Create menu, drop them into any playlist, and share them privately; imports stay private by default](https://www.techradar.com/audio/spotify/finally-a-music-feature-that-isnt-ai-spotifys-local-files-upgrade-is-a-great-new-perk-and-a-key-reason-to-stick-with-streaming-in-2027) (TechRadar)
-- [The NYT agrees to acquire Letterboxd for $330M, closing in early 2027, adding 35M monthly users to its products; Letterboxd projects ~$15M in 2026 earnings](https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html?unlocked_article_code=1.WFE.8HXK.I3NajP_B64dN) (The New York Times)
+- [The NYT agrees to acquire Letterboxd for $330M, closing in early 2027, adding 35M monthly users to its products; Letterboxd projects ~$15M in 2026 earnings](https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html?unlocked_article_code=1.WFE.8HXK.I3NajP_B64dN) (NYTimes)
 - [Spotify rolls out Wrapped 2026, adding specialized versions for artists, creators, and others, Audio Twins, Time Machine, artist "trading cards", and more](https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/) (TechCrunch)
 
 ### October
@@ -44,7 +44,7 @@ layout: category
 - [Apple TV raises prices in the US, with the monthly price up by $2 to $14.99, its fourth increase in four years; the individual Apple One tier rises $2 to $21.95](https://variety.com/2026/tv/news/apple-tv-price-increase-streaming-service-monthly-plan-1236845906/) (Variety)
 - [Sources: YouTube is offering top creators millions to post videos exclusively on YouTube for a period and will penalize those that post to Netflix concurrently](https://www.bloomberg.com/news/articles/2026-08-19/youtube-offers-creators-millions-to-not-work-with-netflix-mt0lbfaj) (Bloomberg)
 - [YouTube says that from February 1, new creators will need double, or 8,000, watch hours over the past year or 20M Shorts views in the past 90 days to earn money](https://techcrunch.com/2026/08/10/youtube-now-requires-creators-to-have-twice-as-many-watch-hours-to-start-earning-money/) (TechCrunch)
-- [Disney announces a global deal with TikTok to bring "thoughtfully curated" fan-created short-form videos based on Disney's IP to Disney+'s vertical Verts feed](https://www.nytimes.com/2026/08/05/business/media/disney-tiktok-videos.html?unlocked_article_code=1.3FA.rsJI.2O7LbBbDPszQ) (The New York Times)
+- [Disney announces a global deal with TikTok to bring "thoughtfully curated" fan-created short-form videos based on Disney's IP to Disney+'s vertical Verts feed](https://www.nytimes.com/2026/08/05/business/media/disney-tiktok-videos.html?unlocked_article_code=1.3FA.rsJI.2O7LbBbDPszQ) (NYTimes)
 
 ### July
 
@@ -684,7 +684,7 @@ layout: category
 - [Can Streaming Pay? Musicians Are Pinning Fresh Hopes on Twitch.](https://www.nytimes.com/2021/06/16/arts/music/twitch-streaming-music.html) (NYTimes)
 - [Spotify launches its live audio app and Clubhouse rival, Spotify Greenroom](https://techcrunch.com/2021/06/16/spotify-launches-its-live-audio-app-and-clubhouse-rival-spotify-greenroom/) (TechCrunch)
 - [Netflix Has a Plan to Sell You Toys, T-Shirts and Concert Tickets](https://www.bloomberg.com/news/newsletters/2021-06-13/netflix-has-a-plan-to-sell-you-toys-t-shirts-and-concert-tickets) (Bloomberg)
-- [Marcus Graham: Looking back on 10 years of Twitch’s experiment with livestreaming](https://venturebeat.com/2021/06/06/marcus-graham-looking-back-on-10-years-of-twitchs-experiment-with-livestreaming/) (Venture Beat)
+- [Marcus Graham: Looking back on 10 years of Twitch’s experiment with livestreaming](https://venturebeat.com/2021/06/06/marcus-graham-looking-back-on-10-years-of-twitchs-experiment-with-livestreaming/) (VentureBeat)
 
 ### May
 
@@ -1032,7 +1032,7 @@ layout: category
 - [MoviePass will shut down for good on Sept. 14](https://www.cnbc.com/2019/09/13/moviepass-will-shut-down-for-good-on-sept-14.html) (CNBC)
 - [J.J. Abrams Officially Closes Sizable WarnerMedia Film, TV Partnership](https://www.hollywoodreporter.com/live-feed/jj-abrams-officially-closes-sizable-warnermedia-film-tv-partnership-1232979) (The Hollywood Reporter)
 - [The end of the backend? Disney wants to limit profit participation on its new TV shows](https://www.latimes.com/entertainment-arts/business/story/2019-09-12/disney-tv-shows-backend-profit-participation-changes) (LA Times)
-- [Apple TV+ costs $4.99 per month and launches on November 1](https://venturebeat.com/2019/09/10/apple-tv-pricing-availability/) (Venture Beat)
+- [Apple TV+ costs $4.99 per month and launches on November 1](https://venturebeat.com/2019/09/10/apple-tv-pricing-availability/) (VentureBeat)
 - [Apple Music launches a public beta on the web](https://techcrunch.com/2019/09/05/apple-music-launches-a-public-beta-on-the-web/) (TechCrunch)
 - [Streaming makes up 80 percent of the music industry’s revenue](https://www.theverge.com/2019/9/6/20852568/streaming-revenue-growth-spotify-apple-music-industry-ariana-grande-drake-taylor-swift) (The Verge)
 - [Coming Soon to a Small Screen Near You: Short Cuts](https://www.wsj.com/articles/coming-soon-to-a-small-screen-near-you-short-cuts-11567224030?mod=e2tw) (WSJ)
@@ -1173,7 +1173,7 @@ layout: category
 - [Podcast on Netflix Culture](https://www.npr.org/sections/money/2017/09/13/550793717/episode-647-hard-work-is-irrelevant) (Planet Money Podcast)
 - [Spotify Premium gets personalized artist radio stations and better search](https://www.theverge.com/2018/10/18/17992758/spotify-premium-personalized-artist-radio-search-update-2018) (The Verge)
 - [MTV is bringing back 'The Real World' for Facebook Watch, and will let the audience vote on the direction of the show](https://www.businessinsider.com/mtvs-the-real-world-is-coming-to-facebook-watch-2018-10?op=1) (Business Insider)
-- [Adobe launches Premiere Rush, a cross-platform video editor](https://venturebeat.com/2018/10/15/adobe-premiere-rush-news/) (Venture Beat)
+- [Adobe launches Premiere Rush, a cross-platform video editor](https://venturebeat.com/2018/10/15/adobe-premiere-rush-news/) (VentureBeat)
 - [Has 10 years of Spotify ruined music?](https://www.theguardian.com/music/2018/oct/05/10-years-of-spotify-should-we-celebrate-or-despair?curator=TechREDEF) (The Guardian)
 - [Apple plans to give away original content for free to device owners as part of new digital TV strategy](https://www.cnbc.com/2018/10/10/apple-plans-to-give-away-original-content-for-free-to-device-owners.html) (CNBC)
 - [Snapchat becomes the mobile HBO with 12 daily scripted Original shows](https://techcrunch.com/2018/10/10/snapchat-originals/) (TechCrunch)
@@ -1195,7 +1195,7 @@ layout: category
 - [A New Spotify Initiative Makes the Big Record Labels Nervous](https://www.nytimes.com/2018/09/06/business/media/spotify-music-industry-record-labels.html) (NYTimes)
 - [The Tension Is Building Between Spotify and the Music Industry](https://www.bloomberg.com/news/articles/2018-09-06/tension-builds-between-spotify-music-industry-in-war-of-wills) (Bloomberg)
 - [Vimeo pivots business from media to tech](https://www.axios.com/vimeo-pivots-business-model-from-media-to-tech-1536090779-1c425d8e-7f04-4511-9daa-b0c1f713c128.html) (Axios)
-- [Vimeo launches stock video marketplace starting at $79 per clip](https://venturebeat.com/2018/09/05/vimeo-launches-stock-video-marketplace-starting-at-79-per-clip/) (Venture Beat)
+- [Vimeo launches stock video marketplace starting at $79 per clip](https://venturebeat.com/2018/09/05/vimeo-launches-stock-video-marketplace-starting-at-79-per-clip/) (VentureBeat)
 
 ### August
 

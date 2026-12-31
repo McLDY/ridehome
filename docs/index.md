@@ -35,8 +35,6 @@
   </div>
 </nav>
 
-<!-- STATUS_SECTION -->
-
 <section class="status-section" aria-labelledby="status-heading">
   <h2 id="status-heading">Current Status</h2>
   <p class="status-updated">Last Updated: <time datetime="2026-12-30T15:54:00-08:00">December 30, 2026 at 03:54 PM PST</time></p>
@@ -69,7 +67,6 @@
     </div>
   </div>
 </section>
-<!-- END_STATUS_SECTION -->
 
 <section class="source-race-section" aria-labelledby="race-heading">
   <h2 id="race-heading">Source Trends</h2>

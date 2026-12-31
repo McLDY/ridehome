@@ -289,7 +289,7 @@ title: Weekend Longreads 2021
   * [When ransomware strikes, this company helps victims make bitcoin payments](https://www.cnbc.com/2021/06/10/digitalmint-helps-ransomware-victims-make-bitcoin-payments.html) (CNBC)
   * [APPLE ISN’T JUST A WALLED GARDEN, IT’S A CARRIER](https://www.theverge.com/2021/6/7/22521476/apple-walled-garden-carrier-app-store-innovation?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [THE APP THAT MONETIZED DOING NOTHING](https://www.theatlantic.com/technology/archive/2021/06/do-meditation-apps-work/619046/?scrolla=5eb6d68b7fedc32c19ef33b4) (The Atlantic)
-  * [Marcus Graham: Looking back on 10 years of Twitch’s experiment with livestreaming](https://venturebeat.com/2021/06/06/marcus-graham-looking-back-on-10-years-of-twitchs-experiment-with-livestreaming/) (Venture Beat)
+  * [Marcus Graham: Looking back on 10 years of Twitch’s experiment with livestreaming](https://venturebeat.com/2021/06/06/marcus-graham-looking-back-on-10-years-of-twitchs-experiment-with-livestreaming/) (VentureBeat)
 
 
 

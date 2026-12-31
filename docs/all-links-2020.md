@@ -102,7 +102,7 @@
 **Wednesday, December 16 2020 - Wed. 12/16 – Google’s Stadia Arrives on iOS and iPadOS In Beta**
 
   * [Stadia comes to the iPhone and iPad with new iOS beta](https://www.theverge.com/2020/12/16/22176273/google-stadia-ios-beta-live-now-mobile-safari-iphone-ipad-cloud-gaming?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Investors in breached software firm SolarWinds traded $280 million in stock days before hack was revealed](https://www.washingtonpost.com/technology/2020/12/15/solarwinds-russia-breach-stock-trades/) (The Washington Post)
+  * [Investors in breached software firm SolarWinds traded $280 million in stock days before hack was revealed](https://www.washingtonpost.com/technology/2020/12/15/solarwinds-russia-breach-stock-trades/) (Washington Post)
   * [Microsoft starts rolling out native Microsoft 365 for Mac apps for Macs with M1](https://www.zdnet.com/article/microsoft-starts-rolling-out-native-microsoft-365-for-mac-apps-for-macs-with-m1/) (ZDNet)
   * [Firefox Updated With Native Support for M1 Macs, Mozilla Touts 'Dramatic Performance Improvements'](https://www.macrumors.com/2020/12/15/firefox-now-natively-supports-m1-macs/?scrolla=5eb6d68b7fedc32c19ef33b4) (MacRumors)
   * [Exclusive: States close to filing new Google antitrust suit](https://www.politico.com/states/new-york/albany/story/2020/12/15/exclusive-states-close-to-filing-new-google-antitrust-suit-1347018) (Politico)
@@ -330,7 +330,7 @@
   * [Google Pay gets a major redesign with a new emphasis on personal finance](https://techcrunch.com/2020/11/18/google-pay-gets-a-major-redesign/) (TechCrunch)
   * [YouTube will run ads on some creator videos, but it won’t give them any of the revenue](https://www.theverge.com/2020/11/18/21573937/youtube-ads-creators-partner-program-revenue-terms-of-service-update?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Affirm drops S-1, revealing sharply rising revenue on a narrower net loss](https://finledger.com/2020/11/18/affirm-drops-s-1-revealing-sharply-rising-revenue-on-a-narrower-net-loss/) (FinLedger.com)
-  * [Apple to pay $113 million to settle state investigation into iPhone ‘batterygate’](https://www.washingtonpost.com/technology/2020/11/18/apple-fine-battery/) (The Washington Post)
+  * [Apple to pay $113 million to settle state investigation into iPhone ‘batterygate’](https://www.washingtonpost.com/technology/2020/11/18/apple-fine-battery/) (Washington Post)
   * [Nvidia’s GeForce Now cloud gaming service launches on iOS as a web app](https://www.theverge.com/2020/11/19/21573311/nvidia-geforce-now-ios-launch-beta-release-safari-mobile-web-app?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Pixelmator Pro gets update for M1 Macs](https://www.theverge.com/2020/11/18/21573476/pixelmator-pro-update-arm-macs-big-sur-apple?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Apple releases forked version of TensorFlow optimized for macOS Big Sur](https://venturebeat.com/2020/11/18/google-releases-new-version-of-tensorflow-optimized-for-macos/) (VentureBeat)
@@ -415,7 +415,7 @@
 
   * [EU accuses Amazon of breaching antitrust rules](https://www.ft.com/content/4908995d-5ba4-4e14-a863-bcb8858e8bd2) (FT)
   * [Slingbox discontinued, services sunsetting](https://www.slashgear.com/slingbox-discontinued-services-sunsetting-09646412/) (SlashGear)
-  * [Walmart and Cruise launch pilot to deliver orders via self-driving cars](https://venturebeat.com/2020/11/10/walmart-and-cruise-launch-pilot-to-deliver-orders-via-self-driving-cars/) (Venture Beat)
+  * [Walmart and Cruise launch pilot to deliver orders via self-driving cars](https://venturebeat.com/2020/11/10/walmart-and-cruise-launch-pilot-to-deliver-orders-via-self-driving-cars/) (VentureBeat)
   * [Apple MagSafe Duo Charger Review: Useful, but expensive and underwhelming](https://techcrunch.com/2020/11/09/apple-magsafe-duo-charger-review-useful-but-expensive-and-underwhelming/) (TechCrunch)
 
 
@@ -701,7 +701,7 @@
 **Thursday, October 08 2020 - Thu. 10/08 – AMD Zen 3 Ryzen 5000 CPUs Announced**
 
   * [AMD reveals its new Zen 3 Ryzen 5000 processors, including the ‘world’s best gaming CPU’](https://www.theverge.com/2020/10/8/21506447/amd-zen-3-ryzen-5000-processors-gaming-cpu-price-release-date?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Facebook to temporarily halt political ads in U.S. after polls close Nov. 3, broadening earlier restrictions](https://www.washingtonpost.com/technology/2020/10/07/facebook-political-ads/) (The Washington Post)
+  * [Facebook to temporarily halt political ads in U.S. after polls close Nov. 3, broadening earlier restrictions](https://www.washingtonpost.com/technology/2020/10/07/facebook-political-ads/) (Washington Post)
   * [Google is adding cross-app account security alerts on iOS](https://www.theverge.com/2020/10/7/21505036/google-security-alert-cross-app-guest-mode-assistant-safety-center?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Jack Dorsey’s Square purchases $50 million worth of bitcoin](https://www.theblockcrypto.com/post/80175/jack-dorsey-square-purchases-50-million-worth-of-bitcoin) (The Block)
   * [Airbnb Burned Through $1.2 Billion as IPO Loomed](https://www.theinformation.com/articles/airbnb-burned-through-1-2-billion-as-ipo-loomed) (The Information)
@@ -1273,7 +1273,7 @@
   * [Garmin reportedly paid multimillion-dollar ransom after suffering cyberattack](https://www.theverge.com/2020/8/4/21353842/garmin-ransomware-attack-wearables-wastedlocker-evil-corp) (The Verge)
   * [Mergers: Commission opens in-depth investigation into the proposed acquisition of Fitbit by Google](https://ec.europa.eu/commission/presscorner/detail/en/ip_20_1446) (EU Commission)
   * [Microsoft’s xCloud game streaming will launch on September 15th on Android](https://www.theverge.com/2020/8/4/21353814/microsoft-xcloud-date-launch-android-xbox-game-pass-ultimate?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Take-Two Interactive coasts to $831.3 million in Q1 2021 revenue as fans flock to online games](https://venturebeat.com/2020/08/03/take-two-interactive-coasts-to-831-3-million-in-q2-2020-revenue-as-fans-flock-to-online-games/) (Venture Beat)
+  * [Take-Two Interactive coasts to $831.3 million in Q1 2021 revenue as fans flock to online games](https://venturebeat.com/2020/08/03/take-two-interactive-coasts-to-831-3-million-in-q2-2020-revenue-as-fans-flock-to-online-games/) (VentureBeat)
   * [Take-Two: Next-gen software price hikes "reflect the quality of the experience"](https://www.gamesindustry.biz/articles/2020-08-03-take-two-interactive-next-gen-software-price-increases-reflect-the-quality-of-the-experience) (GamesIndustry.biz)
 
 
@@ -2962,8 +2962,8 @@
   * [iPhone 11's new multicam app lets you shoot video with two cameras at once](https://www.cnet.com/news/iphone-11s-new-multicam-app-lets-you-shoot-video-with-two-cameras-at-once/) (CNET)
   * [Product Hunt Has Released YourStack, A Social Network Where People Talk About Products](https://www.buzzfeednews.com/article/alexkantrowitz/product-hunt-has-released-yourstack-a-social-network-where) (BuzzFeed News)
   * [The iPad Awkwardly Turns 10](https://daringfireball.net/2020/01/the_ipad_awkwardly_turns_10) (Daring Fireball)
-  * [Facebook will now show you exactly how it stalks you — even when you’re not using Facebook](https://www.washingtonpost.com/technology/2020/01/28/off-facebook-activity-page/) (The Washington Post)
-  * [Google will shut down App Maker on January 19, 2021](https://venturebeat.com/2020/01/27/google-will-shut-down-app-maker-on-january-19-2021/) (Venture Beat)
+  * [Facebook will now show you exactly how it stalks you — even when you’re not using Facebook](https://www.washingtonpost.com/technology/2020/01/28/off-facebook-activity-page/) (Washington Post)
+  * [Google will shut down App Maker on January 19, 2021](https://venturebeat.com/2020/01/27/google-will-shut-down-app-maker-on-january-19-2021/) (VentureBeat)
   * [Atari is opening eight video game hotels across the U.S](https://www.inputmag.com/gaming/atari-is-opening-eight-video-game-hotels-across-the-us)
 
 

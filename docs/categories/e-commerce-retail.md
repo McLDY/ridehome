@@ -790,7 +790,7 @@ layout: category
 - [Uber’s Venture Investors Set for a Windfall](https://www.wsj.com/articles/ubers-venture-investors-set-for-a-windfall-11555032345) (WSJ)
 - [Jeff Bezos challenges retail rivals to outdo Amazon’s $15 minimum wage](https://www.theverge.com/2019/4/11/18305891/amazon-minimum-wage-jeff-bezos-shareholder-letter-2019) (The Verge)
 - [Lemonade picks up $300 million Series D led by SoftBank Group](https://techcrunch.com/2019/04/11/lemonade-picks-up-300-million-series-d-led-by-softbank-group/) (TechCrunch)
-- [Jeff Bezos, in divorce settlement, retains 75 percent of the Amazon stock he held with his now ex-wife MacKenzie](https://www.washingtonpost.com/technology/2019/04/04/jeff-bezos-divorce-settlement-retains-percent-amazon-stock-he-held-with-his-now-ex-wife-mackenzie/?utm_term=.5f3d829e7d38) (The Washington Post)
+- [Jeff Bezos, in divorce settlement, retains 75 percent of the Amazon stock he held with his now ex-wife MacKenzie](https://www.washingtonpost.com/technology/2019/04/04/jeff-bezos-divorce-settlement-retains-percent-amazon-stock-he-held-with-his-now-ex-wife-mackenzie/?utm_term=.5f3d829e7d38) (Washington Post)
 - [The World’s Greatest Delivery Empire](https://www.bloomberg.com/features/2019-meituan-china-delivery-empire/) (Bloomberg Businessweek)
 - [Walmart Unveils Voice-Activated, Google-Powered Grocery Shopping](https://www.bloomberg.com/news/articles/2019-04-02/walmart-unveils-voice-activated-google-powered-grocery-shopping) (Bloomberg)
 
@@ -856,7 +856,7 @@ layout: category
 - [Amazon is finally selling new iPhones after a long and complicated 'turf war' with Apple](https://www.businessinsider.com/amazon-selling-apple-iphones-ipads-after-turf-war-with-apple-2018-11?op=1) (BusinessInsider)
 - [Amazon is mailing a printed holiday toy catalog to millions of customers](https://www.cnbc.com/2018/11/06/amazon-begins-mailing-printed-holiday-toy-catalog.html) (CNBC)
 - [India's Meesho, which enables social commerce via WhatsApp, raises $50M](https://techcrunch.com/2018/11/05/meesho-raises-50-millon/) (TechCrunch)
-- [Amazon waives $25 minimum spend to offer free Christmas deliveries for all U.S. customers](https://venturebeat.com/2018/11/05/amazon-waives-25-minimum-spend-to-offer-free-christmas-deliveries-for-all-u-s-customers/) (Venture Beat)
+- [Amazon waives $25 minimum spend to offer free Christmas deliveries for all U.S. customers](https://venturebeat.com/2018/11/05/amazon-waives-25-minimum-spend-to-offer-free-christmas-deliveries-for-all-u-s-customers/) (VentureBeat)
 
 ### October
 
@@ -891,7 +891,7 @@ layout: category
 
 - [Berkshire Hathaway in talks for a stake in Paytm](https://tech.economictimes.indiatimes.com/news/internet/berkshire-hathaway-in-talks-for-a-stake-in-paytm/65555466) (Economic Times)
 - [Walmart takes another jab at Amazon as it begins selling e-books for first time](https://www.usatoday.com/story/money/2018/08/22/walmart-takes-amazon-starts-selling-e-books-first-time/1054103002/) (USA Today)
-- [Karma raises $12 million for marketplace that helps restaurants and supermarkets reduce food waste](https://venturebeat.com/2018/08/15/karma-raises-12-million-for-marketplace-that-helps-restaurants-and-supermarkets-reduce-food-waste/) (Venture Beat)
+- [Karma raises $12 million for marketplace that helps restaurants and supermarkets reduce food waste](https://venturebeat.com/2018/08/15/karma-raises-12-million-for-marketplace-that-helps-restaurants-and-supermarkets-reduce-food-waste/) (VentureBeat)
 - [Wish, an Internet Dollar Store, Struggles to Keep Customers](https://www.theinformation.com/articles/wish-an-internet-dollar-store-struggles-to-keep-customers) (The Information)
 - [Amazon in Running to Acquire Landmark Movie Chain](https://www.bloomberg.com/news/articles/2018-08-16/amazon-is-said-to-be-in-running-to-acquire-landmark-movie-chain) (Bloomberg)
 - [Apple Pay Increasingly Central to iPhone](https://loupventures.com/apple-pay-increasingly-central-to-iphone/) (Loop Ventures)

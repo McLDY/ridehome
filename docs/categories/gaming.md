@@ -563,7 +563,7 @@ layout: category
 - [Valve’s gaming handheld is called the Steam Deck and it’s shipping in December](https://www.theverge.com/2021/7/15/22578783/valve-steam-deck-gaming-handheld-pc?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [THE GAME MAKERS AND ARTISTS PUSHING ROBLOX TO ITS LIMITS](https://www.theverge.com/22577600/roblox-game-developers-artists?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 - [Android 12 adds ‘Game dashboard’ and ‘Play as You Download’ in Google Play Store](https://9to5google.com/2021/07/12/android-12-game-dashboard/) (9to5Google)
-- [Amazon shifts Lumberyard to open source 3D game engine supported by 20 companies](https://venturebeat.com/2021/07/06/amazons-lumberyard-becomes-an-open-source-3d-game-engine-with-support-from-20-companies/) (Venture Beat)
+- [Amazon shifts Lumberyard to open source 3D game engine supported by 20 companies](https://venturebeat.com/2021/07/06/amazons-lumberyard-becomes-an-open-source-3d-game-engine-with-support-from-20-companies/) (VentureBeat)
 - [Nintendo Switch OLED model will go on sale October 8th for $350](https://www.theverge.com/2021/7/6/22456337/nintendo-switch-oled-model-specs-date-price) (The Verge)
 - [ROBBING THE XBOX VAULT: INSIDE A $10 MILLION GIFT CARD CHEAT](https://www.bloomberg.com/features/2021-microsoft-xbox-gift-card-fraud/) (Bloomberg)
 
@@ -634,7 +634,7 @@ layout: category
 
 ### December
 
-- [What if life were a video game? These 650,000 people imagine it that way.](https://www.washingtonpost.com/technology/2020/12/22/reddit-outside-video-game/) (The Washington Post)
+- [What if life were a video game? These 650,000 people imagine it that way.](https://www.washingtonpost.com/technology/2020/12/22/reddit-outside-video-game/) (Washington Post)
 - [Star Wars toys keep changing, and leaving kids behind](https://www.polygon.com/star-wars/2020/12/21/22063580/star-wars-toys-action-figures-collectors-mandalorian-replicas?utm_campaign=polygon&utm_content=chorus&utm_medium=social&utm_source=twitter) (Polygon)
 - [Shigeru Miyamoto Wants to Create a Kinder World](https://www.newyorker.com/culture/the-new-yorker-interview/shigeru-miyamoto-wants-to-create-a-kinder-world) (The New Yorker)
 - [Sony is pulling Cyberpunk 2077 from the PlayStation Store and offering full refunds](https://www.theverge.com/2020/12/17/22188007/sony-cyberpunk-2077-removed-playstation-store-full-refunds-policy?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
@@ -710,7 +710,7 @@ layout: category
 - [The Vigilante Hunting Down Cheaters in Video Games](https://www.vice.com/en_us/article/bv857z/gamerdoc-catching-banning-cheaters-hackers-overwatch-valorant) (Motherboard)
 - [Animal Crossing outsells Breath of the Wild in mere months](https://www.polygon.com/2020/8/6/21356899/animal-crossing-new-horizons-acnh-nintendo-switch-financial-earnings-sales-breath-of-the-wild?utm_campaign=polygon&utm_content=chorus&utm_medium=social&utm_source=twitter) (Polygon)
 - [Microsoft’s xCloud game streaming will launch on September 15th on Android](https://www.theverge.com/2020/8/4/21353814/microsoft-xcloud-date-launch-android-xbox-game-pass-ultimate?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-- [Take-Two Interactive coasts to $831.3 million in Q1 2021 revenue as fans flock to online games](https://venturebeat.com/2020/08/03/take-two-interactive-coasts-to-831-3-million-in-q2-2020-revenue-as-fans-flock-to-online-games/) (Venture Beat)
+- [Take-Two Interactive coasts to $831.3 million in Q1 2021 revenue as fans flock to online games](https://venturebeat.com/2020/08/03/take-two-interactive-coasts-to-831-3-million-in-q2-2020-revenue-as-fans-flock-to-online-games/) (VentureBeat)
 - [Take-Two: Next-gen software price hikes "reflect the quality of the experience"](https://www.gamesindustry.biz/articles/2020-08-03-take-two-interactive-next-gen-software-price-increases-reflect-the-quality-of-the-experience) (GamesIndustry.biz)
 
 ### July
@@ -749,7 +749,7 @@ layout: category
 - [‘It’s still niche’: Esports see audience surge, more tepid ad demand](https://digiday.com/media/its-still-niche-esports-see-audience-surge-more-tepid-ad-demand/) (Digiday)
 - [Google Stadia now free to anyone with a Gmail address](https://www.polygon.com/2020/4/8/21213551/google-stadia-free-pro-subscription) (Polygon)
 - [The Xbox Series X master plan](https://www.polygon.com/2020/4/1/21197360/xbox-series-x-launch-microsoft-phil-spencer-analysis) (Polygon)
-- [From courts to consoles: With live sports canceled, pro athletes join the streaming surge](https://www.washingtonpost.com/video-games/esports/2020/03/30/athletes-streaming-twitch-video-games-coronavirus/) (The Washington Post)
+- [From courts to consoles: With live sports canceled, pro athletes join the streaming surge](https://www.washingtonpost.com/video-games/esports/2020/03/30/athletes-streaming-twitch-video-games-coronavirus/) (Washington Post)
 
 ### March
 
@@ -811,7 +811,7 @@ layout: category
 
 - [Mario Kart Tour Has a Rocket Start With 123.9 Million Downloads in Its First Month](https://sensortower.com/blog/mario-kart-tour-first-month-downloads) (SensorTower)
 - [Microsoft’s Xbox bundles are back and ready for the new Project Scarlett Xbox](https://www.theverge.com/2019/10/28/20935894/microsoft-xbox-all-access-bundle-offer-project-scarlett-upgrade-deal) (The Verge)
-- [Behold the massive social media explosion from Fortnite’s Season 10 finale](https://www.washingtonpost.com/video-games/2019/10/23/behold-massive-social-media-explosion-fortnites-season-finale/) (The Washington Post)
+- [Behold the massive social media explosion from Fortnite’s Season 10 finale](https://www.washingtonpost.com/video-games/2019/10/23/behold-massive-social-media-explosion-fortnites-season-finale/) (Washington Post)
 - [Last week's Fortnite update helped Akamai set a new CDN traffic record](https://www.zdnet.com/article/last-weeks-fortnite-update-helped-akamai-set-a-new-cdn-traffic-record/) (ZDNet)
 - [Giphy Arcade lets you play, create, and share mini-games on the web as if they were GIFs](https://www.theverge.com/2019/10/16/20916856/giphy-arcade-mini-games-web-play-create-share-remix-animated-gifs) (The Verge)
 - [Fortnite’s black hole has closed, and Chapter 2 is finally here](https://www.theverge.com/2019/10/15/20905428/fortnite-chapter-2-season-1-release-date-battle-pass-black-hole) (The Verge)
@@ -829,7 +829,7 @@ layout: category
 - [Apple Arcade's best selling point: Games you'll actually want to play](https://www.engadget.com/2019/09/16/apple-arcade-hands-on-overworld-shinsekai/) (Engadget)
 - [TONY HAWK ON HOW HIS GAMES CHANGED SKATEBOARDING](https://www.theverge.com/2019/9/10/20857772/tony-hawk-pro-skater-activision-skateboarding-game-20-anniversary) (The Verge)
 - [Apple Arcade is launching on September 19th for $4.99 a month](https://www.theverge.com/2019/9/10/20847520/apple-arcade-games-subscription-release-date-price-frogger-humanity-last-survivor) (The Verge)
-- [Drivetime raises $11 million for interactive audio games like Jeopardy in the car](https://venturebeat.com/2019/09/09/drivetime-raises-11-million-for-interactive-audio-games-in-the-car-including-jeopardy/) (Venture Beat)
+- [Drivetime raises $11 million for interactive audio games like Jeopardy in the car](https://venturebeat.com/2019/09/09/drivetime-raises-11-million-for-interactive-audio-games-in-the-car-including-jeopardy/) (VentureBeat)
 - [‘NCAA Football’ Is Still Alive, Because One Online Community Won’t Let the Game Die](https://www.theringer.com/2019/8/21/20806913/ncaa-football-video-game-ea-sports-operation-sports-ncaa) (The Ringer)
 - [Acer announces a $14,000 gaming chair because why not](https://techcrunch.com/2019/09/04/acer-announces-a-14000-gaming-chair-because-why-not/) (TechCrunch)
 

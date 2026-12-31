@@ -550,7 +550,7 @@ layout: category
 
 ### November
 
-- [Amazon launches AWS RoboRunner to support robotics apps](https://venturebeat.com/2021/11/28/amazon-launches-aws-roborunner-to-support-robotics-apps/) (Venture Beat)
+- [Amazon launches AWS RoboRunner to support robotics apps](https://venturebeat.com/2021/11/28/amazon-launches-aws-roborunner-to-support-robotics-apps/) (VentureBeat)
 - [Sweden's Ericsson snaps up cloud firm Vonage in $6.2 bln deal](https://www.reuters.com/business/media-telecom/ericsson-buy-cloud-firm-vonage-62-bln-2021-11-22/) (Reuters)
 - [Apple launches Apple Business Essentials: Device management, storage, onsite repairs, and more for one monthly price](https://9to5mac.com/2021/11/10/apple-business-essentials/) (9to5Mac)
 - [Microsoft Teams enters the metaverse race with 3D avatars and immersive meetings](https://www.theverge.com/2021/11/2/22758974/microsoft-teams-metaverse-mesh-3d-avatars-meetings-features?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
@@ -583,7 +583,7 @@ layout: category
 - [Scoop: Amazon quietly building live audio business](https://www.axios.com/amazon-live-audio-clubhouse-competitor-ea0ead59-f6d3-49a0-a216-a4105e0338ba.html) (Axios)
 - [Microsoft will raise Office 365 business subscription prices in 2022](https://www.cnbc.com/2021/08/19/microsoft-will-raise-office-365-business-subscription-prices-in-2022.html) (CNBC)
 - [GE Appliances announces partnership with major cloud company to focus on data capabilities](https://www.courier-journal.com/story/money/companies/2021/08/19/ge-appliances-partners-with-google-cloud-ai-data-new-products/8172740002/) (Courier Journal)
-- [Salesforce introduces new Slack integrations post-acquisition](https://venturebeat.com/2021/08/17/salesforce-introduces-new-slack-integrations-post-acquisition/) (Venture Beat)
+- [Salesforce introduces new Slack integrations post-acquisition](https://venturebeat.com/2021/08/17/salesforce-introduces-new-slack-integrations-post-acquisition/) (VentureBeat)
 - [Facebook, Amazon seek U.S. approval to operate undersea data cable](https://www.reuters.com/technology/facebook-amazon-seek-us-approval-operate-undersea-data-cable-2021-08-13/) (Reuters)
 - [NSA Awards Secret $10 Billion Contract to Amazon](https://www.nextgov.com/it-modernization/2021/08/nsa-awards-secret-10-billion-contract-amazon/184390/) (Nextgov)
 - [Google is planning a new Silicon Valley campus with hardware hub, plans show](https://www.cnbc.com/2021/08/06/google-planning-silicon-valley-campus-hardware-lab.html) (CNBC)
@@ -615,17 +615,17 @@ layout: category
 - [Microsoft support for Linux GUI apps on Windows 10 coming later this year](https://www.zdnet.com/article/microsoft-makes-support-for-linux-gui-apps-on-windows-10-generally-available/) (ZDNet)
 - [Microsoft unveils developer-focused Teams, Outlook, and Search updates](https://venturebeat.com/2021/05/25/microsoft-unveils-developer-focused-teams-outlook-and-search-updates/) (VentureBeat)
 - [Microsoft Teams launches for friends and family with free all-day video calling](https://www.theverge.com/2021/5/17/22439924/microsoft-teams-personal-version-launch-available-download?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-- [GitHub now lets all developers upload videos to demo bugs and features](https://venturebeat.com/2021/05/14/github-now-lets-all-developers-upload-videos-to-demo-bugs-and-features/) (Venture Beat)
+- [GitHub now lets all developers upload videos to demo bugs and features](https://venturebeat.com/2021/05/14/github-now-lets-all-developers-upload-videos-to-demo-bugs-and-features/) (VentureBeat)
 
 ### April
 
 - [Mighty wants to ‘make Chrome faster’ by streaming a browser from the cloud, starting on macOS](https://9to5google.com/2021/04/27/mighty-browser/) (9to5 Google)
 - [Microsoft is changing the default Office font and wants your help to pick a new one](https://www.theverge.com/2021/4/28/22407297/microsoft-office-new-default-font-2022) (The Verge)
-- [Zoom launches Immersive View to unify participants in the same virtual room](https://venturebeat.com/2021/04/26/zoom-launches-immersive-view-to-unify-participants-in-the-same-virtual-room/) (Venture Beat)
+- [Zoom launches Immersive View to unify participants in the same virtual room](https://venturebeat.com/2021/04/26/zoom-launches-immersive-view-to-unify-participants-in-the-same-virtual-room/) (VentureBeat)
 - [US satellite company Dish taps Amazon for 5G launch](https://www.ft.com/content/e9e61099-a216-4b12-b054-24ac76745a73) (FT)
-- [Software product planning platform Productboard raises $72M](https://venturebeat.com/2021/04/22/software-product-planning-platform-productboard-raises-72m/) (Venture Beat)
+- [Software product planning platform Productboard raises $72M](https://venturebeat.com/2021/04/22/software-product-planning-platform-productboard-raises-72m/) (VentureBeat)
 - [Why did Microsoft spend $19.7 billion to purchase Nuance? The answer may lie beyond health care.](https://www.protocol.com/enterprise/microsoft-nuance-aws-google-ai) (Protocol)
-- [Nvidia unveils rental model for DGX Station A100 mini supercomputers](https://venturebeat.com/2021/04/12/nvidia-unveils-rental-model-for-dgx-superpod-mini-supercomputers/) (Venture Beat)
+- [Nvidia unveils rental model for DGX Station A100 mini supercomputers](https://venturebeat.com/2021/04/12/nvidia-unveils-rental-model-for-dgx-superpod-mini-supercomputers/) (VentureBeat)
 - [Microsoft buys speech recognition firm Nuance in a $16 billion deal](https://www.cnbc.com/2021/04/12/microsoft-buys-nuance-communications-in-16-billion-deal.html) (CNBC)
 - [Google I/O 2021 will be virtual and free to attend from May 18-20](https://9to5google.com/2021/04/07/google-i-o-2021-announced/) (9to5Google)
 - [Plaid raises $425M Series D from Altimeter as it charts a post-Visa future](https://techcrunch.com/2021/04/07/plaid-raises-425m-series-d-from-altimeter-as-it-charts-a-post-visa-future/) (TechCrunch)
@@ -870,7 +870,7 @@ layout: category
 ### January
 
 - [Google Developing New ‘Unified’ Communications App for Businesses](https://www.theinformation.com/articles/google-developing-new-unified-communications-app-for-businesses) (The Information)
-- [Google will shut down App Maker on January 19, 2021](https://venturebeat.com/2020/01/27/google-will-shut-down-app-maker-on-january-19-2021/) (Venture Beat)
+- [Google will shut down App Maker on January 19, 2021](https://venturebeat.com/2020/01/27/google-will-shut-down-app-maker-on-january-19-2021/) (VentureBeat)
 - [Google’s search engine for scientists upgraded for better data scouring](https://www.theverge.com/2020/1/23/21078310/google-dataset-search-beta-over-filters-improved-open-source) (The Verge)
 - [Microsoft launches Chromium Edge for Windows 7, Windows 8, Windows 10, and macOS](https://venturebeat.com/2020/01/15/microsoft-launches-chromium-edge-for-windows-7-windows-8-windows-10-and-macos/) (VentureBeat)
 - [Google acquires no-code app development platform AppSheet](https://venturebeat.com/2020/01/14/google-acquires-no-code-app-development-platform-appsheet/) (VentureBeat)
@@ -1009,7 +1009,7 @@ layout: category
 - [Project Fi is now Google Fi, and it will work with iPhones and most Android devices](https://www.theverge.com/2018/11/28/18115264/google-fi-iphone-android-project-official) (The Verge)
 - [Google Maps will let you chat with businesses](https://www.theverge.com/2018/11/14/18095863/google-maps-business-chat-rcs-messaging-feelings) (The Verge)
 - [SAP to buy Qualtrics for $8 billion](https://www.axios.com/sap-to-buy-qualtrics-for-8-billion-1541977708-2936da4b-aeae-4ad2-9888-3dc384e08823.html) (Axios)
-- [GitHub passes 100 million repositories](https://venturebeat.com/2018/11/08/github-passes-100-million-repositories/) (Venture Beat)
+- [GitHub passes 100 million repositories](https://venturebeat.com/2018/11/08/github-passes-100-million-repositories/) (VentureBeat)
 - [VMWare acquires Heptio, the startup founded by 2 co-founders of Kubernetes](https://techcrunch.com/2018/11/06/vmware-acquires-heptio-the-startup-founded-by-2-co-founders-of-kubernetes/) (TechCrunch)
 
 ### October

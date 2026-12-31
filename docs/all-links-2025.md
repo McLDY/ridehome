@@ -462,7 +462,7 @@
 
   * [OpenAI completed its for-profit restructuring — and struck a new deal with Microsoft](https://www.theverge.com/news/807875/openai-microsoft-for-profit-agi) (The Verge)
   * [Amazon to Cut 14,000 Jobs as Jassy Looks to Reduce Bureaucracy](https://www.bloomberg.com/news/articles/2025-10-28/amzn-amazon-to-cut-14-000-jobs-across-corporate-workforce) (Bloomberg)
-  * [Elon Musk launches a Wikipedia rival that extols his own ‘vision’](https://www.washingtonpost.com/technology/2025/10/27/grokipedia-wikipedia-musk-/) (The Washington Post)
+  * [Elon Musk launches a Wikipedia rival that extols his own ‘vision’](https://www.washingtonpost.com/technology/2025/10/27/grokipedia-wikipedia-musk-/) (Washington Post)
   * [Photoshop and Premiere Pro’s new AI tools can instantly edit more of your work](https://www.theverge.com/news/807811/adobe-photoshop-lightroom-premiere-pro-ai-max-2025) (The Verge)
   * [OpenAI’s Less-Flashy Rival Might Have a Better Business Model](https://www.wsj.com/tech/ai/anthropic-business-model-ai-9e26b4ef?st=vNVYTW&reflink=desktopwebshare_permalink) (WSJ)
 
@@ -2469,7 +2469,7 @@
 
   * [USPS Resumes Accepting Packages From China After Unexpected Suspension](https://www.wired.com/story/tariffs-trump-ecommerce-amazon-temu/) (Wired)
   * [Google expects to spend $75 billion this year on the AI race](https://www.theverge.com/news/606242/google-q4-2024-earnings) (The Verge)
-  * [Google drops pledge not to use AI for weapons or surveillance](https://www.washingtonpost.com/technology/2025/02/04/google-ai-policies-weapons-harm/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzM4NjQ1MjAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzQwMDI3NTk5LCJpYXQiOjE3Mzg2NDUyMDAsImp0aSI6ImFmZDEwOTRjLTdiYmQtNDZmYy05NjNmLTA2ZWViYzdkNzkwYyIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS90ZWNobm9sb2d5LzIwMjUvMDIvMDQvZ29vZ2xlLWFpLXBvbGljaWVzLXdlYXBvbnMtaGFybS8ifQ.VuYZml7wnxISrF8t1Sf0xZ_gk4APiUtmf6iimp_Cu6k) (The Washington Post)
+  * [Google drops pledge not to use AI for weapons or surveillance](https://www.washingtonpost.com/technology/2025/02/04/google-ai-policies-weapons-harm/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzM4NjQ1MjAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzQwMDI3NTk5LCJpYXQiOjE3Mzg2NDUyMDAsImp0aSI6ImFmZDEwOTRjLTdiYmQtNDZmYy05NjNmLTA2ZWViYzdkNzkwYyIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS90ZWNobm9sb2d5LzIwMjUvMDIvMDQvZ29vZ2xlLWFpLXBvbGljaWVzLXdlYXBvbnMtaGFybS8ifQ.VuYZml7wnxISrF8t1Sf0xZ_gk4APiUtmf6iimp_Cu6k) (Washington Post)
   * [Meta says it may stop development of AI systems it deems too risky](https://techcrunch.com/2025/02/03/meta-says-it-may-stop-development-of-ai-systems-it-deems-too-risky/) (TechCrunch)
   * [After a bruising year, Sonos readies its next big thing: a streaming box](https://www.theverge.com/sonos/606025/sonos-pinewood-video-player-features) (The Verge)
   * [35% Year-over-Year Decrease in Ransomware Payments, Less than Half of Recorded Incidents Resulted in Victim Payments](https://www.chainalysis.com/blog/crypto-crime-ransomware-victim-extortion-2025/) (Chainalysis)

@@ -239,7 +239,7 @@
   * [Finland Battles ‘Exceptional’ Malware Attack Spread by Phones](https://www.bloomberg.com/news/articles/2021-11-30/finland-battles-exceptional-malware-attack-spread-by-phones?sref=Szq5ylDR) (Bloomberg)
   * [Cyber Monday Sales Flat as Smaller Savings Curb Incentive to Spend](https://www.wsj.com/articles/cyber-monday-sales-are-expected-to-stall-11638226511?mod=djemalertNEWS) (WSJ)
   * [The Google Pixel 6 will refuse to charge if you use a low-quality USB-C cable or charger](https://www.androidpolice.com/the-google-pixel-6-will-refuse-to-charge-if-you-use-a-low-quality-usb-c-cable-or-charger/?scrolla=5eb6d68b7fedc32c19ef33b4) (AndroidPolice)
-  * [Amazon launches AWS RoboRunner to support robotics apps](https://venturebeat.com/2021/11/28/amazon-launches-aws-roborunner-to-support-robotics-apps/) (Venture Beat)
+  * [Amazon launches AWS RoboRunner to support robotics apps](https://venturebeat.com/2021/11/28/amazon-launches-aws-roborunner-to-support-robotics-apps/) (VentureBeat)
   * [Who Is Parag Agrawal, Twitter’s New C.E.O.?](https://www.nytimes.com/2021/11/29/technology/parag-agrawal-twitter.html) (NYTimes)
 
 
@@ -499,7 +499,7 @@
   * [Facebook says it’s refocusing company on ‘serving young adults’](https://www.theverge.com/2021/10/25/22745622/facebook-young-adults-refocusing-teams?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Photoshop will get a ‘prepare as NFT’ option soon](https://www.theverge.com/2021/10/26/22745506/adobe-nft-art-theft-content-credentials-opensea-rarible-photoshop) (The Verge)
   * [Amazon is building a Clubhouse competitor that turns hosts into DJs](https://www.theverge.com/2021/10/26/22744585/amazon-project-mic-launch-live-audio-app?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Amazon joins race for quantum computer with new Caltech center](https://www.washingtonpost.com/technology/2021/10/26/amazon-quantum-computer-caltech/) (The Washington Post)
+  * [Amazon joins race for quantum computer with new Caltech center](https://www.washingtonpost.com/technology/2021/10/26/amazon-quantum-computer-caltech/) (Washington Post)
   * [Amazon’s broadband satellite venture Kuiper teams up with Verizon to expand 5G coverage](https://www.theverge.com/2021/10/26/22745637/amazon-kuiper-satellite-constellation-verizon-partnership-5g-cellular-backhaul) (The Verge)
   * [Blue Origin reveals plans for future commercial space station called Orbital Reef](https://www.theverge.com/2021/10/25/22744526/blue-origin-space-station-orbital-reef-announcement?utm_campaign=theverge&utm_content=chorus&utm_medium=social&utm_source=twitter) (The Verge)
   * [Apple's M1 Pro, M1 Max SoC's Investigated: New Performance and Efficiency Heights](https://www.anandtech.com/show/17024/apple-m1-max-performance-review) (AnandTech)
@@ -1041,7 +1041,7 @@
   * [Visa buys a CryptoPunk as it takes first steps into 'NFT commerce'](https://www.theblockcrypto.com/post/115333/visa-buys-cryptopunk-first-steps-nft-commerce) (The Block)
   * [Razer bug lets you become a Windows 10 admin by plugging in a mouse](https://www.bleepingcomputer.com/news/security/razer-bug-lets-you-become-a-windows-10-admin-by-plugging-in-a-mouse/) (BleepingComputer)
   * [Facebook’s Stealth M&A Puts Focus on Deals Under Antitrust Radar](https://www.bloomberg.com/news/articles/2021-08-23/facebook-s-stealth-m-a-puts-focus-on-deals-under-antitrust-radar?sref=Szq5ylDR) (Bloomberg)
-  * [Facebook says post that cast doubt on covid-19 vaccine was most popular on the platform from January through March](https://www.washingtonpost.com/technology/2021/08/21/facebook-coronavirus-vaccine/) (The Washington Post)
+  * [Facebook says post that cast doubt on covid-19 vaccine was most popular on the platform from January through March](https://www.washingtonpost.com/technology/2021/08/21/facebook-coronavirus-vaccine/) (Washington Post)
   * [Post-Culture Review Twitter Thread](https://twitter.com/postcultrev/status/1428584131835748359) (Twitter)
 
 
@@ -1078,7 +1078,7 @@
   * [OnlyFans Creates Its First App With a Twist: No Nudity, No Cost](https://www.bloomberg.com/news/newsletters/2021-08-15/onlyfans-creates-its-first-app-with-a-twist-no-nudity-no-cost?sref=Szq5ylDR) (Bloomberg)
   * [And the First Streaming Service to Partner With TikTok Is…](https://www.rollingstone.com/pro/news/tiktok-sounds-streaming-crypto-blockchain-nfts-audius-1211699/) (Rolling Stone)
   * [Tinder will make its ID Verification option available to all users](https://www.theverge.com/2021/8/16/22627460/tinder-id-verification-users-safety?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [Salesforce introduces new Slack integrations post-acquisition](https://venturebeat.com/2021/08/17/salesforce-introduces-new-slack-integrations-post-acquisition/) (Venture Beat)
+  * [Salesforce introduces new Slack integrations post-acquisition](https://venturebeat.com/2021/08/17/salesforce-introduces-new-slack-integrations-post-acquisition/) (VentureBeat)
   * [Twitter taps crypto developer to lead decentralized social media initiative Bluesky](https://www.theblockcrypto.com/linked/114709/twitter-taps-crypto-developer-to-lead-decentralized-social-media-initiative-bluesky) (The Block)
 
 
@@ -1397,7 +1397,7 @@
   * [Pentagon cancels $10 billion JEDI cloud contract that Amazon and Microsoft were fighting over](https://www.cnbc.com/2021/07/06/pentagon-cancels-10-billion-jedi-cloud-contract.html) (CNBC)
   * [Biden Sets Up Tech Showdown With ‘Right-to-Repair’ Rules for FTC](https://www.bloomberg.com/news/articles/2021-07-06/biden-wants-farmers-to-have-right-to-repair-own-equipment-kqs66nov) (Bloomberg)
   * [Y Combinator launches a new way for co-founders to find each other](https://www.protocol.com/y-combinator-founder-matching-help) (Protocol)
-  * [Amazon shifts Lumberyard to open source 3D game engine supported by 20 companies](https://venturebeat.com/2021/07/06/amazons-lumberyard-becomes-an-open-source-3d-game-engine-with-support-from-20-companies/) (Venture Beat)
+  * [Amazon shifts Lumberyard to open source 3D game engine supported by 20 companies](https://venturebeat.com/2021/07/06/amazons-lumberyard-becomes-an-open-source-3d-game-engine-with-support-from-20-companies/) (VentureBeat)
   * [Fake Tesla, Apple Stocks Have Started Trading on Blockchains](https://www.bloomberg.com/news/articles/2021-07-06/fake-tesla-apple-stocks-have-started-trading-on-blockchains) (Bloomberg)
   * [China's Tencent Says It'll Use Face Recognition to Keep Minors From Gaming at Night](https://gizmodo.com/chinas-tencent-says-itll-use-face-recognition-to-keep-m-1847236584) (Gizmodo)
 
@@ -1818,7 +1818,7 @@
   * [Amazon Music Drops HD Tier to $9.99, Shaking Up Hi-Fi Streaming Market](https://www.billboard.com/articles/business/9573513/amazon-music-hd-unlimited-hi-fi-price-streaming) (Billboard)
   * [AT&T to spin off and combine WarnerMedia with Discovery in deal that would create streaming giant](https://www.cnn.com/2021/05/17/media/warnermedia-discovery-deal/) (CNN Business)
   * [Microsoft Teams launches for friends and family with free all-day video calling](https://www.theverge.com/2021/5/17/22439924/microsoft-teams-personal-version-launch-available-download?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
-  * [GitHub now lets all developers upload videos to demo bugs and features](https://venturebeat.com/2021/05/14/github-now-lets-all-developers-upload-videos-to-demo-bugs-and-features/) (Venture Beat)
+  * [GitHub now lets all developers upload videos to demo bugs and features](https://venturebeat.com/2021/05/14/github-now-lets-all-developers-upload-videos-to-demo-bugs-and-features/) (VentureBeat)
   * [‘Twitter Blue’ subscription service to include undo tweets feature and ‘Collections,’ priced at $2.99](https://9to5mac.com/2021/05/15/twitter-blue-subscription-service-to-include-undo-tweets-feature-and-collections-priced-at-2-99/) (9to5 Mac)
   * [Bill Gates Left Microsoft Board Amid Probe Into Prior Relationship With Staffer](https://www.wsj.com/articles/microsoft-directors-decided-bill-gates-needed-to-leave-board-due-to-prior-relationship-with-staffer-11621205803?mod=djemalertNEWS) (WSJ)
   * [Google's Android 12 redesign leaks with theme support, new animations, more](https://www.phonearena.com/news/android-12-redesign-theme-support-leak_id132133) (Phone Arena)
@@ -2000,7 +2000,7 @@
 **Monday, April 26 2021 - Mon. 04/26 – Listen To The Podcast On Facebook, I Guess?**
 
   * [Facebook introduces a new miniplayer that streams Spotify within the Facebook app](https://techcrunch.com/2021/04/26/facebook-introduces-a-new-miniplayer-that-streams-spotify-within-the-facebook-app/) (TechCrunch)
-  * [Zoom launches Immersive View to unify participants in the same virtual room](https://venturebeat.com/2021/04/26/zoom-launches-immersive-view-to-unify-participants-in-the-same-virtual-room/) (Venture Beat)
+  * [Zoom launches Immersive View to unify participants in the same virtual room](https://venturebeat.com/2021/04/26/zoom-launches-immersive-view-to-unify-participants-in-the-same-virtual-room/) (VentureBeat)
   * [Roku says it may lose YouTube TV app after Google made anti-competitive demands](https://www.axios.com/roku-google-youtube-tv-dispute-525316c1-4d66-44e3-a96a-40db7b10e05b.html) (Axios)
   * [OnlyFans feels the lockdown love as transactions hit £1.7bn](https://www.ft.com/content/6d4562f8-166f-4a89-a3cb-db97123a6cf0) (FT)
   * [German groups file Apple antitrust complaint as it makes privacy changes](https://www.ft.com/content/0a48d9aa-244b-4945-b2a0-01c68683544a) (FT)
@@ -2023,7 +2023,7 @@
   * [US satellite company Dish taps Amazon for 5G launch](https://www.ft.com/content/e9e61099-a216-4b12-b054-24ac76745a73) (FT)
   * [Apple Plans Notifications, iPad Home Screen Upgrades for iOS 15](https://www.bloomberg.com/news/articles/2021-04-22/apple-plans-notifications-ipad-home-screen-upgrades-for-ios-15?sref=Szq5ylDR) (Bloomberg)
   * [Stolen MacBook Pro Schematics Confirm Apple's Plans to Add More Ports and Remove Touch Bar](https://www.macrumors.com/2021/04/21/macbook-pro-stolen-schematics-ports/?scrolla=5eb6d68b7fedc32c19ef33b4) (Mac Rumors)
-  * [Software product planning platform Productboard raises $72M](https://venturebeat.com/2021/04/22/software-product-planning-platform-productboard-raises-72m/) (Venture Beat)
+  * [Software product planning platform Productboard raises $72M](https://venturebeat.com/2021/04/22/software-product-planning-platform-productboard-raises-72m/) (VentureBeat)
   * [AIRTAG LOCATION TRACKERS ARE SMART, CAPABLE, AND VERY APPLE](https://www.theverge.com/2021/4/22/22396693/apple-airtag-location-tracker-hands-on-find-my-privacy-safety?scrolla=5eb6d68b7fedc32c19ef33b4https://www.fastcompany.com/90628073/apple-airtag-privacy-security) (The Verge)
 
 
@@ -2086,7 +2086,7 @@
   * [Microsoft announces Surface Laptop 4 with choice of Intel or AMD processors](https://www.theverge.com/22381390/microsoft-surface-laptop-4-features-price-specs-release-date?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
   * [Siri Reveals Apple Event Planned for Tuesday, April 20](https://www.macrumors.com/2021/04/13/siri-apple-event-tuesday-april-20/?scrolla=5eb6d68b7fedc32c19ef33b4) (Mac Rumors)
   * [Facebook Announces Oculus Gaming Showcase For April 21](https://uploadvr.com/facebook-oculus-gaming-showcase/) (Upload)
-  * [Nvidia unveils rental model for DGX Station A100 mini supercomputers](https://venturebeat.com/2021/04/12/nvidia-unveils-rental-model-for-dgx-superpod-mini-supercomputers/) (Venture Beat)
+  * [Nvidia unveils rental model for DGX Station A100 mini supercomputers](https://venturebeat.com/2021/04/12/nvidia-unveils-rental-model-for-dgx-superpod-mini-supercomputers/) (VentureBeat)
   * [Roku’s latest streaming device gives 4K, HDR, and a voice remote for $40](https://arstechnica.com/gadgets/2021/04/new-roku-express-4k-plus-voice-remote-pro-announced/) (Ars Technica)
   * [Spotify’s Car Thing debuts as a limited release for selected US users](https://www.theverge.com/2021/4/13/22380014/spotify-car-thing-release-voice-control-data-interactive-ads?scrolla=5eb6d68b7fedc32c19ef33b4) (The Verge)
 
