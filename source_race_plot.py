@@ -6,12 +6,12 @@ Generates an SVG line chart showing monthly link counts for the top N sources
 over the last 24 months.
 
 Usage:
-    uv run source_race_plot.py           # Generate (idempotent per month)
-    uv run source_race_plot.py --force   # Force regeneration
+    uv run source_race_plot.py           # Generate (rebuild_all.py does this too)
     uv run source_race_plot.py --top 15  # Show top 15 sources
     uv run source_race_plot.py --output docs/assets/source-race.svg
 """
 import argparse
+import io
 import os
 import sqlite3
 import sys
@@ -22,6 +22,7 @@ matplotlib.use('Agg')
 # Use browser fonts — keeps the SVG small and lets the page's own font stack
 # render the text, so it matches the surrounding typography exactly.
 matplotlib.rcParams['svg.fonttype'] = 'none'
+matplotlib.rcParams['svg.hashsalt'] = 'ridehome'  # Ids are random without it
 matplotlib.rcParams['font.family'] = 'sans-serif'
 matplotlib.rcParams['font.sans-serif'] = [
     '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue',
@@ -51,7 +52,6 @@ _LINE_COLORS = [
     '#073642',  # base02 — very dark teal (10th source)
 ]
 
-STATE_FILE = '.source_race_last_run'
 DEFAULT_DB = 'ridehome.db'
 DEFAULT_OUTPUT = 'docs/assets/source-race.svg'
 DEFAULT_TOP_N = 5
@@ -154,23 +154,8 @@ def get_monthly_counts(db_path, sources, lookback_months=DEFAULT_LOOKBACK):
     return result
 
 
-def should_regenerate(state_file=STATE_FILE):
-    """Return True if no plot has been generated this calendar month."""
-    current = datetime.now().strftime('%Y-%m')
-    if not os.path.exists(state_file):
-        return True
-    with open(state_file, 'r') as f:
-        return f.read().strip() != current
-
-
-def mark_as_run(state_file=STATE_FILE):
-    """Record that we generated the plot this month."""
-    with open(state_file, 'w') as f:
-        f.write(datetime.now().strftime('%Y-%m'))
-
-
-def _add_svg_tooltips(svg_path, tooltips_by_gid):
-    """Post-process the saved SVG: strip fixed pt dimensions and inject tooltips.
+def _add_svg_tooltips(content, tooltips_by_gid):
+    """Post-process the SVG text and return it: strip fixed pt dimensions and inject tooltips.
 
     Removing matplotlib's fixed width/height lets the SVG scale responsively
     when embedded via <object> — the viewBox handles aspect ratio instead.
@@ -180,9 +165,6 @@ def _add_svg_tooltips(svg_path, tooltips_by_gid):
     """
     import html
     import re
-
-    with open(svg_path, 'r', encoding='utf-8') as f:
-        content = f.read()
 
     # Remove fixed pt dimensions so the SVG scales to fill its container
     content = re.sub(r' width="[\d.]+pt" height="[\d.]+pt"', '', content, count=1)
@@ -195,22 +177,19 @@ def _add_svg_tooltips(svg_path, tooltips_by_gid):
                 f'{marker}<title>{html.escape(tip)}</title>',
                 1,
             )
-    with open(svg_path, 'w', encoding='utf-8') as f:
-        f.write(content)
+    return content
 
 
-
-def generate_race_plot(
+def render_race_plot(
     db_path=DEFAULT_DB,
-    output_path=DEFAULT_OUTPUT,
     top_n=DEFAULT_TOP_N,
     lookback_months=DEFAULT_LOOKBACK,
 ):
-    """Generate the horse race SVG and save to output_path."""
+    """Return the horse race SVG, or None if there is too little data. The same data gives the same text."""
     source_names = get_ever_top_n_sources(db_path, top_n, lookback_months)
     if not source_names:
         print('No source data found.')
-        return
+        return None
 
     # Totals for legend labels — fetch enough rows to cover every selected source
     source_totals = dict(
@@ -228,7 +207,7 @@ def generate_race_plot(
 
     if not all_months:
         print('Not enough monthly data to plot.')
-        return
+        return None
 
     def fmt_month(ym):
         return datetime.strptime(ym, '%Y-%m').strftime("%b\n'%y")
@@ -304,11 +283,21 @@ def generate_race_plot(
     for text in legend.get_texts():
         text.set_color(_TEXT_PRIMARY)
 
-    os.makedirs(os.path.dirname(output_path) or '.', exist_ok=True)
-    fig.savefig(output_path, format='svg', bbox_inches='tight', facecolor=_BG_PRIMARY)
+    svg = io.StringIO()
+    fig.savefig(svg, format='svg', bbox_inches='tight', facecolor=_BG_PRIMARY, metadata={'Date': None})
     plt.close(fig)
 
-    _add_svg_tooltips(output_path, tooltips_by_gid)
+    return _add_svg_tooltips(svg.getvalue(), tooltips_by_gid)
+
+
+def generate_race_plot(output_path=DEFAULT_OUTPUT, **options):
+    """Save the chart; options are those of render_race_plot."""
+    svg = render_race_plot(**options)
+    if svg is None:
+        return
+    os.makedirs(os.path.dirname(output_path) or '.', exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        f.write(svg)
     print(f'  ✓ Saved: {output_path}')
 
 
@@ -318,8 +307,7 @@ def main():
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:
-  uv run source_race_plot.py              # Generate (skip if already done this month)
-  uv run source_race_plot.py --force      # Force regeneration
+  uv run source_race_plot.py              # Generate
   uv run source_race_plot.py --top 15     # Show top 15 sources
         """,
     )
@@ -328,16 +316,11 @@ Examples:
     parser.add_argument('--top', type=int, default=DEFAULT_TOP_N, dest='top_n',
                         help='Include sources that ever ranked this high in any month (default: 5)')
     parser.add_argument('--lookback', type=int, default=DEFAULT_LOOKBACK)
-    parser.add_argument('--force', action='store_true')
     args = parser.parse_args()
 
     if not os.path.exists(args.db):
         print(f'Error: database not found: {args.db}')
         sys.exit(1)
-
-    if not args.force and not should_regenerate():
-        print('Plot already generated this month. Use --force to regenerate.')
-        sys.exit(0)
 
     generate_race_plot(
         db_path=args.db,
@@ -345,7 +328,6 @@ Examples:
         top_n=args.top_n,
         lookback_months=args.lookback,
     )
-    mark_as_run()
 
 
 if __name__ == '__main__':

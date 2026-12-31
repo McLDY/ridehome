@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Generate index.md homepage from database.
+Content for the homepage, index.md; rebuild_all.py writes the file.
 Builds recent/archive navigation based on current year.
 Only links to files that actually exist.
 """
@@ -276,10 +276,7 @@ def generate_index_content(db_path='ridehome.db', docs_dir='docs'):
     parts.append('')
 
     # Status section (moved below Recent Content)
-    parts.append('<!-- STATUS_SECTION -->')
-    parts.append('')
     parts.append(status_section)
-    parts.append('<!-- END_STATUS_SECTION -->')
     parts.append('')
 
     # Source race chart (only if SVG has been generated)
@@ -363,37 +360,3 @@ def generate_index_content(db_path='ridehome.db', docs_dir='docs'):
     parts.append('')
 
     return '\n'.join(parts)
-
-
-def write_index(content, output_path='docs/index.md'):
-    """Write index.md file."""
-    with open(output_path, 'w', encoding='utf-8') as f:
-        f.write(content)
-
-
-def main():
-    """Main entry point."""
-    import argparse
-
-    parser = argparse.ArgumentParser(
-        description='Generate index.md homepage from database'
-    )
-    parser.add_argument('--db', default='ridehome.db',
-                        help='Database path (default: ridehome.db)')
-    parser.add_argument('--docs', default='docs',
-                        help='Docs directory (default: docs)')
-    parser.add_argument('--output', default='docs/index.md',
-                        help='Output file path (default: docs/index.md)')
-
-    args = parser.parse_args()
-
-    print("Generating index.md...")
-
-    content = generate_index_content(args.db, args.docs)
-    write_index(content, args.output)
-
-    print(f"✓ Generated {args.output}")
-
-
-if __name__ == '__main__':
-    main()

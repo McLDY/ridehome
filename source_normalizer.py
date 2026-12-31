@@ -85,6 +85,7 @@ SOURCE_ALIASES = {
 
     # NYTimes variations
     'New York Times': 'NYTimes',
+    'The New York Times': 'NYTimes',
     'NY Times': 'NYTimes',
     'NyTimes': 'NYTimes',
     'NYT': 'NYTimes',
@@ -129,6 +130,12 @@ SOURCE_ALIASES = {
 
     # Washington Post
     'WaPo': 'Washington Post',
+    'The Washington Post': 'Washington Post',
+    'WashingtonPost': 'Washington Post',
+
+    # VentureBeat
+    'Venture Beat': 'VentureBeat',
+    'VentureBeat': 'VentureBeat',  # any capitalization
 
     # Other common variations
     'The Guardian': 'The Guardian',

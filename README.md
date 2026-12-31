@@ -55,7 +55,7 @@ link_categorizer.py     # Categorizes every uncategorized link, saves, retries
 claude_categorizer.py   # The Claude call used by link_categorizer.py
 year_wrapped.py         # Yearly summary generator
 load_db.py              # Import markdown files to database
-rebuild_all.py          # Rebuild all generated pages from database
+rebuild_all.py          # Builds the site: writes every page that changed
 ```
 
 **Content**:
@@ -72,6 +72,7 @@ test_html_parser.py     # HTML parsing tests
 test_markdown_parser.py # Markdown parsing tests
 test_episode_ingest.py  # Ingest tests (made-up episodes, temp database)
 test_link_categorizer.py # Categorization tests (fake Claude, temp database)
+test_rebuild_all.py     # Site build tests (whole site in a temp folder)
 ```
 
 ---
@@ -164,8 +165,8 @@ flowchart TD
 1. **Database-First Design (v2.0.0)**: SQLite is the single source of truth; all markdown files are generated artifacts
 2. **HTML Parsing Complexity**: Human-created RSS content is highly inconsistent (45% standard, 26% no links, 5% no headers)
 3. **Pattern Matching**: Two-step structural check (find paragraphs → filter by `<ul>` next sibling → choose shortest)
-4. **Automatic Regeneration**: `rebuild_all.py` orchestrates all generators after database updates
-5. **Incremental Updates**: Hash-based change detection only writes files when content differs
+4. **One Site Build**: `rebuild_all.py` builds every page on each daily run. A page that fails keeps its previous version and fails the run; new links are still committed
+5. **Incremental Updates**: Files are only written when their content differs. Wrapped reports are only rebuilt with `--wrapped`
 
 ---
 

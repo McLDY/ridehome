@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Generate category pages from AI-categorized links in database.
+Content for the category pages and sidebar; rebuild_all.py writes the files.
 """
 import sqlite3
 from datetime import datetime
 
-from categories import category_page, category_slug
+from categories import category_page
 
 
 MONTH_NAMES = [
@@ -116,14 +116,13 @@ def get_all_categories(db_path):
         return [row[0] for row in cursor.fetchall()]
 
 
-def generate_sidebar(categories, sidebar_path='docs/_includes/categories/sidebar.html'):
-    """
-    Generate category sidebar HTML.
+def render_category_page(db_path, category):
+    """Return the content of a category's page."""
+    return generate_category_markdown(get_links_for_category(db_path, category), category)
 
-    Args:
-        categories: List of category names (sorted)
-        sidebar_path: Output path for sidebar HTML
-    """
+
+def render_sidebar(categories):
+    """Return the category sidebar shared by pages at different depths."""
     lines = []
     lines.append('<aside class="category-sidebar">')
     lines.append('  <h2>Categories</h2>')
@@ -135,58 +134,4 @@ def generate_sidebar(categories, sidebar_path='docs/_includes/categories/sidebar
     lines.append('  </ul>')
     lines.append('</aside>')
 
-    sidebar_html = '\n'.join(lines) + '\n'
-
-    with open(sidebar_path, 'w', encoding='utf-8') as f:
-        f.write(sidebar_html)
-
-    return sidebar_html
-
-
-def generate_all_category_pages(db_path='ridehome.db', output_dir='docs/categories'):
-    """Generate category pages for all categories in database."""
-    import os
-
-    # Ensure output directory exists
-    os.makedirs(output_dir, exist_ok=True)
-
-    # Get all categories
-    categories = get_all_categories(db_path)
-
-    if not categories:
-        print("No categories found in database")
-        return
-
-    print(f"Generating category pages for {len(categories)} categories...")
-
-    for category in categories:
-        # Get links for this category
-        grouped_links = get_links_for_category(db_path, category)
-
-        if not grouped_links:
-            print(f"  ⚠ Skipping {category} (no links)")
-            continue
-
-        # Generate markdown
-        markdown = generate_category_markdown(grouped_links, category)
-
-        # Write to file
-        file_path = os.path.join(output_dir, f'{category_slug(category)}.md')
-
-        with open(file_path, 'w', encoding='utf-8') as f:
-            f.write(markdown)
-
-        # Count total links
-        total_links = sum(len(links) for year_data in grouped_links.values() for links in year_data.values())
-        print(f"  ✓ {category}: {total_links} links → {file_path}")
-
-    # Generate sidebar (no link counts, only regenerates when categories change)
-    print("\nGenerating category sidebar...")
-    generate_sidebar(categories)
-    print("  ✓ Sidebar generated at docs/_includes/categories/sidebar.html")
-
-    print(f"\n✓ Generated {len(categories)} category pages in {output_dir}/")
-
-
-if __name__ == '__main__':
-    generate_all_category_pages()
+    return '\n'.join(lines) + '\n'

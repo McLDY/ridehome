@@ -1,221 +1,125 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Orchestrator script to rebuild all generated markdown files from database.
-Calls all generator scripts in correct order.
+Builds the site: every generated page in docs/, from the database.
+
+Only pages whose content changed are written. A page that fails keeps its
+previous version, the others are still written, and the result names it.
 """
 import argparse
 import sys
+import traceback
+from dataclasses import dataclass, field
+from functools import partial
 from pathlib import Path
-from generate_year_pages import generate_all_year_pages
-from generate_category_pages import generate_all_category_pages
-from year_wrapped import generate_wrapped_report, generate_markdown_report
-from generate_index import generate_index_content, write_index
-from datetime import datetime
-from zoneinfo import ZoneInfo
 
-PACIFIC_TZ = ZoneInfo("America/Los_Angeles")
+from categories import category_slug
+from generate_category_pages import get_all_categories, render_category_page, render_sidebar
+from generate_index import generate_index_content
+from generate_year_pages import PAGE_CONFIGS, get_available_years, render_year_page
+from year_wrapped import generate_markdown_report, generate_wrapped_report
 
 
-def rebuild_year_pages(db_path, docs_dir, force):
+@dataclass
+class BuildResult:
+    """Page names are paths inside the docs folder."""
+    written: list = field(default_factory=list)
+    unchanged: list = field(default_factory=list)
+    failed: dict = field(default_factory=dict)  # page name: what went wrong
+
+    def summary(self):
+        lines = [f"  ✓ {name}" for name in self.written]
+        lines += [f"  ❌ {name}: {error}" for name, error in self.failed.items()]
+        lines.append(f"Site build: {len(self.written)} written, {len(self.unchanged)} unchanged, {len(self.failed)} failed")
+        return '\n'.join(lines)
+
+
+def build_site(db_path='ridehome.db', docs_dir='docs', wrapped=False):
     """
-    Rebuild year pages (all-links-YYYY.md, longreads-YYYY.md).
+    Bring every page up to date and return a BuildResult.
 
-    Returns:
-        dict: Statistics about what was generated
+    Existing Wrapped reports are only rebuilt when asked. Raises only if the
+    database can't be read at all.
     """
-    print("=" * 60)
-    print("GENERATING YEAR PAGES")
-    print("=" * 60)
-
-    stats = generate_all_year_pages(db_path, docs_dir, force)
-    return stats
-
-
-def rebuild_category_pages(db_path, docs_dir, force):
-    """
-    Rebuild category pages.
-
-    Returns:
-        int: Number of categories generated
-    """
-    print("\n" + "=" * 60)
-    print("GENERATING CATEGORY PAGES")
-    print("=" * 60)
-
-    categories_output = Path(docs_dir) / 'categories'
-    categories_output.mkdir(exist_ok=True)
-
-    # generate_all_category_pages doesn't have a return value, so call it directly
-    generate_all_category_pages(db_path, str(categories_output))
-
-    return 0  # We don't have stats from this generator
-
-
-def rebuild_wrapped_reports(docs_dir, force):
-    """
-    Rebuild wrapped reports for all available years.
-
-    Note: We only regenerate if force=True, otherwise wrapped reports
-    are typically only generated once per year.
-
-    Returns:
-        int: Number of wrapped reports generated
-    """
-    print("\n" + "=" * 60)
-    print("GENERATING WRAPPED REPORTS")
-    print("=" * 60)
-
-    if not force:
-        print("  Skipping wrapped reports (use --force to regenerate)")
-        print("  Wrapped reports are typically generated once per year")
-        return 0
-
-    # Find existing wrapped files to know which years to regenerate
-    docs_path = Path(docs_dir)
-    wrapped_years = []
-
-    for file in docs_path.glob('*-wrapped.md'):
-        year = file.stem.replace('-wrapped', '')
-        if year.isdigit():
-            wrapped_years.append(int(year))
-
-    wrapped_years.sort(reverse=True)
-
-    if not wrapped_years:
-        print("  No existing wrapped files found")
-        return 0
-
-    count = 0
-    for year in wrapped_years:
-        print(f"\n  Generating {year} wrapped report...")
+    docs = Path(docs_dir)
+    result = BuildResult()
+    for name, render in _pages(str(db_path), docs, wrapped):
         try:
-            stats = generate_wrapped_report(year)
-            md_content = generate_markdown_report(stats)
-            output_file = docs_path / f'{year}-wrapped.md'
-
-            with open(output_file, 'w', encoding='utf-8') as f:
-                f.write(md_content)
-
-            print(f"  ✓ {year} wrapped: regenerated")
-            count += 1
-        except Exception as e:
-            print(f"  ⚠ {year} wrapped: failed ({e})")
-
-    return count
-
-
-def rebuild_source_race(db_path, force):
-    """
-    Rebuild source race plot (monthly cadence).
-    The script handles its own skip logic; we call it unconditionally.
-    """
-    print("\n" + "=" * 60)
-    print("GENERATING SOURCE RACE PLOT")
-    print("=" * 60)
-    try:
-        from source_race_plot import generate_race_plot, should_regenerate, mark_as_run
-        if force or should_regenerate():
-            generate_race_plot(db_path=db_path)
-            mark_as_run()
-            print("  ✓ source-race.svg: regenerated")
+            content = render()
+            if content is None:
+                continue  # Not enough data for this page yet
+            changed = _write_if_changed(docs / name, content)
+        except (Exception, SystemExit) as e:  # year_wrapped exits when a year page is missing
+            traceback.print_exc()
+            result.failed[name] = f"{type(e).__name__}: {e}"
         else:
-            print("  source-race.svg: skipped (already generated this month)")
-    except Exception as e:
-        print(f"  ⚠ source-race.svg: failed ({e})")
+            (result.written if changed else result.unchanged).append(name)
+    return result
 
 
-def rebuild_index(db_path, docs_dir):
-    """
-    Rebuild index.md homepage.
+def _pages(db_path, docs, wrapped):
+    """Yield (name, function returning the content). Later pages may read earlier ones."""
+    years = get_available_years(db_path)
+    for page_type, config in PAGE_CONFIGS.items():
+        for year in years.get(config['link_type'], []):
+            yield f"{config['output_prefix']}-{year}.md", partial(render_year_page, db_path, year, page_type)
 
-    Returns:
-        bool: True if successful
-    """
-    print("\n" + "=" * 60)
-    print("GENERATING INDEX.MD")
-    print("=" * 60)
+    categories = get_all_categories(db_path)
+    for category in categories:
+        yield f'categories/{category_slug(category)}.md', partial(render_category_page, db_path, category)
+    yield '_includes/categories/sidebar.html', partial(render_sidebar, categories)
 
-    try:
-        content = generate_index_content(db_path, docs_dir)
-        index_path = str(Path(docs_dir) / 'index.md')
-        write_index(content, index_path)
-        print(f"  ✓ index.md: regenerated")
-        return True
-    except Exception as e:
-        print(f"  ⚠ index.md: failed ({e})")
+    if wrapped:
+        for report in sorted(docs.glob('*-wrapped.md'), reverse=True):  # Reads the year pages
+            yield report.name, partial(_render_wrapped, report.name.split('-')[0], db_path, docs)
+
+    yield 'assets/source-race.svg', partial(_render_race_chart, db_path)
+    yield 'index.md', partial(generate_index_content, db_path, str(docs))  # Links to the pages that exist
+
+
+def _render_wrapped(year, db_path, docs):
+    return generate_markdown_report(generate_wrapped_report(int(year), db_path, docs))
+
+
+def _render_race_chart(db_path):
+    from source_race_plot import render_race_plot  # Here so a matplotlib problem only costs the chart
+    return render_race_plot(db_path)
+
+
+def _write_if_changed(path, content):
+    """Return whether the file had to be written"""
+    data = content.encode('utf-8')
+    if path.exists() and path.read_bytes() == data:
         return False
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(data)
+    return True
 
 
 def main():
-    """Main entry point."""
     parser = argparse.ArgumentParser(
-        description='Rebuild all generated markdown files from database',
+        description='Rebuild the generated pages from the database',
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:
-  ./rebuild_all.py                 # Incremental rebuild (skip unchanged files)
-  ./rebuild_all.py --force         # Force regeneration of all files
-  ./rebuild_all.py --db custom.db  # Use custom database
+  ./rebuild_all.py                 # Write every page that changed
+  ./rebuild_all.py --wrapped       # Also rebuild the existing Wrapped reports
+  ./rebuild_all.py --db custom.db  # Use another database
         """
     )
-
-    parser.add_argument('--db', default='ridehome.db',
-                        help='Database path (default: ridehome.db)')
-    parser.add_argument('--docs', default='docs',
-                        help='Docs directory (default: docs)')
-    parser.add_argument('--force', action='store_true',
-                        help='Force regeneration of all files (skip hash checks)')
-
+    parser.add_argument('--db', default='ridehome.db', help='Database path (default: ridehome.db)')
+    parser.add_argument('--docs', default='docs', help='Docs directory (default: docs)')
+    parser.add_argument('--wrapped', action='store_true', help='Also rebuild the existing Wrapped reports')
     args = parser.parse_args()
 
-    # Validate database exists
-    if not Path(args.db).exists():
-        print(f"❌ Error: Database not found: {args.db}")
-        sys.exit(1)
+    for path in (args.db, args.docs):
+        if not Path(path).exists():
+            sys.exit(f"❌ Not found: {path}")
 
-    # Validate docs directory exists
-    if not Path(args.docs).exists():
-        print(f"❌ Error: Docs directory not found: {args.docs}")
-        sys.exit(1)
-
-    print("REBUILDING ALL MARKDOWN FILES")
-    print(f"Database: {args.db}")
-    print(f"Output: {args.docs}")
-    print(f"Mode: {'FORCE (regenerate all)' if args.force else 'INCREMENTAL (skip unchanged)'}")
-    print()
-
-    # Track statistics
-    total_generated = 0
-    total_skipped = 0
-
-    # 1. Generate year pages
-    year_stats = rebuild_year_pages(args.db, args.docs, args.force)
-    total_generated += year_stats['written']
-    total_skipped += year_stats['skipped']
-
-    # 2. Generate category pages
-    rebuild_category_pages(args.db, args.docs, args.force)
-
-    # 3. Generate wrapped reports (only if --force)
-    wrapped_count = rebuild_wrapped_reports(args.docs, args.force)
-    total_generated += wrapped_count
-
-    # 4. Generate source race plot (monthly cadence)
-    rebuild_source_race(args.db, args.force)
-
-    # 5. Generate index.md (always regenerate)
-    rebuild_index(args.db, args.docs)
-    total_generated += 1
-
-    # Summary
-    print("\n" + "=" * 60)
-    print("SUMMARY")
-    print("=" * 60)
-    print(f"  Generated: {total_generated} files")
-    if total_skipped > 0:
-        print(f"  Skipped (unchanged): {total_skipped} files")
-    print(f"\n✅ Rebuild complete")
+    result = build_site(args.db, args.docs, wrapped=args.wrapped)
+    print(result.summary())
+    if result.failed:
+        sys.exit(f"❌ These pages failed and keep their previous version: {', '.join(result.failed)}")
 
 
 if __name__ == '__main__':

@@ -13,8 +13,6 @@ from source_race_plot import (
     get_top_sources,
     get_ever_top_n_sources,
     get_monthly_counts,
-    should_regenerate,
-    mark_as_run,
     _all_months_in_range,
     _add_svg_tooltips,
 )
@@ -158,38 +156,6 @@ class TestGetMonthlyCounts(unittest.TestCase):
         self.assertEqual(get_monthly_counts(self.db_path, [], lookback_months=24), {})
 
 
-class TestShouldRegenerate(unittest.TestCase):
-
-    def setUp(self):
-        tf = tempfile.NamedTemporaryFile(delete=False, suffix='.state')
-        self.state_file = tf.name
-        tf.close()
-        os.unlink(self.state_file)
-
-    def tearDown(self):
-        if os.path.exists(self.state_file):
-            os.unlink(self.state_file)
-
-    def test_true_when_no_state_file(self):
-        self.assertTrue(should_regenerate(self.state_file))
-
-    def test_false_when_current_month(self):
-        with open(self.state_file, 'w') as f:
-            f.write(datetime.now().strftime('%Y-%m'))
-        self.assertFalse(should_regenerate(self.state_file))
-
-    def test_true_when_old_month(self):
-        with open(self.state_file, 'w') as f:
-            f.write('2024-01')
-        self.assertTrue(should_regenerate(self.state_file))
-
-    def test_mark_as_run_creates_state(self):
-        mark_as_run(self.state_file)
-        self.assertTrue(os.path.exists(self.state_file))
-        self.assertFalse(should_regenerate(self.state_file))
-
-
-
 class TestGetEverTopNSources(unittest.TestCase):
     """Test 'ever ranked in top N for any month' source selection."""
 
@@ -255,45 +221,26 @@ class TestGetEverTopNSources(unittest.TestCase):
 class TestAddSvgTooltips(unittest.TestCase):
     """Test SVG <title> injection for hover tooltips."""
 
-    def _write_svg(self, content):
-        f = tempfile.NamedTemporaryFile(delete=False, suffix='.svg', mode='w', encoding='utf-8')
-        f.write(content)
-        f.close()
-        return f.name
-
-    def _read_svg(self, path):
-        with open(path, encoding='utf-8') as f:
-            return f.read()
-
-    def tearDown(self):
-        if hasattr(self, '_svg_path') and os.path.exists(self._svg_path):
-            os.unlink(self._svg_path)
-
     def test_inserts_title_into_matching_group(self):
-        self._svg_path = self._write_svg('<svg><g id="dot-Bloomberg-0"></g></svg>')
-        _add_svg_tooltips(self._svg_path, {'dot-Bloomberg-0': 'Bloomberg • Jan \'25: 12'})
-        result = self._read_svg(self._svg_path)
+        svg = '<svg><g id="dot-Bloomberg-0"></g></svg>'
+        result = _add_svg_tooltips(svg, {'dot-Bloomberg-0': 'Bloomberg • Jan \'25: 12'})
         self.assertIn('<g id="dot-Bloomberg-0"><title>Bloomberg', result)
         self.assertIn('12</title>', result)
 
     def test_escapes_special_characters(self):
-        self._svg_path = self._write_svg('<svg><g id="dot-X-0"></g></svg>')
-        _add_svg_tooltips(self._svg_path, {'dot-X-0': 'A & B <em>'})
-        result = self._read_svg(self._svg_path)
+        svg = '<svg><g id="dot-X-0"></g></svg>'
+        result = _add_svg_tooltips(svg, {'dot-X-0': 'A & B <em>'})
         self.assertIn('A &amp; B &lt;em&gt;', result)
 
     def test_ignores_unmatched_gids(self):
         original = '<svg><g id="other-group"></g></svg>'
-        self._svg_path = self._write_svg(original)
-        _add_svg_tooltips(self._svg_path, {'dot-Missing-0': 'nope'})
-        self.assertEqual(self._read_svg(self._svg_path), original)
+        self.assertEqual(_add_svg_tooltips(original, {'dot-Missing-0': 'nope'}), original)
 
     def test_handles_multiple_tooltips(self):
-        self._svg_path = self._write_svg(
+        svg = (
             '<svg><g id="dot-A-0"></g><g id="dot-B-0"></g></svg>'
         )
-        _add_svg_tooltips(self._svg_path, {'dot-A-0': 'Alpha', 'dot-B-0': 'Beta'})
-        result = self._read_svg(self._svg_path)
+        result = _add_svg_tooltips(svg, {'dot-A-0': 'Alpha', 'dot-B-0': 'Beta'})
         self.assertIn('<title>Alpha</title>', result)
         self.assertIn('<title>Beta</title>', result)
 

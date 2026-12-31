@@ -18,6 +18,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - **`extract.py --dry-run`** lists what would be added or corrected without saving, and **`--date`** processes episodes from specific days, however old
 
 ### Changed
+- **Site build has one outcome** - `build_site()` in `rebuild_all.py` builds every page and returns what was written, unchanged or failed
+  - Every daily run builds the site, so a page that failed is repaired by the next run
+  - A page that fails keeps its previous version, the others are written, and the run fails naming it. The workflow still commits new links
+  - `rebuild_all.py --force` is now `--wrapped`, since unchanged files are skipped anyway
+  - The race chart is redrawn on every build and is identical for the same data, instead of changing about 1,100 lines a day
 - **Categorization has one home** - New `link_categorizer.py` finds uncategorized links, retries, saves and reports; `claude_categorizer.py` now only makes the Claude call
   - `extract.py` categorizes once after storing both link types, then rebuilds the site once if links were added or categorized
   - `backfill_ai_categories.py` is a thin command over the same module
@@ -31,6 +36,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   - A GitHub Actions warning appears when recent notes mention links or longreads but none could be read
 
 ### Fixed
+- **Failed site builds passed quietly** - The run stayed green and the pages stayed old until a link changed
+- **The New York Times appeared twice in the race chart** - "The New York Times" is now stored as "NYTimes". Likewise "The Washington Post" is stored as "Washington Post" and "Venture Beat" as "VentureBeat"
 - **Category names on the homepage** - "Fintech" and "Ipo" now read "FinTech" and "IPO"
 - **Miscategorized link** - T-Mobile live translation (2026-02-11) moved from Automotive/Mobility to Other Tech News
 - **Second episode on a day was skipped** - Only episodes dated after the newest stored link were considered, which lost the evening episode of November 10, 2026. Year pages and the homepage also merged same-day episodes; they now keep them apart
@@ -44,6 +51,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - **README** - Setup, rebuild and test commands match the current scripts and `uv`; references to deleted files are gone (thanks @rlorenzo, #29)
 
 ### Removed
+- The separate commands of the year, category, homepage and status generators, `source_race_plot.py --force`, and the `.source_race_last_run` marker file
 - `extract.py` options `--type`, `--print`, `--skip-db` and `--yes`, the unused `showlinks.py`, and the `html2text` dependency
 - `test_normalize.py` and `test_categorizer_retry.py` (no assertions; the second called the live API), the categorizer demo and `invalid_categories.log`
 

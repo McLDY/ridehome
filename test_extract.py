@@ -14,32 +14,25 @@ from unittest.mock import patch
 import extract
 from episode_ingest import IngestResult
 from link_categorizer import CategorizationResult
+from rebuild_all import BuildResult
 
 
-class TestCategorizeAndRebuild(unittest.TestCase):
-    def finish(self, added, result, env=None):
-        """Run the step with a canned categorization result; return (rebuilt, output)."""
+class TestCategorize(unittest.TestCase):
+    def categorize(self, result, env=None):
+        """Run the step with a canned categorization result; return its output."""
         outcome = {'side_effect': result} if isinstance(result, Exception) else {'return_value': result}
         with patch('extract.categorize_links', **outcome), \
-                patch('extract.rebuild_site') as rebuild, \
                 patch.dict(os.environ, env or {}, clear=True), \
                 contextlib.redirect_stdout(io.StringIO()) as out:
-            extract.categorize_and_rebuild(added)
-        return rebuild.call_count, out.getvalue()
+            extract.categorize()
+        return out.getvalue()
 
-    def test_rebuilds_once_when_links_were_added(self):
-        self.assertEqual(self.finish(3, CategorizationResult(categorized=3))[0], 1)
-
-    def test_rebuilds_when_only_old_links_were_repaired(self):
-        self.assertEqual(self.finish(0, CategorizationResult(categorized=1))[0], 1)
-
-    def test_no_rebuild_when_nothing_changed(self):
-        self.assertEqual(self.finish(0, CategorizationResult()), (0, ''))
+    def test_silent_when_there_is_nothing_to_do(self):
+        self.assertEqual(self.categorize(CategorizationResult()), '')
 
     def test_leftovers_become_a_github_warning(self):
         result = CategorizationResult(leftovers=[(1, 'First'), (2, '50%\nsecond')], error='no key')
-        rebuilt, output = self.finish(0, result, {'GITHUB_ACTIONS': 'true'})
-        self.assertEqual(rebuilt, 0)
+        output = self.categorize(result, {'GITHUB_ACTIONS': 'true'})
         warnings = [line for line in output.splitlines() if line.startswith('::warning')]
         self.assertEqual(len(warnings), 1)
         self.assertIn('title=Link categorization::2 links still uncategorized', warnings[0])
@@ -48,14 +41,13 @@ class TestCategorizeAndRebuild(unittest.TestCase):
         self.assertIn('50%25%0Asecond', warnings[0])
 
     def test_leftovers_are_plain_text_outside_github(self):
-        output = self.finish(0, CategorizationResult(leftovers=[(1, 'First')]))[1]
+        output = self.categorize(CategorizationResult(leftovers=[(1, 'First')]))
         self.assertNotIn('::warning', output)
         self.assertIn('1 link still uncategorized', output)
 
-    def test_new_links_are_published_even_if_categorizing_crashes(self):
-        rebuilt, output = self.finish(2, RuntimeError('database is locked'))
-        self.assertEqual(rebuilt, 1)
-        self.assertIn('database is locked', output)
+    def test_a_crash_is_only_a_warning(self):
+        """New links must still be published"""
+        self.assertIn('database is locked', self.categorize(RuntimeError('database is locked')))
 
 
 class TestFetchEpisodes(unittest.TestCase):
@@ -80,28 +72,37 @@ class TestFetchEpisodes(unittest.TestCase):
 
 
 class TestMain(unittest.TestCase):
-    def run_main(self, *argv, result=None):
+    def run_main(self, *argv, result=None, build=None):
         with patch.object(sys, 'argv', ['extract.py', *argv]), \
                 patch('extract.fetch_episodes', return_value=['episode']), \
                 patch('extract.ingest_episodes', return_value=result or IngestResult()) as ingest, \
-                patch('extract.categorize_and_rebuild') as finish, \
-                patch('extract.update_homepage_status') as status, \
+                patch('extract.categorize') as self.categorize, \
+                patch('extract.build_site', return_value=build or BuildResult()) as self.build, \
                 patch.dict(os.environ, {'GITHUB_ACTIONS': 'true'}), \
-                contextlib.redirect_stdout(io.StringIO()) as out:
+                contextlib.redirect_stdout(io.StringIO()) as self.out:
             extract.main()
-        return ingest, finish, status, out.getvalue()
+        return ingest, self.out.getvalue()
 
-    def test_additions_and_corrections_both_count_as_changes(self):
-        ingest, finish, status, _ = self.run_main(result=IngestResult(added=2, corrected=1))
+    def test_builds_the_site_even_when_no_link_changed(self):
+        """So a page that failed last time is repaired"""
+        ingest, _ = self.run_main()
         ingest.assert_called_once_with(['episode'], dates=None, dry_run=False)
-        finish.assert_called_once_with(3)
-        status.assert_called_once_with()
+        self.categorize.assert_called_once_with()
+        self.build.assert_called_once_with()
+
+    def test_failed_page_fails_the_run_and_is_named(self):
+        with self.assertRaises(SystemExit) as failure:
+            self.run_main(build=BuildResult(failed={'index.md': 'KeyError: x'}))
+        self.assertTrue(failure.exception.code)
+        errors = [line for line in self.out.getvalue().splitlines() if line.startswith('::error')]
+        self.assertEqual(len(errors), 1)
+        self.assertIn('index.md: KeyError: x', errors[0])
 
     def test_dry_run_stops_after_reporting(self):
-        ingest, finish, status, output = self.run_main('--dry-run', result=IngestResult(added=1, changes=['+ A']))
+        ingest, output = self.run_main('--dry-run', result=IngestResult(added=1, changes=['+ A']))
         ingest.assert_called_once_with(['episode'], dates=None, dry_run=True)
-        finish.assert_not_called()
-        status.assert_not_called()
+        self.categorize.assert_not_called()
+        self.build.assert_not_called()
         self.assertIn('+ A', output)
 
     def test_dates(self):
@@ -109,7 +110,7 @@ class TestMain(unittest.TestCase):
         ingest.assert_called_once_with(['episode'], dates=[date(2026, 11, 10), date(2026, 1, 30)], dry_run=False)
 
     def test_warns_only_about_unreadable_notes(self):
-        output = self.run_main(result=IngestResult(unreadable=['Broken'], without_links=['Broken', 'Special']))[3]
+        output = self.run_main(result=IngestResult(unreadable=['Broken'], without_links=['Broken', 'Special']))[1]
         warnings = [line for line in output.splitlines() if line.startswith('::warning')]
         self.assertEqual(len(warnings), 1)
         self.assertIn('Broken', warnings[0])
