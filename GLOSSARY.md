@@ -4,6 +4,9 @@ An archive of the links shared on The Ride Home podcast, sorted by topic and pub
 
 ## Language
 
+**Archive**:
+Every **Link** ever stored, newest **Episode** first. All pages are made from it.
+
 **Episode**:
 One release in the podcast feed, identified by its feed id. Its title, date and notes can change after release, and two can share a day.
 _Avoid_: Entry, post
