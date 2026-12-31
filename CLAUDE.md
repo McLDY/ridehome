@@ -64,8 +64,11 @@ uv run python test_html_parser.py TestLinksExtraction.test_extracts_ul_after_lin
 2. **Episode ingest** (`episode_ingest.py`): from feed episodes to stored links
    - Considers the episodes from the last 14 days on every run, or those named with `--date`
    - Matches episodes by feed id (`episode_guid`), because titles and dates change and two episodes can share a day
-   - The host edits notes after release: new links are added, a changed title or address is corrected, nothing is deleted
+   - The host edits notes after release: new links are added, a changed title, address or source is corrected, nothing is deleted
    - Warns when recent notes mention links or longreads but none could be read
+
+   - Source names live in `sources.py`. To merge or rename one, edit its lists; the next run applies them to every stored link
+   - The name in the notes wins over the address, and an unlisted name is stored exactly as written. Sections (Bloomberg Opinion) keep their own name
 
 3. **Notes parsing** (`html_parser.py`): the notes are **created by humans** and **highly inconsistent**
    - `find_links_section(html)`: show links, falling back to the first `<ul>`

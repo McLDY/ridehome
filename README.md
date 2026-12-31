@@ -48,6 +48,7 @@ ls docs/
 extract.py              # Daily update command
 episode_ingest.py       # Stores links from recent episodes
 html_parser.py          # HTML parsing logic
+sources.py              # Source names: one per publication, however it is spelled
 db_schema.py            # SQLite schema
 db_writer.py            # Database writer
 categories.py           # Category names, slugs and page addresses
@@ -73,6 +74,7 @@ docs/                   # GitHub Pages site output
 test_html_parser.py     # HTML parsing tests
 test_markdown_parser.py # Markdown parsing tests
 test_episode_ingest.py  # Ingest tests (made-up episodes, temp database)
+test_sources.py         # Source name tests
 test_link_categorizer.py # Categorization tests (fake Claude, temp database)
 test_rebuild_all.py     # Site build tests (whole site in a temp folder)
 ```

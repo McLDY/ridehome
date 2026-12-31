@@ -13,11 +13,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   - Styles in `docs/assets/main.scss` are scoped with `.post-content:has(.festive-wrapped)`; the rest of the site is untouched
   - Light/dark theme aware with WCAG AA text colors; respects `prefers-reduced-motion` (lights stop twinkling, snow stops) and hides decorations when printing
 
-- **`GLOSSARY.md`** - Defines Link, Category, Uncategorized, Other Tech News, Wrapped and Company Mention
+- **`GLOSSARY.md`** - Defines Link, Category, Uncategorized, Other Tech News, Source, Wrapped and Company Mention
 
 - **`extract.py --dry-run`** lists what would be added or corrected without saving, and **`--date`** processes episodes from specific days, however old
 
 ### Changed
+- **Source identity has one home** - New `sources.py` settles the source of every link, replacing `source_normalizer.py` and `migrate_sources.py`
+  - Capitals, spaces, punctuation and a leading "The" no longer matter, so "9to5 Mac" and "9to5Mac" are one source
+  - Different names for one outlet are merged: Twitter and X are "Twitter/X", Associated Press is "AP", BBC News is "BBC", NYMag is "New York Magazine"
+  - Every daily run applies the lists to all stored links, so a new spelling is one edit
+  - 888 links were updated, leaving 980 different sources instead of 1,072. All Wrapped reports were rewritten with the new names
 - **Wrapped counts from the database** - `year_wrapped.py` no longer reads its numbers back out of the year pages. All reports from 2018 to 2026 were rewritten
   - Claude Sonnet 5.6 writes the closing paragraph from the year's titles (new `claude_summarizer.py`), replacing the fixed sentences in the script
   - The bottom line says which episodes are covered instead of when the page was generated
@@ -45,6 +50,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   - A GitHub Actions warning appears when recent notes mention links or longreads but none could be read
 
 ### Fixed
+- **Source names were cut short** - A single hyphen or slash was taken for "Author/Publication", so "Ming-Chi Kuo" became "Ming" and "24/7WallStreet" became "24". The original names were restored from the feed and git history
+- **Links without a source** - 176 links had none although the notes name one
+- **Sources corrected by the host after release** were not picked up
 - **Wrapped counted Friday episodes twice** - An episode with both show links and longreads now counts once, so the 2025 total goes from 292 to 243
 - **Wrapped company mentions were about twice too high** - Addresses, sources and episode titles counted too. A mention is now a link whose title names the company, so OpenAI in 2025 goes from 391 to 198
 - **Failed site builds passed quietly** - The run stayed green and the pages stayed old until a link changed
