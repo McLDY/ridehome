@@ -53,6 +53,7 @@ db_writer.py            # Database writer
 categories.py           # Category names, slugs and page addresses
 link_categorizer.py     # Categorizes every uncategorized link, saves, retries
 claude_categorizer.py   # The Claude call used by link_categorizer.py
+source_race_plot.py     # Data for the homepage's Source Trends chart
 year_wrapped.py         # Yearly summary generator
 load_db.py              # Import markdown files to database
 rebuild_all.py          # Builds the site: writes every page that changed

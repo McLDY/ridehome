@@ -46,12 +46,12 @@ class TestBuildSite(unittest.TestCase):
         self.assertEqual(result.failed, {})
         self.assertEqual(sorted(result.written), sorted([
             f'all-links-{YEAR}.md', f'longreads-{YEAR}.md', 'categories/gaming.md', 'categories/ipo.md',
-            '_includes/categories/sidebar.html', 'assets/source-race.svg', 'index.md']))
+            '_includes/categories/sidebar.html', '_includes/source-race.html', 'index.md']))
         for name in result.written:
             self.assertTrue((self.docs / name).stat().st_size, name)
 
     def test_second_build_changes_nothing(self):
-        """Includes the chart, which used to differ on every build"""
+        """Includes the race chart data"""
         written = self.build().written
         again = self.build()
         self.assertEqual((again.written, sorted(again.unchanged)), ([], sorted(written)))
@@ -60,19 +60,19 @@ class TestBuildSite(unittest.TestCase):
         self.build()
         self.add('Third', 'showlink', 'IPO')
         self.assertEqual(sorted(self.build().written), sorted([
-            f'all-links-{YEAR}.md', 'categories/ipo.md', 'assets/source-race.svg', 'index.md']))
+            f'all-links-{YEAR}.md', 'categories/ipo.md', '_includes/source-race.html', 'index.md']))
 
     def test_failed_page_keeps_its_old_version_and_the_rest_are_written(self):
         self.build()
-        before = (self.docs / 'assets/source-race.svg').read_bytes()
+        before = (self.docs / '_includes/source-race.html').read_bytes()
         self.add('Third', 'showlink', 'IPO')
-        with patch('source_race_plot.render_race_plot', side_effect=RuntimeError('boom')):
+        with patch('rebuild_all.render_race_plot', side_effect=RuntimeError('boom')):
             result = self.build()
-        self.assertEqual(result.failed, {'assets/source-race.svg': 'RuntimeError: boom'})
-        self.assertEqual((self.docs / 'assets/source-race.svg').read_bytes(), before)
+        self.assertEqual(result.failed, {'_includes/source-race.html': 'RuntimeError: boom'})
+        self.assertEqual((self.docs / '_includes/source-race.html').read_bytes(), before)
         self.assertIn('Third', (self.docs / 'categories/ipo.md').read_text())
         self.assertIn('index.md', result.written)
-        self.assertEqual(self.build().written, ['assets/source-race.svg'])  # The next build repairs it
+        self.assertEqual(self.build().written, ['_includes/source-race.html'])  # The next build repairs it
 
     def test_wrapped_reports_are_only_rebuilt_on_request(self):
         self.build()

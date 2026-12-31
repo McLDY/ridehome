@@ -3,18 +3,24 @@
 """
 Tests for source_race_plot.py
 """
+import contextlib
+import io
 import os
 import sqlite3
 import tempfile
 import unittest
 from datetime import datetime, timedelta
+from pathlib import Path
+
+from bs4 import BeautifulSoup
 
 from source_race_plot import (
     get_top_sources,
     get_ever_top_n_sources,
     get_monthly_counts,
     _all_months_in_range,
-    _add_svg_tooltips,
+    generate_race_plot,
+    render_race_plot,
 )
 
 
@@ -218,94 +224,56 @@ class TestGetEverTopNSources(unittest.TestCase):
             os.unlink(db)
 
 
-class TestAddSvgTooltips(unittest.TestCase):
-    """Test SVG <title> injection for hover tooltips."""
+class TestRenderRacePlot(unittest.TestCase):
+    """The table the browser script draws the chart from."""
 
-    def test_inserts_title_into_matching_group(self):
-        svg = '<svg><g id="dot-Bloomberg-0"></g></svg>'
-        result = _add_svg_tooltips(svg, {'dot-Bloomberg-0': 'Bloomberg • Jan \'25: 12'})
-        self.assertIn('<g id="dot-Bloomberg-0"><title>Bloomberg', result)
-        self.assertIn('12</title>', result)
+    def render(self, links, **options):
+        db_path = _make_test_db(links)
+        self.addCleanup(os.unlink, db_path)
+        return render_race_plot(db_path=db_path, **options)
 
-    def test_escapes_special_characters(self):
-        svg = '<svg><g id="dot-X-0"></g></svg>'
-        result = _add_svg_tooltips(svg, {'dot-X-0': 'A & B <em>'})
-        self.assertIn('A &amp; B &lt;em&gt;', result)
+    def links(self, *counts):
+        """Links from the first of this month, enough to not be dropped as a partial month"""
+        day = datetime.now().replace(day=1).strftime('%Y-%m-%d')
+        return [(day, source) for source, count in counts for _ in range(count)]
 
-    def test_ignores_unmatched_gids(self):
-        original = '<svg><g id="other-group"></g></svg>'
-        self.assertEqual(_add_svg_tooltips(original, {'dot-Missing-0': 'nope'}), original)
+    def table(self, content):
+        soup = BeautifulSoup(content, 'html.parser')
+        return [[cell.get_text() for cell in row.find_all(['th', 'td'])] for row in soup.select('table tr')]
 
-    def test_handles_multiple_tooltips(self):
-        svg = (
-            '<svg><g id="dot-A-0"></g><g id="dot-B-0"></g></svg>'
-        )
-        result = _add_svg_tooltips(svg, {'dot-A-0': 'Alpha', 'dot-B-0': 'Beta'})
-        self.assertIn('<title>Alpha</title>', result)
-        self.assertIn('<title>Beta</title>', result)
+    def test_table_has_a_column_per_source_and_a_row_per_month(self):
+        rows = self.table(self.render(self.links(('Bloomberg', 40), ('WSJ', 15)), lookback_months=3))
+        self.assertEqual(rows[0], ['Month', 'Bloomberg', 'WSJ'])
+        self.assertEqual(rows[-1], [datetime.now().strftime('%b %Y'), '40', '15'])
+        self.assertEqual(len(rows), 3)  # The oldest month is empty, so it is dropped
 
+    def test_escapes_source_names(self):
+        content = self.render(self.links(('A & B <em>', 60)), lookback_months=1)
+        self.assertIn('A &amp; B &lt;em&gt;', content)
+        self.assertEqual(self.table(content)[0], ['Month', 'A & B <em>'])
 
-class TestGenerateRacePlotSVG(unittest.TestCase):
-    """Smoke test: generate_race_plot produces a non-empty SVG file."""
+    def test_no_blank_lines_that_would_end_the_html_block_in_markdown(self):
+        content = self.render(self.links(('Bloomberg', 60)), lookback_months=1)
+        self.assertNotIn('\n\n', content)
 
-    def setUp(self):
-        today = datetime.now()
-        # Spread links across a few months so there's enough data to plot
-        links = []
-        for delta_months in range(5):
-            m = today.month - delta_months
-            y = today.year
-            if m <= 0:
-                m += 12
-                y -= 1
-            date_str = today.replace(year=y, month=m, day=1).strftime('%Y-%m-%d')
-            for src in ['Bloomberg', 'The Verge', 'TechCrunch']:
-                links.extend([(date_str, src)] * 15)
+    def test_none_without_data(self):
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertIsNone(self.render([]))
 
-        self.db_path = _make_test_db(links)
-        self.out_file = tempfile.NamedTemporaryFile(
-            delete=False, suffix='.svg'
-        ).name
+    def test_every_script_hook_is_in_the_markup(self):
+        content = self.render(self.links(('Bloomberg', 60)), lookback_months=1)
+        self.assertIn('id="source-race"', content)
+        self.assertIn('class="race-data"', content)
+        self.assertIn('/assets/js/source-race.js', content)
+        self.assertTrue(Path('docs/assets/js/source-race.js').exists())
 
-    def tearDown(self):
-        os.unlink(self.db_path)
-        if os.path.exists(self.out_file):
-            os.unlink(self.out_file)
-
-    def test_creates_svg_file(self):
-        from source_race_plot import generate_race_plot
-        generate_race_plot(
-            db_path=self.db_path,
-            output_path=self.out_file,
-            top_n=3,
-            lookback_months=6,
-        )
-        self.assertTrue(os.path.exists(self.out_file))
-        self.assertGreater(os.path.getsize(self.out_file), 0)
-
-    def test_output_is_valid_svg(self):
-        from source_race_plot import generate_race_plot
-        generate_race_plot(
-            db_path=self.db_path,
-            output_path=self.out_file,
-            top_n=3,
-            lookback_months=6,
-        )
-        with open(self.out_file, 'r') as f:
-            content = f.read()
-        self.assertIn('<svg', content)
-
-    def test_svg_contains_tooltip_titles(self):
-        from source_race_plot import generate_race_plot
-        generate_race_plot(
-            db_path=self.db_path,
-            output_path=self.out_file,
-            top_n=3,
-            lookback_months=6,
-        )
-        with open(self.out_file, 'r') as f:
-            content = f.read()
-        self.assertIn('<title>', content)
+    def test_saves_the_file(self):
+        db_path = _make_test_db(self.links(('Bloomberg', 60)))
+        self.addCleanup(os.unlink, db_path)
+        with tempfile.TemporaryDirectory() as folder, contextlib.redirect_stdout(io.StringIO()):
+            output = Path(folder) / 'new' / 'race.html'
+            generate_race_plot(output_path=str(output), db_path=db_path, lookback_months=1)
+            self.assertIn('Bloomberg', output.read_text())
 
 
 if __name__ == '__main__':

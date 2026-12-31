@@ -77,6 +77,7 @@ uv run python test_html_parser.py TestLinksExtraction.test_extracts_ul_after_lin
    - The `generate_*.py` modules only return text; add a page by adding it to `_pages()`
    - A page that fails keeps its previous version, the rest are written, and the daily run fails naming it. The workflow still commits, so new links are never lost
    - The same data must give the same text (no timestamps or random ids), or every run commits a change
+   - The Source Trends chart: `source_race_plot.py` writes a data table (`_includes/source-race.html`), `docs/assets/js/source-race.js` draws from it
    - Wrapped reports are only rebuilt with `--wrapped`
 
 ### Link Categorization

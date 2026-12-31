@@ -567,6 +567,187 @@ button:focus {
   font-size: 1.75em;
 }
 
+/* Series colors in a colorblind-checked order; a 9th source and beyond stay neutral */
+.source-race-section {
+  --series: var(--text-secondary);
+}
+.race-series-1 { --series: #{$blue}; }
+.race-series-2 { --series: #{$orange}; }
+.race-series-3 { --series: #{$cyan}; }
+.race-series-4 { --series: #{$yellow}; }
+.race-series-5 { --series: #{$magenta}; }
+.race-series-6 { --series: #{$green}; }
+.race-series-7 { --series: #{$violet}; }
+.race-series-8 { --series: #{$red}; }
+
+.source-race-section .status-updated + .status-updated {
+  margin-top: -1.25em;
+}
+
+.race-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em;
+  margin-bottom: 0.75em;
+}
+
+.race-legend button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  min-height: 32px;
+  padding: 0.2em 0.7em;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 0.85em;
+  cursor: pointer;
+}
+
+.race-legend button::before {
+  content: "";
+  width: 16px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--series);
+}
+
+.race-legend button:hover {
+  border-color: var(--border-color);
+}
+
+.race-legend button[aria-pressed="true"] {
+  border-color: var(--series);
+  box-shadow: inset 0 0 0 1px var(--series);
+}
+
+.has-selection .race-legend button[aria-pressed="false"]::before {
+  opacity: 0.35;
+}
+
+.race-legend button:focus-visible,
+.race-plot svg:focus-visible {
+  outline: 3px solid var(--focus-indicator);
+  outline-offset: 2px;
+}
+
+.race-plot {
+  position: relative;
+  background: var(--bg-primary);
+  border-radius: 6px;
+}
+
+.race-plot svg {
+  display: block;
+  width: 100%;
+}
+
+.race-plot text {
+  fill: var(--text-primary);
+  font-size: 12px;
+}
+
+.race-grid {
+  stroke: var(--border-color);
+  stroke-opacity: 0.35;
+}
+
+.race-line {
+  transition: opacity 0.15s ease;
+}
+
+.race-line path {
+  fill: none;
+  stroke: var(--series);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.race-line circle {
+  fill: var(--series);
+}
+
+.has-selection .race-line {
+  opacity: 0.12;
+}
+
+.has-selection .race-line.is-selected {
+  opacity: 1;
+}
+
+.race-line.is-selected path {
+  stroke-width: 3;
+}
+
+.race-marker {
+  fill: none;
+  stroke: var(--text-secondary);
+  stroke-width: 2;
+}
+
+.race-tooltip {
+  position: absolute;
+  z-index: 1;
+  padding: 0.4em 0.7em;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 0.85em;
+  line-height: 1.4;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.race-tooltip[hidden] {
+  display: none;
+}
+
+.race-tooltip strong {
+  color: var(--text-secondary);
+}
+
+.race-data {
+  margin-top: 1em;
+}
+
+.race-data summary {
+  cursor: pointer;
+}
+
+.race-table-scroll {
+  overflow-x: auto;
+  margin-top: 0.75em;
+}
+
+.race-table-scroll table {
+  margin: 0;
+  font-size: 0.8em;
+  font-variant-numeric: tabular-nums;
+}
+
+.race-table-scroll th,
+.race-table-scroll td {
+  border-color: var(--border-color);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  padding: 0.3em 0.6em;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.race-table-scroll th:first-child {
+  text-align: left;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .race-line {
+    transition: none;
+  }
+}
+
 /* ========================================
    Recent Content - 3-Column Featured Grid
    ======================================== */

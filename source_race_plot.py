@@ -1,59 +1,24 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Source Race Plot — Horse Race chart of top news sources over time.
-Generates an SVG line chart showing monthly link counts for the top N sources
-over the last 24 months.
+Source race: the homepage section comparing the top news sources month by month.
+
+Writes a plain HTML table of links per month. docs/assets/js/source-race.js reads
+that table and draws the interactive chart; without JavaScript the table remains.
 
 Usage:
     uv run source_race_plot.py           # Generate (rebuild_all.py does this too)
-    uv run source_race_plot.py --top 15  # Show top 15 sources
-    uv run source_race_plot.py --output docs/assets/source-race.svg
+    uv run source_race_plot.py --top 15  # Sources that ever reached the top 15
 """
 import argparse
-import io
 import os
 import sqlite3
 import sys
 from datetime import datetime, date
-
-import matplotlib
-matplotlib.use('Agg')
-# Use browser fonts — keeps the SVG small and lets the page's own font stack
-# render the text, so it matches the surrounding typography exactly.
-matplotlib.rcParams['svg.fonttype'] = 'none'
-matplotlib.rcParams['svg.hashsalt'] = 'ridehome'  # Ids are random without it
-matplotlib.rcParams['font.family'] = 'sans-serif'
-matplotlib.rcParams['font.sans-serif'] = [
-    '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue',
-    'Helvetica', 'Arial', 'sans-serif',
-]
-import matplotlib.pyplot as plt
-import matplotlib.ticker as ticker
-
-# ── Solarized Light palette (matches docs/assets/main.scss) ──────────────────
-_BG_PRIMARY   = '#fdf6e3'  # base3  — page background
-_BG_SECONDARY = '#eee8d5'  # base2  — card / legend background
-_TEXT_PRIMARY   = '#556873'  # base00-accessible — body text
-_TEXT_SECONDARY = '#485e6a'  # base01-accessible — headings
-_BORDER_COLOR   = '#93a1a1'  # base1  — borders and grid lines
-
-# Solarized accent colors for the race lines, in visual-distinctiveness order
-_LINE_COLORS = [
-    '#268bd2',  # blue
-    '#dc322f',  # red
-    '#2aa198',  # cyan
-    '#d33682',  # magenta
-    '#859900',  # green
-    '#b58900',  # yellow
-    '#6c71c4',  # violet
-    '#cb4b16',  # orange
-    '#586e75',  # base01 — dark slate (9th source)
-    '#073642',  # base02 — very dark teal (10th source)
-]
+from html import escape
 
 DEFAULT_DB = 'ridehome.db'
-DEFAULT_OUTPUT = 'docs/assets/source-race.svg'
+DEFAULT_OUTPUT = 'docs/_includes/source-race.html'
 DEFAULT_TOP_N = 5
 DEFAULT_LOOKBACK = 24
 MIN_MONTH_TOTAL = 50  # exclude first month if too few links (likely a partial month)
@@ -154,156 +119,72 @@ def get_monthly_counts(db_path, sources, lookback_months=DEFAULT_LOOKBACK):
     return result
 
 
-def _add_svg_tooltips(content, tooltips_by_gid):
-    """Post-process the SVG text and return it: strip fixed pt dimensions and inject tooltips.
-
-    Removing matplotlib's fixed width/height lets the SVG scale responsively
-    when embedded via <object> — the viewBox handles aspect ratio instead.
-
-    The <title> injection gives native browser tooltips (plain text on hover)
-    for each data-point dot, no JavaScript required.
-    """
-    import html
-    import re
-
-    # Remove fixed pt dimensions so the SVG scales to fill its container
-    content = re.sub(r' width="[\d.]+pt" height="[\d.]+pt"', '', content, count=1)
-
-    for gid, tip in tooltips_by_gid.items():
-        marker = f'<g id="{gid}">'
-        if marker in content:
-            content = content.replace(
-                marker,
-                f'{marker}<title>{html.escape(tip)}</title>',
-                1,
-            )
-    return content
-
-
 def render_race_plot(
     db_path=DEFAULT_DB,
     top_n=DEFAULT_TOP_N,
     lookback_months=DEFAULT_LOOKBACK,
 ):
-    """Return the horse race SVG, or None if there is too little data. The same data gives the same text."""
+    """Return the section's HTML, or None if there is too little data. The same data gives the same text."""
     source_names = get_ever_top_n_sources(db_path, top_n, lookback_months)
     if not source_names:
         print('No source data found.')
         return None
 
-    # Totals for legend labels — fetch enough rows to cover every selected source
-    source_totals = dict(
-        get_top_sources(db_path, n=len(source_names) + 20, lookback_months=lookback_months)
-    )
-
     monthly = get_monthly_counts(db_path, source_names, lookback_months)
     all_months = _all_months_in_range(lookback_months)
 
     # Drop the first month if it looks like a partial boundary month
-    if all_months:
-        first_total = sum(monthly[src].get(all_months[0], 0) for src in source_names)
-        if first_total < MIN_MONTH_TOTAL:
-            all_months = all_months[1:]
-
+    if sum(monthly[src][all_months[0]] for src in source_names) < MIN_MONTH_TOTAL:
+        all_months = all_months[1:]
     if not all_months:
         print('Not enough monthly data to plot.')
         return None
 
-    def fmt_month(ym):
-        return datetime.strptime(ym, '%Y-%m').strftime("%b\n'%y")
-
-    x_labels = [fmt_month(m) for m in all_months]
-    x_pos = list(range(len(all_months)))
-    x_last = len(all_months) - 1
-
-    colors = [_LINE_COLORS[i % len(_LINE_COLORS)] for i in range(len(source_names))]
-
-    fig, ax = plt.subplots(figsize=(14, 7), facecolor=_BG_PRIMARY)
-    ax.set_facecolor(_BG_PRIMARY)
-
-    # Remove decorative spines; keep bottom and left in border color
-    ax.spines['top'].set_visible(False)
-    ax.spines['right'].set_visible(False)
-    ax.spines['left'].set_color(_BORDER_COLOR)
-    ax.spines['bottom'].set_color(_BORDER_COLOR)
-    ax.tick_params(colors=_TEXT_PRIMARY, which='both')
-
-    # Plot each source: line + individual scatter dots.
-    # Dots are separate scatter calls (one per data point) so each gets a
-    # unique SVG gid that we can target in post-processing to add <title>
-    # tooltip text.
-    tooltips_by_gid = {}
-
-    for i, src in enumerate(source_names):
-        y = [monthly[src].get(m, 0) for m in all_months]
-        src_id = src.replace(' ', '_').replace('/', '_')
-
-        ax.plot(
-            x_pos, y,
-            color=colors[i],
-            linewidth=2,
-            alpha=0.9,
-            label=f'{src} ({source_totals.get(src, 0):,})',
-            zorder=2,
-        )
-
-        for j, (xi, value) in enumerate(zip(x_pos, y)):
-            gid = f'dot-{src_id}-{j}'
-            month_label = datetime.strptime(all_months[j], '%Y-%m').strftime("%b '%y")
-            ax.scatter([xi], [value], color=colors[i], s=25, zorder=3,
-                       gid=gid, label='_nolegend_')
-            tooltips_by_gid[gid] = f'{src} • {month_label}: {value:,}'
-
-    ax.set_xticks(x_pos)
-    ax.set_xticklabels(x_labels, fontsize=8, color=_TEXT_PRIMARY)
-    ax.yaxis.set_major_locator(ticker.MaxNLocator(integer=True))
-    ax.yaxis.grid(True, color=_BORDER_COLOR, alpha=0.35, linestyle='--', linewidth=0.8)
-    ax.set_axisbelow(True)
-    ax.set_ylabel('Links per month', fontsize=10, color=_TEXT_PRIMARY)
-    ax.yaxis.set_tick_params(labelcolor=_TEXT_PRIMARY)
-    ax.set_title(
-        f'Sources That Reached Top {top_n} — Last {lookback_months} Months',
-        fontsize=13,
-        fontweight='600',
-        color=_TEXT_SECONDARY,
-        pad=12,
-    )
-
-    legend = ax.legend(
-        bbox_to_anchor=(1.01, 1),
-        loc='upper left',
-        fontsize=8,
-        framealpha=1.0,
-        facecolor=_BG_SECONDARY,
-        edgecolor=_BORDER_COLOR,
-        title='Source (total links)',
-        title_fontsize=8,
-    )
-    legend.get_title().set_color(_TEXT_SECONDARY)
-    for text in legend.get_texts():
-        text.set_color(_TEXT_PRIMARY)
-
-    svg = io.StringIO()
-    fig.savefig(svg, format='svg', bbox_inches='tight', facecolor=_BG_PRIMARY, metadata={'Date': None})
-    plt.close(fig)
-
-    return _add_svg_tooltips(svg.getvalue(), tooltips_by_gid)
+    # No blank lines: this is included in a Markdown page
+    lines = [
+        '<section class="source-race-section" id="source-race" aria-labelledby="race-heading">',
+        '  <h2 id="race-heading">Source Trends</h2>',
+        f'  <p class="status-updated">Links per month for sources that reached the top {top_n} '
+        f'in any of the last {lookback_months} months.</p>',
+        '  <details class="race-data" open>',
+        '    <summary>Data table</summary>',
+        '    <div class="race-table-scroll">',
+        '      <table>',
+        '        <thead>',
+        '          <tr><th scope="col">Month</th>'
+        + ''.join(f'<th scope="col">{escape(src)}</th>' for src in source_names) + '</tr>',
+        '        </thead>',
+        '        <tbody>',
+    ]
+    for month in all_months:
+        label = datetime.strptime(month, '%Y-%m').strftime('%b %Y')
+        cells = ''.join(f'<td>{monthly[src][month]}</td>' for src in source_names)
+        lines.append(f'          <tr><th scope="row">{label}</th>{cells}</tr>')
+    lines += [
+        '        </tbody>',
+        '      </table>',
+        '    </div>',
+        '  </details>',
+        '</section>',
+        """<script src="{{ '/assets/js/source-race.js' | relative_url }}" defer></script>""",
+    ]
+    return '\n'.join(lines) + '\n'
 
 
 def generate_race_plot(output_path=DEFAULT_OUTPUT, **options):
-    """Save the chart; options are those of render_race_plot."""
-    svg = render_race_plot(**options)
-    if svg is None:
+    """Save the section; options are those of render_race_plot."""
+    content = render_race_plot(**options)
+    if content is None:
         return
     os.makedirs(os.path.dirname(output_path) or '.', exist_ok=True)
     with open(output_path, 'w', encoding='utf-8') as f:
-        f.write(svg)
+        f.write(content)
     print(f'  ✓ Saved: {output_path}')
 
 
 def main():
     parser = argparse.ArgumentParser(
-        description='Generate horse race SVG chart of top news sources over time',
+        description='Generate the homepage section comparing top news sources over time',
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:

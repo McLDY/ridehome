@@ -17,6 +17,7 @@ from categories import category_slug
 from generate_category_pages import get_all_categories, render_category_page, render_sidebar
 from generate_index import generate_index_content
 from generate_year_pages import PAGE_CONFIGS, get_available_years, render_year_page
+from source_race_plot import render_race_plot
 from year_wrapped import generate_markdown_report, generate_wrapped_report
 
 
@@ -73,17 +74,12 @@ def _pages(db_path, docs, wrapped):
         for report in sorted(docs.glob('*-wrapped.md'), reverse=True):  # Reads the year pages
             yield report.name, partial(_render_wrapped, report.name.split('-')[0], db_path, docs)
 
-    yield 'assets/source-race.svg', partial(_render_race_chart, db_path)
+    yield '_includes/source-race.html', partial(render_race_plot, db_path)
     yield 'index.md', partial(generate_index_content, db_path, str(docs))  # Links to the pages that exist
 
 
 def _render_wrapped(year, db_path, docs):
     return generate_markdown_report(generate_wrapped_report(int(year), db_path, docs))
-
-
-def _render_race_chart(db_path):
-    from source_race_plot import render_race_plot  # Here so a matplotlib problem only costs the chart
-    return render_race_plot(db_path)
 
 
 def _write_if_changed(path, content):

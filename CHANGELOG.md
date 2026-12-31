@@ -18,11 +18,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - **`extract.py --dry-run`** lists what would be added or corrected without saving, and **`--date`** processes episodes from specific days, however old
 
 ### Changed
+- **Source Trends chart is interactive** - Click a source to highlight its line, click again or press Escape to clear; hover over, tap or arrow-key to a dot to see its month and count
+  - `source_race_plot.py` now writes a table of the counts to `docs/_includes/source-race.html`, and `docs/assets/js/source-race.js` draws the chart from it. The table stays available under the chart, and is what shows without JavaScript
+  - Follows the dark theme, fits phones, and uses a colorblind-checked color order
+  - Totals beside the sources cover exactly the months shown
+  - Removed `docs/assets/source-race.svg` and the matplotlib dependency
 - **Site build has one outcome** - `build_site()` in `rebuild_all.py` builds every page and returns what was written, unchanged or failed
   - Every daily run builds the site, so a page that failed is repaired by the next run
   - A page that fails keeps its previous version, the others are written, and the run fails naming it. The workflow still commits new links
   - `rebuild_all.py --force` is now `--wrapped`, since unchanged files are skipped anyway
-  - The race chart is redrawn on every build and is identical for the same data, instead of changing about 1,100 lines a day
+  - The race chart is rebuilt on every build and is identical for the same data, instead of changing about 1,100 lines a day
 - **Categorization has one home** - New `link_categorizer.py` finds uncategorized links, retries, saves and reports; `claude_categorizer.py` now only makes the Claude call
   - `extract.py` categorizes once after storing both link types, then rebuilds the site once if links were added or categorized
   - `backfill_ai_categories.py` is a thin command over the same module
