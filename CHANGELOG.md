@@ -13,11 +13,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   - Styles in `docs/assets/main.scss` are scoped with `.post-content:has(.festive-wrapped)`; the rest of the site is untouched
   - Light/dark theme aware with WCAG AA text colors; respects `prefers-reduced-motion` (lights stop twinkling, snow stops) and hides decorations when printing
 
-- **`GLOSSARY.md`** - Defines Link, Category, Uncategorized and Other Tech News
+- **`GLOSSARY.md`** - Defines Link, Category, Uncategorized, Other Tech News, Wrapped and Company Mention
 
 - **`extract.py --dry-run`** lists what would be added or corrected without saving, and **`--date`** processes episodes from specific days, however old
 
 ### Changed
+- **Wrapped counts from the database** - `year_wrapped.py` no longer reads its numbers back out of the year pages. All reports from 2018 to 2026 were rewritten
+  - Claude Sonnet 5.6 writes the closing paragraph from the year's titles (new `claude_summarizer.py`), replacing the fixed sentences in the script
+  - The bottom line says which episodes are covered instead of when the page was generated
+  - The command takes several years at once. `--year`, the printed report and `rebuild_all.py --wrapped` are gone
 - **Source Trends chart is interactive** - Click a source to highlight its line, click again or press Escape to clear; hover over, tap or arrow-key to a dot to see its month and count
   - `source_race_plot.py` now writes a table of the counts to `docs/_includes/source-race.html`, and `docs/assets/js/source-race.js` draws the chart from it. The table stays available under the chart, and is what shows without JavaScript
   - Follows the dark theme, fits phones, and uses a colorblind-checked color order
@@ -41,6 +45,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   - A GitHub Actions warning appears when recent notes mention links or longreads but none could be read
 
 ### Fixed
+- **Wrapped counted Friday episodes twice** - An episode with both show links and longreads now counts once, so the 2025 total goes from 292 to 243
+- **Wrapped company mentions were about twice too high** - Addresses, sources and episode titles counted too. A mention is now a link whose title names the company, so OpenAI in 2025 goes from 391 to 198
 - **Failed site builds passed quietly** - The run stayed green and the pages stayed old until a link changed
 - **The New York Times appeared twice in the race chart** - "The New York Times" is now stored as "NYTimes". Likewise "The Washington Post" is stored as "Washington Post" and "Venture Beat" as "VentureBeat". The 112 links already stored under the old names were updated
 - **Category names on the homepage** - "Fintech" and "Ipo" now read "FinTech" and "IPO"

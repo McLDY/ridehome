@@ -33,7 +33,7 @@ uv run ./extract.py
 uv run rebuild_all.py
 
 # Generate year wrapped report
-uv run year_wrapped.py 2025
+uv run year_wrapped.py 2025   # Calls Claude for the closing paragraph
 
 # View output
 ls docs/
@@ -55,6 +55,7 @@ link_categorizer.py     # Categorizes every uncategorized link, saves, retries
 claude_categorizer.py   # The Claude call used by link_categorizer.py
 source_race_plot.py     # Data for the homepage's Source Trends chart
 year_wrapped.py         # Yearly summary generator
+claude_summarizer.py    # Claude call for the yearly summary
 load_db.py              # Import markdown files to database
 rebuild_all.py          # Builds the site: writes every page that changed
 ```
@@ -167,7 +168,7 @@ flowchart TD
 2. **HTML Parsing Complexity**: Human-created RSS content is highly inconsistent (45% standard, 26% no links, 5% no headers)
 3. **Pattern Matching**: Two-step structural check (find paragraphs → filter by `<ul>` next sibling → choose shortest)
 4. **One Site Build**: `rebuild_all.py` builds every page on each daily run. A page that fails keeps its previous version and fails the run; new links are still committed
-5. **Incremental Updates**: Files are only written when their content differs. Wrapped reports are only rebuilt with `--wrapped`
+5. **Incremental Updates**: Files are only written when their content differs. Wrapped reports are only written by `year_wrapped.py`
 
 ---
 

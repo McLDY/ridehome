@@ -32,13 +32,12 @@ uv run ./extract.py --dry-run
 # Process the episodes from specific days, however old
 uv run ./extract.py --date 2026-11-10 2026-01-30
 
-# Rebuild the pages from the database (--wrapped includes the Wrapped reports)
+# Rebuild the pages from the database (not the Wrapped reports)
 uv run rebuild_all.py
 
-# Generate year-end Wrapped report (Spotify Wrapped style)
-uv run year_wrapped.py 2025          # For 2025
-uv run year_wrapped.py --year 2024   # For 2024
-uv run year_wrapped.py 2023          # For any year with data
+# Write year-end Wrapped reports (Spotify Wrapped style). Calls Claude, about 10-20 cents a year
+uv run year_wrapped.py 2025
+uv run year_wrapped.py 2024 2025     # Several years
 ```
 
 ### Testing
@@ -78,7 +77,13 @@ uv run python test_html_parser.py TestLinksExtraction.test_extracts_ul_after_lin
    - A page that fails keeps its previous version, the rest are written, and the daily run fails naming it. The workflow still commits, so new links are never lost
    - The same data must give the same text (no timestamps or random ids), or every run commits a change
    - The Source Trends chart: `source_race_plot.py` writes a data table (`_includes/source-race.html`), `docs/assets/js/source-race.js` draws from it
-   - Wrapped reports are only rebuilt with `--wrapped`
+   - Wrapped reports are not part of the build
+
+5. **Wrapped** (`year_wrapped.py`): `count_year()` counts a year from the database, `write_report()` writes `docs/YYYY-wrapped.md`
+   - Only runs on request, never daily. Run it again after the last episode of the year
+   - `claude_summarizer.py` makes the Claude call for the closing paragraph; tests pass a fake `summarize` instead
+   - The paragraph is worded anew on every run, so check it against the titles in the diff before committing
+   - If Claude can't answer, the command fails and the existing report stays
 
 ### Link Categorization
 
