@@ -72,8 +72,10 @@ docs/                   # GitHub Pages site output
 ```
 test_html_parser.py     # HTML parsing tests
 test_episode_ingest.py  # Ingest tests (made-up episodes, temp database)
+page_text.py            # Writes a link onto a page, escaped
 fake_links.py           # Made-up links for page tests
 test_archive.py         # Archive tests
+test_page_text.py       # Escaping tests
 test_sources.py         # Source name tests
 test_link_categorizer.py # Categorization tests (fake Claude, temp database)
 test_rebuild_all.py     # Site build tests (whole site in a temp folder)

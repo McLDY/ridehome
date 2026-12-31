@@ -53,6 +53,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   - A GitHub Actions warning appears when recent notes mention links or longreads but none could be read
 
 ### Fixed
+- **Titles with special characters** - Seven links showed up as raw `[title](address)` text, on the year and category pages. New `page_text.py` writes every link onto the pages and escapes what Markdown, HTML or Jekyll would act on
+  - A title with `|` became a table, and `*`, `_` or `<` could vanish or change the text. A title containing `{%` would have stopped the site from building
+  - 50 stored titles still had Markdown in them from the old import (`**Miro.com**`), and 4 addresses were cut off at a parenthesis. They are now plain text and complete
 - **Source Trends counted days it didn't show** - Up to a month before the first month shown could affect which sources appeared
 - **Source names were cut short** - A single hyphen or slash was taken for "Author/Publication", so "Ming-Chi Kuo" became "Ming" and "24/7WallStreet" became "24". The original names were restored from the feed and git history
 - **Links without a source** - 176 links had none although the notes name one
