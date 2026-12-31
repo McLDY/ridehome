@@ -42,17 +42,17 @@ uv run year_wrapped.py 2024 2025     # Several years
 
 ### Testing
 ```bash
-# Run HTML parser tests
-uv run python test_html_parser.py
+# Run notes parsing tests
+uv run python test_episode_notes.py
 
 # Run the whole suite
 uv run python -m unittest discover -p "test_*.py"
 
 # Run specific test class
-uv run python test_html_parser.py TestLinksExtraction
+uv run python test_episode_notes.py TestShowLinks
 
 # Run single test
-uv run python test_html_parser.py TestLinksExtraction.test_extracts_ul_after_links_paragraph
+uv run python test_episode_notes.py TestShowLinks.test_list_below_links_header
 ```
 
 ## Architecture
@@ -70,9 +70,8 @@ uv run python test_html_parser.py TestLinksExtraction.test_extracts_ul_after_lin
    - Source names live in `sources.py`. To merge or rename one, edit its lists; the next run applies them to every stored link
    - The name in the notes wins over the address, and an unlisted name is stored exactly as written. Sections (Bloomberg Opinion) keep their own name
 
-3. **Notes parsing** (`html_parser.py`): the notes are **created by humans** and **highly inconsistent**
-   - `find_links_section(html)`: show links, falling back to the first `<ul>`
-   - `find_longreads_section(html)`: a list is longreads only if the short line directly above it mentions "longread(s)"
+3. **Notes parsing** (`episode_notes.py`): the notes are **created by humans** and **highly inconsistent**
+   - `read_notes(html)` returns the links, and which sections the notes mention but don't yield. Everything known about how the host writes notes belongs here
    - Uses BeautifulSoup with html5lib parser for robustness
 
 4. **Site build** (`rebuild_all.py`): `build_site()` writes every page in `docs/` whose content changed, and returns what was written, unchanged or failed
@@ -101,30 +100,19 @@ uv run python test_html_parser.py TestLinksExtraction.test_extracts_ul_after_lin
 
 ### Critical Parsing Logic
 
-**The HTML parsing handles extreme variability:**
-- 45% of episodes follow standard pattern: "Links:" header + `<ul>` list
-- 26% have NO links at all (special episodes like "(BNS)" Behind the News Stories)
-- 13% have both show links AND longreads sections
-- 5% have `<ul>` lists with no explicit "Links:" header
+**The usual layout has no "Links:" header.** Since July 2025 about 80% of the episodes with links go straight from the intro to the list. Before that, most had "Links:".
 
-**Pattern Matching Complexity:**
-- Must distinguish between section **headers** (e.g., "Weekend Longreads:") vs **intro paragraphs** that mention longreads
-- Must avoid matching timestamps (e.g., "15:35 Longreads")
-- When multiple paragraphs match the pattern AND have `<ul>` next sibling, choose the shortest (headers are short, intros are long)
-- Must handle structural variations: `<p>` → `<ul>` vs `<p>` → whitespace → `<ul>` (NavigableString handling)
+**The header decides what a list holds.** The header is the paragraph directly above the list, if it has at most 60 characters. Longer ones are the host's intro.
+1. Starts with "Sponsor" or "Classified": ignored. A sponsor's address is never a link, even when it is the only list
+2. Mentions "longread(s)" and doesn't start with a timestamp ("15:35 Longreads"): longreads. The last one wins
+3. Ends in "Links": show links. All of them count ("WWDC Links:" and "Non-WWDC Links:"), but under a repeated header only the later list, because the first was always mislabeled sponsors
+4. If no list has a "Links" header, the first remaining list is the show links
 
-**Two-Step Structural Check:**
-1. Find all paragraphs matching the pattern regex
-2. Filter to only paragraphs whose **next sibling** is a `<ul>` tag (skipping whitespace NavigableStrings)
-3. Among candidates, choose **shortest paragraph** (distinguishes headers from intro paragraphs)
-
-**Fallback Behavior for Show Links:**
-- If no "Links:" header found, return **first `<ul>`** in the HTML (assumes it's show links)
-- This handles episodes where the host forgot to add explicit "Links:" header
+About a quarter of all episodes have no links at all, such as "(BNS)" Behind the News Stories.
 
 ### Test-Driven Development Approach
 
-**Test file:** `test_html_parser.py` - Comprehensive test suite based on real-world RSS feed bugs
+**Test file:** `test_episode_notes.py` - Notes in, links out. Most cases come from real episodes and name the date
 
 **Key test categories:**
 - Standard cases (explicit headers with `<ul>` lists)
@@ -138,22 +126,17 @@ uv run python test_html_parser.py TestLinksExtraction.test_extracts_ul_after_lin
 - November 26, 2025: Multiple paragraphs with `<ul>` next sibling (intro vs header)
 - November 26, 2025: No "Links:" header broke showlinks extraction
 
-## Working with HTML Parser
+## Working with Episode Notes
 
-**When modifying `html_parser.py`:**
-1. Check if there's already a test case for your scenario in `test_html_parser.py`
-2. If not, add a test case FIRST (TDD approach)
-3. Run tests after ANY changes: `python3 test_html_parser.py`
-4. Verify against real RSS feed data: `uv run ./extract.py --dry-run`
-
-**Common pitfalls:**
-- BeautifulSoup's `.next_sibling` can return `NavigableString` (whitespace) - must skip to find actual `Tag`
-- Pattern matching can be too greedy (e.g., matching timestamps or intro text)
-- Shortest-paragraph heuristic fails when intro has `<ul>` next sibling too → need structural check FIRST
+**When modifying `episode_notes.py`:**
+1. Check if there's already a test case for your scenario in `test_episode_notes.py`
+2. If not, add a test case FIRST (TDD approach). Test through `read_notes`, not its helpers
+3. Run tests after ANY changes: `uv run python test_episode_notes.py`
+4. Verify against real RSS feed data: `uv run ./extract.py --dry-run`. For a change to the rules, compare old and new results over the whole feed
 
 ## RSS Feed Analysis
 
-**Feed statistics (2,221 episodes analyzed):**
+**Feed statistics (2,221 episodes analyzed in late 2025; most newer episodes have no "Links:" header):**
 - `links_and_sponsors`: 1,011 episodes (45.5%)
 - `no_links_at_all`: 581 episodes (26.2%) - critical edge case
 - `links_and_longreads`: 295 episodes (13.3%)
@@ -179,7 +162,7 @@ uv run python test_html_parser.py TestLinksExtraction.test_extracts_ul_after_lin
 
 **Making changes to parsing logic:**
 1. Read CHANGELOG.md to understand bug history
-2. Run existing tests: `python3 test_html_parser.py`
+2. Run existing tests: `uv run python test_episode_notes.py`
 3. Add new test case if needed
 4. Modify code
 5. Run tests again

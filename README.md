@@ -47,7 +47,7 @@ ls docs/
 ```
 extract.py              # Daily update command
 episode_ingest.py       # Stores links from recent episodes
-html_parser.py          # HTML parsing logic
+episode_notes.py        # Reads the links out of an episode's notes
 sources.py              # Source names: one per publication, however it is spelled
 db_schema.py            # SQLite schema
 archive.py              # Reads every stored link for the pages
@@ -70,7 +70,7 @@ docs/                   # GitHub Pages site output
 
 **Tests**:
 ```
-test_html_parser.py     # HTML parsing tests
+test_episode_notes.py   # Notes parsing tests
 test_episode_ingest.py  # Ingest tests (made-up episodes, temp database)
 page_text.py            # Writes a link onto a page, escaped
 fake_links.py           # Made-up links for page tests
@@ -106,18 +106,14 @@ flowchart TD
     EXTRACT --> HTML_CONTENT["HTML Content<br/>&lt;content:encoded&gt;<br/>(Human-created, inconsistent)"]
 
     %% HTML Parsing Layer
-    HTML_CONTENT --> PARSER["html_parser.py<br/>Pattern Matching"]
-    PARSER --> SHOWLINKS_SECTION["Show Links Section<br/>(find_links_section)"]
-    PARSER --> LONGREADS_SECTION["Longreads Section<br/>(find_longreads_section)"]
-
-    %% Parsing Details
-    SHOWLINKS_SECTION -.->|"Pattern: 'Links:' + &lt;ul&gt;"| SHOWLINKS_UL["&lt;ul&gt; element"]
-    SHOWLINKS_SECTION -.->|"Fallback: First &lt;ul&gt;"| SHOWLINKS_UL
-    LONGREADS_SECTION -.->|"Pattern: 'Weekend Longreads'"| LONGREADS_UL["&lt;ul&gt; element"]
+    HTML_CONTENT --> PARSER["episode_notes.py<br/>Header above each list decides"]
+    PARSER -->|"'Links' header, or first list left"| SHOWLINKS["Show Links"]
+    PARSER -->|"'Longreads' header"| LONGREADS["Longreads"]
+    PARSER -.->|"'Sponsors' header"| IGNORED["Ignored"]
 
     %% Data Conversion
-    SHOWLINKS_UL --> CONVERT["episode_ingest.py<br/>Match and Correct Links"]
-    LONGREADS_UL --> CONVERT
+    SHOWLINKS --> CONVERT["episode_ingest.py<br/>Match and Correct Links"]
+    LONGREADS --> CONVERT
 
     %% Database Layer (Single Source of Truth)
     CONVERT --> DB[("SQLite Database<br/>ridehome.db<br/>13,851 links")]
@@ -159,7 +155,7 @@ flowchart TD
 
     class RSS source
     class EXTRACT,CONVERT,ARCHIVE,REBUILD process
-    class HTML_CONTENT,PARSER,SHOWLINKS_SECTION,LONGREADS_SECTION,SHOWLINKS_UL,LONGREADS_UL parser
+    class HTML_CONTENT,PARSER,SHOWLINKS,LONGREADS,IGNORED parser
     class DB database
     class GEN_YEAR,GEN_CAT,GEN_WRAP,GEN_INDEX,MD_SHOWLINKS,MD_LONGREADS,MD_CATEGORIES,MD_WRAPPED,MD_INDEX output
     class PAGES website

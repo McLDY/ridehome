@@ -18,6 +18,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - **`extract.py --dry-run`** lists what would be added or corrected without saving, and **`--date`** processes episodes from specific days, however old
 
 ### Changed
+- **Reading notes has one home** - New `episode_notes.py` turns an episode's notes into links, replacing `html_parser.py` and half of `episode_ingest.py`
+  - Tests put notes in and check the links that come out. Nine of the old ones tested patterns the daily run no longer used
 - **Reading the archive has one home** - New `archive.py` reads every link once, and all pages and Wrapped reports work from that instead of ten queries of their own. No page changed
   - "Today" is the Pacific date everywhere, and tied sources are in name order
   - Page tests use made-up links instead of hand-written copies of the database table
@@ -53,6 +55,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   - A GitHub Actions warning appears when recent notes mention links or longreads but none could be read
 
 ### Fixed
+- **Sponsors stored as show links** - A sponsor list was taken for the show links when it was the only list, or the first of two headed "Links:". 41 such links from 2020 to 2024 were removed
+- **Show links lost** - 19 links were added to four episodes: 2021-04-15, 2021-09-30, 2022-01-15 and 2022-06-06, which had both "WWDC Links:" and "Non-WWDC Links:". The Wrapped reports for 2020, 2021, 2022 and 2024 were rewritten
+- **Episode titles cut at " - "** - Only a date at the start is dropped now. "Presidential Alert - No Action Is Needed" (2018-10-03) and '"Peace. Out." - Travis Kalanick' (2019-12-26) are whole again
 - **Titles with special characters** - Seven links showed up as raw `[title](address)` text, on the year and category pages. New `page_text.py` writes every link onto the pages and escapes what Markdown, HTML or Jekyll would act on
   - A title with `|` became a table, and `*`, `_` or `<` could vanish or change the text. A title containing `{%` would have stopped the site from building
   - 50 stored titles still had Markdown in them from the old import (`**Miro.com**`), and 4 addresses were cut off at a parenthesis. They are now plain text and complete
