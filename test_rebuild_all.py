@@ -74,14 +74,13 @@ class TestBuildSite(unittest.TestCase):
         self.assertIn('index.md', result.written)
         self.assertEqual(self.build().written, ['_includes/source-race.html'])  # The next build repairs it
 
-    def test_wrapped_reports_are_only_rebuilt_on_request(self):
+    def test_leaves_wrapped_reports_alone_and_links_to_them(self):
         self.build()
         report = self.docs / f'{YEAR}-wrapped.md'
         report.write_text('old')
         self.build()
         self.assertEqual(report.read_text(), 'old')
-        self.assertIn(report.name, self.build(wrapped=True).written)
-        self.assertIn('WSJ', report.read_text())
+        self.assertIn(f'{YEAR}-wrapped.html', (self.docs / 'index.md').read_text())
 
 
 class TestCommand(unittest.TestCase):

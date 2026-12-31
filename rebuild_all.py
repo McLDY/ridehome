@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Builds the site: every generated page in docs/, from the database.
+Builds the site: every generated page in docs/, from the database. The Wrapped
+reports are the exception; year_wrapped writes those on request.
 
 Only pages whose content changed are written. A page that fails keeps its
 previous version, the others are still written, and the result names it.
@@ -18,7 +19,6 @@ from generate_category_pages import get_all_categories, render_category_page, re
 from generate_index import generate_index_content
 from generate_year_pages import PAGE_CONFIGS, get_available_years, render_year_page
 from source_race_plot import render_race_plot
-from year_wrapped import generate_markdown_report, generate_wrapped_report
 
 
 @dataclass
@@ -35,22 +35,21 @@ class BuildResult:
         return '\n'.join(lines)
 
 
-def build_site(db_path='ridehome.db', docs_dir='docs', wrapped=False):
+def build_site(db_path='ridehome.db', docs_dir='docs'):
     """
     Bring every page up to date and return a BuildResult.
 
-    Existing Wrapped reports are only rebuilt when asked. Raises only if the
-    database can't be read at all.
+    Raises only if the database can't be read at all.
     """
     docs = Path(docs_dir)
     result = BuildResult()
-    for name, render in _pages(str(db_path), docs, wrapped):
+    for name, render in _pages(str(db_path), docs):
         try:
             content = render()
             if content is None:
                 continue  # Not enough data for this page yet
             changed = _write_if_changed(docs / name, content)
-        except (Exception, SystemExit) as e:  # year_wrapped exits when a year page is missing
+        except Exception as e:
             traceback.print_exc()
             result.failed[name] = f"{type(e).__name__}: {e}"
         else:
@@ -58,7 +57,7 @@ def build_site(db_path='ridehome.db', docs_dir='docs', wrapped=False):
     return result
 
 
-def _pages(db_path, docs, wrapped):
+def _pages(db_path, docs):
     """Yield (name, function returning the content). Later pages may read earlier ones."""
     years = get_available_years(db_path)
     for page_type, config in PAGE_CONFIGS.items():
@@ -70,16 +69,8 @@ def _pages(db_path, docs, wrapped):
         yield f'categories/{category_slug(category)}.md', partial(render_category_page, db_path, category)
     yield '_includes/categories/sidebar.html', partial(render_sidebar, categories)
 
-    if wrapped:
-        for report in sorted(docs.glob('*-wrapped.md'), reverse=True):  # Reads the year pages
-            yield report.name, partial(_render_wrapped, report.name.split('-')[0], db_path, docs)
-
     yield '_includes/source-race.html', partial(render_race_plot, db_path)
     yield 'index.md', partial(generate_index_content, db_path, str(docs))  # Links to the pages that exist
-
-
-def _render_wrapped(year, db_path, docs):
-    return generate_markdown_report(generate_wrapped_report(int(year), db_path, docs))
 
 
 def _write_if_changed(path, content):
@@ -99,20 +90,18 @@ def main():
         epilog="""
 Examples:
   ./rebuild_all.py                 # Write every page that changed
-  ./rebuild_all.py --wrapped       # Also rebuild the existing Wrapped reports
   ./rebuild_all.py --db custom.db  # Use another database
         """
     )
     parser.add_argument('--db', default='ridehome.db', help='Database path (default: ridehome.db)')
     parser.add_argument('--docs', default='docs', help='Docs directory (default: docs)')
-    parser.add_argument('--wrapped', action='store_true', help='Also rebuild the existing Wrapped reports')
     args = parser.parse_args()
 
     for path in (args.db, args.docs):
         if not Path(path).exists():
             sys.exit(f"❌ Not found: {path}")
 
-    result = build_site(args.db, args.docs, wrapped=args.wrapped)
+    result = build_site(args.db, args.docs)
     print(result.summary())
     if result.failed:
         sys.exit(f"❌ These pages failed and keep their previous version: {', '.join(result.failed)}")

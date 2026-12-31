@@ -1,493 +1,211 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-
 """
-The Ride Home - Year Wrapped Report Generator
-Generates Spotify Wrapped-style statistics for any year
+Writes the Wrapped report of a year, docs/YYYY-wrapped.md.
+
+The numbers come from the database and the closing paragraph from Claude, so
+each run costs an API call and words the paragraph anew. Review the diff before
+committing.
 
 Usage:
-    python3 year_wrapped.py 2025
-    python3 year_wrapped.py 2024
-    python3 year_wrapped.py --year 2023
+    uv run year_wrapped.py             # The current year
+    uv run year_wrapped.py 2025
+    uv run year_wrapped.py 2024 2025
 """
-
-import re
-import sys
-import sqlite3
 import argparse
+import calendar
+import re
+import sqlite3
+import sys
 from collections import Counter
+from contextlib import closing
+from dataclasses import dataclass
+from datetime import date, datetime
 from pathlib import Path
-from datetime import datetime
 from zoneinfo import ZoneInfo
 
 from categories import category_page
+from claude_summarizer import MODEL_NAME, ask_claude_for_summary
 
 # Pacific timezone for The Ride Home podcast
 PACIFIC_TZ = ZoneInfo("America/Los_Angeles")
 
-
-def parse_markdown_file(file_path):
-    """
-    Parse markdown file and extract dates, links, and sources.
-
-    Returns:
-        dict with 'dates', 'links', 'sources' lists
-    """
-    with open(file_path, 'r', encoding='utf-8') as f:
-        content = f.read()
-
-    dates = []
-    links = []
-    sources = []
-
-    # Find all date headers like "**Monday, December 08 2025 - Title**" or "**Friday, December 05**"
-    date_pattern = r'\*\*([A-Za-z]+, [A-Za-z]+ \d{1,2}(?: \d{4})?)(?: - [^*]+)?\*\*'
-    dates = re.findall(date_pattern, content)
-    dates = [d[0] for d in dates]  # Extract just the date part from tuple
-
-    # Find all links with sources like "* [Title](url) (Source)"
-    link_pattern = r'\* \[([^\]]+)\]\(([^)]+)\)(?: \(([^)]+)\))?'
-    matches = re.findall(link_pattern, content)
-
-    for title, url, source in matches:
-        links.append({'title': title, 'url': url, 'source': source})
-        if source:
-            sources.append(source)
-
-    return {
-        'dates': dates,
-        'links': links,
-        'sources': sources
-    }
+# Companies to track, with the emoji shown beside them
+COMPANIES = {
+    'Apple': '🍎', 'Meta': '👤', 'Google': '🔍', 'Netflix': '🎬', 'OpenAI': '🤖',
+    'Amazon': '📦', 'Anthropic': '🤖', 'Microsoft': '💼', 'Tesla': '🚗', 'Nvidia': '🎮',
+}
+MEDALS = ['🥇', '🥈', '🥉']
 
 
-def count_company_mentions(content, companies):
-    """
-    Count mentions of specific companies in the content.
-    Case-insensitive search.
-
-    Returns:
-        dict of company: count
-    """
-    content_lower = content.lower()
-    counts = {}
-
-    for company in companies:
-        # Use word boundaries to avoid partial matches
-        pattern = r'\b' + re.escape(company.lower()) + r'\b'
-        count = len(re.findall(pattern, content_lower))
-        counts[company] = count
-
-    return counts
+@dataclass
+class YearStats:
+    """What a year of stored links adds up to. Rankings are (name, count), highest first."""
+    year: int
+    episodes: int           # with at least one link, each counted once
+    show_episodes: int      # those with show links
+    longread_episodes: int  # those with longreads
+    days_covered: int       # days with show links
+    show_links: int
+    longreads: int
+    show_sources: list
+    longread_sources: list
+    categories: list        # uncategorized links left out
+    companies: list         # links whose title names the company
+    titles: list            # (date, title) in date order
+    last_date: str
 
 
-def get_ai_categories_for_year(year, db_path='ridehome.db'):
-    """
-    Query database for AI category distribution for a specific year.
+def count_year(year, db_path='ridehome.db'):
+    """Return the YearStats of a year. Raises ValueError if it has no links."""
+    with closing(sqlite3.connect(db_path)) as conn:
+        rows = conn.execute('''
+            SELECT date, episode_title, link_type, title, source, ai_category
+            FROM links WHERE date LIKE ? ORDER BY date, date_unix, id
+        ''', (f'{year}-%',)).fetchall()
+    if not rows:
+        raise ValueError(f"No links stored for {year}")
 
-    Args:
-        year: Year to query
-        db_path: Path to SQLite database
-
-    Returns:
-        Counter object with category counts
-    """
-    conn = sqlite3.connect(db_path)
-    cursor = conn.cursor()
-
-    # Query AI categories for the year
-    # Date format in database: "YYYY-MM-DD" (ISO format)
-    cursor.execute("""
-        SELECT ai_category, COUNT(*) as count
-        FROM links
-        WHERE date LIKE ? AND ai_category IS NOT NULL
-        GROUP BY ai_category
-        ORDER BY count DESC
-    """, (f'{year}-%',))
-
-    results = cursor.fetchall()
-    conn.close()
-
-    return Counter(dict(results))
+    shows = [row for row in rows if row[2] == 'showlink']
+    longreads = [row for row in rows if row[2] == 'longread']
+    titles = [(row[0], row[3]) for row in rows]
+    return YearStats(
+        year=year,
+        episodes=_count_episodes(rows),
+        show_episodes=_count_episodes(shows),
+        longread_episodes=_count_episodes(longreads),
+        days_covered=len({row[0] for row in shows}),
+        show_links=len(shows),
+        longreads=len(longreads),
+        show_sources=_ranking(row[4] for row in shows),
+        longread_sources=_ranking(row[4] for row in longreads),
+        categories=_ranking(row[5] for row in rows),
+        companies=_ranking(company for _, title in titles for company in COMPANIES
+                           if re.search(rf'\b{company}\b', title, re.I)),
+        titles=titles,
+        last_date=rows[-1][0],
+    )
 
 
-def generate_wrapped_report(year, db_path='ridehome.db', docs_dir='docs'):
-    """Generate the complete Wrapped report for a specific year"""
+def _count_episodes(rows):
+    # Two episodes can share a day
+    return len({(row[0], row[1]) for row in rows})
 
-    # File paths
-    all_links_path = Path(docs_dir) / f'all-links-{year}.md'
-    longreads_path = Path(docs_dir) / f'longreads-{year}.md'
 
-    # Check if files exist
-    if not all_links_path.exists():
-        print(f"❌ Error: File not found: {all_links_path}")
-        print(f"   Available years: 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025")
-        sys.exit(1)
+def _ranking(names):
+    """Count the names that aren't empty; ties go in name order"""
+    return sorted(Counter(filter(None, names)).items(), key=lambda item: (-item[1], item[0]))
 
-    # Parse daily links (required)
-    print(f"📊 Analyzing The Ride Home - {year} Data...\n")
-    daily_data = parse_markdown_file(all_links_path)
 
-    # Parse longreads (optional, only available 2022+)
-    has_longreads = longreads_path.exists()
-    if has_longreads:
-        longreads_data = parse_markdown_file(longreads_path)
+def summarize_year(stats):
+    """Ask Claude for the closing paragraph"""
+    def names(ranking):
+        return [name for name, _ in ranking[:10]]
+
+    return ask_claude_for_summary(stats.year, stats.titles, {
+        'Topics': names(stats.categories),
+        'Companies named in titles': names(stats.companies),
+    })
+
+
+def write_report(year, db_path='ridehome.db', docs_dir='docs', summarize=summarize_year):
+    """Write the report and return its path. If anything fails, the existing report stays."""
+    stats = count_year(year, db_path)
+    page = _render(stats, summarize(stats))
+    path = Path(docs_dir) / f'{year}-wrapped.md'
+    path.write_text(page, encoding='utf-8')
+    return path
+
+
+# Rendering
+
+def _render(stats, summary):
+    year = stats.year
+    total_links = stats.show_links + stats.longreads
+    average_shows = _average(stats.show_links, stats.show_episodes)
+    coverage = 100 * stats.days_covered / (366 if calendar.isleap(year) else 365)
+    categorized = sum(count for _, count in stats.categories)
+    last_date = date.fromisoformat(stats.last_date).strftime('%B %d, %Y')
+
+    if stats.categories:
+        topics = f"Topics covered across {categorized:,} categorized links:\n\n" + _table(
+            ['Rank', 'Topic', 'Links', 'Percentage'],
+            [(medal, name, f'{count:,}', f'{100 * count / categorized:.1f}%') for medal, name, count in _top_ten(
+                [(f'[{name}]({category_page(name)})', count) for name, count in stats.categories])])
     else:
-        print(f"ℹ️  Note: Longreads not available for {year} (feature started in 2022)\n")
-        longreads_data = {'dates': [], 'links': [], 'sources': []}
+        topics = f"*AI categorization not available for {year}*"
 
-    # Read full content for company mentions
-    with open(all_links_path, 'r', encoding='utf-8') as f:
-        daily_content = f.read()
+    companies = _table(['Company', 'Mentions', 'Chart'], [
+        (f"{COMPANIES[name] if place else '🏆'} **{name}**", f'**{count}**', '█' * (count // 5))
+        for place, (name, count) in enumerate(stats.companies)])
 
-    if has_longreads:
-        with open(longreads_path, 'r', encoding='utf-8') as f:
-            longreads_content = f.read()
-        combined_content = daily_content + "\n" + longreads_content
-    else:
-        combined_content = daily_content
-
-    # Company tracking
-    companies_to_track = [
-        'Apple', 'Meta', 'Google', 'Netflix', 'OpenAI',
-        'Amazon', 'Anthropic', 'Microsoft', 'Tesla', 'Nvidia'
+    facts = []
+    if stats.companies:
+        facts.append("🏆 **Most Mentioned Company:** {}, named in {} titles".format(*stats.companies[0]))
+    if stats.show_sources:
+        facts.append("📰 **Top Daily News Source:** {} with {} links".format(*stats.show_sources[0]))
+    if stats.longread_sources:
+        facts.append("📖 **Top Longreads Source:** {} ({} articles)".format(*stats.longread_sources[0]))
+    facts += [
+        f"📊 **Links Per Episode:** An average of {average_shows:.1f} daily links kept listeners informed",
+        f"📅 **Consistency:** {stats.show_episodes} daily episodes means coverage on most weekdays throughout the year",
+        f"🎯 **Quality Curation:** {total_links:,} total links from premium sources",
     ]
 
-    company_mentions = count_company_mentions(combined_content, companies_to_track)
-
-    # Get AI category distribution from database
-    ai_categories = get_ai_categories_for_year(year, db_path)
-
-    # Generate statistics
-    daily_dates = len(daily_data['dates'])
-    daily_links = len(daily_data['links'])
-    longreads_dates = len(longreads_data['dates'])
-    longreads_links = len(longreads_data['links'])
-
-    # Top sources
-    daily_sources = Counter(daily_data['sources'])
-    longreads_sources = Counter(longreads_data['sources'])
-
-    # Determine if it's a leap year for coverage calculation
-    is_leap = (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0)
-    total_days_in_year = 366 if is_leap else 365
-
-    # Print the Wrapped report
-    print("=" * 70)
-    print(f"🎧 THE RIDE HOME - {year} WRAPPED 🎧".center(70))
-    print("=" * 70)
-    print()
-
-    print("📅 EPISODES & DATES")
-    print("-" * 70)
-    print(f"   Daily Show Episodes:        {daily_dates:>4} days")
-    print(f"   Friday Longreads Episodes:  {longreads_dates:>4} Fridays")
-    print(f"   TOTAL EPISODES:             {daily_dates + longreads_dates:>4} episodes")
-    print()
-
-    print("🔗 LINKS SHARED")
-    print("-" * 70)
-    print(f"   Daily Show Links:           {daily_links:>4} links")
-    print(f"   Weekend Longreads:          {longreads_links:>4} links")
-    print(f"   TOTAL LINKS:                {daily_links + longreads_links:>4} links")
-    print(f"   Average per daily episode:  {daily_links / daily_dates if daily_dates > 0 else 0:>4.1f} links")
-    print(f"   Average per Friday episode: {longreads_links / longreads_dates if longreads_dates > 0 else 0:>4.1f} links")
-    print()
-
-    print("📰 TOP 10 SOURCES - DAILY SHOW LINKS")
-    print("-" * 70)
-    for i, (source, count) in enumerate(daily_sources.most_common(10), 1):
-        print(f"   {i:>2}. {source:<45} {count:>4} links")
-    print()
-
-    print("📚 TOP 10 SOURCES - WEEKEND LONGREADS")
-    print("-" * 70)
-    for i, (source, count) in enumerate(longreads_sources.most_common(10), 1):
-        print(f"   {i:>2}. {source:<45} {count:>4} links")
-    print()
-
-    print("🎯 TOP TOPICS (AI Categorization)")
-    print("-" * 70)
-    if ai_categories:
-        total_categorized = sum(ai_categories.values())
-        for i, (category, count) in enumerate(ai_categories.most_common(5), 1):
-            percentage = (count / total_categorized * 100) if total_categorized > 0 else 0
-            bar = "█" * int(percentage / 2) if percentage > 0 else ""
-            print(f"   {i}. {category:<25} {count:>4} links ({percentage:>5.1f}%)  {bar}")
-    else:
-        print(f"   ℹ️  AI categorization not available for {year}")
-    print()
-
-    print("🏢 BIG TECH COMPANY MENTIONS")
-    print("-" * 70)
-    # Sort by count descending
-    sorted_companies = sorted(company_mentions.items(), key=lambda x: x[1], reverse=True)
-    for company, count in sorted_companies:
-        if count > 0:
-            bar = "█" * (count // 5) if count > 0 else ""
-            print(f"   {company:<12} {count:>4} mentions  {bar}")
-    print()
-
-    print("=" * 70)
-    print("🎉 YEAR IN REVIEW COMPLETE 🎉".center(70))
-    print("=" * 70)
-    print()
-
-    # Fun facts section
-    print("💡 FUN FACTS")
-    print("-" * 70)
-
-    # Most mentioned company
-    top_company = sorted_companies[0] if sorted_companies else None
-    if top_company and top_company[1] > 0:
-        print(f"   🏆 Most mentioned company: {top_company[0]} ({top_company[1]} times)")
-
-    # Most common daily source
-    if daily_sources:
-        top_daily = daily_sources.most_common(1)[0]
-        print(f"   📰 Top daily news source: {top_daily[0]} ({top_daily[1]} links)")
-
-    # Most common longreads source
-    if longreads_sources:
-        top_longread = longreads_sources.most_common(1)[0]
-        print(f"   📖 Top longreads source: {top_longread[0]} ({top_longread[1]} articles)")
-
-    # Year coverage
-    if daily_dates > 0:
-        coverage = (daily_dates / total_days_in_year) * 100
-        print(f"   📅 Year coverage: {coverage:.1f}% of {year}")
-
-    print()
-    print("=" * 70)
-
-    # Return stats for markdown generation
-    return {
-        'year': year,
-        'daily_dates': daily_dates,
-        'daily_links': daily_links,
-        'longreads_dates': longreads_dates,
-        'longreads_links': longreads_links,
-        'daily_sources': daily_sources,
-        'longreads_sources': longreads_sources,
-        'ai_categories': ai_categories,
-        'company_mentions': sorted_companies,
-        'total_days_in_year': total_days_in_year
-    }
+    sections = [
+        f'{{% include_relative _includes/wrapped-header.md year="{year}" %}}',
+        "## 📅 Episodes & Coverage\n\n" + _table(['Metric', 'Count'], [
+            ('**Episodes with Show Links**', f'{stats.show_episodes} episodes'),
+            ('**Episodes with Longreads**', f'{stats.longread_episodes} episodes'),
+            ('**Total Episodes**', f'**{stats.episodes} episodes**'),
+            ('**Year Coverage**', f'**{coverage:.1f}%** of {year}')]),
+        "## 🔗 Links Shared\n\n" + _table(['Category', 'Links', 'Average per Episode'], [
+            ('**Daily Show Links**', f'{stats.show_links:,}', f'{average_shows:.1f} links/episode'),
+            ('**Weekend Longreads**', f'{stats.longreads:,}',
+             f'{_average(stats.longreads, stats.longread_episodes):.1f} links/episode'),
+            ('**TOTAL**', f'**{total_links:,}**', '-')]),
+        "## 📰 Top 10 Sources - Daily Show Links\n\n"
+        + _table(['Rank', 'Source', 'Links'], _top_ten(stats.show_sources)),
+        "## 📚 Top 10 Sources - Weekend Longreads\n\n"
+        + _table(['Rank', 'Source', 'Articles'], _top_ten(stats.longread_sources)),
+        "## 🎯 Top Topics (AI Categorization)\n\n" + topics,
+        f"## 🏢 Big Tech Company Mentions\n\nLinks whose title names the company in {year}:\n\n" + companies,
+        "## 💡 Fun Facts\n\n" + '\n'.join(f'- {fact}' for fact in facts),
+        "## 📈 Key Takeaways\n\n" + summary,
+        f"_Covers episodes through {last_date}. Summary written by {MODEL_NAME}._",
+    ]
+    return '\n\n---\n\n'.join(sections) + '\n'
 
 
-def generate_markdown_report(stats):
-    """Generate markdown file from statistics"""
-    year = stats['year']
-    daily_dates = stats['daily_dates']
-    daily_links = stats['daily_links']
-    longreads_dates = stats['longreads_dates']
-    longreads_links = stats['longreads_links']
-    daily_sources = stats['daily_sources']
-    longreads_sources = stats['longreads_sources']
-    ai_categories = stats['ai_categories']
-    sorted_companies = stats['company_mentions']
-    total_days_in_year = stats['total_days_in_year']
+def _average(links, episodes):
+    return links / episodes if episodes else 0
 
-    total_links = daily_links + longreads_links
-    total_episodes = daily_dates + longreads_dates
-    coverage = (daily_dates / total_days_in_year) * 100 if daily_dates > 0 else 0
-    avg_daily = daily_links / daily_dates if daily_dates > 0 else 0
-    avg_longreads = longreads_links / longreads_dates if longreads_dates > 0 else 0
 
-    md = f"""{{% include_relative _includes/wrapped-header.md year="{year}" %}}
+def _top_ten(ranking):
+    """Return (rank, name, count) rows, with medals for the first three"""
+    return [(MEDALS[place], f'**{name}**', count) if place < 3 else (place + 1, name, count)
+            for place, (name, count) in enumerate(ranking[:10])]
 
----
 
-## 📅 Episodes & Coverage
-
-| Metric | Count |
-|--------|-------|
-| **Daily Show Episodes** | {daily_dates} days |
-| **Friday Longreads Episodes** | {longreads_dates} Fridays |
-| **Total Episodes** | **{total_episodes} episodes** |
-| **Year Coverage** | **{coverage:.1f}%** of {year} |
-
----
-
-## 🔗 Links Shared
-
-| Category | Links | Average per Episode |
-|----------|-------|---------------------|
-| **Daily Show Links** | {daily_links:,} | {avg_daily:.1f} links/episode |
-| **Weekend Longreads** | {longreads_links} | {avg_longreads:.1f} links/episode |
-| **TOTAL** | **{total_links:,}** | - |
-
----
-
-## 📰 Top 10 Sources - Daily Show Links
-
-| Rank | Source | Links |
-|------|--------|-------|
-"""
-
-    # Add top 10 daily sources
-    for i, (source, count) in enumerate(daily_sources.most_common(10), 1):
-        if i == 1:
-            md += f"| 🥇 | **{source}** | {count} |\n"
-        elif i == 2:
-            md += f"| 🥈 | **{source}** | {count} |\n"
-        elif i == 3:
-            md += f"| 🥉 | **{source}** | {count} |\n"
-        else:
-            md += f"| {i} | {source} | {count} |\n"
-
-    md += "\n---\n\n## 📚 Top 10 Sources - Weekend Longreads\n\n"
-    md += "| Rank | Source | Articles |\n|------|--------|----------|\n"
-
-    # Add top 10 longreads sources
-    for i, (source, count) in enumerate(longreads_sources.most_common(10), 1):
-        if i == 1:
-            md += f"| 🥇 | **{source}** | {count} |\n"
-        elif i == 2:
-            md += f"| 🥈 | **{source}** | {count} |\n"
-        elif i == 3:
-            md += f"| 🥉 | **{source}** | {count} |\n"
-        else:
-            md += f"| {i} | {source} | {count} |\n"
-
-    # Add TOP TOPICS section
-    md += "\n---\n\n## 🎯 Top Topics (AI Categorization)\n\n"
-
-    if ai_categories:
-        total_categorized = sum(ai_categories.values())
-        md += f"Topics covered across {total_categorized:,} categorized links:\n\n"
-        md += "| Rank | Topic | Links | Percentage |\n|------|-------|-------|------------|\n"
-
-        for i, (category, count) in enumerate(ai_categories.most_common(10), 1):
-            percentage = (count / total_categorized * 100) if total_categorized > 0 else 0
-            category_link = f"[{category}]({category_page(category)})"
-
-            if i == 1:
-                md += f"| 🥇 | **{category_link}** | {count:,} | {percentage:.1f}% |\n"
-            elif i == 2:
-                md += f"| 🥈 | **{category_link}** | {count:,} | {percentage:.1f}% |\n"
-            elif i == 3:
-                md += f"| 🥉 | **{category_link}** | {count:,} | {percentage:.1f}% |\n"
-            else:
-                md += f"| {i} | {category_link} | {count:,} | {percentage:.1f}% |\n"
-    else:
-        md += f"*AI categorization not available for {year}*\n"
-
-    md += "\n---\n\n## 🏢 Big Tech Company Mentions\n\n"
-    md += "The tech companies that dominated headlines in {0}:\n\n".format(year)
-    md += "| Company | Mentions | Chart |\n|---------|----------|-------|\n"
-
-    # Add company mentions with bars
-    for i, (company, count) in enumerate(sorted_companies, 1):
-        if count > 0:
-            bar = "█" * (count // 5) if count > 0 else ""
-            if i == 1:
-                md += f"| 🏆 **{company}** | **{count}** | {bar} |\n"
-            else:
-                emoji = {'Apple': '🍎', 'Google': '🔍', 'Meta': '👤', 'Microsoft': '💼',
-                        'Nvidia': '🎮', 'Amazon': '📦', 'Anthropic': '🤖',
-                        'Netflix': '🎬', 'Tesla': '🚗', 'OpenAI': '🤖'}.get(company, '')
-                md += f"| {emoji} **{company}** | **{count}** | {bar} |\n"
-
-    md += "\n---\n\n## 💡 Fun Facts\n\n"
-
-    # Add fun facts
-    if sorted_companies and sorted_companies[0][1] > 0:
-        top_company = sorted_companies[0]
-        md += f"- 🏆 **Most Mentioned Company:** {top_company[0]} dominated with {top_company[1]} mentions"
-        if year >= 2024:
-            if top_company[0] == "OpenAI":
-                md += " - AI clearly defined the tech narrative\n"
-            elif top_company[0] == "Apple":
-                md += " - hardware and services still commanded attention\n"
-        else:
-            md += "\n"
-
-    if daily_sources:
-        top_daily = daily_sources.most_common(1)[0]
-        md += f"- 📰 **Top Daily News Source:** {top_daily[0]} with {top_daily[1]} links\n"
-
-    if longreads_sources:
-        top_longread = longreads_sources.most_common(1)[0]
-        md += f"- 📖 **Top Longreads Source:** {top_longread[0]} ({top_longread[1]} articles)\n"
-
-    md += f"- 📊 **Links Per Episode:** An average of {avg_daily:.1f} daily links kept listeners informed\n"
-    md += f"- 📅 **Consistency:** {daily_dates} daily episodes means coverage on most weekdays throughout the year\n"
-    md += f"- 🎯 **Quality Curation:** {total_links:,} total links from premium sources\n"
-
-    md += "\n---\n\n## 📈 Key Takeaways\n\n"
-
-    # Generate takeaway based on year
-    if year == 2025:
-        md += "**2025 was the year of AI dominance in tech news.** OpenAI's overwhelming lead in mentions reflects the industry's obsession with artificial intelligence. The top companies all invested heavily in AI, making it the defining narrative of the year.\n\n"
-    elif year == 2024:
-        md += "**2024 saw Apple dominate headlines** with 458 mentions, but the AI revolution was brewing with OpenAI, Google, and Microsoft heavily featured. The transition year before AI took center stage.\n\n"
-    elif year == 2023:
-        md += "**2023 was characterized by** The Verge leading coverage with diverse tech stories, while traditional tech giants maintained strong presence in the news cycle.\n\n"
-    else:
-        md += f"**{year} in tech** featured {total_links:,} curated links across {total_episodes} episodes, bringing the most important tech news to listeners.\n\n"
-
-    md += f"**The Ride Home covered {coverage:.1f}% of {year}**, bringing tech news to thousands of listeners.\n\n"
-
-    md += f"---\n\n_Generated {datetime.now().strftime('%D')}_ | _Data source: docs/all-links-{year}.md and docs/longreads-{year}.md_\n"
-
-    return md
+def _table(headers, rows):
+    lines = [headers, ['---'] * len(headers), *rows]
+    return '\n'.join('| ' + ' | '.join(str(cell).replace('|', '\\|') for cell in line) + ' |' for line in lines)
 
 
 def main():
-    """Main entry point with argument parsing"""
-    parser = argparse.ArgumentParser(
-        description='Generate Spotify Wrapped-style report for The Ride Home podcast',
-        formatter_class=argparse.RawDescriptionHelpFormatter,
-        epilog="""
-Examples:
-  python3 year_wrapped.py 2025
-  python3 year_wrapped.py --year 2024
-  python3 year_wrapped.py 2023
+    parser = argparse.ArgumentParser(description='Write the Wrapped report of one or more years')
+    parser.add_argument('years', nargs='*', type=int, metavar='YEAR', help='Default: the current year')
+    years = parser.parse_args().years or [datetime.now(PACIFIC_TZ).year]
 
-Available years: 2022, 2023, 2024, 2025
-        """
-    )
-
-    parser.add_argument(
-        'year',
-        nargs='?',
-        type=int,
-        default=datetime.now(PACIFIC_TZ).year,
-        help='Year to generate report for (default: current year in Pacific timezone)'
-    )
-
-    parser.add_argument(
-        '--year',
-        dest='year_flag',
-        type=int,
-        help='Alternative way to specify year'
-    )
-
-    args = parser.parse_args()
-
-    # Use --year flag if provided, otherwise use positional argument
-    year = args.year_flag if args.year_flag else args.year
-
-    # Validate year (use Pacific timezone for current year)
-    current_year = datetime.now(PACIFIC_TZ).year
-    if year < 2018 or year > current_year:
-        print(f"❌ Error: Year {year} is out of range")
-        print(f"   The Ride Home podcast started in 2018")
-        print(f"   Current year is {current_year} (Pacific time)")
-        sys.exit(1)
-
-    # Generate console report
-    stats = generate_wrapped_report(year)
-
-    # Generate markdown report
-    md_content = generate_markdown_report(stats)
-    output_file = Path(f'docs/{year}-wrapped.md')
-
-    with open(output_file, 'w', encoding='utf-8') as f:
-        f.write(md_content)
-
-    print(f"\n✅ Markdown report saved to: {output_file}")
+    failed = []
+    for year in years:
+        try:
+            print(f"✅ {write_report(year)}")
+        except Exception as e:
+            print(f"❌ {year}: {type(e).__name__}: {e}", file=sys.stderr)
+            failed.append(str(year))
+    if failed:
+        sys.exit(f"❌ These years failed and keep their previous report: {', '.join(failed)}")
 
 
 if __name__ == '__main__':
