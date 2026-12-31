@@ -32,6 +32,9 @@ uv run ./extract.py --dry-run
 # Process the episodes from specific days, however old
 uv run ./extract.py --date 2026-11-10 2026-01-30
 
+# Rebuild the pages from the database (--wrapped includes the Wrapped reports)
+uv run rebuild_all.py
+
 # Generate year-end Wrapped report (Spotify Wrapped style)
 uv run year_wrapped.py 2025          # For 2025
 uv run year_wrapped.py --year 2024   # For 2024
@@ -70,13 +73,17 @@ uv run python test_html_parser.py TestLinksExtraction.test_extracts_ul_after_lin
    - `find_longreads_section(html)`: a list is longreads only if the short line directly above it mentions "longread(s)"
    - Uses BeautifulSoup with html5lib parser for robustness
 
-4. **Pages** (`rebuild_all.py` and the `generate_*.py` scripts): written to `docs/` from the database, one section per episode
+4. **Site build** (`rebuild_all.py`): `build_site()` writes every page in `docs/` whose content changed, and returns what was written, unchanged or failed
+   - The `generate_*.py` modules only return text; add a page by adding it to `_pages()`
+   - A page that fails keeps its previous version, the rest are written, and the daily run fails naming it. The workflow still commits, so new links are never lost
+   - The same data must give the same text (no timestamps or random ids), or every run commits a change
+   - Wrapped reports are only rebuilt with `--wrapped`
 
 ### Link Categorization
 
 - `link_categorizer.py` owns the job: find every uncategorized link, ask, match answers by number, retry up to 3 times, save, report leftovers
 - `claude_categorizer.py` only makes the Claude call; tests pass a fake `ask` instead, so they need no API key
-- `extract.py` stores show links and longreads, categorizes once, then rebuilds if any link was added or categorized
+- `extract.py` stores show links and longreads, categorizes once, then builds the site on every run
 - Never store a guess: a link without a usable answer stays uncategorized and the next run retries it. "Other Tech News" is a real answer, not a default (see `GLOSSARY.md`)
 - Leftovers show up as a warning on the GitHub Actions run, which stays green so new links are still committed
 
