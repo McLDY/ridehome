@@ -18,6 +18,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - **`extract.py --dry-run`** lists what would be added or corrected without saving, and **`--date`** processes episodes from specific days, however old
 
 ### Changed
+- **Reading the archive has one home** - New `archive.py` reads every link once, and all pages and Wrapped reports work from that instead of ten queries of their own. No page changed
+  - "Today" is the Pacific date everywhere, and tied sources are in name order
+  - Page tests use made-up links instead of hand-written copies of the database table
 - **Source identity has one home** - New `sources.py` settles the source of every link, replacing `source_normalizer.py` and `migrate_sources.py`
   - Capitals, spaces, punctuation and a leading "The" no longer matter, so "9to5 Mac" and "9to5Mac" are one source
   - Different names for one outlet are merged: Twitter and X are "Twitter/X", Associated Press is "AP", BBC News is "BBC", NYMag is "New York Magazine"
@@ -50,6 +53,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   - A GitHub Actions warning appears when recent notes mention links or longreads but none could be read
 
 ### Fixed
+- **Source Trends counted days it didn't show** - Up to a month before the first month shown could affect which sources appeared
 - **Source names were cut short** - A single hyphen or slash was taken for "Author/Publication", so "Ming-Chi Kuo" became "Ming" and "24/7WallStreet" became "24". The original names were restored from the feed and git history
 - **Links without a source** - 176 links had none although the notes name one
 - **Sources corrected by the host after release** were not picked up
@@ -70,6 +74,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - **README** - Setup, rebuild and test commands match the current scripts and `uv`; references to deleted files are gone (thanks @rlorenzo, #29)
 
 ### Removed
+- The `source_race_plot.py` command; the site build writes the chart data
+- The `link_checks` table: 27,671 results of a single broken-link check on December 21, 2025, which nothing read. It was more than half of `ridehome.db`. The results are still in older versions of the file in git
 - The one-time import from the old markdown pages: `load_db.py`, `markdown_parser.py`, `db_writer.py` and `add_episode_title_column.py`. To recover the database, use an earlier version of `ridehome.db` from git, which also keeps the categories and episode titles that an import would lose
 - The separate commands of the year, category, homepage and status generators, `source_race_plot.py --force`, and the `.source_race_last_run` marker file
 - `extract.py` options `--type`, `--print`, `--skip-db` and `--yes`, the unused `showlinks.py`, and the `html2text` dependency

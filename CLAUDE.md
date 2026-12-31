@@ -76,13 +76,15 @@ uv run python test_html_parser.py TestLinksExtraction.test_extracts_ul_after_lin
    - Uses BeautifulSoup with html5lib parser for robustness
 
 4. **Site build** (`rebuild_all.py`): `build_site()` writes every page in `docs/` whose content changed, and returns what was written, unchanged or failed
+   - `archive.py` reads every link once, newest first, and is the only reader that knows the columns, the order and what counts as one episode. Pages get those links and never query the database
    - The `generate_*.py` modules only return text; add a page by adding it to `_pages()`
+   - Page tests use made-up links from `fake_links.py`, no database. Pass `today` where a page depends on the date
    - A page that fails keeps its previous version, the rest are written, and the daily run fails naming it. The workflow still commits, so new links are never lost
    - The same data must give the same text (no timestamps or random ids), or every run commits a change
    - The Source Trends chart: `source_race_plot.py` writes a data table (`_includes/source-race.html`), `docs/assets/js/source-race.js` draws from it
    - Wrapped reports are not part of the build
 
-5. **Wrapped** (`year_wrapped.py`): `count_year()` counts a year from the database, `write_report()` writes `docs/YYYY-wrapped.md`
+5. **Wrapped** (`year_wrapped.py`): `count_year()` counts a year of the archive's links, `write_report()` writes `docs/YYYY-wrapped.md`
    - Only runs on request, never daily. Run it again after the last episode of the year
    - `claude_summarizer.py` makes the Claude call for the closing paragraph; tests pass a fake `summarize` instead
    - The paragraph is worded anew on every run, so check it against the titles in the diff before committing

@@ -50,6 +50,7 @@ episode_ingest.py       # Stores links from recent episodes
 html_parser.py          # HTML parsing logic
 sources.py              # Source names: one per publication, however it is spelled
 db_schema.py            # SQLite schema
+archive.py              # Reads every stored link for the pages
 categories.py           # Category names, slugs and page addresses
 link_categorizer.py     # Categorizes every uncategorized link, saves, retries
 claude_categorizer.py   # The Claude call used by link_categorizer.py
@@ -71,6 +72,8 @@ docs/                   # GitHub Pages site output
 ```
 test_html_parser.py     # HTML parsing tests
 test_episode_ingest.py  # Ingest tests (made-up episodes, temp database)
+fake_links.py           # Made-up links for page tests
+test_archive.py         # Archive tests
 test_sources.py         # Source name tests
 test_link_categorizer.py # Categorization tests (fake Claude, temp database)
 test_rebuild_all.py     # Site build tests (whole site in a temp folder)
@@ -118,10 +121,11 @@ flowchart TD
     CONVERT --> DB[("SQLite Database<br/>ridehome.db<br/>13,851 links")]
 
     %% Generation Pipeline
-    DB --> GEN_YEAR["generate_year_pages.py<br/>Yearly Files"]
-    DB --> GEN_CAT["generate_category_pages.py<br/>Topic Categories"]
-    DB --> GEN_WRAP["year_wrapped.py<br/>Annual Reports"]
-    DB --> GEN_INDEX["generate_index.py<br/>Homepage"]
+    DB --> ARCHIVE["archive.py<br/>Every Link, Newest First"]
+    ARCHIVE --> GEN_YEAR["generate_year_pages.py<br/>Yearly Files"]
+    ARCHIVE --> GEN_CAT["generate_category_pages.py<br/>Topic Categories"]
+    ARCHIVE --> GEN_WRAP["year_wrapped.py<br/>Annual Reports"]
+    ARCHIVE --> GEN_INDEX["generate_index.py<br/>Homepage"]
 
     %% Output Files
     GEN_YEAR --> MD_SHOWLINKS["docs/all-links-YYYY.md<br/>Show Links by Year"]
@@ -152,7 +156,7 @@ flowchart TD
     classDef website fill:#6c71c4,stroke:#073642,color:#fdf6e3
 
     class RSS source
-    class EXTRACT,CONVERT,REBUILD process
+    class EXTRACT,CONVERT,ARCHIVE,REBUILD process
     class HTML_CONTENT,PARSER,SHOWLINKS_SECTION,LONGREADS_SECTION,SHOWLINKS_UL,LONGREADS_UL parser
     class DB database
     class GEN_YEAR,GEN_CAT,GEN_WRAP,GEN_INDEX,MD_SHOWLINKS,MD_LONGREADS,MD_CATEGORIES,MD_WRAPPED,MD_INDEX output
