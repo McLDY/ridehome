@@ -13,7 +13,7 @@ class TestNormalizeSource(unittest.TestCase):
             self.assertEqual(normalize_source(name), 'NYTimes', name)
 
     def test_washington_post_and_venturebeat_have_one_name(self):
-        for name in ('The Washington Post', 'WaPo', 'Washington Post'):
+        for name in ('The Washington Post', 'WashingtonPost', 'WaPo', 'Washington Post'):
             self.assertEqual(normalize_source(name), 'Washington Post', name)
         for name in ('Venture Beat', 'VentureBeat', 'Venturebeat'):
             self.assertEqual(normalize_source(name), 'VentureBeat', name)

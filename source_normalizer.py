@@ -131,6 +131,7 @@ SOURCE_ALIASES = {
     # Washington Post
     'WaPo': 'Washington Post',
     'The Washington Post': 'Washington Post',
+    'WashingtonPost': 'Washington Post',
 
     # VentureBeat
     'Venture Beat': 'VentureBeat',
