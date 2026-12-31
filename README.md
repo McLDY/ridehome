@@ -51,6 +51,7 @@ episode_notes.py        # Reads the links out of an episode's notes
 sources.py              # Source names: one per publication, however it is spelled
 db_schema.py            # SQLite schema
 archive.py              # Reads every stored link for the pages
+page_text.py            # Writes links and other text onto pages, escaped
 categories.py           # Category names, slugs and page addresses
 link_categorizer.py     # Categorizes every uncategorized link, saves, retries
 claude_categorizer.py   # The Claude call used by link_categorizer.py
@@ -72,7 +73,6 @@ docs/                   # GitHub Pages site output
 ```
 test_episode_notes.py   # Notes parsing tests
 test_episode_ingest.py  # Ingest tests (made-up episodes, temp database)
-page_text.py            # Writes a link onto a page, escaped
 fake_links.py           # Made-up links for page tests
 test_archive.py         # Archive tests
 test_page_text.py       # Escaping tests

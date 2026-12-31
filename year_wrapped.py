@@ -24,6 +24,7 @@ import archive
 from archive import group_by_episode, ranking
 from categories import category_page
 from claude_summarizer import MODEL_NAME, ask_claude_for_summary
+from page_text import escape_markdown
 
 # Companies to track, with the emoji shown beside them
 COMPANIES = {
@@ -105,6 +106,8 @@ def _render(stats, summary):
     average_shows = _average(stats.show_links, stats.show_episodes)
     coverage = 100 * stats.days_covered / (366 if calendar.isleap(year) else 365)
     categorized = sum(count for _, count in stats.categories)
+    show_sources = _escaped(stats.show_sources)
+    longread_sources = _escaped(stats.longread_sources)
     last_date = date.fromisoformat(stats.last_date).strftime('%B %d, %Y')
 
     if stats.categories:
@@ -122,10 +125,10 @@ def _render(stats, summary):
     facts = []
     if stats.companies:
         facts.append("🏆 **Most Mentioned Company:** {}, named in {} titles".format(*stats.companies[0]))
-    if stats.show_sources:
-        facts.append("📰 **Top Daily News Source:** {} with {} links".format(*stats.show_sources[0]))
-    if stats.longread_sources:
-        facts.append("📖 **Top Longreads Source:** {} ({} articles)".format(*stats.longread_sources[0]))
+    if show_sources:
+        facts.append("📰 **Top Daily News Source:** {} with {} links".format(*show_sources[0]))
+    if longread_sources:
+        facts.append("📖 **Top Longreads Source:** {} ({} articles)".format(*longread_sources[0]))
     facts += [
         f"📊 **Links Per Episode:** An average of {average_shows:.1f} daily links kept listeners informed",
         f"📅 **Consistency:** {stats.show_episodes} daily episodes means coverage on most weekdays throughout the year",
@@ -145,13 +148,13 @@ def _render(stats, summary):
              f'{_average(stats.longreads, stats.longread_episodes):.1f} links/episode'),
             ('**TOTAL**', f'**{total_links:,}**', '-')]),
         "## 📰 Top 10 Sources - Daily Show Links\n\n"
-        + _table(['Rank', 'Source', 'Links'], _top_ten(stats.show_sources)),
+        + _table(['Rank', 'Source', 'Links'], _top_ten(show_sources)),
         "## 📚 Top 10 Sources - Weekend Longreads\n\n"
-        + _table(['Rank', 'Source', 'Articles'], _top_ten(stats.longread_sources)),
+        + _table(['Rank', 'Source', 'Articles'], _top_ten(longread_sources)),
         "## 🎯 Top Topics (AI Categorization)\n\n" + topics,
         f"## 🏢 Big Tech Company Mentions\n\nLinks whose title names the company in {year}:\n\n" + companies,
         "## 💡 Fun Facts\n\n" + '\n'.join(f'- {fact}' for fact in facts),
-        "## 📈 Key Takeaways\n\n" + summary,
+        "## 📈 Key Takeaways\n\n" + escape_markdown(summary),
         f"_Covers episodes through {last_date}. Summary written by {MODEL_NAME}._",
     ]
     return '\n\n---\n\n'.join(sections) + '\n'
@@ -161,6 +164,10 @@ def _average(links, episodes):
     return links / episodes if episodes else 0
 
 
+def _escaped(ranked):
+    return [(escape_markdown(name), count) for name, count in ranked]
+
+
 def _top_ten(ranked):
     """Return (rank, name, count) rows, with medals for the first three"""
     return [(MEDALS[place], f'**{name}**', count) if place < 3 else (place + 1, name, count)
@@ -168,8 +175,9 @@ def _top_ten(ranked):
 
 
 def _table(headers, rows):
+    """Cells are Markdown, so names from the notes must already be escaped"""
     lines = [headers, ['---'] * len(headers), *rows]
-    return '\n'.join('| ' + ' | '.join(str(cell).replace('|', '\\|') for cell in line) + ' |' for line in lines)
+    return '\n'.join('| ' + ' | '.join(str(cell) for cell in line) + ' |' for line in lines)
 
 
 def main():

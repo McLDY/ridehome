@@ -9,9 +9,9 @@ without JavaScript the table remains.
 """
 from collections import Counter
 from datetime import datetime
-from html import escape
 
 import archive
+from page_text import escape_html
 
 TOP_N = 5              # show sources that ranked this high in any month
 LOOKBACK_MONTHS = 24   # including the current month
@@ -45,7 +45,7 @@ def render_race_plot(links, today=None):
         '      <table>',
         '        <thead>',
         '          <tr><th scope="col">Month</th>'
-        + ''.join(f'<th scope="col">{escape(src)}</th>' for src in sources) + '</tr>',
+        + ''.join(f'<th scope="col">{escape_html(src)}</th>' for src in sources) + '</tr>',
         '        </thead>',
         '        <tbody>',
     ]

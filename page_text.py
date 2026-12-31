@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Writes a link onto a page, as Markdown or HTML.
+Writes links and other plain text onto a page, as Markdown or HTML.
 
-Titles, sources and episode titles are plain text from the show notes. Everything
+Titles, sources and episode titles are plain text from the show notes, wherever
+they appear on a page. Everything
 in them that Markdown, HTML or Jekyll's templates would act on is escaped here.
 """
 import re

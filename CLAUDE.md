@@ -77,7 +77,7 @@ uv run python test_episode_notes.py TestShowLinks.test_list_below_links_header
 4. **Site build** (`rebuild_all.py`): `build_site()` writes every page in `docs/` whose content changed, and returns what was written, unchanged or failed
    - `archive.py` reads every link once, newest first, and is the only reader that knows the columns, the order and what counts as one episode. Pages get those links and never query the database
    - The `generate_*.py` modules only return text; add a page by adding it to `_pages()`
-   - `page_text.py` writes links and other text from the notes onto pages, escaped. Stored titles are plain text; never put one on a page directly
+   - `page_text.py` writes links and other text from the notes onto pages, escaped. Stored titles and sources are plain text; never put one on a page directly. A test builds the whole site and a Wrapped report with hostile text to check this
    - Page tests use made-up links from `fake_links.py`, no database. Pass `today` where a page depends on the date
    - A page that fails keeps its previous version, the rest are written, and the daily run fails naming it. The workflow still commits, so new links are never lost
    - The same data must give the same text (no timestamps or random ids), or every run commits a change

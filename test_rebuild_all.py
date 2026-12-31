@@ -4,6 +4,7 @@
 import contextlib
 import io
 import os
+import re
 import sys
 import tempfile
 import unittest
@@ -12,8 +13,10 @@ from pathlib import Path
 from unittest.mock import patch
 
 import rebuild_all
+from archive import read_archive
 from db_schema import create_schema
 from rebuild_all import build_site
+from year_wrapped import write_report
 
 YEAR = date.today().year
 
@@ -28,12 +31,13 @@ class TestBuildSite(unittest.TestCase):
         self.add('First', 'showlink', 'IPO')
         self.add('Second', 'longread', 'Gaming')
 
-    def add(self, title, link_type, category):
+    def add(self, title, link_type, category, source='WSJ', episode_title=None):
         conn = create_schema(self.db)
         conn.execute('''
-            INSERT INTO links (date, date_unix, title, url, source, link_type, episode_date, episode_date_unix, ai_category)
-            VALUES (?1, unixepoch('now'), ?2, ?2, 'WSJ', ?3, ?1, unixepoch('now'), ?4)
-        ''', (date.today().isoformat(), title, link_type, category))
+            INSERT INTO links (date, date_unix, title, url, source, link_type, episode_date, episode_date_unix, ai_category,
+                               episode_title)
+            VALUES (?1, unixepoch('now'), ?2, ?2, ?5, ?3, ?1, unixepoch('now'), ?4, ?6)
+        ''', (date.today().isoformat(), title, link_type, category, source, episode_title))
         conn.commit()
         conn.close()
 
@@ -81,6 +85,31 @@ class TestBuildSite(unittest.TestCase):
         self.build()
         self.assertEqual(report.read_text(), 'old')
         self.assertIn(f'{YEAR}-wrapped.html', (self.docs / 'index.md').read_text())
+
+
+    def test_text_from_the_notes_is_escaped_on_every_page(self):
+        """Template code would stop the Jekyll build, and HTML would become part of the page"""
+        def hostile(name):
+            return name + ' {% raw %} {{ x }} <i>'
+
+        for link_type in ('showlink', 'longread'):
+            self.add(hostile(f'A {link_type}'), link_type, 'IPO', hostile('Source'), hostile('Episode'))
+        result = self.build()
+        self.assertEqual(result.failed, {})
+        report = write_report(YEAR, read_archive(self.db), self.docs, lambda stats: hostile('Summary'))
+
+        holds_source = []
+        for name in [*result.written, report.name]:
+            page = (self.docs / name).read_text()
+            with self.subTest(page=name):
+                self.assertNotIn('{% raw', page)
+                self.assertNotIn('{{ x', page)
+                self.assertNotRegex(page, r'(?<!\\)<i>')
+            if re.search('Source (&#123;|{)', page):
+                holds_source.append(name)
+        self.assertEqual(sorted(holds_source), sorted([
+            f'all-links-{YEAR}.md', f'longreads-{YEAR}.md', 'categories/ipo.md',
+            '_includes/source-race.html', 'index.md', f'{YEAR}-wrapped.md']))
 
 
 class TestCommand(unittest.TestCase):

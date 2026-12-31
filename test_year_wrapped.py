@@ -89,6 +89,12 @@ class TestWriteReport(WrappedTestCase):
                          'Covers episodes through March 07, 2025', 'Claude Sonnet 5.6'):
             self.assertIn(expected, page)
 
+    def test_source_is_escaped_once(self):
+        self.add(source='X|Y_Z')
+        page = self.write().read_text()
+        self.assertIn('| 🥇 | **X\\|Y\\_Z** | 1 |', page)
+        self.assertIn('**Top Daily News Source:** X\\|Y\\_Z with', page)
+
     def test_year_without_longreads_companies_or_categories(self):
         self.add('Nothing special')
         page = self.write().read_text()

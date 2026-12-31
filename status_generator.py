@@ -11,6 +11,7 @@ from datetime import datetime, timedelta, timezone
 
 from archive import PACIFIC_TZ, ranking
 from categories import category_page
+from page_text import escape_html
 
 
 def get_status_data(links, today):
@@ -55,7 +56,7 @@ def format_status_section(status_data):
     # Build source list
     sources_html = ""
     for i, (source, count) in enumerate(status_data['top_sources'], 1):
-        sources_html += f'        <li><span class="stat-label">{source}</span> <span class="stat-value">({count:,} links)</span></li>\n'
+        sources_html += f'        <li><span class="stat-label">{escape_html(source)}</span> <span class="stat-value">({count:,} links)</span></li>\n'
 
     # Build topics list
     topics_html = ""
