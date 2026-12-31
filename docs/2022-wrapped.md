@@ -5,10 +5,10 @@
 ## 📅 Episodes & Coverage
 
 | Metric | Count |
-|--------|-------|
-| **Daily Show Episodes** | 246 days |
-| **Friday Longreads Episodes** | 51 Fridays |
-| **Total Episodes** | **297 episodes** |
+| --- | --- |
+| **Episodes with Show Links** | 246 episodes |
+| **Episodes with Longreads** | 51 episodes |
+| **Total Episodes** | **246 episodes** |
 | **Year Coverage** | **67.4%** of 2022 |
 
 ---
@@ -16,7 +16,7 @@
 ## 🔗 Links Shared
 
 | Category | Links | Average per Episode |
-|----------|-------|---------------------|
+| --- | --- | --- |
 | **Daily Show Links** | 1,610 | 6.5 links/episode |
 | **Weekend Longreads** | 254 | 5.0 links/episode |
 | **TOTAL** | **1,864** | - |
@@ -26,7 +26,7 @@
 ## 📰 Top 10 Sources - Daily Show Links
 
 | Rank | Source | Links |
-|------|--------|-------|
+| --- | --- | --- |
 | 🥇 | **The Verge** | 242 |
 | 🥈 | **Bloomberg** | 200 |
 | 🥉 | **TechCrunch** | 143 |
@@ -34,8 +34,8 @@
 | 5 | CNBC | 74 |
 | 6 | NYTimes | 49 |
 | 7 | FT | 45 |
-| 8 | The Block | 40 |
-| 9 | Washington Post | 39 |
+| 8 | Washington Post | 42 |
+| 9 | The Block | 40 |
 | 10 | Engadget | 37 |
 
 ---
@@ -43,16 +43,16 @@
 ## 📚 Top 10 Sources - Weekend Longreads
 
 | Rank | Source | Articles |
-|------|--------|----------|
+| --- | --- | --- |
 | 🥇 | **Bloomberg** | 26 |
 | 🥈 | **NYTimes** | 19 |
 | 🥉 | **WSJ** | 19 |
 | 4 | Wired | 15 |
 | 5 | The Verge | 14 |
 | 6 | The Atlantic | 8 |
-| 7 | The New Yorker | 7 |
-| 8 | Fast Company | 7 |
-| 9 | Forbes | 7 |
+| 7 | Fast Company | 7 |
+| 8 | Forbes | 7 |
+| 9 | The New Yorker | 7 |
 | 10 | Rest of World | 6 |
 
 ---
@@ -62,7 +62,7 @@
 Topics covered across 1,864 categorized links:
 
 | Rank | Topic | Links | Percentage |
-|------|-------|-------|------------|
+| --- | --- | --- | --- |
 | 🥇 | **[Hardware/Chips](categories/hardware-chips.html)** | 312 | 16.7% |
 | 🥈 | **[Crypto/Blockchain](categories/crypto-blockchain.html)** | 278 | 14.9% |
 | 🥉 | **[Other Tech News](categories/other-tech-news.html)** | 225 | 12.1% |
@@ -78,25 +78,25 @@ Topics covered across 1,864 categorized links:
 
 ## 🏢 Big Tech Company Mentions
 
-The tech companies that dominated headlines in 2022:
+Links whose title names the company in 2022:
 
 | Company | Mentions | Chart |
-|---------|----------|-------|
-| 🏆 **Apple** | **358** | ███████████████████████████████████████████████████████████████████████ |
-| 🔍 **Google** | **240** | ████████████████████████████████████████████████ |
-| 👤 **Meta** | **140** | ████████████████████████████ |
-| 📦 **Amazon** | **124** | ████████████████████████ |
-| 💼 **Microsoft** | **113** | ██████████████████████ |
-| 🎬 **Netflix** | **70** | ██████████████ |
-| 🚗 **Tesla** | **35** | ███████ |
-| 🎮 **Nvidia** | **35** | ███████ |
-| 🤖 **OpenAI** | **20** | ████ |
+| --- | --- | --- |
+| 🏆 **Apple** | **168** | █████████████████████████████████ |
+| 🔍 **Google** | **116** | ███████████████████████ |
+| 👤 **Meta** | **68** | █████████████ |
+| 📦 **Amazon** | **57** | ███████████ |
+| 💼 **Microsoft** | **50** | ██████████ |
+| 🎬 **Netflix** | **32** | ██████ |
+| 🎮 **Nvidia** | **17** | ███ |
+| 🚗 **Tesla** | **17** | ███ |
+| 🤖 **OpenAI** | **9** | █ |
 
 ---
 
 ## 💡 Fun Facts
 
-- 🏆 **Most Mentioned Company:** Apple dominated with 358 mentions
+- 🏆 **Most Mentioned Company:** Apple, named in 168 titles
 - 📰 **Top Daily News Source:** The Verge with 242 links
 - 📖 **Top Longreads Source:** Bloomberg (26 articles)
 - 📊 **Links Per Episode:** An average of 6.5 daily links kept listeners informed
@@ -107,10 +107,8 @@ The tech companies that dominated headlines in 2022:
 
 ## 📈 Key Takeaways
 
-**2022 in tech** featured 1,864 curated links across 297 episodes, bringing the most important tech news to listeners.
-
-**The Ride Home covered 67.4% of 2022**, bringing tech news to thousands of listeners.
+In 2022, Elon Musk went from taking a stake in Twitter to agreeing to buy it, trying to back out, getting sued and finally taking over, after which the company saw layoffs, a troubled paid-verification rollout, advertiser departures and account suspensions. Crypto unraveled as the Terra stablecoin collapsed in May, lenders such as Celsius and Voyager sought bankruptcy protection, and FTX's failure in November led to Sam Bankman-Fried's arrest on U.S. charges in December. The wider downturn brought job cuts at Meta, where Mark Zuckerberg's costly metaverse push drew criticism, while Netflix lost subscribers and then moved to an ad-supported tier. Image generators such as DALL-E 2 and Stable Diffusion stirred excitement and artists' objections before ChatGPT raised questions late in the year about the future of Google Search. Russia's invasion of Ukraine also pulled tech companies into the conflict, and Washington tightened restrictions on China's access to advanced chip technology.
 
 ---
 
-_Generated 01/14/26_ | _Data source: docs/all-links-2022.md and docs/longreads-2022.md_
+_Covers episodes through December 29, 2022. Summary written by Claude Sonnet 5.6._

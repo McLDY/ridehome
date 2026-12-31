@@ -5,10 +5,10 @@
 ## 📅 Episodes & Coverage
 
 | Metric | Count |
-|--------|-------|
-| **Daily Show Episodes** | 245 days |
-| **Friday Longreads Episodes** | 49 Fridays |
-| **Total Episodes** | **294 episodes** |
+| --- | --- |
+| **Episodes with Show Links** | 245 episodes |
+| **Episodes with Longreads** | 49 episodes |
+| **Total Episodes** | **245 episodes** |
 | **Year Coverage** | **66.9%** of 2024 |
 
 ---
@@ -16,7 +16,7 @@
 ## 🔗 Links Shared
 
 | Category | Links | Average per Episode |
-|----------|-------|---------------------|
+| --- | --- | --- |
 | **Daily Show Links** | 1,556 | 6.4 links/episode |
 | **Weekend Longreads** | 120 | 2.4 links/episode |
 | **TOTAL** | **1,676** | - |
@@ -26,7 +26,7 @@
 ## 📰 Top 10 Sources - Daily Show Links
 
 | Rank | Source | Links |
-|------|--------|-------|
+| --- | --- | --- |
 | 🥇 | **Bloomberg** | 250 |
 | 🥈 | **The Verge** | 246 |
 | 🥉 | **TechCrunch** | 138 |
@@ -43,7 +43,7 @@
 ## 📚 Top 10 Sources - Weekend Longreads
 
 | Rank | Source | Articles |
-|------|--------|----------|
+| --- | --- | --- |
 | 🥇 | **Bloomberg** | 15 |
 | 🥈 | **NYTimes** | 12 |
 | 🥉 | **The Verge** | 11 |
@@ -62,7 +62,7 @@
 Topics covered across 1,676 categorized links:
 
 | Rank | Topic | Links | Percentage |
-|------|-------|-------|------------|
+| --- | --- | --- | --- |
 | 🥇 | **[AI/Machine Learning](categories/ai-machine-learning.html)** | 460 | 27.4% |
 | 🥈 | **[Hardware/Chips](categories/hardware-chips.html)** | 304 | 18.1% |
 | 🥉 | **[Regulation/Policy](categories/regulation-policy.html)** | 200 | 11.9% |
@@ -78,26 +78,26 @@ Topics covered across 1,676 categorized links:
 
 ## 🏢 Big Tech Company Mentions
 
-The tech companies that dominated headlines in 2024:
+Links whose title names the company in 2024:
 
 | Company | Mentions | Chart |
-|---------|----------|-------|
-| 🏆 **Apple** | **453** | ██████████████████████████████████████████████████████████████████████████████████████████ |
-| 🤖 **OpenAI** | **282** | ████████████████████████████████████████████████████████ |
-| 🔍 **Google** | **278** | ███████████████████████████████████████████████████████ |
-| 💼 **Microsoft** | **207** | █████████████████████████████████████████ |
-| 👤 **Meta** | **124** | ████████████████████████ |
-| 📦 **Amazon** | **103** | ████████████████████ |
-| 🎮 **Nvidia** | **93** | ██████████████████ |
-| 🤖 **Anthropic** | **45** | █████████ |
-| 🎬 **Netflix** | **43** | ████████ |
-| 🚗 **Tesla** | **20** | ████ |
+| --- | --- | --- |
+| 🏆 **Apple** | **218** | ███████████████████████████████████████████ |
+| 🤖 **OpenAI** | **139** | ███████████████████████████ |
+| 🔍 **Google** | **136** | ███████████████████████████ |
+| 💼 **Microsoft** | **101** | ████████████████████ |
+| 👤 **Meta** | **69** | █████████████ |
+| 📦 **Amazon** | **52** | ██████████ |
+| 🎮 **Nvidia** | **49** | █████████ |
+| 🤖 **Anthropic** | **22** | ████ |
+| 🎬 **Netflix** | **21** | ████ |
+| 🚗 **Tesla** | **10** | ██ |
 
 ---
 
 ## 💡 Fun Facts
 
-- 🏆 **Most Mentioned Company:** Apple dominated with 453 mentions - hardware and services still commanded attention
+- 🏆 **Most Mentioned Company:** Apple, named in 218 titles
 - 📰 **Top Daily News Source:** Bloomberg with 250 links
 - 📖 **Top Longreads Source:** Bloomberg (15 articles)
 - 📊 **Links Per Episode:** An average of 6.4 daily links kept listeners informed
@@ -108,10 +108,8 @@ The tech companies that dominated headlines in 2024:
 
 ## 📈 Key Takeaways
 
-**2024 saw Apple dominate headlines** with 458 mentions, but the AI revolution was brewing with OpenAI, Google, and Microsoft heavily featured. The transition year before AI took center stage.
-
-**The Ride Home covered 66.9% of 2024**, bringing tech news to thousands of listeners.
+In 2024, the AI race ran through nearly everything, as OpenAI introduced Sora, GPT-4o and its o1 reasoning model, Google rebranded its AI as Gemini and put AI Overviews into Search, Anthropic and Meta pushed Claude and Llama forward, and demand for Nvidia's chips surged while Intel cut jobs and parted with CEO Pat Gelsinger. Apple launched the Vision Pro and later scaled back its production, wound down its car project, and turned to Apple Intelligence and a ChatGPT partnership. Courts and regulators pressed Big Tech, with a judge ruling that Google had illegally monopolized search before the government sought a sale of Chrome, while Apple faced a US antitrust suit and changed its App Store rules in Europe. TikTok went from facing a House bill to losing an appeals court challenge to the law requiring its sale or ban, then took its fight to the Supreme Court, where Donald Trump also asked for a pause. The year also brought the CrowdStrike outage, the arrest of Telegram's Pavel Durov in France, and a surge of new users to Bluesky as an alternative to Elon Musk's X.
 
 ---
 
-_Generated 01/14/26_ | _Data source: docs/all-links-2024.md and docs/longreads-2024.md_
+_Covers episodes through December 30, 2024. Summary written by Claude Sonnet 5.6._

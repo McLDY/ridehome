@@ -5,10 +5,10 @@
 ## 📅 Episodes & Coverage
 
 | Metric | Count |
-|--------|-------|
-| **Daily Show Episodes** | 174 days |
-| **Friday Longreads Episodes** | 35 Fridays |
-| **Total Episodes** | **209 episodes** |
+| --- | --- |
+| **Episodes with Show Links** | 174 episodes |
+| **Episodes with Longreads** | 35 episodes |
+| **Total Episodes** | **175 episodes** |
 | **Year Coverage** | **47.7%** of 2018 |
 
 ---
@@ -16,7 +16,7 @@
 ## 🔗 Links Shared
 
 | Category | Links | Average per Episode |
-|----------|-------|---------------------|
+| --- | --- | --- |
 | **Daily Show Links** | 1,017 | 5.8 links/episode |
 | **Weekend Longreads** | 185 | 5.3 links/episode |
 | **TOTAL** | **1,202** | - |
@@ -26,7 +26,7 @@
 ## 📰 Top 10 Sources - Daily Show Links
 
 | Rank | Source | Links |
-|------|--------|-------|
+| --- | --- | --- |
 | 🥇 | **The Verge** | 112 |
 | 🥈 | **TechCrunch** | 94 |
 | 🥉 | **Bloomberg** | 78 |
@@ -43,16 +43,16 @@
 ## 📚 Top 10 Sources - Weekend Longreads
 
 | Rank | Source | Articles |
-|------|--------|----------|
+| --- | --- | --- |
 | 🥇 | **Wired** | 17 |
 | 🥈 | **The Atlantic** | 13 |
-| 🥉 | **NYTimes** | 12 |
-| 4 | Bloomberg | 12 |
+| 🥉 | **Bloomberg** | 12 |
+| 4 | NYTimes | 12 |
 | 5 | WSJ | 11 |
 | 6 | The Verge | 10 |
 | 7 | The New Yorker | 6 |
 | 8 | Motherboard | 5 |
-| 9 | The Information | 4 |
+| 9 | Fast Company | 4 |
 | 10 | Fortune | 4 |
 
 ---
@@ -62,7 +62,7 @@
 Topics covered across 1,202 categorized links:
 
 | Rank | Topic | Links | Percentage |
-|------|-------|-------|------------|
+| --- | --- | --- | --- |
 | 🥇 | **[Other Tech News](categories/other-tech-news.html)** | 234 | 19.5% |
 | 🥈 | **[Hardware/Chips](categories/hardware-chips.html)** | 197 | 16.4% |
 | 🥉 | **[Social Media](categories/social-media.html)** | 122 | 10.1% |
@@ -78,23 +78,23 @@ Topics covered across 1,202 categorized links:
 
 ## 🏢 Big Tech Company Mentions
 
-The tech companies that dominated headlines in 2018:
+Links whose title names the company in 2018:
 
 | Company | Mentions | Chart |
-|---------|----------|-------|
-| 🏆 **Apple** | **211** | ██████████████████████████████████████████ |
-| 🔍 **Google** | **210** | ██████████████████████████████████████████ |
-| 📦 **Amazon** | **165** | █████████████████████████████████ |
-| 💼 **Microsoft** | **73** | ██████████████ |
-| 🎬 **Netflix** | **56** | ███████████ |
-| 🚗 **Tesla** | **49** | █████████ |
-| 🎮 **Nvidia** | **10** | ██ |
+| --- | --- | --- |
+| 🏆 **Apple** | **98** | ███████████████████ |
+| 🔍 **Google** | **91** | ██████████████████ |
+| 📦 **Amazon** | **76** | ███████████████ |
+| 💼 **Microsoft** | **37** | ███████ |
+| 🎬 **Netflix** | **24** | ████ |
+| 🚗 **Tesla** | **22** | ████ |
+| 🎮 **Nvidia** | **5** | █ |
 
 ---
 
 ## 💡 Fun Facts
 
-- 🏆 **Most Mentioned Company:** Apple dominated with 211 mentions
+- 🏆 **Most Mentioned Company:** Apple, named in 98 titles
 - 📰 **Top Daily News Source:** The Verge with 112 links
 - 📖 **Top Longreads Source:** Wired (17 articles)
 - 📊 **Links Per Episode:** An average of 5.8 daily links kept listeners informed
@@ -105,10 +105,8 @@ The tech companies that dominated headlines in 2018:
 
 ## 📈 Key Takeaways
 
-**2018 in tech** featured 1,202 curated links across 209 episodes, bringing the most important tech news to listeners.
-
-**The Ride Home covered 47.7% of 2018**, bringing tech news to thousands of listeners.
+Facebook spent 2018 moving from the Cambridge Analytica fallout through disclosures about data access for device makers and other tech companies, a security breach, and the departures of the WhatsApp and Instagram founders, while Europe's GDPR and Congressional hearings added to the scrutiny of tech. Google showed off its human-sounding Duplex AI, then faced employee resignations over a Pentagon contract, internal conflict over a censored search project for China, and a walkout over its handling of sexual misconduct. Elon Musk's tweet about taking Tesla private led to an SEC settlement that cost him the chairman role, and Amazon's long HQ2 contest ended with a split between New York City and Northern Virginia amid local pushback. Tensions with China grew through tariffs, hacking accusations and the arrest of Huawei's finance chief in Canada, while a crypto slump and falling tech stocks left a gloomier mood by late in the year.
 
 ---
 
-_Generated 01/14/26_ | _Data source: docs/all-links-2018.md and docs/longreads-2018.md_
+_Covers episodes through December 28, 2018. Summary written by Claude Sonnet 5.6._
