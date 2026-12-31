@@ -10,14 +10,11 @@ import os
 from pathlib import Path
 from datetime import datetime
 from zoneinfo import ZoneInfo
+from categories import category_page
+from generate_category_pages import get_all_categories
 from status_generator import get_status_data, format_status_section
 
 PACIFIC_TZ = ZoneInfo("America/Los_Angeles")
-
-
-def category_to_slug(category_name):
-    """Convert category name to URL-safe slug."""
-    return category_name.lower().replace('/', '-').replace(' ', '-')
 
 
 def get_most_recent_episode(db_path='ridehome.db'):
@@ -115,16 +112,14 @@ def scan_existing_files(docs_dir='docs'):
         dict: {
             'showlinks': [2026, 2025, ...],
             'longreads': [2025, 2024, ...],
-            'wrapped': [2025, 2024, ...],
-            'categories': ['ai-machine-learning', ...]
+            'wrapped': [2025, 2024, ...]
         }
     """
     docs_path = Path(docs_dir)
     existing = {
         'showlinks': [],
         'longreads': [],
-        'wrapped': [],
-        'categories': []
+        'wrapped': []
     }
 
     # Find showlinks files (all-links-YYYY.md)
@@ -145,17 +140,10 @@ def scan_existing_files(docs_dir='docs'):
         if year.isdigit():
             existing['wrapped'].append(int(year))
 
-    # Find category files
-    categories_dir = docs_path / 'categories'
-    if categories_dir.exists():
-        for file in categories_dir.glob('*.md'):
-            existing['categories'].append(file.stem)
-
     # Sort years descending
     existing['showlinks'].sort(reverse=True)
     existing['longreads'].sort(reverse=True)
     existing['wrapped'].sort(reverse=True)
-    existing['categories'].sort()
 
     return existing
 
@@ -192,9 +180,7 @@ def format_recent_shows_section(episode_data):
 
         # Build link with robot/bubble if category exists
         if source and ai_category:
-            category_slug = category_to_slug(ai_category)
-            category_url = f"categories/{category_slug}.html"
-            parts.append(f'    <li><a href="{url}">{title}</a> ({source}) &mdash; 🤖 <a href="{category_url}" class="ai-category">{ai_category}</a></li>')
+            parts.append(f'    <li><a href="{url}">{title}</a> ({source}) &mdash; 🤖 <a href="{category_page(ai_category)}" class="ai-category">{ai_category}</a></li>')
         elif source:
             parts.append(f'    <li><a href="{url}">{title}</a> ({source})</li>')
         else:
@@ -365,25 +351,8 @@ def generate_index_content(db_path='ridehome.db', docs_dir='docs'):
     parts.append('      <h3>Categories</h3>')
     parts.append('      <ul>')
 
-    # Category links
-    category_labels = {
-        'ai-machine-learning': 'AI/Machine Learning',
-        'automotive-mobility': 'Automotive/Mobility',
-        'cloud-enterprise': 'Cloud/Enterprise',
-        'crypto-blockchain': 'Crypto/Blockchain',
-        'e-commerce-retail': 'E-commerce/Retail',
-        'gaming': 'Gaming',
-        'hardware-chips': 'Hardware/Chips',
-        'other-tech-news': 'Other Tech News',
-        'regulation-policy': 'Regulation/Policy',
-        'security-privacy': 'Security/Privacy',
-        'social-media': 'Social Media',
-        'streaming-entertainment': 'Streaming/Entertainment'
-    }
-
-    for slug in existing['categories']:
-        label = category_labels.get(slug, slug.replace('-', '/').title())
-        parts.append('        <li><a href="categories/{}.html">{}</a></li>'.format(slug, label))
+    for category in get_all_categories(db_path):
+        parts.append(f'        <li><a href="{category_page(category)}">{category}</a></li>')
 
     parts.append('      </ul>')
     parts.append('    </div>')

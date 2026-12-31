@@ -6,16 +6,13 @@ Generate category pages from AI-categorized links in database.
 import sqlite3
 from datetime import datetime
 
+from categories import category_page, category_slug
+
 
 MONTH_NAMES = [
     '', 'January', 'February', 'March', 'April', 'May', 'June',
     'July', 'August', 'September', 'October', 'November', 'December'
 ]
-
-
-def category_to_slug(category_name):
-    """Convert category name to URL-safe slug."""
-    return category_name.lower().replace('/', '-').replace(' ', '-')
 
 
 def get_links_for_category(db_path, category_name):
@@ -133,8 +130,7 @@ def generate_sidebar(categories, sidebar_path='docs/_includes/categories/sidebar
     lines.append('  <ul>')
 
     for category in categories:
-        slug = category_to_slug(category)
-        lines.append(f'    <li><a href="/ridehome/categories/{slug}.html">{category}</a></li>')
+        lines.append(f'    <li><a href="/ridehome/{category_page(category)}">{category}</a></li>')
 
     lines.append('  </ul>')
     lines.append('</aside>')
@@ -175,8 +171,7 @@ def generate_all_category_pages(db_path='ridehome.db', output_dir='docs/categori
         markdown = generate_category_markdown(grouped_links, category)
 
         # Write to file
-        slug = category_to_slug(category)
-        file_path = os.path.join(output_dir, f'{slug}.md')
+        file_path = os.path.join(output_dir, f'{category_slug(category)}.md')
 
         with open(file_path, 'w', encoding='utf-8') as f:
             f.write(markdown)

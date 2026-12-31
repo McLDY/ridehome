@@ -8,47 +8,10 @@ Generate status section for homepage showing:
 - Top 3 topics from last 6 months
 """
 import sqlite3
-import re
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
-from collections import Counter
-from categories import TOPIC_KEYWORDS
 
-
-def category_to_slug(category_name):
-    """Convert category name to URL-safe slug."""
-    return category_name.lower().replace('/', '-').replace(' ', '-')
-
-
-def categorize_topic(title):
-    """
-    Categorize a link title into a topic based on keyword matching.
-    Returns the first matching topic or 'Other Tech News'.
-    """
-    if not title:
-        return 'Other Tech News'
-
-    title_lower = title.lower()
-
-    # Use word boundaries to avoid partial matches
-    # For multi-word keywords, check as-is
-    # For single words, use word boundaries
-    for topic, keywords in TOPIC_KEYWORDS.items():
-        for keyword in keywords:
-            keyword_lower = keyword.lower()
-
-            # Multi-word keywords: exact substring match
-            if ' ' in keyword_lower:
-                if keyword_lower in title_lower:
-                    return topic
-            else:
-                # Single word: use word boundary matching
-                # Check if keyword appears as whole word
-                pattern = r'\b' + re.escape(keyword_lower) + r'\b'
-                if re.search(pattern, title_lower):
-                    return topic
-
-    return 'Other Tech News'
+from categories import category_page
 
 
 def get_status_data(db_path='ridehome.db'):
@@ -84,31 +47,16 @@ def get_status_data(db_path='ridehome.db'):
     """, (six_months_ago_unix,))
     top_sources = [(row[0], row[1]) for row in cursor.fetchall()]
 
-    # Get topics from last 6 months
-    # Prefer AI categorization when available, fall back to keyword matching
+    # Get top 3 topics from last 6 months. Uncategorized links are left out, never guessed.
     cursor.execute("""
-        SELECT
-            COALESCE(ai_category, 'keyword_fallback') as category,
-            title
+        SELECT ai_category, COUNT(*) as count
         FROM links
-        WHERE date_unix >= ?
+        WHERE date_unix >= ? AND ai_category IS NOT NULL
+        GROUP BY ai_category
+        ORDER BY count DESC, ai_category
+        LIMIT 3
     """, (six_months_ago_unix,))
-
-    rows = cursor.fetchall()
-
-    # Count topics
-    topic_counts = Counter()
-    for category, title in rows:
-        # Use AI category if available, otherwise use keyword categorization
-        if category != 'keyword_fallback':
-            topic = category
-        else:
-            topic = categorize_topic(title)
-
-        if topic:
-            topic_counts[topic] += 1
-
-    top_topics = topic_counts.most_common(3)
+    top_topics = cursor.fetchall()
 
     # Get last run time (most recent created_at in database)
     cursor.execute("SELECT MAX(created_at) FROM links")
@@ -160,8 +108,7 @@ def format_status_section(status_data):
     # Build topics list
     topics_html = ""
     for i, (topic, count) in enumerate(status_data['top_topics'], 1):
-        slug = category_to_slug(topic)
-        topics_html += f'        <li><a href="categories/{slug}.html" class="stat-label">{topic}</a> <span class="stat-value">({count:,} links)</span></li>\n'
+        topics_html += f'        <li><a href="{category_page(topic)}" class="stat-label">{topic}</a> <span class="stat-value">({count:,} links)</span></li>\n'
 
     status = f"""<section class="status-section" aria-labelledby="status-heading">
   <h2 id="status-heading">Current Status</h2>

@@ -20,13 +20,10 @@ from pathlib import Path
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
+from categories import category_page
+
 # Pacific timezone for The Ride Home podcast
 PACIFIC_TZ = ZoneInfo("America/Los_Angeles")
-
-
-def category_to_slug(category_name):
-    """Convert category name to URL-safe slug."""
-    return category_name.lower().replace('/', '-').replace(' ', '-')
 
 
 def parse_markdown_file(file_path):
@@ -363,8 +360,7 @@ def generate_markdown_report(stats):
 
         for i, (category, count) in enumerate(ai_categories.most_common(10), 1):
             percentage = (count / total_categorized * 100) if total_categorized > 0 else 0
-            category_slug = category_to_slug(category)
-            category_link = f"[{category}](categories/{category_slug}.html)"
+            category_link = f"[{category}]({category_page(category)})"
 
             if i == 1:
                 md += f"| 🥇 | **{category_link}** | {count:,} | {percentage:.1f}% |\n"
