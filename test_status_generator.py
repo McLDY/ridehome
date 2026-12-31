@@ -4,117 +4,29 @@
 Tests for status_generator.py
 """
 import unittest
-import tempfile
-import sqlite3
-from datetime import datetime, timedelta
+from datetime import date, datetime
+
+from fake_links import link
 from status_generator import (
     get_status_data,
     format_status_section
 )
 
 
-class TestStatusDataGeneration(unittest.TestCase):
-    """Test status data generation from database"""
+class TestStatusData(unittest.TestCase):
+    def test_totals_cover_everything_and_rankings_the_last_six_months(self):
+        recent, old = '2026-06-01', '2026-01-01'
+        links = [link(date=recent, source=source, category=category) for source, category in [
+            ('TechCrunch', 'Gaming'), ('TechCrunch', 'IPO'), ('Wired', 'IPO'), ('FT', None), ('CNBC', None), (None, None)]]
+        links += [link(date=old, source='Old', category='FinTech', link_type='longread')] * 9
+        status = get_status_data(links, date(2026, 7, 1))
+        self.assertEqual((status['total_showlinks'], status['total_longreads']), (6, 9))
+        self.assertEqual(status['top_sources'], [('TechCrunch', 2), ('CNBC', 1), ('FT', 1)])
+        self.assertEqual(status['top_topics'], [('IPO', 2), ('Gaming', 1)])  # Uncategorized links are never guessed
 
-    def setUp(self):
-        """Create temporary database with test data"""
-        self.db_file = tempfile.NamedTemporaryFile(delete=False, suffix='.db')
-        self.db_path = self.db_file.name
-        self.db_file.close()
-
-        # Create test database
-        conn = sqlite3.connect(self.db_path)
-        cursor = conn.cursor()
-
-        cursor.execute('''
-            CREATE TABLE links (
-                id INTEGER PRIMARY KEY,
-                date TEXT,
-                date_unix INTEGER,
-                title TEXT,
-                url TEXT,
-                source TEXT,
-                link_type TEXT,
-                episode_date TEXT,
-                episode_date_unix INTEGER,
-                created_at TEXT,
-                ai_category TEXT
-            )
-        ''')
-
-        # Insert test data
-        now = datetime.now()
-        recent = now - timedelta(days=30)
-        old = now - timedelta(days=200)
-
-        test_links = [
-            # Recent showlinks
-            (recent, "ChatGPT gets new features", "https://example.com/1", "TechCrunch", "showlink", 'AI/Machine Learning'),
-            (recent, "Nvidia announces new chip", "https://example.com/2", "The Verge", "showlink", 'Hardware/Chips'),
-            (recent, "Tesla expands Autopilot", "https://example.com/3", "Bloomberg", "showlink", None),
-            (recent, "Another AI breakthrough", "https://example.com/4", "TechCrunch", "showlink", 'AI/Machine Learning'),
-            (recent, "Gaming news", "https://example.com/5", "The Verge", "showlink", 'Gaming'),
-
-            # Recent longreads
-            (recent, "Deep dive into AI", "https://example.com/6", "Wired", "longread", 'AI/Machine Learning'),
-            (recent, "Future of blockchain", "https://example.com/7", "Medium", "longread", None),
-
-            # Old links (should not be in top sources/topics)
-            (old, "Old news", "https://example.com/8", "OldSource", "showlink", 'Hardware/Chips'),
-        ]
-
-        for date, title, url, source, link_type, category in test_links:
-            cursor.execute('''
-                INSERT INTO links (date, date_unix, title, url, source, link_type, episode_date, episode_date_unix, created_at, ai_category)
-                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-            ''', (
-                date.strftime("%Y-%m-%d"),
-                int(date.timestamp()),
-                title,
-                url,
-                source,
-                link_type,
-                date.strftime("%Y-%m-%d"),
-                int(date.timestamp()),
-                now.strftime("%Y-%m-%d %H:%M:%S"),
-                category
-            ))
-
-        conn.commit()
-        conn.close()
-
-    def tearDown(self):
-        """Clean up temporary database"""
-        import os
-        os.unlink(self.db_path)
-
-    def test_get_status_data(self):
-        """Test that status data is correctly generated"""
-        status_data = get_status_data(self.db_path)
-
-        # Check structure
-        self.assertIn('last_run', status_data)
-        self.assertIn('total_showlinks', status_data)
-        self.assertIn('total_longreads', status_data)
-        self.assertIn('top_sources', status_data)
-        self.assertIn('top_topics', status_data)
-
-        # Check counts
-        self.assertEqual(status_data['total_showlinks'], 6)
-        self.assertEqual(status_data['total_longreads'], 2)
-
-        # Check top sources (should only include recent ones)
-        sources = [s[0] for s in status_data['top_sources']]
-        self.assertIn('TechCrunch', sources)
-        self.assertIn('The Verge', sources)
-        self.assertNotIn('OldSource', sources)  # Too old
-
-        # Check that we get at most 3 sources
-        self.assertLessEqual(len(status_data['top_sources']), 3)
-
-        # Only recent links count, and uncategorized ones are never guessed
-        self.assertEqual(status_data['top_topics'],
-                         [('AI/Machine Learning', 3), ('Gaming', 1), ('Hardware/Chips', 1)])
+    def test_last_run_is_the_latest_stored_link_in_pacific_time(self):
+        links = [link(stored_at='2026-01-02 03:00:00'), link(stored_at='2026-01-01 03:00:00'), link(stored_at=None)]
+        self.assertEqual(get_status_data(links, date(2026, 1, 2))['last_run'].isoformat(), '2026-01-01T19:00:00-08:00')
 
 
 class TestFormatStatusSection(unittest.TestCase):

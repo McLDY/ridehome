@@ -7,84 +7,36 @@ Generate status section for homepage showing:
 - Top 3 sources from last 6 months
 - Top 3 topics from last 6 months
 """
-import sqlite3
-from datetime import datetime, timedelta
-from zoneinfo import ZoneInfo
+from datetime import datetime, timedelta, timezone
 
+from archive import PACIFIC_TZ, ranking
 from categories import category_page
 
 
-def get_status_data(db_path='ridehome.db'):
+def get_status_data(links, today):
     """
-    Query database and generate status statistics.
+    Return the archive's statistics.
 
     Returns:
         dict with keys: last_run, total_showlinks, total_longreads,
         top_sources, top_topics
     """
-    conn = sqlite3.connect(db_path)
-    cursor = conn.cursor()
+    six_months_ago = (today - timedelta(days=180)).isoformat()
+    recent = [link for link in links if link.date >= six_months_ago]
 
-    # Get total counts by type
-    cursor.execute("""
-        SELECT link_type, COUNT(*) as count
-        FROM links
-        GROUP BY link_type
-    """)
-    counts = {row[0]: row[1] for row in cursor.fetchall()}
-
-    # Get top 3 sources from last 6 months
-    six_months_ago = datetime.now() - timedelta(days=180)
-    six_months_ago_unix = int(six_months_ago.timestamp())
-
-    cursor.execute("""
-        SELECT source, COUNT(*) as count
-        FROM links
-        WHERE date_unix >= ? AND source IS NOT NULL
-        GROUP BY source
-        ORDER BY count DESC
-        LIMIT 3
-    """, (six_months_ago_unix,))
-    top_sources = [(row[0], row[1]) for row in cursor.fetchall()]
-
-    # Get top 3 topics from last 6 months. Uncategorized links are left out, never guessed.
-    cursor.execute("""
-        SELECT ai_category, COUNT(*) as count
-        FROM links
-        WHERE date_unix >= ? AND ai_category IS NOT NULL
-        GROUP BY ai_category
-        ORDER BY count DESC, ai_category
-        LIMIT 3
-    """, (six_months_ago_unix,))
-    top_topics = cursor.fetchall()
-
-    # Get last run time (most recent created_at in database)
-    cursor.execute("SELECT MAX(created_at) FROM links")
-    last_run_str = cursor.fetchone()[0]
-
-    conn.close()
-
-    # Parse last run time
-    # SQLite stores timestamps in UTC, convert to Pacific timezone
-    pacific_tz = ZoneInfo("America/Los_Angeles")
-    if last_run_str:
-        try:
-            # SQLite CURRENT_TIMESTAMP format: "YYYY-MM-DD HH:MM:SS" (UTC)
-            last_run_utc = datetime.strptime(last_run_str, "%Y-%m-%d %H:%M:%S")
-            # Make timezone-aware as UTC, then convert to Pacific
-            last_run = last_run_utc.replace(tzinfo=ZoneInfo("UTC")).astimezone(pacific_tz)
-        except ValueError:
-            # Fallback if format is different
-            last_run = datetime.now(pacific_tz)
+    # The last time a link was stored. SQLite writes "YYYY-MM-DD HH:MM:SS" in UTC.
+    last_run = max((link.stored_at for link in links if link.stored_at), default=None)
+    if last_run:
+        last_run = datetime.fromisoformat(last_run).replace(tzinfo=timezone.utc).astimezone(PACIFIC_TZ)
     else:
-        last_run = datetime.now(pacific_tz)
+        last_run = datetime.now(PACIFIC_TZ)
 
     return {
         'last_run': last_run,
-        'total_showlinks': counts.get('showlink', 0),
-        'total_longreads': counts.get('longread', 0),
-        'top_sources': top_sources,
-        'top_topics': top_topics
+        'total_showlinks': sum(link.link_type == 'showlink' for link in links),
+        'total_longreads': sum(link.link_type == 'longread' for link in links),
+        'top_sources': ranking(link.source for link in recent)[:3],
+        'top_topics': ranking(link.category for link in recent)[:3],  # uncategorized links left out
     }
 
 

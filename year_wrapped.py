@@ -15,20 +15,15 @@ Usage:
 import argparse
 import calendar
 import re
-import sqlite3
 import sys
-from collections import Counter
-from contextlib import closing
 from dataclasses import dataclass
-from datetime import date, datetime
+from datetime import date
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
+import archive
+from archive import group_by_episode, ranking
 from categories import category_page
 from claude_summarizer import MODEL_NAME, ask_claude_for_summary
-
-# Pacific timezone for The Ride Home podcast
-PACIFIC_TZ = ZoneInfo("America/Los_Angeles")
 
 # Companies to track, with the emoji shown beside them
 COMPANIES = {
@@ -56,51 +51,36 @@ class YearStats:
     last_date: str
 
 
-def count_year(year, db_path='ridehome.db'):
+def count_year(year, links):
     """Return the YearStats of a year. Raises ValueError if it has no links."""
-    with closing(sqlite3.connect(db_path)) as conn:
-        rows = conn.execute('''
-            SELECT date, episode_title, link_type, title, source, ai_category
-            FROM links WHERE date LIKE ? ORDER BY date, date_unix, id
-        ''', (f'{year}-%',)).fetchall()
-    if not rows:
+    links = sorted((link for link in links if link.year == year), key=lambda link: (link.date, link.published))
+    if not links:
         raise ValueError(f"No links stored for {year}")
 
-    shows = [row for row in rows if row[2] == 'showlink']
-    longreads = [row for row in rows if row[2] == 'longread']
-    titles = [(row[0], row[3]) for row in rows]
+    shows = [link for link in links if link.link_type == 'showlink']
+    longreads = [link for link in links if link.link_type == 'longread']
     return YearStats(
         year=year,
-        episodes=_count_episodes(rows),
-        show_episodes=_count_episodes(shows),
-        longread_episodes=_count_episodes(longreads),
-        days_covered=len({row[0] for row in shows}),
+        episodes=len(group_by_episode(links)),
+        show_episodes=len(group_by_episode(shows)),
+        longread_episodes=len(group_by_episode(longreads)),
+        days_covered=len({link.date for link in shows}),
         show_links=len(shows),
         longreads=len(longreads),
-        show_sources=_ranking(row[4] for row in shows),
-        longread_sources=_ranking(row[4] for row in longreads),
-        categories=_ranking(row[5] for row in rows),
-        companies=_ranking(company for _, title in titles for company in COMPANIES
-                           if re.search(rf'\b{company}\b', title, re.I)),
-        titles=titles,
-        last_date=rows[-1][0],
+        show_sources=ranking(link.source for link in shows),
+        longread_sources=ranking(link.source for link in longreads),
+        categories=ranking(link.category for link in links),
+        companies=ranking(company for link in links for company in COMPANIES
+                          if re.search(rf'\b{company}\b', link.title, re.I)),
+        titles=[(link.date, link.title) for link in links],
+        last_date=links[-1].date,
     )
-
-
-def _count_episodes(rows):
-    # Two episodes can share a day
-    return len({(row[0], row[1]) for row in rows})
-
-
-def _ranking(names):
-    """Count the names that aren't empty; ties go in name order"""
-    return sorted(Counter(filter(None, names)).items(), key=lambda item: (-item[1], item[0]))
 
 
 def summarize_year(stats):
     """Ask Claude for the closing paragraph"""
-    def names(ranking):
-        return [name for name, _ in ranking[:10]]
+    def names(ranked):
+        return [name for name, _ in ranked[:10]]
 
     return ask_claude_for_summary(stats.year, stats.titles, {
         'Topics': names(stats.categories),
@@ -108,9 +88,9 @@ def summarize_year(stats):
     })
 
 
-def write_report(year, db_path='ridehome.db', docs_dir='docs', summarize=summarize_year):
+def write_report(year, links, docs_dir='docs', summarize=summarize_year):
     """Write the report and return its path. If anything fails, the existing report stays."""
-    stats = count_year(year, db_path)
+    stats = count_year(year, links)
     page = _render(stats, summarize(stats))
     path = Path(docs_dir) / f'{year}-wrapped.md'
     path.write_text(page, encoding='utf-8')
@@ -181,10 +161,10 @@ def _average(links, episodes):
     return links / episodes if episodes else 0
 
 
-def _top_ten(ranking):
+def _top_ten(ranked):
     """Return (rank, name, count) rows, with medals for the first three"""
     return [(MEDALS[place], f'**{name}**', count) if place < 3 else (place + 1, name, count)
-            for place, (name, count) in enumerate(ranking[:10])]
+            for place, (name, count) in enumerate(ranked[:10])]
 
 
 def _table(headers, rows):
@@ -195,12 +175,13 @@ def _table(headers, rows):
 def main():
     parser = argparse.ArgumentParser(description='Write the Wrapped report of one or more years')
     parser.add_argument('years', nargs='*', type=int, metavar='YEAR', help='Default: the current year')
-    years = parser.parse_args().years or [datetime.now(PACIFIC_TZ).year]
+    years = parser.parse_args().years or [archive.today().year]
+    links = archive.read_archive()
 
     failed = []
     for year in years:
         try:
-            print(f"✅ {write_report(year)}")
+            print(f"✅ {write_report(year, links)}")
         except Exception as e:
             print(f"❌ {year}: {type(e).__name__}: {e}", file=sys.stderr)
             failed.append(str(year))

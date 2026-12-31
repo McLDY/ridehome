@@ -14,10 +14,11 @@ from dataclasses import dataclass, field
 from functools import partial
 from pathlib import Path
 
+from archive import read_archive
 from categories import category_slug
 from generate_category_pages import get_all_categories, render_category_page, render_sidebar
 from generate_index import generate_index_content
-from generate_year_pages import PAGE_CONFIGS, get_available_years, render_year_page
+from generate_year_pages import PAGE_CONFIGS, render_year_page
 from source_race_plot import render_race_plot
 
 
@@ -43,7 +44,7 @@ def build_site(db_path='ridehome.db', docs_dir='docs'):
     """
     docs = Path(docs_dir)
     result = BuildResult()
-    for name, render in _pages(str(db_path), docs):
+    for name, render in _pages(read_archive(db_path), docs):
         try:
             content = render()
             if content is None:
@@ -57,20 +58,19 @@ def build_site(db_path='ridehome.db', docs_dir='docs'):
     return result
 
 
-def _pages(db_path, docs):
+def _pages(links, docs):
     """Yield (name, function returning the content). Later pages may read earlier ones."""
-    years = get_available_years(db_path)
     for page_type, config in PAGE_CONFIGS.items():
-        for year in years.get(config['link_type'], []):
-            yield f"{config['output_prefix']}-{year}.md", partial(render_year_page, db_path, year, page_type)
+        for year in sorted({link.year for link in links if link.link_type == config['link_type']}, reverse=True):
+            yield f"{config['output_prefix']}-{year}.md", partial(render_year_page, links, year, page_type)
 
-    categories = get_all_categories(db_path)
+    categories = get_all_categories(links)
     for category in categories:
-        yield f'categories/{category_slug(category)}.md', partial(render_category_page, db_path, category)
+        yield f'categories/{category_slug(category)}.md', partial(render_category_page, links, category)
     yield '_includes/categories/sidebar.html', partial(render_sidebar, categories)
 
-    yield '_includes/source-race.html', partial(render_race_plot, db_path)
-    yield 'index.md', partial(generate_index_content, db_path, str(docs))  # Links to the pages that exist
+    yield '_includes/source-race.html', partial(render_race_plot, links)
+    yield 'index.md', partial(generate_index_content, links, str(docs))  # Links to the pages that exist
 
 
 def _write_if_changed(path, content):

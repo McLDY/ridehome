@@ -7,7 +7,7 @@ import tempfile
 import unittest
 
 from categories import CATEGORIES, category_page, category_slug
-from db_schema import create_schema
+from fake_links import link
 from generate_index import generate_index_content
 
 
@@ -38,19 +38,12 @@ class TestCategoryIdentity(unittest.TestCase):
 class TestHomepageCategories(unittest.TestCase):
     def test_lists_categories_with_links_by_their_real_names(self):
         with tempfile.TemporaryDirectory() as folder:
-            db = os.path.join(folder, 'links.db')
-            conn = create_schema(db)
-            conn.executemany('''
-                INSERT INTO links (date, date_unix, title, url, link_type, episode_date, episode_date_unix, ai_category)
-                VALUES ('2026-11-10', 1, ?1, ?1, 'showlink', '2026-11-10', 1, ?2)
-            ''', [('a', 'IPO'), ('b', 'FinTech'), ('c', 'IPO'), ('d', None)])
-            conn.commit()
-            conn.close()
+            links = [link(category=category) for category in ('IPO', 'FinTech', 'IPO', None)]
             # A leftover page for a category without links must not be listed
             os.makedirs(os.path.join(folder, 'docs', 'categories'))
             open(os.path.join(folder, 'docs', 'categories', 'retired.md'), 'w').close()
 
-            page = generate_index_content(db, os.path.join(folder, 'docs'))
+            page = generate_index_content(links, os.path.join(folder, 'docs'))
 
         column = page.split('<h3>Categories</h3>')[1].split('</ul>')[0]
         self.assertEqual(re.findall(r'<a href="(.*?)">(.*?)</a>', column),

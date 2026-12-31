@@ -5,103 +5,21 @@ Content for the homepage, index.md; rebuild_all.py writes the file.
 Builds recent/archive navigation based on current year.
 Only links to files that actually exist.
 """
-import sqlite3
 import os
 from pathlib import Path
-from datetime import datetime
-from zoneinfo import ZoneInfo
+from datetime import date
+
+import archive
+from archive import group_by_episode
 from categories import category_page
 from generate_category_pages import get_all_categories
 from status_generator import get_status_data, format_status_section
 
-PACIFIC_TZ = ZoneInfo("America/Los_Angeles")
 
-
-def get_most_recent_episode(db_path='ridehome.db'):
-    """
-    Get the most recent episode with links.
-
-    Returns:
-        dict: {
-            'date': 'YYYY-MM-DD',
-            'episode_title': str,
-            'links': [
-                {'title': str, 'url': str, 'source': str, 'ai_category': str},
-                ...
-            ]
-        } or None if no episodes found
-    """
-    conn = sqlite3.connect(db_path)
-    cursor = conn.cursor()
-
-    # Get most recent episode date
-    cursor.execute("""
-        SELECT DISTINCT episode_date, episode_title
-        FROM links
-        WHERE link_type = 'showlink'
-          AND episode_title IS NOT NULL
-        ORDER BY episode_date_unix DESC
-        LIMIT 1
-    """)
-
-    result = cursor.fetchone()
-    if not result:
-        conn.close()
-        return None
-
-    episode_date, episode_title = result
-
-    # Get all links for this episode
-    cursor.execute("""
-        SELECT title, url, source, ai_category
-        FROM links
-        WHERE episode_date = ?
-          AND episode_title = ?
-          AND link_type = 'showlink'
-        ORDER BY id
-    """, (episode_date, episode_title))
-
-    links = []
-    for row in cursor.fetchall():
-        links.append({
-            'title': row[0],
-            'url': row[1],
-            'source': row[2],
-            'ai_category': row[3]
-        })
-
-    conn.close()
-
-    return {
-        'date': episode_date,
-        'episode_title': episode_title,
-        'links': links
-    }
-
-
-def get_max_year_from_db(db_path='ridehome.db'):
-    """
-    Get the most recent year in the database.
-
-    Returns:
-        int: Most recent year with data
-    """
-    conn = sqlite3.connect(db_path)
-    cursor = conn.cursor()
-
-    cursor.execute("""
-        SELECT MAX(strftime('%Y', date))
-        FROM links
-    """)
-
-    result = cursor.fetchone()[0]
-    conn.close()
-
-    if result:
-        return int(result)
-
-    # Fallback to current year
-    return datetime.now(PACIFIC_TZ).year
+def get_most_recent_episode(links):
+    """Return the show links of the most recent episode that has a title, or an empty list."""
+    shows = [link for link in links if link.link_type == 'showlink' and link.episode_title]
+    return next(iter(group_by_episode(shows).values()), [])
 
 
 def scan_existing_files(docs_dir='docs'):
@@ -148,17 +66,17 @@ def scan_existing_files(docs_dir='docs'):
     return existing
 
 
-def format_recent_shows_section(episode_data):
+def format_recent_shows_section(links):
     """
     Format Recent Shows section with robot/bubble styling.
 
     Args:
-        episode_data: dict from get_most_recent_episode()
+        links: show links of one episode, from get_most_recent_episode()
 
     Returns:
         str: HTML for Recent Shows section
     """
-    if not episode_data:
+    if not links:
         return ''
 
     parts = []
@@ -166,17 +84,14 @@ def format_recent_shows_section(episode_data):
     parts.append('  <h2>Most Recent Episode</h2>')
 
     # Format date
-    date_obj = datetime.strptime(episode_data['date'], '%Y-%m-%d')
+    date_obj = date.fromisoformat(links[0].date)
     formatted_date = date_obj.strftime('%A, %B %d, %Y')
 
-    parts.append(f'  <h3>{formatted_date} - {episode_data["episode_title"]}</h3>')
+    parts.append(f'  <h3>{formatted_date} - {links[0].episode_title}</h3>')
     parts.append('  <ul>')
 
-    for link in episode_data['links']:
-        title = link['title']
-        url = link['url']
-        source = link['source']
-        ai_category = link.get('ai_category')
+    for link in links:
+        title, url, source, ai_category = link.title, link.url, link.source, link.category
 
         # Build link with robot/bubble if category exists
         if source and ai_category:
@@ -193,42 +108,38 @@ def format_recent_shows_section(episode_data):
     return '\n'.join(parts)
 
 
-def determine_recent_wrapped_year():
+def determine_recent_wrapped_year(today):
     """
     Determine which wrapped year should be in "recent" section.
 
     Returns:
         int or None: Year for recent wrapped, or None if none should be recent
     """
-    now = datetime.now(PACIFIC_TZ)
-    current_year = now.year
-    current_month = now.month
-
-    if current_month < 12:  # Jan-Nov
-        return current_year - 1
+    if today.month < 12:  # Jan-Nov
+        return today.year - 1
     else:  # December
-        return current_year
+        return today.year
 
 
-def generate_index_content(db_path='ridehome.db', docs_dir='docs'):
+def generate_index_content(links, docs_dir='docs', today=None):
     """
-    Generate complete index.md content.
+    Generate complete index.md content from the archive's links.
 
     Returns:
         str: Complete index.md markdown content
     """
-    # Get current year from database
-    current_year = get_max_year_from_db(db_path)
+    today = today or archive.today()
+    current_year = links[0].year if links else today.year
 
     # Scan filesystem for existing files
     existing = scan_existing_files(docs_dir)
 
     # Get most recent episode
-    recent_episode = get_most_recent_episode(db_path)
+    recent_episode = get_most_recent_episode(links)
     recent_shows_section = format_recent_shows_section(recent_episode)
 
     # Get status section
-    status_data = get_status_data(db_path)
+    status_data = get_status_data(links, today)
     status_section = format_status_section(status_data)
 
     # Build index content
@@ -264,7 +175,7 @@ def generate_index_content(db_path='ridehome.db', docs_dir='docs'):
         parts.append('    </a>')
 
     # Add recent wrapped (if exists)
-    recent_wrapped_year = determine_recent_wrapped_year()
+    recent_wrapped_year = determine_recent_wrapped_year(today)
     if recent_wrapped_year and recent_wrapped_year in existing['wrapped']:
         parts.append('    <a href="{}-wrapped.html" class="nav-card">'.format(recent_wrapped_year))
         parts.append('      <h3>{} Wrapped</h3>'.format(recent_wrapped_year))
@@ -341,7 +252,7 @@ def generate_index_content(db_path='ridehome.db', docs_dir='docs'):
     parts.append('      <h3>Categories</h3>')
     parts.append('      <ul>')
 
-    for category in get_all_categories(db_path):
+    for category in get_all_categories(links):
         parts.append(f'        <li><a href="{category_page(category)}">{category}</a></li>')
 
     parts.append('      </ul>')

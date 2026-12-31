@@ -97,20 +97,8 @@ class TestBackfillIntegration(unittest.TestCase):
         """Create test database with uncategorized links"""
         self.db_fd, self.db_path = tempfile.mkstemp(suffix='.db')
 
-        conn = sqlite3.connect(self.db_path)
+        conn = create_schema(self.db_path)
         cursor = conn.cursor()
-
-        cursor.execute("""
-            CREATE TABLE links (
-                id INTEGER PRIMARY KEY,
-                title TEXT,
-                url TEXT,
-                date_unix INTEGER,
-                ai_category TEXT,
-                ai_categorized_at TIMESTAMP,
-                ai_model TEXT
-            )
-        """)
 
         # Insert test links
         test_links = [
@@ -120,8 +108,8 @@ class TestBackfillIntegration(unittest.TestCase):
         ]
 
         cursor.executemany("""
-            INSERT INTO links (id, title, url, date_unix)
-            VALUES (?, ?, ?, ?)
+            INSERT INTO links (id, title, url, date_unix, date, link_type, episode_date, episode_date_unix)
+            VALUES (?, ?, ?, ?, '2023-11-14', 'showlink', '2023-11-14', 0)
         """, test_links)
 
         conn.commit()

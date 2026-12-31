@@ -15,16 +15,13 @@ import sqlite3
 from contextlib import closing
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
-from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
 
+from archive import PACIFIC_TZ
 from db_schema import create_schema, ensure_schema
 from html_parser import find_links_section, find_longreads_section
 from sources import source_of, update_stored_sources
-
-# Pacific timezone for The Ride Home podcast
-PACIFIC_TZ = ZoneInfo("America/Los_Angeles")
 
 # Zero-width characters the host's editor leaves around titles
 INVISIBLE = re.compile('[\u200b\u2060\ufeff]')
