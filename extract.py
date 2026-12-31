@@ -43,6 +43,8 @@ def report_ingest(result):
 	for change in result.changes:
 		print(f"  {change}")
 	print(f"✓ {count_links(result.added)} added, {result.corrected} corrected")
+	if result.renamed:
+		print(f"✓ Source renamed on {count_links(result.renamed)}")
 
 	if result.without_links:
 		print("Episodes without links:")

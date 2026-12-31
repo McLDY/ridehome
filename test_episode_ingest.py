@@ -49,6 +49,34 @@ class IngestTest(unittest.TestCase):
         return [t for t, in self.query(f"SELECT title FROM links WHERE link_type = '{link_type}' ORDER BY id")]
 
 
+class TestSources(IngestTest):
+    def one_link(self, credit):
+        return episode('e1', f'<ul><li><a href="https://example.com/a">A</a> {credit}</li></ul>')
+
+    def sources(self):
+        return [source for source, in self.query('SELECT source FROM links ORDER BY id')]
+
+    def test_later_source_is_picked_up_and_a_removed_one_is_kept(self):
+        self.ingest(self.one_link(''))
+        self.assertEqual(self.sources(), [None])
+        self.assertEqual(self.ingest(self.one_link('(Bloomberg)')).corrected, 1)
+        self.assertEqual(self.ingest(self.one_link('(Ming-Chi Kuo)')).corrected, 1)
+        self.assertEqual(self.ingest(self.one_link('')).corrected, 0)
+        self.assertEqual(self.sources(), ['Ming-Chi Kuo'])
+
+    def test_stored_links_follow_the_lists(self):
+        self.ingest(self.one_link('(Bloomberg)'))
+        conn = create_schema(self.db)
+        conn.execute("UPDATE links SET source = 'Twitter'")
+        conn.commit()
+        conn.close()
+        result = self.ingest(dry_run=True)
+        self.assertEqual((result.renamed, self.sources()), (1, ['Twitter']))
+        self.assertIn('Twitter → Twitter/X', result.changes[0])
+        self.assertEqual((self.ingest().renamed, self.sources()), (1, ['Twitter/X']))
+        self.assertEqual(self.ingest().renamed, 0)
+
+
 class TestStoring(IngestTest):
     def test_stores_show_links_and_longreads(self):
         result = self.ingest(episode('e1', '<p>Links:</p>' + links('A', 'B') + '<p>Weekend Longreads:</p>' + links('C'),

@@ -4,8 +4,9 @@
 Stores the links of recent feed episodes in the database.
 
 The host edits episodes after release, so each run compares every recent
-episode with what is stored: new links are added, a changed title or address is
-corrected, and nothing is ever deleted.
+episode with what is stored: new links are added, changed details are
+corrected, and nothing is ever deleted. It also brings the sources of all
+stored links in line with the lists in sources.py.
 """
 import calendar
 import os
@@ -20,7 +21,7 @@ from bs4 import BeautifulSoup
 
 from db_schema import create_schema, ensure_schema
 from html_parser import find_links_section, find_longreads_section
-from source_normalizer import normalize_source
+from sources import source_of, update_stored_sources
 
 # Pacific timezone for The Ride Home podcast
 PACIFIC_TZ = ZoneInfo("America/Los_Angeles")
@@ -36,7 +37,8 @@ WARN_WITHIN = timedelta(days=3)
 class IngestResult:
     added: int = 0
     corrected: int = 0
-    changes: list = field(default_factory=list)        # one line per added or corrected link
+    renamed: int = 0                                   # stored links whose source got another name
+    changes: list = field(default_factory=list)        # one line per added or corrected link, or renamed source
     unreadable: list = field(default_factory=list)     # recent episodes whose notes promise links we couldn't read
     without_links: list = field(default_factory=list)  # episodes that yielded nothing
 
@@ -68,6 +70,10 @@ def ingest_episodes(entries, db_path='ridehome.db', dates=None, dry_run=False, n
     result = IngestResult()
 
     with closing(_open(db_path, dry_run)) as conn:
+        for (old, new), count in update_stored_sources(conn).items():
+            result.renamed += count
+            result.changes.append(f"~ source of {count} stored: {old} → {new}")
+
         for entry in sorted(entries, key=lambda entry: entry.published_parsed):
             published = datetime.fromtimestamp(calendar.timegm(entry.published_parsed), timezone.utc)
             if dates:
@@ -148,7 +154,7 @@ def _links_in(section, link_type):
         links.append({
             'title': INVISIBLE.sub('', anchor.get_text()).strip(),
             'url': anchor['href'],
-            'source': normalize_source(source.group(1).strip()) if source else None,
+            'source': source_of(source and source.group(1), anchor['href']),
             'link_type': link_type,
         })
     return links
@@ -159,13 +165,13 @@ def _links_in(section, link_type):
 def _store(conn, episode, result):
     _claim_links_without_id(conn, episode)
     stored = conn.execute('''
-        SELECT id, url, title, date, date_unix, episode_title FROM links
+        SELECT id, url, title, source, date, date_unix, episode_title FROM links
         WHERE episode_guid = ? ORDER BY id
     ''', (episode.guid,)).fetchall()
 
     # Late links join the episode as it was first stored, even if since renamed or re-dated
     if stored:
-        date, date_unix, episode_title = stored[0][3:]
+        date, date_unix, episode_title = stored[0][4:]
     else:
         date, date_unix, episode_title = str(episode.date), int(episode.published.timestamp()), episode.title
 
@@ -175,11 +181,15 @@ def _store(conn, episode, result):
 
     for link in episode.links:
         if link['url'] in by_url:
-            row_id, _, old_title = by_url[link['url']][:3]
+            row_id, _, old_title, old_source = by_url[link['url']][:4]
             if link['title'] and link['title'] != old_title:
                 conn.execute('UPDATE links SET title = ? WHERE id = ?', (link['title'], row_id))
                 result.corrected += 1
                 result.changes.append(f"~ {date} title: {old_title} → {link['title']}")
+            if link['source'] and link['source'] != old_source:
+                conn.execute('UPDATE links SET source = ? WHERE id = ?', (link['source'], row_id))
+                result.corrected += 1
+                result.changes.append(f"~ {date} source: {link['title']}: {old_source} → {link['source']}")
         elif link['title'] in by_title:
             row_id, old_url = by_title.pop(link['title'])[:2]
             if conn.execute('UPDATE OR IGNORE links SET url = ? WHERE id = ?', (link['url'], row_id)).rowcount:
