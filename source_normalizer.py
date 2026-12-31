@@ -85,6 +85,7 @@ SOURCE_ALIASES = {
 
     # NYTimes variations
     'New York Times': 'NYTimes',
+    'The New York Times': 'NYTimes',
     'NY Times': 'NYTimes',
     'NyTimes': 'NYTimes',
     'NYT': 'NYTimes',
