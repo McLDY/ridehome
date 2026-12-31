@@ -9,10 +9,8 @@ import io
 import os
 import tempfile
 import unittest
-from datetime import datetime
 
 from db_schema import create_schema
-from db_writer import insert_links
 from link_categorizer import categorize_links, find_uncategorized
 
 
@@ -41,13 +39,13 @@ class LinkCategorizerTest(unittest.TestCase):
     def add(self, *titles):
         """Store links so that the first title given is the newest."""
         conn = create_schema(self.db)
-        entries = []
         for i, title in enumerate(titles):
-            day = datetime(2026, 1, 28 - i)
-            entries.append({'date': day, 'episode_date': day, 'title': title,
-                            'url': f'https://example.com/{i}', 'source': 'Example',
-                            'episode_title': 'Episode'})
-        insert_links(conn, entries, 'showlink')
+            conn.execute('''
+                INSERT INTO links (date, date_unix, title, url, source, link_type,
+                                   episode_date, episode_date_unix, episode_title)
+                VALUES (?1, unixepoch(?1), ?2, ?3, 'Example', 'showlink', ?1, unixepoch(?1), 'Episode')
+            ''', (f'2026-01-{28 - i:02}', title, f'https://example.com/{i}'))
+        conn.commit()
         conn.close()
 
     def stored(self):

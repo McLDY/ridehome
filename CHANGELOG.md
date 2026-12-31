@@ -70,6 +70,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - **README** - Setup, rebuild and test commands match the current scripts and `uv`; references to deleted files are gone (thanks @rlorenzo, #29)
 
 ### Removed
+- The one-time import from the old markdown pages: `load_db.py`, `markdown_parser.py`, `db_writer.py` and `add_episode_title_column.py`. To recover the database, use an earlier version of `ridehome.db` from git, which also keeps the categories and episode titles that an import would lose
 - The separate commands of the year, category, homepage and status generators, `source_race_plot.py --force`, and the `.source_race_last_run` marker file
 - `extract.py` options `--type`, `--print`, `--skip-db` and `--yes`, the unused `showlinks.py`, and the `html2text` dependency
 - `test_normalize.py` and `test_categorizer_retry.py` (no assertions; the second called the live API), the categorizer demo and `invalid_categories.log`

@@ -50,14 +50,12 @@ episode_ingest.py       # Stores links from recent episodes
 html_parser.py          # HTML parsing logic
 sources.py              # Source names: one per publication, however it is spelled
 db_schema.py            # SQLite schema
-db_writer.py            # Database writer
 categories.py           # Category names, slugs and page addresses
 link_categorizer.py     # Categorizes every uncategorized link, saves, retries
 claude_categorizer.py   # The Claude call used by link_categorizer.py
 source_race_plot.py     # Data for the homepage's Source Trends chart
 year_wrapped.py         # Yearly summary generator
 claude_summarizer.py    # Claude call for the yearly summary
-load_db.py              # Import markdown files to database
 rebuild_all.py          # Builds the site: writes every page that changed
 ```
 
@@ -72,7 +70,6 @@ docs/                   # GitHub Pages site output
 **Tests**:
 ```
 test_html_parser.py     # HTML parsing tests
-test_markdown_parser.py # Markdown parsing tests
 test_episode_ingest.py  # Ingest tests (made-up episodes, temp database)
 test_sources.py         # Source name tests
 test_link_categorizer.py # Categorization tests (fake Claude, temp database)
@@ -119,7 +116,6 @@ flowchart TD
 
     %% Database Layer (Single Source of Truth)
     CONVERT --> DB[("SQLite Database<br/>ridehome.db<br/>13,851 links")]
-    DB --> DB_WRITER["db_writer.py<br/>Insert/Update"]
 
     %% Generation Pipeline
     DB --> GEN_YEAR["generate_year_pages.py<br/>Yearly Files"]
@@ -142,10 +138,9 @@ flowchart TD
     MD_INDEX --> PAGES
 
     %% Orchestration
-    DB_WRITER -.->|"Auto-trigger"| REBUILD["rebuild_all.py<br/>Orchestrator"]
+    EXTRACT -.->|"Then builds the site"| REBUILD["rebuild_all.py<br/>Orchestrator"]
     REBUILD -.->|"Coordinates"| GEN_YEAR
     REBUILD -.->|"Coordinates"| GEN_CAT
-    REBUILD -.->|"Coordinates"| GEN_WRAP
     REBUILD -.->|"Coordinates"| GEN_INDEX
 
     %% Styling
@@ -157,7 +152,7 @@ flowchart TD
     classDef website fill:#6c71c4,stroke:#073642,color:#fdf6e3
 
     class RSS source
-    class EXTRACT,CONVERT,DB_WRITER,REBUILD process
+    class EXTRACT,CONVERT,REBUILD process
     class HTML_CONTENT,PARSER,SHOWLINKS_SECTION,LONGREADS_SECTION,SHOWLINKS_UL,LONGREADS_UL parser
     class DB database
     class GEN_YEAR,GEN_CAT,GEN_WRAP,GEN_INDEX,MD_SHOWLINKS,MD_LONGREADS,MD_CATEGORIES,MD_WRAPPED,MD_INDEX output
