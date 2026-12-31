@@ -6,7 +6,6 @@ links of recent episodes, categorizes them and rebuilds the site.
 """
 import argparse
 import os
-import subprocess
 import sys
 import time
 from datetime import date
@@ -15,7 +14,7 @@ import feedparser
 
 from episode_ingest import ingest_episodes
 from link_categorizer import categorize_links
-from status_generator import get_status_data, format_status_section, update_homepage
+from rebuild_all import build_site
 
 FEED_URL = 'https://feeds.megaphone.fm/ridehome'
 FETCH_ATTEMPTS = 3
@@ -56,14 +55,12 @@ def report_ingest(result):
 			+ [f"- {episode}" for episode in result.unreadable]))
 
 
-def categorize_and_rebuild(changed):
-	"""Categorize everything outstanding, then rebuild the site if any link was added, corrected or categorized"""
-	categorized = 0
+def categorize():
+	"""Categorize everything outstanding. Problems are only warnings, since the next run tries again."""
 	try:
 		result = categorize_links()
-		categorized = result.categorized
-		if categorized:
-			print(f"✓ Categorized {count_links(categorized)}")
+		if result.categorized:
+			print(f"✓ Categorized {count_links(result.categorized)}")
 		if result.leftovers:
 			message = f"{count_links(len(result.leftovers))} still uncategorized; the next run will try again."
 			if result.error:
@@ -72,48 +69,33 @@ def categorize_and_rebuild(changed):
 	except Exception as e:
 		warn('Link categorization', f"Categorization failed: {e}")
 
-	if changed or categorized:
-		rebuild_site()
-
 
 def count_links(n):
 	return f"{n} link" if n == 1 else f"{n} links"
 
 
 def warn(title, message):
-	"""Print a warning, as an annotation on the run when in GitHub Actions"""
+	annotate('warning', title, message)
+
+
+def annotate(level, title, message):
+	"""Print a 'warning' or 'error', as an annotation on the run when in GitHub Actions"""
 	if os.environ.get('GITHUB_ACTIONS') == 'true':
 		escaped = message.replace('%', '%25').replace('\r', '%0D').replace('\n', '%0A')
-		print(f"::warning title={title}::{escaped}")
+		print(f"::{level} title={title}::{escaped}")
 	else:
 		print(f"⚠ {title}: {message}")
 
 
-def rebuild_site():
-	"""Regenerate markdown files from database"""
-	print("\n=== Regenerating markdown files ===")
-	try:
-		result = subprocess.run(['python3', 'rebuild_all.py'],
-			capture_output=True, text=True, check=True)
-		print(result.stdout)
-	except subprocess.CalledProcessError as e:
-		print(f"⚠ Warning: Failed to regenerate markdown: {e}")
-		print(e.stdout)
-		print(e.stderr)
-	except OSError as e:
-		print(f"⚠ Warning: Failed to regenerate markdown: {e}")
-
-
-def update_homepage_status():
-	"""Refresh the status section of the homepage"""
-	print("\n=== Updating homepage status ===")
-	try:
-		status_data = get_status_data()
-		status_section = format_status_section(status_data)
-		update_homepage(status_section)
-		print("✓ Homepage status updated")
-	except Exception as e:
-		print(f"⚠ Warning: Failed to update homepage status: {e}")
+def publish():
+	"""Build the site. A page that can't be built fails the run, after the others are written."""
+	result = build_site()
+	print(result.summary())
+	if result.failed:
+		annotate('error', 'Site build', '\n'.join(
+			["These pages failed and keep their previous version:"]
+			+ [f"- {name}: {error}" for name, error in result.failed.items()]))
+		sys.exit("❌ The site is only partly up to date")
 
 
 def main():
@@ -140,8 +122,10 @@ Examples:
 		print("Dry run: nothing was saved")
 		return
 
-	categorize_and_rebuild(result.added + result.corrected)
-	update_homepage_status()
+	print("\n=== Categorizing links ===")
+	categorize()
+	print("\n=== Building the site ===")
+	publish()
 
 
 if __name__ == '__main__':

@@ -2,19 +2,10 @@
 # -*- coding: utf-8 -*-
 """
 Generate year-based markdown pages from database.
-Creates all-links-YYYY.md and longreads-YYYY.md files.
-Uses hash-based comparison to skip unchanged files.
+Content for all-links-YYYY.md and longreads-YYYY.md; rebuild_all.py writes the files.
 """
 import sqlite3
-import hashlib
-import os
-from pathlib import Path
 from datetime import datetime
-from zoneinfo import ZoneInfo
-
-PACIFIC_TZ = ZoneInfo("America/Los_Angeles")
-
-
 
 
 # Configuration for each page type
@@ -209,139 +200,8 @@ def generate_markdown_content(year, link_type, links, config, db_path='ridehome.
     return '\n'.join(parts)
 
 
-def compute_content_hash(content):
-    """Compute SHA256 hash of content string."""
-    return hashlib.sha256(content.encode('utf-8')).hexdigest()
-
-
-def should_write_file(file_path, new_content):
-    """
-    Check if file should be written based on content hash.
-
-    Returns:
-        bool: True if file should be written (doesn't exist or content changed)
-    """
-    if not os.path.exists(file_path):
-        return True
-
-    with open(file_path, 'r', encoding='utf-8') as f:
-        existing_content = f.read()
-
-    return compute_content_hash(existing_content) != compute_content_hash(new_content)
-
-
-def generate_year_page(db_path, year, page_type, output_dir='docs', force=False):
-    """
-    Generate a single year page.
-
-    Args:
-        db_path: Path to SQLite database
-        year: Year to generate
-        page_type: 'showlinks' or 'longreads'
-        output_dir: Output directory for markdown files
-        force: If True, always write file (skip hash check)
-
-    Returns:
-        tuple: (file_path, 'written'|'skipped'|'no_data')
-    """
+def render_year_page(db_path, year, page_type):
+    """Return the content of one year page; page_type is a key of PAGE_CONFIGS."""
     config = PAGE_CONFIGS[page_type]
-
-    # Get links for this year
     links = get_links_for_year(db_path, year, config['link_type'])
-
-    if not links:
-        return (None, 'no_data')
-
-    # Generate markdown
-    content = generate_markdown_content(year, config['link_type'], links, config, db_path)
-
-    # Determine output path
-    file_path = os.path.join(output_dir, f"{config['output_prefix']}-{year}.md")
-
-    # Check if we should write
-    if not force and not should_write_file(file_path, content):
-        return (file_path, 'skipped')
-
-    # Write file
-    with open(file_path, 'w', encoding='utf-8') as f:
-        f.write(content)
-
-    return (file_path, 'written')
-
-
-def generate_all_year_pages(db_path='ridehome.db', output_dir='docs', force=False):
-    """
-    Generate all year pages for all types.
-
-    Args:
-        db_path: Path to SQLite database
-        output_dir: Output directory
-        force: If True, regenerate all files (skip hash checks)
-
-    Returns:
-        dict: Statistics about what was generated
-    """
-    stats = {
-        'written': 0,
-        'skipped': 0,
-        'no_data': 0,
-        'files': []
-    }
-
-    # Get available years from database
-    available_years = get_available_years(db_path)
-
-    # Generate pages for each type and year
-    for page_type in ['showlinks', 'longreads']:
-        if page_type == 'showlinks':
-            link_type = 'showlink'
-        else:
-            link_type = 'longread'
-
-        years = available_years.get(link_type, [])
-
-        if not years:
-            continue
-
-        for year in years:
-            file_path, status = generate_year_page(db_path, year, page_type, output_dir, force)
-
-            stats[status] += 1
-
-            if status == 'written':
-                stats['files'].append(file_path)
-                print(f"  ✓ {page_type} {year}: regenerated")
-            elif status == 'skipped':
-                print(f"  - {page_type} {year}: unchanged")
-            elif status == 'no_data':
-                print(f"  ⚠ {page_type} {year}: no data")
-
-    return stats
-
-
-def main():
-    """Main entry point."""
-    import argparse
-
-    parser = argparse.ArgumentParser(
-        description='Generate year-based markdown pages from database'
-    )
-    parser.add_argument('--db', default='ridehome.db',
-                        help='Database path (default: ridehome.db)')
-    parser.add_argument('--output', default='docs',
-                        help='Output directory (default: docs)')
-    parser.add_argument('--force', action='store_true',
-                        help='Force regeneration of all files')
-
-    args = parser.parse_args()
-
-    print("Generating year pages...")
-    stats = generate_all_year_pages(args.db, args.output, args.force)
-
-    print(f"\n✓ Generated {stats['written']} files, {stats['skipped']} unchanged")
-    if stats['no_data'] > 0:
-        print(f"  ({stats['no_data']} years with no data)")
-
-
-if __name__ == '__main__':
-    main()
+    return generate_markdown_content(year, config['link_type'], links, config, db_path)

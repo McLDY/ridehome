@@ -9,8 +9,7 @@ import sqlite3
 from datetime import datetime, timedelta
 from status_generator import (
     get_status_data,
-    format_status_section,
-    update_homepage
+    format_status_section
 )
 
 
@@ -170,96 +169,6 @@ class TestFormatStatusSection(unittest.TestCase):
         self.assertIn('class="stat-label"', result)
         self.assertIn('stat-value', result)
         self.assertIn('stat-number', result)
-
-
-class TestUpdateHomepage(unittest.TestCase):
-    """Test homepage update functionality"""
-
-    def test_update_homepage_with_markers(self):
-        """Test that homepage is correctly updated between markers"""
-        # Create temporary homepage
-        with tempfile.NamedTemporaryFile(mode='w', delete=False, suffix='.md') as f:
-            f.write("""# Homepage
-
-<!-- STATUS_SECTION -->
-
-Old content here
-
-<!-- END_STATUS_SECTION -->
-
-## Other content
-
-This should remain unchanged.
-""")
-            temp_path = f.name
-
-        try:
-            # Update with new status
-            new_status = """## Current Status
-
-**Last Updated:** December 23, 2025
-
-New status content"""
-
-            update_homepage(new_status, temp_path)
-
-            # Read updated file
-            with open(temp_path, 'r') as f:
-                result = f.read()
-
-            # Check that new content is present
-            self.assertIn('New status content', result)
-            self.assertNotIn('Old content here', result)
-
-            # Check that other content is preserved
-            self.assertIn('## Other content', result)
-            self.assertIn('This should remain unchanged', result)
-
-            # Check that markers are preserved
-            self.assertIn('<!-- STATUS_SECTION -->', result)
-            self.assertIn('<!-- END_STATUS_SECTION -->', result)
-
-        finally:
-            import os
-            os.unlink(temp_path)
-
-    def test_update_homepage_missing_start_marker(self):
-        """Test that error is raised if start marker is missing"""
-        with tempfile.NamedTemporaryFile(mode='w', delete=False, suffix='.md') as f:
-            f.write("""# Homepage
-
-<!-- END_STATUS_SECTION -->
-""")
-            temp_path = f.name
-
-        try:
-            with self.assertRaises(ValueError) as context:
-                update_homepage("New content", temp_path)
-
-            self.assertIn('STATUS_SECTION', str(context.exception))
-
-        finally:
-            import os
-            os.unlink(temp_path)
-
-    def test_update_homepage_missing_end_marker(self):
-        """Test that error is raised if end marker is missing"""
-        with tempfile.NamedTemporaryFile(mode='w', delete=False, suffix='.md') as f:
-            f.write("""# Homepage
-
-<!-- STATUS_SECTION -->
-""")
-            temp_path = f.name
-
-        try:
-            with self.assertRaises(ValueError) as context:
-                update_homepage("New content", temp_path)
-
-            self.assertIn('END_STATUS_SECTION', str(context.exception))
-
-        finally:
-            import os
-            os.unlink(temp_path)
 
 
 if __name__ == '__main__':

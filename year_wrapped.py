@@ -111,12 +111,12 @@ def get_ai_categories_for_year(year, db_path='ridehome.db'):
     return Counter(dict(results))
 
 
-def generate_wrapped_report(year):
+def generate_wrapped_report(year, db_path='ridehome.db', docs_dir='docs'):
     """Generate the complete Wrapped report for a specific year"""
 
     # File paths
-    all_links_path = Path(f'docs/all-links-{year}.md')
-    longreads_path = Path(f'docs/longreads-{year}.md')
+    all_links_path = Path(docs_dir) / f'all-links-{year}.md'
+    longreads_path = Path(docs_dir) / f'longreads-{year}.md'
 
     # Check if files exist
     if not all_links_path.exists():
@@ -156,7 +156,7 @@ def generate_wrapped_report(year):
     company_mentions = count_company_mentions(combined_content, companies_to_track)
 
     # Get AI category distribution from database
-    ai_categories = get_ai_categories_for_year(year)
+    ai_categories = get_ai_categories_for_year(year, db_path)
 
     # Generate statistics
     daily_dates = len(daily_data['dates'])
